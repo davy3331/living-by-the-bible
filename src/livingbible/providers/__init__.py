@@ -43,6 +43,8 @@ class AnthropicProvider:
 
     def __init__(self, model=None):
         self.model = model or self.model
+        self.answered_by = None  # The model that wrote the summary. A server-side fallback can change it.
+        self.fallback_used = False
 
     def build_request(self, case_text, result):
         claims = [{"id": c["id"], "label": c["label"], "text": c["text"]} for c in result["claims"]]
@@ -78,6 +80,9 @@ class AnthropicProvider:
             raise ProviderError("The Anthropic API could not be reached.", sent=False) from exc
         except anthropic.APIStatusError as exc:
             raise ProviderError(f"The Anthropic API returned an error (status {exc.status_code}).") from exc
+        self.answered_by = getattr(response, "model", None) or self.model
+        iterations = getattr(getattr(response, "usage", None), "iterations", None) or []
+        self.fallback_used = any(getattr(entry, "type", None) == "fallback_message" for entry in iterations)
         if response.stop_reason == "refusal":
             return None
         text = "".join(block.text for block in response.content if block.type == "text").strip()

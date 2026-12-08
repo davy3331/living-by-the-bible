@@ -1,6 +1,6 @@
 # Living by the Bible — North Star
 
-**Status:** Anchor document. Version 1.3 (2026-12-08). Created in round 1.
+**Status:** Anchor document. Version 1.4 (2026-12-08). Created in round 1.
 **Purpose:** Keep every development round aligned with the same goals, principles, and scope.
 **Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
 
@@ -21,6 +21,10 @@ A local-first, private, non-commercial, personal study and decision-support tool
 - Every substantive claim has one label: `SCRIPTURE`, `CATHOLIC DOCTRINE`, `SCHOLARLY INTERPRETATION`, `AI INFERENCE`, or `UNCERTAINTY`. `CATHOLIC DOCTRINE` is the same category that the brief also calls "official Catholic teaching". `AI INFERENCE` means an inference produced by this software, by deterministic rules or by a language model.
 - The offline deterministic mode is a complete, useful path. A language model is optional and opt-in.
 - The project is public on GitHub and is designed for multilingual users.
+
+**Interaction model (owner decision, version 1.4).** `ask` gives a *Scripture reading*, built like a Takashima Ekidan (I Ching) reading: one question, then a short fixed structure. The structure is: the question; the passage selected for it (original text with provenance and a reading aid); its meaning in context; the key point for the question; the other side (a counter-passage); Catholic teaching; the application; an orientation (act, wait, hold back, or change course) with the facts that would change it; and what was not consulted. Passages are selected by relevance to the question, never at random (NS-5; Catholic teaching rejects divination). The reading does not predict events and does not bind conscience. Design: `docs/reading-design.md`.
+
+**External model fallback (owner decision, version 1.4).** When the selected external model is unavailable or declines, the provider may switch to another model. The output names the model that answered.
 
 ## 3. Non-negotiable principles (NS-1 to NS-10)
 
@@ -74,7 +78,7 @@ Known discrepancies found in round 1 (to be verified in Phase 1):
 - Python package, SQLite with FTS5, structured reference indexes.
 - Complete 73-book canon map and machine-readable per-book coverage matrix. Verse-numbering crosswalk verified first for Psalms, Esther and Daniel (with Greek additions), Baruch 6 (Letter of Jeremiah), Hebrew/English chapter differences, and the scenario books. Other mappings are labeled `unverified`.
 - A curated English topic index and a curated Catholic doctrine catalog (paragraph references, official URLs, checked summaries, very short quotations only).
-- A deterministic safety triage step before deliberation.
+- A deterministic safety triage step before deliberation. Its rules are frozen at the round-3 conservative design (version 1.4). Change them only for a reported miss or an owner decision. No further stage tunes the heuristics.
 - Exact reference retrieval with context expansion, keyword search, citation verification.
 - A deliberation pipeline with the seven steps of the brief (facts, competing duties, evidence, moral act, adversarial check, options, citation verification).
 - A configurable model-provider adapter with an offline deterministic mode, a CLI, local reflection history.
@@ -108,6 +112,7 @@ English is the default for code, documentation, research notes, and answers. Use
 - Round 2 stages: S6 hardening from the Codex catch-up review of S4 and S5 (safety triage order and rules, model-summary filter, history isolation, honest wording, reference grammar, per-verse provenance in text output); S7 labeled fallback for Catholic references whose numbering is not verified.
 - Round 3 stages: S8 fixes from the independent reviews of S6 round 10 and S7 round 3 (safety triage rule classes, withheld versus absent labels, external-summary filter); S9 contributor and privacy tooling (`ask` positional text, `check-data`, external payload preview, strict test runner, continuous-integration workflow).
 - A stage that was reviewed by a substitute reviewer is reviewed again by the planned reviewer when it becomes available. Test inputs from an accepted commit are not edited to make a test pass.
+- Round 4 stages: S10 reading output (the default `ask` output becomes the Scripture reading); S11 question index, first part, with a reading evaluation set of new questions.
 - Each round ends with a handoff file that names the current stage, open decisions, test status, and next steps.
 - Outward actions (publishing, license decisions with legal impact) need the project owner's approval.
 
@@ -118,4 +123,5 @@ English is the default for code, documentation, research notes, and answers. Use
 | 2026-12-08 | Version 1 created from the project-owner-approved Master Implementation Prompt (2026-11-21). | Round 1 anchor. | Project owner (brief); drafted by Claude Code |
 | 2026-12-08 | Version 1.1: safety triage (NS-6), label definitions, English reading layer, known discrepancies, bounded crosswalk scope, stage list. | Independent feedback from Codex, agy, and Claude Code (`docs/agent-feedback-round1.md`). The project owner authorized agents to propose optimizations. The core mission is unchanged. | Claude Code under the project owner's instruction |
 | 2026-12-08 | Version 1.2: round-2 stages S6 and S7 in section 9; two process rules (re-review after a substitute reviewer; do not edit accepted test inputs). The contract Constraints now name the opt-in provider call in `ask` as the only network use outside `fetch`, which matches NS-7. Mission and principles are unchanged. | Codex catch-up review of S4 and S5 (`docs/agent-feedback-round2.md`). | Claude Code under the project owner's instruction |
+| 2026-12-08 | Version 1.4: interaction model "Scripture reading" (section 2); external model fallback allowed with disclosure (section 2); safety triage rules frozen and the professional safety evaluation set moved out of the near-term plan (section 6); round-4 stages (section 9). Mission and principles are unchanged. NS-6 is unchanged: the triage still runs first. | Rounds 2-3 spent most work on safety heuristics while the core path returned unrelated passages for common questions. The owner judged this off-track and set the reading direction. | Project owner; drafted by Claude Code |
 | 2026-12-08 | Version 1.3: round-3 stages S8 and S9 in section 9. Mission and principles are unchanged. | Independent Codex reviews closed the round-2 verification gaps and found defects (`docs/agent-feedback-round2.md` section 6). | Claude Code under the project owner's instruction |

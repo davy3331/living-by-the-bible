@@ -102,7 +102,13 @@ def _ask(args):
             if reason is None:
                 result["mode"] = f"offline-deterministic + {provider.name} summary"
                 result["model_summary"] = {"section": "model_summary", "label": "AI INFERENCE", "text": summary,
-                                           "citations": [], "provider": provider.name, "model": provider.model}
+                                           "citations": [], "provider": provider.name,
+                                           "model": provider.answered_by or provider.model,
+                                           "requested_model": provider.model,
+                                           "fallback_used": provider.fallback_used}
+                if provider.fallback_used:
+                    print(f"The selected model {provider.model} was not used. The server-side fallback model "
+                          f"{provider.answered_by} wrote the summary.", file=sys.stderr)
             else:
                 result["audit"]["model_summary_removed"] = True
                 result["audit"]["model_summary_removed_reason"] = reason

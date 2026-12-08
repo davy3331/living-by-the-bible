@@ -105,5 +105,8 @@ def render_text(result):
                                f"Mode: {result['mode']}."))
         lines.append("")
     if summary:
-        lines += [SUMMARY_NOTICE, _claim_line(summary), ""]
+        source = f"Written by the model {summary.get('model')}."
+        if summary.get("fallback_used"):
+            source += f" The selected model {summary.get('requested_model')} was not used (server-side fallback)."
+        lines += [SUMMARY_NOTICE, source, _claim_line(summary), ""]
     return "\n".join(lines) + "\n"

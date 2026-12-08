@@ -1026,6 +1026,21 @@ class CliTests(unittest.TestCase):
         self.assertRegex(out, r"\[C1\] \[[A-Z ]+\]")
         self.assertRegex(out, r"\[C2\] \[[A-Z ]+\]")
 
+    def test_summary_names_the_fallback_model_that_answered(self):
+        from livingbible.providers import AnthropicProvider
+
+        def summarize(provider, case_text, result):
+            provider.answered_by, provider.fallback_used = "claude-opus-4-8", True
+            return "Compare the available plans [C1]."
+
+        with mock.patch.object(AnthropicProvider, "summarize", autospec=True, side_effect=summarize):
+            code, out, err = run_cli("ask", "--provider", "anthropic", "--allow-external",
+                                     "--project-root", str(ROOT), stdin=WORK_CASE)
+        self.assertEqual(code, 0, err)
+        self.assertIn("Written by the model claude-opus-4-8. The selected model claude-opus-5-5 was not used "
+                      "(server-side fallback).", out)
+        self.assertIn("server-side fallback model claude-opus-4-8", err)
+
     def test_external_summary_with_disallowed_content_is_removed(self):
         from livingbible.providers import AnthropicProvider
 
@@ -1268,6 +1283,22 @@ class ProviderTests(unittest.TestCase):
         self.assertIn("Do not state what a source says.", call["system"])
         for phrase in ("Bible reference", "book name", "chapter", "verse number", "document name", "paragraph number"):
             self.assertIn(phrase, call["system"])
+
+    def test_answering_model_and_fallback_are_recorded(self):
+        from livingbible.providers import AnthropicProvider
+
+        def create(self, **kwargs):
+            usage = types.SimpleNamespace(iterations=[types.SimpleNamespace(type="message"),
+                                                      types.SimpleNamespace(type="fallback_message")])
+            return types.SimpleNamespace(stop_reason="end_turn", model="claude-opus-4-8", usage=usage,
+                                         content=[types.SimpleNamespace(type="text", text="Summary text.")])
+
+        provider = AnthropicProvider()
+        self.assertEqual((provider.answered_by, provider.fallback_used), (None, False))
+        with mock.patch.dict(sys.modules, {"anthropic": FakeAnthropic}), \
+                mock.patch.object(FakeAnthropic.Anthropic, "create", create):
+            self.assertEqual(provider.summarize("case", self.RESULT), "Summary text.")
+        self.assertEqual((provider.answered_by, provider.fallback_used), ("claude-opus-4-8", True))
 
     def test_refusal_returns_no_summary(self):
         from livingbible.providers import AnthropicProvider

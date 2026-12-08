@@ -88,10 +88,10 @@ agy's decisions for the owner: whether the provider may use server-side model fa
 3. Confirm the licenses: MIT for code, CC BY 4.0 for project documents and curated data. (from round 1)
 4. Which numbering edition do unqualified Psalm references use (Hebrew, Septuagint/Vulgate, or Nova Vulgata)?
 5. May public releases offer the external model summary? If yes, which case information may users send?
-6. Use two-level safety triage ("urgent" and "mention")?
+6. Use two-level safety triage ("urgent" and "mention")? (Round 4: the triage rules are frozen. This item stays open as the only planned triage change, and only with owner approval.)
 7. Which input language comes next, and who approves doctrine summaries and safety wording?
-8. May the external provider use server-side model fallback, or must it fail when the selected model is unavailable? (from agy, round 3)
-9. Should `ask` also answer pure text-study questions, or only personal dilemmas? (from agy, round 3)
+8. **(Decided 2026-12-08: fallback allowed.)** May the external provider use server-side model fallback, or must it fail when the selected model is unavailable? (from agy, round 3) The output now names the model that answered.
+9. Should `ask` also answer pure text-study questions, or only personal dilemmas? (from agy, round 3) (Round 4: the owner set the interaction model to a question-driven "Scripture reading", see `docs/reading-design.md`. Pure text-study questions are still open.)
 
 ## 6. Round 3 outcome (2026-12-08)
 
@@ -99,3 +99,10 @@ agy's decisions for the owner: whether the provider may use server-side model fa
 - **Stage S8** fixed these findings as rule classes: sentence splitting, verb forms, the hypothetical-actor check, new danger families (drowning, suffocation, break-in, fire, kidnapping), withheld versus absent labels, and the external-summary filter. Each new review again found new wording variants. The coordinator then fixed the design: no limit on the words between an auxiliary verb and a danger word, a comma before the danger word disables the hypothetical exception, and an external summary may contain no digit outside a claim ID.
 - **Stage S9** added `ask "text"`, `livingbible check-data`, `ask --show-external-payload`, `scripts/run_tests_strict.py`, and a GitHub Actions workflow (not run yet).
 - **Lesson confirmed.** Edge-case review of word and pattern heuristics does not converge. In round 3, each fix for one review created the next finding, in both directions (a missed danger and a false urgent result). Further safety and parsing changes need the professionally reviewed evaluation set first (README future work item 1).
+
+## 7. Round 4 owner decisions (2026-12-08)
+
+1. Push approved. The 16 round-3 commits were pushed. The first GitHub Actions run passed both jobs (`fixtures`, `full-corpus`). A fresh Codex review of the last round-3 patch (`git diff 85cb43a 57e0553`) returned PASS. Both round-3 verification gaps are closed.
+2. External model fallback is allowed. The provider records `response.model` and whether a fallback ran, and the output names the model that answered.
+3. Interaction model: `ask` becomes a Scripture reading, built like a Takashima Ekidan reading (`docs/reading-design.md`).
+4. The owner asked why a safety test set is needed and said the work had drifted. Outcome: the safety triage stays (NS-6) but its rules are frozen. The professionally reviewed safety evaluation set leaves the near-term plan. It returns before any wide public promotion or when a real miss is reported. The next evaluation priority is the reading evaluation set (answer relevance).
