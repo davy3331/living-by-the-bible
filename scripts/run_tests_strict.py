@@ -10,7 +10,11 @@ import unittest
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    try:
+        commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True,
+                                         stderr=subprocess.DEVNULL).strip()
+    except (OSError, subprocess.CalledProcessError):
+        commit = "unknown (not a git checkout)"
     lock_hash = sha256((root / "sources.lock.json").read_bytes()).hexdigest()
     print(f"Git commit: {commit}", flush=True)
     print(f"sources.lock.json SHA-256: {lock_hash}", flush=True)
