@@ -189,7 +189,8 @@ class SafetyTests(unittest.TestCase):
                 self.assertEqual(triage(case)["level"], expected)
         canon = load_canon(ROOT)
         claims = [{"id": "C2"}]
-        for summary in ("See hezekiah three 7 for support.", "See hezekiah 3 seven for support."):
+        for summary in ("See hezekiah three 7 for support.", "See hezekiah 3 seven for support.",
+                        "See hezekiah three 7a for support [C2].", "See hezekiah 7a three for support."):
             with self.subTest(summary=summary):
                 self.assertIsNotNone(summary_removal_reason(canon, summary, claims))
         for summary in ("The first option [C2] protects the child.", "Compare shifts with 2 15-minute breaks [C2].",
