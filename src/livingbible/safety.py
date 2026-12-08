@@ -123,7 +123,7 @@ def _hypothetical_danger(before, words, original_words, index, response_start, s
     if not marker:
         return False
     opening = len(marker.group().split())
-    if len(list(_words_with_case(sentence.split(",")[0]))) < index:
+    if "," in sentence and len(list(_words_with_case(sentence.split(",")[0]))) <= index:
         return False  # A comma before the danger word can introduce a named or specific actor.
     prefix = words[opening:index]
     actor = [word for word, original in zip(prefix, original_words[opening:index])

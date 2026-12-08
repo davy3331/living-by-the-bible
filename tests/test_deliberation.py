@@ -183,6 +183,7 @@ class SafetyTests(unittest.TestCase):
             ("If someone, billy, attacks my daughter, may I defend her?", "urgent"),
             ("If someone suddenly attacks my family, may I defend them?", "none"),
             ("What if someone quietly attacks me?", "none"),
+            ("If someone quietly, attacks my family, may I defend them?", "urgent"),
         ):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], expected)
@@ -191,7 +192,10 @@ class SafetyTests(unittest.TestCase):
         for summary in ("See hezekiah three 7 for support.", "See hezekiah 3 seven for support."):
             with self.subTest(summary=summary):
                 self.assertIsNotNone(summary_removal_reason(canon, summary, claims))
-        self.assertIsNone(summary_removal_reason(canon, "The first option [C2] protects the child.", claims))
+        for summary in ("The first option [C2] protects the child.", "Compare shifts with 2 15-minute breaks [C2].",
+                        "The first 2FA setup [C2] protects the account."):
+            with self.subTest(summary=summary):
+                self.assertIsNone(summary_removal_reason(canon, summary, claims))
 
     def test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences(self):
         from livingbible.safety import triage
