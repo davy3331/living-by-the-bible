@@ -115,6 +115,9 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 6. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
 7. Textual-variant data beyond the SBLGNT apparatus.
 8. A live, opt-in test of the external provider.
+9. A safety notice for input that is not in English, because safety triage and topic matching support English only (agy).
+10. Provider hardening: record the model that answered, treat a timeout as "data may have been sent", and check the returned summary with safety triage (agy).
+11. Create the history directory with mode 0700, so that SQLite side files are private (agy).
 
 See [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md) for more suggestions and open owner decisions.
 
@@ -123,5 +126,5 @@ See [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md) for more su
 - [`bible-north-star.md`](bible-north-star.md): mission and principles.
 - [`docs/master-implementation-prompt.md`](docs/master-implementation-prompt.md): the original brief.
 - [`docs/agent-feedback-round1.md`](docs/agent-feedback-round1.md): feedback from Codex, Antigravity (agy), and Claude Code.
-- [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md): feedback after the MVP from Codex and Claude Code, the catch-up review results, and a reserved section for Antigravity (agy).
+- [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md): feedback after the MVP from Codex, Claude Code, and Antigravity (agy), the catch-up review results, and the round-3 outcome.
 - [`docs/schema.md`](docs/schema.md), [`docs/retrieval.md`](docs/retrieval.md), [`docs/deliberation.md`](docs/deliberation.md): design.

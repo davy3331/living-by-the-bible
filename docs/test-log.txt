@@ -1,4 +1,4 @@
-Git commit: c5477e97241ce9791c7cb74e2657f237808ffdf0
+Git commit: 57e05531296a7555776e317f1ba8881f72c2cf95
 sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -190,8 +190,8 @@ test_round3_review_reference_forms (test_tooling.CheckDataTests.test_round3_revi
 test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
 
 ----------------------------------------------------------------------
-Ran 185 tests in 124.752s
+Ran 185 tests in 120.121s
 
 OK
 
-Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py. A run without data/corpus.sqlite on a copy of the tracked files passed with 78 skipped corpus tests.
+Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py with the full corpus (zero skips allowed). A run without data/corpus.sqlite on a copy of the tracked files passed with 78 skipped corpus tests.

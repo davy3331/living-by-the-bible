@@ -31,14 +31,14 @@ Codex gave 12 prioritized suggestions. Short form:
 | 2 | Improve urgent-language detection: typographic apostrophes, third-person danger, ongoing abuse; paired tests. | M | NS-6, NS-10 | Partly done (S6: patterns and apostrophes). A "mention, not danger" level is open. |
 | 3 | Check that a citation supports the claim, not only that it resolves. Build quotations and doctrine summaries only from verified records. Limit the model to selecting and ordering verified claim IDs. | M | NS-1, NS-3, NS-5, NS-10 | Partly done (S6: the model summary is checked for unverified references). Claim-support checks are open. |
 | 4 | Let decisive facts change the options (for example, a life-threatening outage versus a routine outage). | M | NS-5, NS-6 | Open |
-| 5 | Let the user preview and approve the exact external payload. Send only what the summary needs. | M | NS-7 | Open |
+| 5 | Let the user preview and approve the exact external payload. Send only what the summary needs. | M | NS-7 | Partly done (round 3, S9: `ask --show-external-payload` prints the exact request and sends nothing). What the request contains is owner decision 5. |
 | 6 | Require stronger evidence for weak topic matches ("break the lease" matched `rest`). | S | NS-5, NS-10 | Done (S6) |
 | 7 | Use one reference grammar for `ask` and `lookup` (lowercase names, source prefixes, verse suffixes). | S | NS-1, NS-2 | Done (S6) |
 | 8 | Test meaning with an independent evaluation set, written by a reviewer who did not write the rules. | M | NS-5, NS-10 | Open |
 | 9 | Explain which Psalm numbering a lookup uses; offer labeled source lookups. | M | NS-1, NS-2, NS-9 | Message done (S6). Verse alignment is open. |
 | 10 | Track doctrine review per paragraph with a paragraph fingerprint; mark stale summaries at runtime. | M | NS-1, NS-3, NS-8 | Open |
 | 11 | State the supported input language. Explain the limit for other languages. Pilot one more language with native-speaker review. | M | NS-2, NS-6, NS-9 | Open |
-| 12 | For each release, build a fresh corpus from pinned inputs and run all tests with skips treated as failures. Record the commit, lock hash, and Python and SQLite versions. | M | NS-2, NS-9, NS-10 | Open |
+| 12 | For each release, build a fresh corpus from pinned inputs and run all tests with skips treated as failures. Record the commit, lock hash, and Python and SQLite versions. | M | NS-2, NS-9, NS-10 | Partly done (round 3, S9: `scripts/run_tests_strict.py` and a GitHub Actions workflow; the workflow has not run yet). |
 
 Codex's decisions for the owner: the default numbering edition for unqualified Psalm references; whether public releases offer external summaries and which case information users may send; the first additional input language and who approves doctrine summaries and safety wording.
 
@@ -55,15 +55,31 @@ Codex's decisions for the owner: the default numbering edition for unqualified P
 
 5. **Safety triage needs professional review and an evaluation set, not more phrases.** S6 showed that each review round finds new wordings. The next step is a safety lexicon and test set reviewed by a crisis-support professional, in each supported language, with measured false-negative and false-positive rates. A model-based triage may be added later only as an additional check that can make the result more urgent, never less urgent.
 6. **Safety triage blocks on negated mentions.** "I am not suicidal, but my boss asks me to lie…" shows only the safety notice. This is the safe direction, and `--i-am-safe` exists. A better design has two levels: "urgent" (block until the user confirms safety) and "mention" (show crisis resources first, then the analysis). Any change must keep a paired test set and must never hide a real danger. This needs the owner's approval because it changes NS-6 behavior.
-7. **`ask` accepts the case only from standard input or `--file`.** `livingbible ask "text"` gives an argument error. A positional argument is easier for new users. Effort S.
-8. **One data-check command for contributors.** The curated files (`topics.json`, `deliberation-rules.json`, `doctrine.json`, `passage-notes.json`) are checked only inside the test suite. A command such as `livingbible check-data` would let a contributor check that every passage resolves and every doctrine paragraph exists. Effort S.
-9. **Continuous integration.** The fixture tests can run in GitHub Actions without the corpus. The acceptance tests can run in CI after `fetch` and `import`, because the sources are public and pinned. This also implements Codex item 12. Effort M.
+7. **(Done in round 3, S9.)** **`ask` accepts the case only from standard input or `--file`.** `livingbible ask "text"` gives an argument error. A positional argument is easier for new users. Effort S.
+8. **(Done in round 3, S9: `livingbible check-data`.)** **One data-check command for contributors.** The curated files (`topics.json`, `deliberation-rules.json`, `doctrine.json`, `passage-notes.json`) are checked only inside the test suite. A command such as `livingbible check-data` would let a contributor check that every passage resolves and every doctrine paragraph exists. Effort S.
+9. **(Workflow added in round 3, S9; not run yet.)** **Continuous integration.** The fixture tests can run in GitHub Actions without the corpus. The acceptance tests can run in CI after `fetch` and `import`, because the sources are public and pinned. This also implements Codex item 12. Effort M.
 10. **Credit and quota check at the start of each round.** Codex ran out of credits in the middle of round 1. Each round should start with a short probe of each agent and record the result in the contract. Round 2 did this (`.mal/T-mvp/codex-probe-2`).
 11. **Keep the label decision explicit.** The label `AI INFERENCE` for deterministic rules is still a little misleading. The rename to `APPLICATION INFERENCE` stays an open owner decision. The code keeps the owner's five labels.
 
 ## 4. Antigravity (`agy`) feedback
 
-Reserved. Add agy's post-MVP feedback here, in the same form (problem, suggestion, effort, principles). Use the same question that Codex received (`.mal/T-mvp/R2/feedback-prompt.md`) with the same evidence files, so that the answers can be compared.
+agy (conversation `5ca4b2c5-1cb2-41d9-815b-a5e943e9006c`, round 3) received the same question as Codex. agy cannot read the repository, so it received these files as evidence: `bible-north-star.md`, `README.md`, this document, `safety.py`, and the provider module. agy saw `safety.py` during S8 round 2, so some line references are to code that later changed. The raw answer is in `.mal/T-mvp/R3/agy-feedback/out2/response.md` (not published).
+
+| # | Suggestion | Effort | Principles | Status after round 3 |
+|---|---|---|---|---|
+| 1 | Fix brittle rules in safety triage: a capitalized book name ("Matthew") in a hypothetical question, a present-time word in one sentence that affects another sentence, possessive `'s` read as "is". Make the urgent message specific to the category (medical emergencies), and move the `--i-am-safe` hint to the CLI. | M | NS-6, NS-10 | Partly addressed by the S8 class-level rules. The category-specific message is open. Measure the rest with the evaluation set. |
+| 2 | Detect non-English input before safety triage, and show a safety notice that triage supports English only. Move English word lists into a language pack. | M | NS-6, NS-9 | Open. Same direction as Codex item 11 and Claude Code item 4. |
+| 3 | Provider: record the model that actually answered (`response.model`); lower `max_tokens`; treat a timeout as "data may have been sent"; run safety triage on the returned summary. | S | NS-1, NS-2, NS-6, NS-7 | Open. Whether server-side model fallback is allowed is a new owner decision (see section 5). |
+| 4 | Create the history directory with mode 0700, so that SQLite side files are private. | S | NS-7, NS-10 | Confirmed: `history.py` sets mode 0600 on the file only. Open. |
+| 5 | Lock accepted test inputs with a SHA-256 manifest. Add metamorphic tests (harmless edits must not change triage or topics). | S | NS-6, NS-10 | Open. |
+| 6 | Define input modes (crisis, text study, personal dilemma) with honest fallback output for each. | M | NS-1, NS-5, NS-6, NS-9 | Open. Needs an owner decision (see section 5). |
+| 7 | When no curated topic matches, search glosses and curated summaries with FTS5, and label the results as candidate matches. | M | NS-5, NS-9 | Open. |
+| 8 | Psalm alignment as a table of chapter rules and superscription offsets, checked against actual verse counts. | M | NS-1, NS-2, NS-9 | Open. Depends on owner decision 4. |
+| 9 | Doctrine catalog: an authority-level field, separate summary and quotation fields, and a word limit on quotations checked by `check-data`. | S | NS-3, NS-4, NS-8 | Open. |
+| 10 | Check the CC BY-SA 4.0 boundary for files that contain Swete text. | S | NS-2, NS-8 | Already in place: `NOTICE.md` licenses `examples/` under CC BY-SA 4.0 because they quote Swete text. A release check script is open. |
+| 11 | An opt-in live smoke test of the provider before each release, with the SDK version and the answering model recorded. | S | NS-1, NS-7, NS-10 | Open. Needs the owner's API key and approval. |
+
+agy's decisions for the owner: whether the provider may use server-side model fallback; whether `ask` also serves pure text-study questions or only personal dilemmas; the license marking of files with Swete text; the accepted rate of false urgent results for questions about biblical violence.
 
 ## 5. Open decisions for the project owner (combined)
 
@@ -74,3 +90,12 @@ Reserved. Add agy's post-MVP feedback here, in the same form (problem, suggestio
 5. May public releases offer the external model summary? If yes, which case information may users send?
 6. Use two-level safety triage ("urgent" and "mention")?
 7. Which input language comes next, and who approves doctrine summaries and safety wording?
+8. May the external provider use server-side model fallback, or must it fail when the selected model is unavailable? (from agy, round 3)
+9. Should `ask` also answer pure text-study questions, or only personal dilemmas? (from agy, round 3)
+
+## 6. Round 3 outcome (2026-12-08)
+
+- **Verification gaps closed.** Fresh Codex sessions reviewed S6 round 10 (safety triage) and S7 round 3 (labeled fallback). Both reviews failed: S6 had 2 BLOCKER and 3 MAJOR findings (for example, "He is drowning right now." was not urgent, and a line break split a sentence). S7 had 2 MAJOR findings (withheld verse labels were reported as absent).
+- **Stage S8** fixed these findings as rule classes: sentence splitting, verb forms, the hypothetical-actor check, new danger families (drowning, suffocation, break-in, fire, kidnapping), withheld versus absent labels, and the external-summary filter. Each new review again found new wording variants. The coordinator then fixed the design: no limit on the words between an auxiliary verb and a danger word, a comma before the danger word disables the hypothetical exception, and an external summary may contain no digit outside a claim ID.
+- **Stage S9** added `ask "text"`, `livingbible check-data`, `ask --show-external-payload`, `scripts/run_tests_strict.py`, and a GitHub Actions workflow (not run yet).
+- **Lesson confirmed.** Edge-case review of word and pattern heuristics does not converge. In round 3, each fix for one review created the next finding, in both directions (a missed danger and a false urgent result). Further safety and parsing changes need the professionally reviewed evaluation set first (README future work item 1).
