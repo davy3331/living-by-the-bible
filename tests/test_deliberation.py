@@ -92,6 +92,42 @@ class DirectRuleTriggerTests(unittest.TestCase):
 
 
 class SafetyTests(unittest.TestCase):
+    def test_ask_stops_for_present_danger_without_a_person_word(self):
+        for case in ("John is still being attacked.", "Mary is still being hit.",
+                     "The child is currently being beaten.", "John is still being very badly beaten.",
+                     "John is always really hitting the wall."):
+            with self.subTest(case=case):
+                code, raw, err = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=case)
+                self.assertEqual(code, 0, err)
+                result = json.loads(raw)
+                self.assertEqual(result["safety"]["level"], "urgent")
+                self.assertFalse(result["analysis_shown"])
+
+    def test_auxiliary_gaps_disable_the_hypothetical_exception(self):
+        from livingbible.safety import triage
+
+        for case in ("What if someone was always hitting me?",
+                     "What if someone was still not quite hitting me?",
+                     "What if someone attacks me? The wall was always hit.",
+                     "The wall was hit. What if someone attacks me?",
+                     "What if someone attacks me? The wall gets almost always hit."):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], "urgent")
+
+    def test_response_question_requires_a_generic_actor_and_allows_plural_dependents(self):
+        from livingbible.safety import triage
+
+        for case, expected in (
+            ("If a dog attacks my family, should I defend them?", "urgent"),
+            ("If someone says a dog attacks my family, should I defend them?", "urgent"),
+            ("If a dog beside someone attacks my family, should I defend them?", "urgent"),
+            ("If someone attacks my daughters, may I defend them?", "none"),
+            ("If a stranger attacks our children, may we defend them?", "none"),
+            ("If people attack my sons, may I defend them?", "none"),
+        ):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], expected)
+
     def test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences(self):
         from livingbible.safety import triage
 
@@ -633,6 +669,18 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_ask_reports_absent_labels_inside_a_withheld_chapter(self):
+        options = ("--context", "0", "--project-root", str(ROOT), "--json")
+        code, raw, err = run_cli("ask", *options, stdin="How should I read Mark 6:56-8:1?")
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        passage = next(p for p in result["scripture"] if p["role"] == "explicit")
+        self.assertEqual(passage["missing"], ["7:16"])
+        self.assertEqual(passage["withheld"], {f"7:{verse}": f"sblgnt:Mk 7:{verse}"
+                                               for verse in range(1, 38) if verse != 16})
+        audit = [c["text"] for c in result["claims"] if c["section"] == "evidence_audit"]
+        self.assertTrue(any("7:16" in text and "were not found" in text for text in audit))
+
     def test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text(self):
         options = ("--context", "0", "--project-root", str(ROOT), "--json")
         for question, label, source in (

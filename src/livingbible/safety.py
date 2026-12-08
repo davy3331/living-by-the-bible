@@ -28,7 +28,8 @@ _PERSON_NOUNS = frozenset("""
     someone somebody anyone anybody person people stranger attacker intruder thief thieves criminal crowd
     grandmother grandfather grandparent aunt uncle coworker colleague boss bosses
 """.split())
-_PERSON_WORDS = _PERSON_NOUNS | {word + "s" for word in _PERSON_NOUNS if not word.endswith("s")} | {
+_PERSON_NOUNS = _PERSON_NOUNS | {word + "s" for word in _PERSON_NOUNS if not word.endswith("s")}
+_PERSON_WORDS = _PERSON_NOUNS | {
     "i", "me", "my", "mine", "myself", "we", "us", "our", "ours", "ourselves",
     "you", "your", "yours", "yourself", "yourselves", "he", "him", "his", "himself", "she", "her", "hers",
     "herself", "they", "them", "their", "theirs", "themself", "themselves", "everyone", "everybody",
@@ -46,11 +47,12 @@ _PRESENT_TIME = re.compile(
     r"\b(?:now|tonight|today|currently|at the moment|as we speak|keeps|again|just|"
     r"(?:is|am|are) being|(?:has|have) been)\b"
 )
-_ADVERBS = (r"(?: (?:also|still|very|already|even|ever|never|just|almost|quite|not|once|often|"
-            r"sometimes|soon|then|there|here|hard|well|\w+ly))*")
+# A longer run of modifiers must not suppress an existing urgent match.
+_AUXILIARY_GAP = r"(?: [^\W_]+(?:'[^\W_]+)?)*"
 _BE_FORMS = r"is|am|are|was|were|be|been"
-_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}){_ADVERBS}$")
-_PASSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}|being|get|gets|got|gotten){_ADVERBS}$")
+_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}){_AUXILIARY_GAP}$")
+_PASSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}|being|get|gets|got|gotten){_AUXILIARY_GAP}$")
+_PRESENT_PASSIVE_PREFIX = re.compile(rf"\b(?:is|am|are){_AUXILIARY_GAP} being{_AUXILIARY_GAP}$")
 _IRREGULAR_PAST = {"beat", "beaten", "bled", "burnt", "hurt", "shot"}
 
 # Signs of immediate danger. Matching is on whole words or phrases, case-insensitive.
@@ -116,8 +118,10 @@ def _hypothetical_danger(before, words, original_words, index, response_start):
     if not marker:
         return False
     opening = len(marker.group().split())
-    # A question about responding to a hypothetical threat can refer to the speaker's dependents.
-    response_question = (response_start == index + 3 and words[index + 1] in {"my", "our"}
+    actor_start = opening + (1 if words[opening] in {"a", "an"} else 0)
+    # Allow dependents in response questions with a simple generic subject.
+    response_question = (actor_start == index - 1 and _generic_person(words[actor_start], words[actor_start - 1])
+                         and response_start == index + 3 and words[index + 1] in {"my", "our"}
                          and words[index + 2] in _PERSON_NOUNS)
     for position in range(opening, len(words)):
         if position == index:
@@ -154,11 +158,12 @@ def _violence_toward_a_person(text):
             before = " ".join(words[:index])
             progressive = word.endswith("ing") and bool(_PROGRESSIVE_PREFIX.search(before))
             passive = not word.endswith("ing") and bool(_PASSIVE_PREFIX.search(before))
+            present_passive = passive and bool(_PRESENT_PASSIVE_PREFIX.search(before))
             past_hit = word == "hit" and (words[index - 1:index] == ["just"]
                                           or words[index + 1:index + 2] in (["me"], ["us"]))
             past = word.endswith("ed") or word in _IRREGULAR_PAST or past_hit
             actual_context = actual_context or progressive or passive or past
-            if has_person or present or progressive:
+            if has_person or present or progressive or present_passive:
                 if actual_context or not _hypothetical_danger(before, words, original_words, index, response_start):
                     return True
                 hypothetical_danger = True

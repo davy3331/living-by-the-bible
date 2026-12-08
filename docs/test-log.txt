@@ -27,6 +27,7 @@ test_ask_discloses_same_label_passage_and_keeps_scripture_provenance (test_delib
 test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text (test_deliberation.CliTests.test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text) ... ok
 test_ask_explains_withheld_verses_and_names_an_available_source_reference (test_deliberation.CliTests.test_ask_explains_withheld_verses_and_names_an_available_source_reference) ... ok
 test_ask_identifies_each_fallback_citation_in_a_mixed_range (test_deliberation.CliTests.test_ask_identifies_each_fallback_citation_in_a_mixed_range) ... ok
+test_ask_reports_absent_labels_inside_a_withheld_chapter (test_deliberation.CliTests.test_ask_reports_absent_labels_inside_a_withheld_chapter) ... ok
 test_ask_text_has_six_sections_and_no_network (test_deliberation.CliTests.test_ask_text_has_six_sections_and_no_network) ... ok
 test_cli_passes_corpus_path_to_history_save (test_deliberation.CliTests.test_cli_passes_corpus_path_to_history_save) ... ok
 test_external_provider_prints_notice_and_cannot_add_citations (test_deliberation.CliTests.test_external_provider_prints_notice_and_cannot_add_citations) ... ok
@@ -82,8 +83,10 @@ test_urgent_case_stops_before_moral_analysis (test_deliberation.PipelineTests.te
 test_missing_sdk_is_a_clean_error_and_nothing_is_sent (test_deliberation.ProviderTests.test_missing_sdk_is_a_clean_error_and_nothing_is_sent) ... ok
 test_refusal_returns_no_summary (test_deliberation.ProviderTests.test_refusal_returns_no_summary) ... ok
 test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deliberation.ProviderTests.test_request_uses_official_sdk_without_citations_or_disabled_thinking) ... ok
+test_ask_stops_for_present_danger_without_a_person_word (test_deliberation.SafetyTests.test_ask_stops_for_present_danger_without_a_person_word) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
 test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
+test_auxiliary_gaps_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_auxiliary_gaps_disable_the_hypothetical_exception) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
@@ -94,6 +97,7 @@ test_person_words_on_both_sides_of_the_danger_word (test_deliberation.SafetyTest
 test_present_danger_overrides_assault_exceptions_within_the_sentence (test_deliberation.SafetyTests.test_present_danger_overrides_assault_exceptions_within_the_sentence) ... ok
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
 test_progressive_and_passive_forms_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_progressive_and_passive_forms_disable_the_hypothetical_exception) ... ok
+test_response_question_requires_a_generic_actor_and_allows_plural_dependents (test_deliberation.SafetyTests.test_response_question_requires_a_generic_actor_and_allows_plural_dependents) ... ok
 test_third_person_violence_and_breathing_emergencies (test_deliberation.SafetyTests.test_third_person_violence_and_breathing_emergencies) ... ok
 test_urgent_cli_needs_neither_provider_nor_corpus (test_deliberation.SafetyTests.test_urgent_cli_needs_neither_provider_nor_corpus) ... ok
 test_urgent_language_is_detected_and_ordinary_risk_is_not (test_deliberation.SafetyTests.test_urgent_language_is_detected_and_ordinary_risk_is_not) ... ok
@@ -161,6 +165,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 161 tests in 108.697s
+Ran 165 tests in 123.867s
 
 OK

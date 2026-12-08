@@ -61,7 +61,7 @@ In lookup JSON, each fallback match has `"fallback": "same_label"` and keeps its
 
 When a recorded chapter or book numbering difference blocks the fallback, `withheld` maps each available same-label verse from the preferred source in the requested range to an explicit source reference. For a source split across multiple parts, lookup skips parts mapped to a different Catholic chapter when it suggests source references. A lookup of `1 Kings 17:24-19:1` lists available chapter 18 labels as withheld. A lookup of `Daniel 3:23-26` lists `3:23` as withheld and gives `tahot:Dan 3:23` as the source reference.
 
-Lookup's `missing` list records unresolved Catholic labels, including withheld labels. The `ask` evidence audit reports withheld labels with the numbering reason and source references. Its list of labels absent from the local source excludes withheld labels. An explicit source lookup uses source numbering to retrieve the text.
+Lookup's `missing` list records unresolved Catholic labels, including withheld labels. The `ask` evidence audit reports withheld labels with the numbering reason and source references. It reports gaps within a withheld chapter as absent from the preferred source. For example, `Mark 6:56-8:1` reports `7:16` as absent and the other Mark 7 labels as withheld. An explicit source lookup uses source numbering to retrieve the text.
 
 ## Curated references
 

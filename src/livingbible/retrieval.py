@@ -484,13 +484,13 @@ def lookup(db, canon, reference, *, context=2):
         else:
             segment["matches"] = matches
     nearby = _context(db, matches, context)
-    missing = _missing_labels(ref, chapters, labels, observed)
     withheld = _withheld_references(db, ref.book, exclusion, labels, start, end)
+    for label in withheld:
+        chapter, verse = label.split(":", 1)
+        observed[chapter].add(verse)
+    missing = _missing_labels(ref, chapters, labels, observed)
     notice = _psalm_alignment_notice(db, ref, missing)
     if withheld:
-        withheld_chapters = {label.partition(":")[0] for label in withheld}
-        unresolved = {label for label in missing if label not in withheld_chapters} | withheld.keys()
-        missing = sorted(unresolved, key=lambda label: tuple(map(label_key, label.split(":"))))
         withheld_labels = ", ".join(withheld)
         references = ", ".join(withheld.values())
         withholding_notice = (
