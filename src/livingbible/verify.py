@@ -56,6 +56,8 @@ def summary_removal_reason(canon, summary, claims):
         return "The summary contains a claim ID outside square brackets."
     if _SOURCE_TERMS.search(prose):
         return "The summary contains a restricted source term."
+    if re.search(r"\d", prose):
+        return "The summary contains a digit outside a claim ID."
     if _REFERENCE_NUMBERS.search(prose) or _NUMBER_WORD_PAIR.search(prose):
         return "The summary contains a restricted numeric pattern."
     names = book_names(canon) | base_book_names(canon)

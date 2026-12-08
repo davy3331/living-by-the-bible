@@ -193,10 +193,13 @@ class SafetyTests(unittest.TestCase):
                         "See hezekiah three 7a for support [C2].", "See hezekiah 7a three for support."):
             with self.subTest(summary=summary):
                 self.assertIsNotNone(summary_removal_reason(canon, summary, claims))
-        for summary in ("The first option [C2] protects the child.", "Compare shifts with 2 15-minute breaks [C2].",
-                        "The first 2FA setup [C2] protects the account."):
+        self.assertIsNone(summary_removal_reason(canon, "The first option [C2] protects the child.", claims))
+        # Coordinator decision (round 3): a summary may contain no digit outside a claim ID.
+        for summary in ("Compare shifts with 2 15-minute breaks [C2].", "The first 2FA setup [C2] protects the account.",
+                        "See hezekiah three 1a1 for support [C2]."):
             with self.subTest(summary=summary):
-                self.assertIsNone(summary_removal_reason(canon, summary, claims))
+                self.assertEqual(summary_removal_reason(canon, summary, claims),
+                                 "The summary contains a digit outside a claim ID.")
 
     def test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences(self):
         from livingbible.safety import triage
