@@ -141,7 +141,7 @@ def _short(row):
 def retrieve_passage(ctx, reference, role, topic=None, context=2):
     result = lookup(ctx.db, ctx.canon, reference, context=context)
     passage = {"reference": reference, "role": role, "topic": topic, "available": bool(result["matches"]),
-               "missing": [label for label in result["missing"] if label not in result["withheld"]],
+               "missing": result["missing"],
                "alignment_notice": result["alignment_notice"]}
     if result["withheld"]:
         passage["withheld"] = result["withheld"]

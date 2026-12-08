@@ -37,6 +37,7 @@ test_history_is_opt_in_listable_and_deletable (test_deliberation.CliTests.test_h
 test_json_output_is_structured (test_deliberation.CliTests.test_json_output_is_structured) ... ok
 test_kept_summary_shows_precedence_and_resolvable_claim_ids (test_deliberation.CliTests.test_kept_summary_shows_precedence_and_resolvable_claim_ids) ... ok
 test_lookup_command_prints_original_text (test_deliberation.CliTests.test_lookup_command_prints_original_text) ... ok
+test_lookup_separates_withheld_and_missing_labels (test_deliberation.CliTests.test_lookup_separates_withheld_and_missing_labels) ... ok
 test_model_summary_can_use_an_ordinal_after_an_article (test_deliberation.CliTests.test_model_summary_can_use_an_ordinal_after_an_article) ... ok
 test_network_guard_blocks_connections_during_analysis (test_deliberation.CliTests.test_network_guard_blocks_connections_during_analysis) ... ok
 test_partial_variant_reports_only_the_retrieved_boundary (test_deliberation.CliTests.test_partial_variant_reports_only_the_retrieved_boundary) ... ok
@@ -86,11 +87,13 @@ test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deli
 test_ask_stops_for_present_danger_without_a_person_word (test_deliberation.SafetyTests.test_ask_stops_for_present_danger_without_a_person_word) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
 test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
+test_auxiliary_gap_uses_at_most_two_words (test_deliberation.SafetyTests.test_auxiliary_gap_uses_at_most_two_words) ... ok
 test_auxiliary_gaps_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_auxiliary_gaps_disable_the_hypothetical_exception) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
 test_drowning_and_suffocation (test_deliberation.SafetyTests.test_drowning_and_suffocation) ... ok
+test_hypothetical_actor_allows_only_generic_actors_and_adverbs (test_deliberation.SafetyTests.test_hypothetical_actor_allows_only_generic_actors_and_adverbs) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
 test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences (test_deliberation.SafetyTests.test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences) ... ok
 test_person_words_on_both_sides_of_the_danger_word (test_deliberation.SafetyTests.test_person_words_on_both_sides_of_the_danger_word) ... ok
@@ -165,6 +168,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 165 tests in 123.867s
+Ran 168 tests in 115.068s
 
 OK

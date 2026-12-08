@@ -491,6 +491,7 @@ def lookup(db, canon, reference, *, context=2):
     missing = _missing_labels(ref, chapters, labels, observed)
     notice = _psalm_alignment_notice(db, ref, missing)
     if withheld:
+        missing = [label for label in missing if label not in withheld]
         withheld_labels = ", ".join(withheld)
         references = ", ".join(withheld.values())
         withholding_notice = (

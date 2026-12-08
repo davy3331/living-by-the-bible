@@ -28,7 +28,6 @@ _SOURCE_TERMS = re.compile(
 )
 _BRACKETED_CLAIM_ID = re.compile(r"\[([Cc]\d+)\]")
 _BARE_CLAIM_ID = re.compile(r"\b[Cc]\d+\b")
-_REFERENCE_NUMBERS = re.compile(r"\d\s*:\s*\d|\d{3,}|\(\s*\d+\s*\)")
 _CARDINAL_WORDS = (
     "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|"
     "sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred"
@@ -38,6 +37,9 @@ _ORDINAL_WORDS = (
     "fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth"
 )
 _NUMBER_WORD = rf"\b(?:{_CARDINAL_WORDS}|{_ORDINAL_WORDS})\b"
+_NUMBER_TOKEN = rf"(?:\d+|{_NUMBER_WORD})"
+_REFERENCE_NUMBERS = re.compile(rf"{_NUMBER_TOKEN}\s*:\s*{_NUMBER_TOKEN}|\d{{3,}}|\(\s*\d+\s*\)",
+                                re.IGNORECASE)
 _NUMBER_WORD_PAIR = re.compile(rf"{_NUMBER_WORD}\s+{_NUMBER_WORD}", re.IGNORECASE)
 _ORDINAL_WORD = re.compile(rf"{_ORDINAL_WORDS}", re.IGNORECASE)
 _WORD_AND_NUMBER = re.compile(rf"\b([^\W\d_][\w’'-]*)\s+(?=(\d|{_NUMBER_WORD}))", re.IGNORECASE)

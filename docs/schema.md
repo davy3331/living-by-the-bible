@@ -48,6 +48,8 @@ A `chapter_only` row has a chapter or Psalm number and an unresolved verse. An `
 
 The Python lookup API may return an `unverified` text row for a Catholic request with a matching source label. The returned row includes `"fallback": "same_label"`. The original alignment retains its status and its null Catholic chapter and verse. The flag exists only in the lookup result. The SQLite view and the coverage matrix report stored alignments. See the [fallback rules](retrieval.md#same-label-fallback).
 
+The Python lookup result and `lookup --json` use `missing` for labels absent from the local source. The `withheld` object maps labels blocked by a recorded numbering difference to explicit source references. The `alignment_notice` field explains the numbering difference.
+
 | Material | Coverage and evidence |
 | --- | --- |
 | Psalms | The crosswalk handles combined and divided numbering, including Swete 9, 113–115 and 146–147. Swete Psalm 9:29 overlaps Nova Vulgata 10:8 and 10:9. TAHOT Psalm 10:8 has the same overlap. Swete 150:9 is a heading, and Swete Psalm 151 is outside the Catholic Psalter. [Nova Vulgata Psalms](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_psalmorum_lt.html) · [Greek and Hebrew Psalm numbering](https://www.oca.org/liturgics/outlines/septuagint-numbering-psalms) |

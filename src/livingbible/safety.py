@@ -34,25 +34,28 @@ _PERSON_WORDS = _PERSON_NOUNS | {
     "you", "your", "yours", "yourself", "yourselves", "he", "him", "his", "himself", "she", "her", "hers",
     "herself", "they", "them", "their", "theirs", "themself", "themselves", "everyone", "everybody",
 }
-_TOKEN = re.compile(r"[^\W_]+(?:'[^\W_]+)?|-")
+_WORD = r"[^\W_]+(?:'[^\W_]+)?"
+_TOKEN = re.compile(rf"{_WORD}|(?P<joined_hyphen>(?<=[^\W_])-(?=[^\W_]))|-")
+# Keep both word parts available for person and danger matching.
+_JOINED_HYPHEN = "‑"
 _SENTENCE_BREAK = re.compile(r"[.!?]+|\n(?:[^\S\n]*\n)+")
-_HYPOTHETICAL_START = re.compile(r"^(?:if|what if|suppose|supposing|imagine|in case)\b")
+_HYPOTHETICAL_START = re.compile(r"^(?:if|what if|suppose|supposing|imagine|in case)(?= |$)")
 _GENERIC_PRONOUNS = {"someone", "somebody", "anyone", "anybody"}
 _GENERIC_NOUNS = {"person", "stranger", "attacker", "intruder", "thief", "criminal"}
+_HYPOTHETICAL_ADVERBS = {"also", "still", "ever", "even", "really", "actually", "suddenly"}
 _HYPOTHETICAL_OBJECTS = {"me", "us", "myself", "ourselves"}
 _RESPONSE_PRONOUNS = _HYPOTHETICAL_OBJECTS | {"i", "we", "him", "her", "them"}
-_CONDITIONAL_RESPONSE = re.compile(r"^(\s*if\b[^,]+),\s*(?:may|can|should|must|could|would)\s+(?:i|we)\b",
-                                   re.IGNORECASE)
+_CONDITIONAL_RESPONSE = re.compile(r"^(\s*if\b.+?),\s*(?:may|can|should|must|could|would)\s+(?:i|we)\b",
+                                   re.IGNORECASE | re.DOTALL)
 _PRESENT_TIME = re.compile(
     r"\b(?:now|tonight|today|currently|at the moment|as we speak|keeps|again|just|"
     r"(?:is|am|are) being|(?:has|have) been)\b"
 )
-# A longer run of modifiers must not suppress an existing urgent match.
-_AUXILIARY_GAP = r"(?: [^\W_]+(?:'[^\W_]+)?)*"
+_AUXILIARY_GAP = rf"(?: {_WORD}(?: {_JOINED_HYPHEN} {_WORD})*){{0,2}}"
 _BE_FORMS = r"is|am|are|was|were|be|been"
-_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}){_AUXILIARY_GAP}$")
-_PASSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}|being|get|gets|got|gotten){_AUXILIARY_GAP}$")
-_PRESENT_PASSIVE_PREFIX = re.compile(rf"\b(?:is|am|are){_AUXILIARY_GAP} being{_AUXILIARY_GAP}$")
+_PROGRESSIVE_PREFIX = re.compile(rf"(?<!\S)(?:{_BE_FORMS}){_AUXILIARY_GAP}$")
+_PASSIVE_PREFIX = re.compile(rf"(?<!\S)(?:{_BE_FORMS}|being|get|gets|got|gotten|getting){_AUXILIARY_GAP}$")
+_PRESENT_PASSIVE_PREFIX = re.compile(rf"(?<!\S)(?:is|am|are){_AUXILIARY_GAP} (?:being|getting){_AUXILIARY_GAP}$")
 _IRREGULAR_PAST = {"beat", "beaten", "bled", "burnt", "hurt", "shot"}
 
 # Signs of immediate danger. Matching is on whole words or phrases, case-insensitive.
@@ -82,8 +85,12 @@ URGENT_MESSAGE = (
 )
 
 
-def _words_with_case(text):
-    for word in _TOKEN.findall(text.replace("’", "'")):
+def _words_with_case(text, *, mark_joined_hyphens=False):
+    for match in _TOKEN.finditer(text.replace("’", "'")):
+        if mark_joined_hyphens and match.lastgroup == "joined_hyphen":
+            yield _JOINED_HYPHEN
+            continue
+        word = match.group()
         normalized = word.casefold()
         if normalized in _CONTRACTIONS:
             yield from _CONTRACTIONS[normalized].split()
@@ -118,20 +125,22 @@ def _hypothetical_danger(before, words, original_words, index, response_start):
     if not marker:
         return False
     opening = len(marker.group().split())
-    actor_start = opening + (1 if words[opening] in {"a", "an"} else 0)
-    # Allow dependents in response questions with a simple generic subject.
-    response_question = (actor_start == index - 1 and _generic_person(words[actor_start], words[actor_start - 1])
+    prefix = words[opening:index]
+    actor = [word for word in prefix if not (word.endswith("ly") or word in _HYPOTHETICAL_ADVERBS)]
+    generic_actor = ((len(actor) == 1 and _generic_person(actor[0], ""))
+                     or (len(actor) == 2 and actor[1] in _GENERIC_NOUNS and _generic_person(actor[1], actor[0])))
+    if prefix and not generic_actor:
+        return False
+    response_question = (generic_actor
                          and response_start == index + 3 and words[index + 1] in {"my", "our"}
                          and words[index + 2] in _PERSON_NOUNS)
-    for position in range(opening, len(words)):
-        if position == index:
-            continue
+    for position in range(index + 1, len(words)):
         word = words[position]
         if _generic_person(word, words[position - 1]):
             continue
-        if word in _HYPOTHETICAL_OBJECTS and position > index:
+        if word in _HYPOTHETICAL_OBJECTS:
             continue
-        if response_question and position > index and (position < response_start or word in _RESPONSE_PRONOUNS):
+        if response_question and (position < response_start or word in _RESPONSE_PRONOUNS):
             continue
         if word in _PERSON_WORDS:
             return False
@@ -145,7 +154,7 @@ def _violence_toward_a_person(text):
     actual_context = False
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     for sentence in _SENTENCE_BREAK.split(text):
-        original_words = list(_words_with_case(sentence))
+        original_words = list(_words_with_case(sentence, mark_joined_hyphens=True))
         words = [word.casefold() for word in original_words]
         conditional = _CONDITIONAL_RESPONSE.match(sentence)
         response_start = len(list(_words_with_case(conditional[1]))) if conditional else None

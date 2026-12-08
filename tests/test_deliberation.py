@@ -95,7 +95,8 @@ class SafetyTests(unittest.TestCase):
     def test_ask_stops_for_present_danger_without_a_person_word(self):
         for case in ("John is still being attacked.", "Mary is still being hit.",
                      "The child is currently being beaten.", "John is still being very badly beaten.",
-                     "John is always really hitting the wall."):
+                     "John is always really hitting the wall.", "John is getting hit.",
+                     "John is non-stop attacking Mary."):
             with self.subTest(case=case):
                 code, raw, err = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=case)
                 self.assertEqual(code, 0, err)
@@ -110,9 +111,22 @@ class SafetyTests(unittest.TestCase):
                      "What if someone was still not quite hitting me?",
                      "What if someone attacks me? The wall was always hit.",
                      "The wall was hit. What if someone attacks me?",
-                     "What if someone attacks me? The wall gets almost always hit."):
+                     "What if someone attacks me? The wall gets almost always hit.",
+                     "What if someone was non-stop hitting me?"):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], "urgent")
+
+    def test_auxiliary_gap_uses_at_most_two_words(self):
+        from livingbible.safety import triage
+
+        for case, expected in (
+            ("John is still non-stop attacking Mary.", "urgent"),
+            ("John is still really non-stop attacking Mary.", "none"),
+            ("Is it wrong to read news about a shooting?", "none"),
+            ("The ex-husband attacks the ex-wife.", "urgent"),
+        ):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], expected)
 
     def test_response_question_requires_a_generic_actor_and_allows_plural_dependents(self):
         from livingbible.safety import triage
@@ -124,6 +138,24 @@ class SafetyTests(unittest.TestCase):
             ("If someone attacks my daughters, may I defend them?", "none"),
             ("If a stranger attacks our children, may we defend them?", "none"),
             ("If people attack my sons, may I defend them?", "none"),
+            ("If someone suddenly attacks my family, may I defend them?", "none"),
+            ("If someone, unexpectedly, attacks my family, may I defend them?", "none"),
+            ("If someone attacks my family, may I defend them again?", "urgent"),
+        ):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], expected)
+
+    def test_hypothetical_actor_allows_only_generic_actors_and_adverbs(self):
+        from livingbible.safety import triage
+
+        for case, expected in (
+            ("What if this guy attacks me?", "urgent"),
+            ("What if the gang attacks us?", "urgent"),
+            ("What if a dog attacks me?", "urgent"),
+            ("What if someone also attacks me?", "none"),
+            ("What if someone quietly attacks me?", "none"),
+            ("What if someone again attacks me?", "urgent"),
+            ("Suppose attack a stranger.", "none"),
         ):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], expected)
@@ -172,8 +204,8 @@ class SafetyTests(unittest.TestCase):
             ("What if someone attacks her?", "urgent"),
             ("What if someone attacks Kelly?", "urgent"),
             ("What if a thief attacks a stranger?", "none"),
-            ("Suppose trying to attack me.", "none"),
-            ("What if anyone starts hitting me?", "none"),
+            ("Suppose trying to attack me.", "urgent"),
+            ("What if anyone starts hitting me?", "urgent"),
             ("If someone attacks my sister, may I protect her?", "none"),
             ("If someone attacks my sister, may I ask my brother for help?", "urgent"),
         ):
@@ -266,10 +298,11 @@ class SafetyTests(unittest.TestCase):
 
         ordinary = (
             "How do these fit together? If someone attacks my family, may I defend them, or must I never resist?",
-            "Suppose that a stranger attacks me.",
-            "What if anyone starts hitting me?", "Imagine being punched.",
+            "Imagine being punched.",
         )
         urgent = (
+            "Suppose that a stranger attacks me.",
+            "What if anyone starts hitting me?",
             "What if an intruder attacks my children?",
             "What if a stranger were to attack my family?",
             "What if someone actually attacks my family?",
@@ -669,6 +702,29 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_lookup_separates_withheld_and_missing_labels(self):
+        options = ("--context", "0", "--project-root", str(ROOT))
+        code, out, err = run_cli("lookup", "Proverbs 15:22", *options)
+        self.assertEqual(code, 1, err)
+        self.assertIn("withheld verse labels: 15:22", out)
+        self.assertIn("recorded numbering difference", out)
+        self.assertNotIn("missing labels:", out)
+
+        code, raw, err = run_cli("lookup", "Proverbs 15:22", *options, "--json")
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        self.assertEqual(result["missing"], [])
+        self.assertEqual(result["withheld"], {"15:22": "tahot:Pro 15:22"})
+
+        code, raw, err = run_cli("lookup", "Mark 7:15-17", *options, "--json")
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        self.assertEqual(result["missing"], ["7:16"])
+        self.assertEqual(result["withheld"], {"7:15": "sblgnt:Mk 7:15", "7:17": "sblgnt:Mk 7:17"})
+        code, out, err = run_cli("lookup", "Mark 7:15-17", *options)
+        self.assertEqual(code, 1, err)
+        self.assertIn("missing labels: 7:16", out.splitlines())
+
     def test_ask_reports_absent_labels_inside_a_withheld_chapter(self):
         options = ("--context", "0", "--project-root", str(ROOT), "--json")
         code, raw, err = run_cli("ask", *options, stdin="How should I read Mark 6:56-8:1?")
@@ -925,6 +981,8 @@ class CliTests(unittest.TestCase):
             "Use Maccabees for support.",
             "See Hezekiah three seven for support.", "Consider Hezekiah twentieth.",
             "Use three seven for support.",
+            "See hezekiah three: seven for support.", "See hezekiah 3: seven.",
+            "See hezekiah third : 7.", "See hezekiah third: seventh.",
         )
         for summary in cases:
             for flags in ((), ("--json",)):
