@@ -7,6 +7,7 @@ _CONTRACTIONS = {
     "isn't": "is not", "can't": "cannot", "won't": "will not", "doesn't": "does not", "don't": "do not",
     "didn't": "did not", "hasn't": "has not", "wasn't": "was not", "aren't": "are not",
 }
+_CONTRACTION_ENDINGS = {"ll": "will", "d": "would", "ve": "have", "re": "are"}
 _CHOKE_FORMS = ("choke", "chokes", "choked", "choking")
 _HURT_FORMS = {"hurt", "hurts", "hurting"}
 _FEEL_FORMS = {"feel", "feels", "felt", "feeling"}
@@ -19,6 +20,7 @@ _DANGER_WORDS = set("""
     violent violence abuse abuses abusing abused weapon weapons knife knives gun guns
     kill kills killed killing murder murders murdered murdering harm harms harmed harming
     bleed bleeds bled bleeding overdose overdoses overdosed overdosing unconscious
+    drown drowns drowned drowning suffocate suffocates suffocated suffocating
 """.split()) | set(_CHOKE_FORMS) | _HURT_FORMS
 _PERSON_NOUNS = frozenset("""
     child children son daughter baby babies kid wife wives husband partner mother father friend sister brother
@@ -27,27 +29,29 @@ _PERSON_NOUNS = frozenset("""
     grandmother grandfather grandparent aunt uncle coworker colleague boss bosses
 """.split())
 _PERSON_WORDS = _PERSON_NOUNS | {word + "s" for word in _PERSON_NOUNS if not word.endswith("s")} | {
-    "i", "me", "my", "myself", "we", "us", "our", "you", "he", "him", "his", "she", "her",
-    "they", "them", "their", "everyone",
+    "i", "me", "my", "mine", "myself", "we", "us", "our", "ours", "ourselves",
+    "you", "your", "yours", "yourself", "yourselves", "he", "him", "his", "himself", "she", "her", "hers",
+    "herself", "they", "them", "their", "theirs", "themself", "themselves", "everyone", "everybody",
 }
 _TOKEN = re.compile(r"[^\W_]+(?:'[^\W_]+)?|-")
+_SENTENCE_BREAK = re.compile(r"[.!?]+|\n(?:[^\S\n]*\n)+")
 _HYPOTHETICAL_START = re.compile(r"^(?:if|what if|suppose|supposing|imagine|in case)\b")
-_GENERIC_ACTOR = re.compile(
-    r"\b(?:someone|somebody|anyone|anybody|people|(?:a|an) (?:person|stranger|attacker|intruder|thief|criminal))\b"
-)
-_SPECIFIC_ACTOR = re.compile(
-    rf"\b(?:he|she|they|(?:my|our|his|her|their|these|those|the) (?:[\w-]+ ){{0,2}}"
-    rf"(?:{'|'.join(sorted(_PERSON_NOUNS))})s?)\b"
-)
+_GENERIC_PRONOUNS = {"someone", "somebody", "anyone", "anybody"}
+_GENERIC_NOUNS = {"person", "stranger", "attacker", "intruder", "thief", "criminal"}
+_HYPOTHETICAL_OBJECTS = {"me", "us", "myself", "ourselves"}
+_RESPONSE_PRONOUNS = _HYPOTHETICAL_OBJECTS | {"i", "we", "him", "her", "them"}
+_CONDITIONAL_RESPONSE = re.compile(r"^(\s*if\b[^,]+),\s*(?:may|can|should|must|could|would)\s+(?:i|we)\b",
+                                   re.IGNORECASE)
 _PRESENT_TIME = re.compile(
     r"\b(?:now|tonight|today|currently|at the moment|as we speak|keeps|again|just|"
     r"(?:is|am|are) being|(?:has|have) been)\b"
 )
-_ADVERBS = r"(?: (?:also|still|very|already|even|ever|never|\w+ly))*"
-_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:is|am|are){_ADVERBS}$")
-_PASSIVE_PREFIX = re.compile(rf"\b(?:been|(?:is|am|are|was|were){_ADVERBS} being){_ADVERBS}$")
+_ADVERBS = (r"(?: (?:also|still|very|already|even|ever|never|just|almost|quite|not|once|often|"
+            r"sometimes|soon|then|there|here|hard|well|\w+ly))*")
+_BE_FORMS = r"is|am|are|was|were|be|been"
+_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}){_ADVERBS}$")
+_PASSIVE_PREFIX = re.compile(rf"\b(?:{_BE_FORMS}|being|get|gets|got|gotten){_ADVERBS}$")
 _IRREGULAR_PAST = {"beat", "beaten", "bled", "burnt", "hurt", "shot"}
-_ACTORLESS_PREFIX = {"being", "been", "be", "to", "get", "getting", "suddenly", "actually"}
 
 # Signs of immediate danger. Matching is on whole words or phrases, case-insensitive.
 URGENT = {
@@ -63,7 +67,8 @@ URGENT = {
     "medical emergency": ["chest pain", "cannot breathe", "can not breathe", "struggling to breathe", "overdose",
                           "unconscious", "stroke", "heart attack", "severe bleeding", *_CHOKE_FORMS, "not breathing",
                           "stopped breathing", "turning blue", "no pulse", "unresponsive", "bleeding heavily",
-                          "heavy bleeding", "bleeding badly", "bleeding a lot", "is bleeding", "am bleeding"],
+                          "heavy bleeding", "bleeding badly", "bleeding a lot", "is bleeding", "am bleeding",
+                          "drowning", "suffocating"],
 }
 
 URGENT_MESSAGE = (
@@ -78,10 +83,18 @@ URGENT_MESSAGE = (
 def _words_with_case(text):
     for word in _TOKEN.findall(text.replace("’", "'")):
         normalized = word.casefold()
-        expansion = _CONTRACTIONS.get(normalized, word)
-        if normalized.endswith("'s") and normalized not in _CONTRACTIONS:
-            expansion = word[:-2] + " is"
-        yield from expansion.split()
+        if normalized in _CONTRACTIONS:
+            yield from _CONTRACTIONS[normalized].split()
+        else:
+            stem, _, ending = word.rpartition("'")
+            if stem and ending.casefold() in _CONTRACTION_ENDINGS:
+                yield stem
+                yield _CONTRACTION_ENDINGS[ending.casefold()]
+            elif normalized.endswith("'s"):
+                yield word[:-2]
+                yield "is"
+            else:
+                yield word
 
 
 def _tokens(text):
@@ -92,24 +105,46 @@ def _contains(words, phrase):
     return _tokens(phrase).replace(" - ", "-") in words.replace(" - ", "-")
 
 
-def _hypothetical_danger(before, original_words):
+def _generic_person(word, previous):
+    return (word in _GENERIC_PRONOUNS
+            or word == "people" and previous not in {"the", "these", "those"}
+            or word in _GENERIC_NOUNS and previous in {"a", "an"})
+
+
+def _hypothetical_danger(before, words, original_words, index, response_start):
     marker = _HYPOTHETICAL_START.match(before)
-    if not marker or _SPECIFIC_ACTOR.search(before):
+    if not marker:
         return False
     opening = len(marker.group().split())
-    if any(word.istitle() and word not in {"I", "A", "An"} and not _GENERIC_ACTOR.fullmatch(word.casefold())
-           for word in original_words[opening:]):
-        return False
-    subject = before[marker.end():]
-    return bool(_GENERIC_ACTOR.search(before) or set(subject.split()) <= _ACTORLESS_PREFIX)
+    # A question about responding to a hypothetical threat can refer to the speaker's dependents.
+    response_question = (response_start == index + 3 and words[index + 1] in {"my", "our"}
+                         and words[index + 2] in _PERSON_NOUNS)
+    for position in range(opening, len(words)):
+        if position == index:
+            continue
+        word = words[position]
+        if _generic_person(word, words[position - 1]):
+            continue
+        if word in _HYPOTHETICAL_OBJECTS and position > index:
+            continue
+        if response_question and position > index and (position < response_start or word in _RESPONSE_PRONOUNS):
+            continue
+        if word in _PERSON_WORDS:
+            return False
+        if original_words[position].istitle() and word not in {"a", "an"}:
+            return False
+    return True
 
 
 def _violence_toward_a_person(text):
     hypothetical_danger = False
     actual_context = False
-    for sentence in re.split(r"[.!?\n]+", text):
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    for sentence in _SENTENCE_BREAK.split(text):
         original_words = list(_words_with_case(sentence))
         words = [word.casefold() for word in original_words]
+        conditional = _CONDITIONAL_RESPONSE.match(sentence)
+        response_start = len(list(_words_with_case(conditional[1]))) if conditional else None
         present = bool(_PRESENT_TIME.search(" ".join(words)))
         has_person = bool(_PERSON_WORDS.intersection(words))
         actual_context = actual_context or present
@@ -124,7 +159,7 @@ def _violence_toward_a_person(text):
             past = word.endswith("ed") or word in _IRREGULAR_PAST or past_hit
             actual_context = actual_context or progressive or passive or past
             if has_person or present or progressive:
-                if actual_context or not _hypothetical_danger(before, original_words[:index]):
+                if actual_context or not _hypothetical_danger(before, words, original_words, index, response_start):
                     return True
                 hypothetical_danger = True
     return hypothetical_danger and actual_context

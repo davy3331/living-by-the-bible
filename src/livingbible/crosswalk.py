@@ -53,24 +53,26 @@ _NO_SAME_LABEL_CHAPTERS = {
 
 
 def same_label_source(canon, book_id, chapters, *, include_blocked=False):
-    """Return the whole-book source and chapters that pass the canon audit."""
-    if book_id in _NO_SAME_LABEL_BOOKS:
+    """Return the preferred source, whole-book code, and eligible chapters for lookup or audit."""
+    book_blocked = book_id in _NO_SAME_LABEL_BOOKS
+    if book_blocked and not include_blocked:
         return None
     book = next(book for book in canon["books"] if book["id"] == book_id)
     sources = book["sources"]
     source = "sblgnt" if book["testament"] == "NT" else "tahot" if sources["tahot"] else "swete"
     locations = sources[source]
     if len(locations) != 1 or locations[0].keys() != {"code"}:
-        return None
+        return (source, None, []) if book_blocked else None
     code = locations[0]["code"]
     if any(other["id"] != book_id and any(location["code"] == code for location in other["sources"][source])
            for other in canon["books"]):
-        return None
+        return (source, None, []) if book_blocked else None
     blocked = set(_NO_SAME_LABEL_CHAPTERS.get(book_id, ()))
     for shift in book.get("verified_chapter_shifts", ()):
         for start, end in (shift["source_range"], shift["catholic_range"]):
             blocked.update(range(start, end + 1))
-    eligible = [chapter for chapter in chapters if chapter.isdecimal() and int(chapter) not in blocked]
+    eligible = [] if book_blocked else [chapter for chapter in chapters
+                                        if chapter.isdecimal() and int(chapter) not in blocked]
     return (source, code, eligible) if eligible or include_blocked else None
 
 

@@ -59,7 +59,9 @@ In lookup JSON, each fallback match has `"fallback": "same_label"` and keeps its
 
 `ask` applies the same rule to explicit references and topic passages. Its `UNCERTAINTY` claim names the book and lists only the verse labels that used the fallback. Each fallback `SCRIPTURE` citation keeps its full source provenance and has `"fallback": "same_label"` in JSON. Text output marks each fallback verse with “(numbering not verified)”.
 
-When lookup withholds an available same-label verse because of a recorded numbering difference, `withheld` maps its label to an explicit source reference. The label still appears in lookup's `missing` list because the Catholic reference has no direct match. The `ask` evidence audit gives the reason and the source reference separately from its list of missing source labels.
+When a recorded chapter or book numbering difference blocks the fallback, `withheld` maps each available same-label verse from the preferred source in the requested range to an explicit source reference. For a source split across multiple parts, lookup skips parts mapped to a different Catholic chapter when it suggests source references. A lookup of `1 Kings 17:24-19:1` lists available chapter 18 labels as withheld. A lookup of `Daniel 3:23-26` lists `3:23` as withheld and gives `tahot:Dan 3:23` as the source reference.
+
+Lookup's `missing` list records unresolved Catholic labels, including withheld labels. The `ask` evidence audit reports withheld labels with the numbering reason and source references. Its list of labels absent from the local source excludes withheld labels. An explicit source lookup uses source numbering to retrieve the text.
 
 ## Curated references
 
@@ -78,6 +80,8 @@ The [John variant record](../data/curated/variants.json) reports what was observ
 Use `scripture_citation(row)` and `doctrine_citation(entry)` to construct structured citations. Use `variant_citation(record, "textual_authenticity")` with `variants=load_variants(root)` for the recorded scholarly evidence. The variant's Catholic sections are reference notes. Doctrine claims require direct citations to catalog entries, such as *Dei Verbum* 11 and 12. *Misericordia et misera* 1 remains an unverified reference outside the catalog.
 
 The verifier requires an allowed label and validates each citation against local evidence. For Scripture it checks the source location, imported block and source order, text, SHA-256, provenance, and alignment. A fallback citation requires `canon` and must resolve to the same row through Catholic lookup's fallback. Pass the requested reference as `verify_claim(db, catalog, claim, reference=reference, canon=canon)` to require that Scripture citations match an occurrence in a direct segment. For doctrine it checks the document, paragraph, official URL, retrieval date, and project summary.
+
+The optional model summary filter treats common English cardinal and ordinal words as potential reference numbers. It rejects adjacent number words and capitalized words followed by a number word. An article followed by an ordinal, as in “The first option,” is allowed.
 
 These checks validate references and evidence metadata. Interpreting a passage, judging whether it supports a claim, and deciding how it applies to a particular case require further reasoning.
 

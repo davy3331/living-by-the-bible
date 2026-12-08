@@ -80,12 +80,12 @@ The suite uses small fixtures and does not need the network. The acceptance test
 
 ## Known limitations
 
-- Safety triage and topic, reference, and care-subject detection use deterministic English heuristics with class-level rules that can still miss unusual wording, and an independent evaluation set is future work.
+- Topic, reference, and care-subject detection use deterministic English rules that can miss unusual wording.
 - **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. A full English translation layer is an open decision.
 - **Unverified verse numbering.** When a Catholic verse lacks a mapped row, `lookup` and `ask` can show text with the same chapter and verse label from the preferred source. The output identifies the source and states that its numbering and verse boundaries are unverified. Chapters with known differences are excluded. See [the fallback rules](docs/retrieval.md#same-label-fallback).
 - **Psalm numbering.** Most Psalm verses lack verified verse alignment. For Catholic-numbered references with only chapter alignment, the tool reports the gap and suggests available source references. For example, `Psalms 82:3` suggests `tahot:Psa 82:3` and `swete:27 81:3`. The equivalence of those verse labels is unverified.
 - **Curated rules and topics.** Topic recognition uses English keywords and phrases. Unusual wording can miss a topic or match a wrong one. A direct rule can exist even when the curated list has no match.
-- **Safety triage** flags a sentence when it contains a danger word and refers to a person or gives a sign of present danger. A sentence that starts with a hypothetical marker can proceed when its actor is generic or unstated and the whole case has no present-time marker or past, ongoing, or passive danger wording. Some ordinary situations and hypothetical questions can still receive urgent guidance, so use `--i-am-safe` to continue when you are safe.
+- **Safety triage** uses English rules that can miss emergencies or flag ordinary situations. The rules check person words around a danger word and use present-time markers and past, ongoing, or passive danger wording anywhere in the case to limit the hypothetical exception. Use `--i-am-safe` to continue when you are safe.
 - Care-subject detection can miss some phrasings. When it cannot identify the person who needs care, it uses "the family member who needs care".
 - **Comparison editions not consulted:** NA28, UBS6, BHS, BHQ, the Dead Sea Scrolls, and the Göttingen Septuagint.
 - **External summaries.** The model must refer to evidence only by existing claim IDs in square brackets, such as `[C3]`. The tool removes summaries that contain unknown IDs, book names or abbreviations, restricted source terms, or numeric patterns that could be references. The evidence audit records the reason. A displayed summary is labeled `AI INFERENCE`. Its meaning is unverified against the sources, and the verified claims take precedence. Provider tests use simulated responses. Live behavior is unverified.
@@ -95,7 +95,7 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 
 ## Future work (priority order)
 
-1. A safety evaluation set reviewed by a crisis-support professional, with measured false-negative and false-positive rates, and an independent review of `src/livingbible/safety.py` against it. The round-2 safety rule was accepted without a final independent review.
+1. A safety evaluation set reviewed by a crisis-support professional, with measured false-negative and false-positive rates, and an independent review of `src/livingbible/safety.py` against it.
 2. An independent evaluation set for answer meaning (new dilemmas, pairs that differ in one decisive fact, relevance of counter-evidence), written by a reviewer who did not write the rules.
 3. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
 4. An English reading layer from a license-compatible translation (owner decision).

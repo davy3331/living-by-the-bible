@@ -29,7 +29,18 @@ _SOURCE_TERMS = re.compile(
 _BRACKETED_CLAIM_ID = re.compile(r"\[([Cc]\d+)\]")
 _BARE_CLAIM_ID = re.compile(r"\b[Cc]\d+\b")
 _REFERENCE_NUMBERS = re.compile(r"\d\s*:\s*\d|\d{3,}|\(\s*\d+\s*\)")
-_WORD_AND_NUMBER = re.compile(r"\b([^\W\d_][\w’'-]*)\s+\d")
+_CARDINAL_WORDS = (
+    "zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|"
+    "sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred"
+)
+_ORDINAL_WORDS = (
+    "first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|"
+    "fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth"
+)
+_NUMBER_WORD = rf"\b(?:{_CARDINAL_WORDS}|{_ORDINAL_WORDS})\b"
+_NUMBER_WORD_PAIR = re.compile(rf"{_NUMBER_WORD}\s+{_NUMBER_WORD}", re.IGNORECASE)
+_ORDINAL_WORD = re.compile(rf"{_ORDINAL_WORDS}", re.IGNORECASE)
+_WORD_AND_NUMBER = re.compile(rf"\b([^\W\d_][\w’'-]*)\s+(?=(\d|{_NUMBER_WORD}))", re.IGNORECASE)
 
 
 def summary_removal_reason(canon, summary, claims):
@@ -42,7 +53,7 @@ def summary_removal_reason(canon, summary, claims):
         return "The summary contains a claim ID outside square brackets."
     if _SOURCE_TERMS.search(prose):
         return "The summary contains a restricted source term."
-    if _REFERENCE_NUMBERS.search(prose):
+    if _REFERENCE_NUMBERS.search(prose) or _NUMBER_WORD_PAIR.search(prose):
         return "The summary contains a restricted numeric pattern."
     names = book_names(canon) | base_book_names(canon)
     names.update(location["code"] for book in canon["books"] for locations in book["sources"].values()
@@ -50,8 +61,9 @@ def summary_removal_reason(canon, summary, claims):
     aliases = [r"\s+".join(map(re.escape, name.split())) for name in sorted(names)]
     if aliases and re.search(r"(?<!\w)(?:" + "|".join(aliases) + r")(?!\w)", prose, re.IGNORECASE):
         return "The summary contains a Bible book name or abbreviation."
-    if any(word[0].isupper() for word in _WORD_AND_NUMBER.findall(prose)):
-        return "The summary contains a capitalized word followed by a number."
+    for word, number in _WORD_AND_NUMBER.findall(prose):
+        if word[0].isupper() and not (word.lower() in {"a", "an", "the"} and _ORDINAL_WORD.fullmatch(number)):
+            return "The summary contains a capitalized word followed by a number."
     return None
 
 

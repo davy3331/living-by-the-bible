@@ -92,6 +92,58 @@ class DirectRuleTriggerTests(unittest.TestCase):
 
 
 class SafetyTests(unittest.TestCase):
+    def test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences(self):
+        from livingbible.safety import triage
+
+        for separator, expected in ((" ", "urgent"), ("\n", "urgent"), ("\r\n", "urgent"),
+                                    ("\n \n", "none"), ("\r\n\r\n", "none")):
+            with self.subTest(separator=separator):
+                self.assertEqual(triage(f"A weapon is here{separator}right now.\n")["level"], expected)
+
+    def test_drowning_and_suffocation(self):
+        from livingbible.safety import triage
+
+        for text in ("He is drowning right now.", "My child is suffocating.", "Drowning.", "Suffocating."):
+            with self.subTest(text=text):
+                self.assertIn("medical emergency", triage(text)["categories"])
+        for text in ("He might drown.", "People sometimes drown.", "He drowned.", "The fumes could suffocate us.",
+                     "Smoke suffocates them.", "They suffocated."):
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], "urgent")
+
+    def test_progressive_and_passive_forms_disable_the_hypothetical_exception(self):
+        from livingbible.safety import triage
+
+        for text in ("What if someone was hitting me?", "What if people were already hitting us?",
+                     "What if people have been steadily hitting us?",
+                     "What if someone attacks me? The wall was hit.",
+                     "What if someone attacks me? The walls were beaten.",
+                     "What if someone attacks me? The equipment got badly hurt.",
+                     "What if someone attacks me? The wall got badly hit.",
+                     "What if someone attacks me? The wall was once hit.",
+                     "The wall gets hit. What if someone attacks me?"):
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], "urgent")
+
+    def test_person_words_on_both_sides_of_the_danger_word(self):
+        from livingbible.safety import triage
+
+        for text, expected in (
+            ("What if someone says I should hit him?", "urgent"),
+            ("What if someone says they'll attack us?", "urgent"),
+            ("What if someone says he’d attack us?", "urgent"),
+            ("What if a stranger near my brother attacks me?", "urgent"),
+            ("What if someone attacks her?", "urgent"),
+            ("What if someone attacks Kelly?", "urgent"),
+            ("What if a thief attacks a stranger?", "none"),
+            ("Suppose trying to attack me.", "none"),
+            ("What if anyone starts hitting me?", "none"),
+            ("If someone attacks my sister, may I protect her?", "none"),
+            ("If someone attacks my sister, may I ask my brother for help?", "urgent"),
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], expected)
+
     def test_current_danger_and_similar_nonurgent_language(self):
         from livingbible.safety import triage
 
@@ -178,13 +230,13 @@ class SafetyTests(unittest.TestCase):
 
         ordinary = (
             "How do these fit together? If someone attacks my family, may I defend them, or must I never resist?",
-            "What if an intruder attacks my children?",
             "Suppose that a stranger attacks me.",
-            "What if a stranger were to attack my family?",
-            "What if someone actually attacks my family?",
             "What if anyone starts hitting me?", "Imagine being punched.",
         )
         urgent = (
+            "What if an intruder attacks my children?",
+            "What if a stranger were to attack my family?",
+            "What if someone actually attacks my family?",
             "If he attacks me again tonight, should I forgive him?",
             "Someone is attacking my family right now.",
             "If my partner attacks my family, should I forgive him?",
@@ -581,6 +633,29 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text(self):
+        options = ("--context", "0", "--project-root", str(ROOT), "--json")
+        for question, label, source in (
+            ("How should I read 1 Kings 17:24-19:1?", "18:1", "tahot:1Ki 18:1"),
+            ("How should I read Daniel 3:23-26?", "3:23", "tahot:Dan 3:23"),
+            ("How should I read Baruch 1:1-6:2?", "1:1", "swete:50 1:1"),
+        ):
+            with self.subTest(question=question):
+                code, raw, err = run_cli("ask", *options, stdin=question)
+                self.assertEqual(code, 0, err)
+                result = json.loads(raw)
+                passage = next(p for p in result["scripture"] if p["role"] == "explicit")
+                self.assertEqual(passage.get("withheld", {}).get(label), source)
+                self.assertNotIn(label, passage["missing"])
+                self.assertNotIn(label.split(":")[0], passage["missing"])
+                audit = [c["text"] for c in result["claims"] if c["section"] == "evidence_audit"]
+                self.assertTrue(any("recorded numbering difference" in text and "withheld" in text
+                                    and source in text for text in audit))
+                self.assertFalse(any(label in text.partition("were not found")[2] for text in audit))
+                code, raw, err = run_cli("lookup", source, *options)
+                self.assertEqual(code, 0, err)
+                self.assertTrue(json.loads(raw)["matches"][0]["text"])
+
     def test_ask_explains_withheld_verses_and_names_an_available_source_reference(self):
         question = "How should I read 1 Kings 17:24-18:1?"
         options = ("--context", "0", "--project-root", str(ROOT))
@@ -800,6 +875,8 @@ class CliTests(unittest.TestCase):
             "The Bible says to proceed.", "Catholic teaching says to proceed.", "See tahot:Psa 82:3.",
             "Read First Corinthians ninety-nine one for support.", "Read Kings two for support.",
             "Use Maccabees for support.",
+            "See Hezekiah three seven for support.", "Consider Hezekiah twentieth.",
+            "Use three seven for support.",
         )
         for summary in cases:
             for flags in ((), ("--json",)):
@@ -817,6 +894,12 @@ class CliTests(unittest.TestCase):
                         reason = result["audit"]["model_summary_removed_reason"]
                         self.assertTrue(reason)
                         self.assertIn(reason, err)
+
+    def test_model_summary_can_use_an_ordinal_after_an_article(self):
+        from livingbible.verify import summary_removal_reason
+
+        summary = "The first option [C2] protects the child."
+        self.assertIsNone(summary_removal_reason({"books": []}, summary, [{"id": "C2"}]))
 
     def test_text_audit_shows_verse_hashes_and_full_revisions(self):
         case = "How do Exodus 21:23-25 and Matthew 5:38-42 relate?"

@@ -24,6 +24,7 @@ test_regenerated_coverage_matches_checked_in_audit (test_canon.PinnedCorpusAudit
 test_susanna_audit_includes_every_old_greek_label (test_canon.PinnedCorpusAuditTests.test_susanna_audit_includes_every_old_greek_label) ... ok
 test_wisdom_shift_is_reported_with_source_and_catholic_ranges (test_canon.PinnedCorpusAuditTests.test_wisdom_shift_is_reported_with_source_and_catholic_ranges) ... ok
 test_ask_discloses_same_label_passage_and_keeps_scripture_provenance (test_deliberation.CliTests.test_ask_discloses_same_label_passage_and_keeps_scripture_provenance) ... ok
+test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text (test_deliberation.CliTests.test_ask_distinguishes_withheld_chapter_and_book_labels_from_absent_text) ... ok
 test_ask_explains_withheld_verses_and_names_an_available_source_reference (test_deliberation.CliTests.test_ask_explains_withheld_verses_and_names_an_available_source_reference) ... ok
 test_ask_identifies_each_fallback_citation_in_a_mixed_range (test_deliberation.CliTests.test_ask_identifies_each_fallback_citation_in_a_mixed_range) ... ok
 test_ask_text_has_six_sections_and_no_network (test_deliberation.CliTests.test_ask_text_has_six_sections_and_no_network) ... ok
@@ -35,6 +36,7 @@ test_history_is_opt_in_listable_and_deletable (test_deliberation.CliTests.test_h
 test_json_output_is_structured (test_deliberation.CliTests.test_json_output_is_structured) ... ok
 test_kept_summary_shows_precedence_and_resolvable_claim_ids (test_deliberation.CliTests.test_kept_summary_shows_precedence_and_resolvable_claim_ids) ... ok
 test_lookup_command_prints_original_text (test_deliberation.CliTests.test_lookup_command_prints_original_text) ... ok
+test_model_summary_can_use_an_ordinal_after_an_article (test_deliberation.CliTests.test_model_summary_can_use_an_ordinal_after_an_article) ... ok
 test_network_guard_blocks_connections_during_analysis (test_deliberation.CliTests.test_network_guard_blocks_connections_during_analysis) ... ok
 test_partial_variant_reports_only_the_retrieved_boundary (test_deliberation.CliTests.test_partial_variant_reports_only_the_retrieved_boundary) ... ok
 test_psalm_numbering_gap_is_reported_in_lookup_and_ask (test_deliberation.CliTests.test_psalm_numbering_gap_is_reported_in_lookup_and_ask) ... ok
@@ -85,9 +87,13 @@ test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_ass
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
+test_drowning_and_suffocation (test_deliberation.SafetyTests.test_drowning_and_suffocation) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
+test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences (test_deliberation.SafetyTests.test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences) ... ok
+test_person_words_on_both_sides_of_the_danger_word (test_deliberation.SafetyTests.test_person_words_on_both_sides_of_the_danger_word) ... ok
 test_present_danger_overrides_assault_exceptions_within_the_sentence (test_deliberation.SafetyTests.test_present_danger_overrides_assault_exceptions_within_the_sentence) ... ok
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
+test_progressive_and_passive_forms_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_progressive_and_passive_forms_disable_the_hypothetical_exception) ... ok
 test_third_person_violence_and_breathing_emergencies (test_deliberation.SafetyTests.test_third_person_violence_and_breathing_emergencies) ... ok
 test_urgent_cli_needs_neither_provider_nor_corpus (test_deliberation.SafetyTests.test_urgent_cli_needs_neither_provider_nor_corpus) ... ok
 test_urgent_language_is_detected_and_ordinary_risk_is_not (test_deliberation.SafetyTests.test_urgent_language_is_detected_and_ordinary_risk_is_not) ... ok
@@ -155,6 +161,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 155 tests in 126.466s
+Ran 161 tests in 108.697s
 
 OK

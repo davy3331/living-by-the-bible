@@ -259,7 +259,7 @@ def _same_label_matches(db, canon, ref, chapters, mapped):
     if source_location is None:
         return [], None
     source, code, eligible = source_location
-    imported_differences = _numbering_differences(db).get(ref.book, ())
+    imported_differences = _numbering_differences(db).get(ref.book, ()) if eligible else ()
     blocked = {chapter for chapter in chapters if chapter not in eligible or chapter in imported_differences}
     exclusion = (source, code, blocked) if blocked else None
     chapters = [chapter for chapter in eligible if chapter not in blocked]
@@ -280,19 +280,30 @@ def _same_label_matches(db, canon, ref, chapters, mapped):
              and start <= location_key((row["chapter"], row["verse"])) <= end], exclusion)
 
 
-def _withheld_references(db, exclusion, missing):
+def _withheld_references(db, book, exclusion, labels, start, end):
     if exclusion is None:
         return {}
     source, code, blocked = exclusion
-    missing_set = {label for label in missing if label.partition(":")[0] in blocked}
-    if not missing_set:
-        return {}
-    rows = _source_candidates(db, """
-        v.source_id = ? AND v.source_book = ? AND v.source_chapter IN (SELECT value FROM json_each(?))
-    """, (source, code, json.dumps(sorted(blocked))))
-    present = {f"{r['chapter']}:{r['verse']}" for r in rows if r["is_text"] and not _is_swete_heading(r)}
-    withheld = missing_set & present
-    return {label: f"{source}:{code} {label}" for label in missing if label in withheld}
+    if code is None:
+        # For a split source, exclude parts known to belong to a different Catholic chapter.
+        location_filter = """EXISTS (
+            SELECT 1 FROM crosswalk x WHERE x.verse_id = v.id AND x.book_id = ? AND x.kind = 'text'
+                AND (x.catholic_chapter IS NULL OR x.catholic_chapter = v.source_chapter)
+        )"""
+        location = book
+    else:
+        location_filter = "v.source_book = ?"
+        location = code
+    rows = _source_candidates(db, f"""
+        v.source_id = ? AND v.source_chapter IN (SELECT value FROM json_each(?)) AND {location_filter}
+    """, (source, json.dumps(sorted(blocked)), location))
+    withheld = {}
+    for row in sorted(rows, key=lambda row: (location_key((row["chapter"], row["verse"])), row["source_book"])):
+        chapter, verse = row["chapter"], row["verse"]
+        if (row["is_text"] and not _is_swete_heading(row) and verse not in labels.get(chapter, ())
+                and start <= location_key((chapter, verse)) <= end):
+            withheld.setdefault(f"{chapter}:{verse}", f"{source}:{row['source_book']} {chapter}:{verse}")
+    return withheld
 
 
 def same_label_disclosure(source_id):
@@ -474,14 +485,20 @@ def lookup(db, canon, reference, *, context=2):
             segment["matches"] = matches
     nearby = _context(db, matches, context)
     missing = _missing_labels(ref, chapters, labels, observed)
-    withheld = _withheld_references(db, exclusion, missing)
+    withheld = _withheld_references(db, ref.book, exclusion, labels, start, end)
     notice = _psalm_alignment_notice(db, ref, missing)
     if withheld:
+        withheld_chapters = {label.partition(":")[0] for label in withheld}
+        unresolved = {label for label in missing if label not in withheld_chapters} | withheld.keys()
+        missing = sorted(unresolved, key=lambda label: tuple(map(label_key, label.split(":"))))
         withheld_labels = ", ".join(withheld)
         references = ", ".join(withheld.values())
-        notice = (f"Numbering not verified. There is no fallback for these withheld verse labels: {withheld_labels}. "
-                  "Their chapters have a recorded numbering difference. "
-                  f"To read the source text, use {references}.")
+        withholding_notice = (
+            f"Numbering not verified. There is no fallback for these withheld verse labels: {withheld_labels}. "
+            "Their chapters or book have a recorded numbering difference. "
+            f"To read the source text, use {references}."
+        )
+        notice = f"{notice} {withholding_notice}" if notice else withholding_notice
     return {
         "matches": matches,
         "segments": segments,
