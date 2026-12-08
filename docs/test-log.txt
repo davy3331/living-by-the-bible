@@ -1,4 +1,4 @@
-Git commit: 57e05531296a7555776e317f1ba8881f72c2cf95
+Git commit: 7b3ed37e750edae2a4ff5ed7e3e03a09dd187ca3
 sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -50,6 +50,7 @@ test_range_uses_same_label_only_for_missing_mappings (test_deliberation.CliTests
 test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences (test_deliberation.CliTests.test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences) ... ok
 test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows (test_deliberation.CliTests.test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows) ... ok
 test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment (test_deliberation.CliTests.test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment) ... ok
+test_summary_names_the_fallback_model_that_answered (test_deliberation.CliTests.test_summary_names_the_fallback_model_that_answered) ... ok
 test_text_audit_shows_verse_hashes_and_full_revisions (test_deliberation.CliTests.test_text_audit_shows_verse_hashes_and_full_revisions) ... ok
 test_urgent_case_prints_safety_notice_only (test_deliberation.CliTests.test_urgent_case_prints_safety_notice_only) ... ok
 test_common_phrases_do_not_attach_unrelated_topics (test_deliberation.CuratedRuleTests.test_common_phrases_do_not_attach_unrelated_topics) ... ok
@@ -85,6 +86,7 @@ test_unknown_book_descriptions_are_reported_as_uncertain (test_deliberation.Pipe
 test_unknown_book_prefix_reports_the_whole_reference (test_deliberation.PipelineTests.test_unknown_book_prefix_reports_the_whole_reference) ... ok
 test_unmatched_case_discloses_uncertainty (test_deliberation.PipelineTests.test_unmatched_case_discloses_uncertainty) ... ok
 test_urgent_case_stops_before_moral_analysis (test_deliberation.PipelineTests.test_urgent_case_stops_before_moral_analysis) ... ok
+test_answering_model_and_fallback_are_recorded (test_deliberation.ProviderTests.test_answering_model_and_fallback_are_recorded) ... ok
 test_missing_sdk_is_a_clean_error_and_nothing_is_sent (test_deliberation.ProviderTests.test_missing_sdk_is_a_clean_error_and_nothing_is_sent) ... ok
 test_refusal_returns_no_summary (test_deliberation.ProviderTests.test_refusal_returns_no_summary) ... ok
 test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deliberation.ProviderTests.test_request_uses_official_sdk_without_citations_or_disabled_thinking) ... ok
@@ -190,8 +192,6 @@ test_round3_review_reference_forms (test_tooling.CheckDataTests.test_round3_revi
 test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
 
 ----------------------------------------------------------------------
-Ran 185 tests in 120.121s
+Ran 187 tests in 125.226s
 
 OK
-
-Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py with the full corpus (zero skips allowed). A run without data/corpus.sqlite on a copy of the tracked files passed with 78 skipped corpus tests.
