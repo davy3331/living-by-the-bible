@@ -87,12 +87,14 @@ test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deli
 test_ask_stops_for_present_danger_without_a_person_word (test_deliberation.SafetyTests.test_ask_stops_for_present_danger_without_a_person_word) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
 test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
-test_auxiliary_gap_uses_at_most_two_words (test_deliberation.SafetyTests.test_auxiliary_gap_uses_at_most_two_words) ... ok
+test_auxiliary_gap_allows_any_number_of_words_in_one_sentence (test_deliberation.SafetyTests.test_auxiliary_gap_allows_any_number_of_words_in_one_sentence) ... ok
 test_auxiliary_gaps_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_auxiliary_gaps_disable_the_hypothetical_exception) ... ok
+test_break_in_and_fire_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_break_in_and_fire_phrases_trigger_urgent_triage) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
 test_drowning_and_suffocation (test_deliberation.SafetyTests.test_drowning_and_suffocation) ... ok
+test_entrapment_uses_person_or_present_context (test_deliberation.SafetyTests.test_entrapment_uses_person_or_present_context) ... ok
 test_hypothetical_actor_allows_only_generic_actors_and_adverbs (test_deliberation.SafetyTests.test_hypothetical_actor_allows_only_generic_actors_and_adverbs) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
 test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences (test_deliberation.SafetyTests.test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences) ... ok
@@ -168,6 +170,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 168 tests in 115.068s
+Ran 170 tests in 118.089s
 
 OK

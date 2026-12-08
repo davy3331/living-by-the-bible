@@ -96,7 +96,9 @@ class SafetyTests(unittest.TestCase):
         for case in ("John is still being attacked.", "Mary is still being hit.",
                      "The child is currently being beaten.", "John is still being very badly beaten.",
                      "John is always really hitting the wall.", "John is getting hit.",
-                     "John is non-stop attacking Mary."):
+                     "John is non-stop attacking Mary.", "John is still very badly bleeding.",
+                     "John is still very violently hitting Mary.", "John is still non‑stop attacking Mary.",
+                     "John is still non‐stop attacking Mary."):
             with self.subTest(case=case):
                 code, raw, err = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=case)
                 self.assertEqual(code, 0, err)
@@ -116,14 +118,17 @@ class SafetyTests(unittest.TestCase):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], "urgent")
 
-    def test_auxiliary_gap_uses_at_most_two_words(self):
+    def test_auxiliary_gap_allows_any_number_of_words_in_one_sentence(self):
         from livingbible.safety import triage
 
         for case, expected in (
             ("John is still non-stop attacking Mary.", "urgent"),
-            ("John is still really non-stop attacking Mary.", "none"),
-            ("Is it wrong to read news about a shooting?", "none"),
+            ("John is still really non-stop attacking Mary.", "urgent"),
+            ("Is it wrong to read news about a shooting?", "urgent"),
             ("The ex-husband attacks the ex-wife.", "urgent"),
+            ("John is still very clearly getting very badly and repeatedly hit.", "urgent"),
+            ("What if someone attacks me? The wall got very badly and repeatedly hit.", "urgent"),
+            ("John will be there. What if someone attacks me?", "none"),
         ):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], expected)
@@ -140,6 +145,7 @@ class SafetyTests(unittest.TestCase):
             ("If people attack my sons, may I defend them?", "none"),
             ("If someone suddenly attacks my family, may I defend them?", "none"),
             ("If someone, unexpectedly, attacks my family, may I defend them?", "none"),
+            ("If someone, Billy, attacks my daughter, may I defend her?", "urgent"),
             ("If someone attacks my family, may I defend them again?", "urgent"),
         ):
             with self.subTest(case=case):
@@ -154,6 +160,9 @@ class SafetyTests(unittest.TestCase):
             ("What if a dog attacks me?", "urgent"),
             ("What if someone also attacks me?", "none"),
             ("What if someone quietly attacks me?", "none"),
+            ("What if someone, Sally, attacks me?", "urgent"),
+            ("What if someone KELLY attacks me?", "urgent"),
+            ("What if someone Still attacks me?", "urgent"),
             ("What if someone again attacks me?", "urgent"),
             ("Suppose attack a stranger.", "none"),
         ):
@@ -178,6 +187,26 @@ class SafetyTests(unittest.TestCase):
                      "Smoke suffocates them.", "They suffocated."):
             with self.subTest(text=text):
                 self.assertEqual(triage(text)["level"], "urgent")
+
+    def test_entrapment_uses_person_or_present_context(self):
+        from livingbible.safety import triage
+
+        for form in ("trap", "traps", "trapped", "trapping"):
+            with self.subTest(form=form):
+                self.assertEqual(triage(f"{form}.")["level"], "none")
+                self.assertEqual(triage(f"{form} me.")["level"], "urgent")
+        self.assertEqual(triage("Trapped right now.")["level"], "urgent")
+
+    def test_break_in_and_fire_phrases_trigger_urgent_triage(self):
+        from livingbible.safety import triage
+
+        for case in ("Someone is breaking into my house right now.",
+                     "He is breaking down my door right now.", "I am trapped in a fire right now.",
+                     "Breaking into.", "Broke into.", "Break into.", "Breaking in.", "Broken into.",
+                     "Breaking down my door.", "Breaking down the door.", "On fire.", "In a fire.",
+                     "House is burning."):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], "urgent")
 
     def test_progressive_and_passive_forms_disable_the_hypothetical_exception(self):
         from livingbible.safety import triage
