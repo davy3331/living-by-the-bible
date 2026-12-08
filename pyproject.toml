@@ -9,5 +9,9 @@ description = "Local tools for original-language Bible study"
 requires-python = ">=3.12"
 dependencies = []
 
+[project.optional-dependencies]
+# Only for the opt-in external provider (--provider anthropic --allow-external).
+anthropic = ["anthropic"]
+
 [project.scripts]
 livingbible = "livingbible.cli:main"

@@ -13,9 +13,15 @@ def _tokens(text):
     return " " + " ".join(re.findall(r"[^\W_]+", text.casefold())) + " "
 
 
+def _singular(text):
+    # Simple English plural folding ("workloads" -> "workload"); keeps short words unchanged.
+    return " ".join(w[:-1] if len(w) > 4 and w.endswith("s") and not w.endswith("ss") else w
+                    for w in re.findall(r"[^\W_]+", text.casefold()))
+
+
 def match_topics(index, text):
     """Rank topics by the number of distinct matching terms or phrases."""
-    words = _tokens(text)
+    words = _tokens(text) + _tokens(_singular(text))
     matches = []
     for topic in index.values():
         hits = [keyword for keyword in topic["keywords"] if _tokens(keyword) in words]

@@ -1,0 +1,633 @@
+{
+ "note": "Curated, rule-based deliberation data for the offline mode. Written by Claude Code (AI) in round 1. All texts produced from this file are labeled AI INFERENCE unless they cite catalog doctrine.",
+ "always_doctrine": [
+  [
+   "CCC",
+   1750
+  ],
+  [
+   "CCC",
+   1753
+  ],
+  [
+   "CCC",
+   1756
+  ],
+  [
+   "CCC",
+   1755
+  ],
+  [
+   "CCC",
+   1778
+  ],
+  [
+   "CCC",
+   1806
+  ]
+ ],
+ "testament_doctrine": [
+  [
+   "DV",
+   12
+  ],
+  [
+   "DV",
+   15
+  ],
+  [
+   "DV",
+   16
+  ]
+ ],
+ "stakeholders": {
+  "spouse": [
+   "spouse",
+   "wife",
+   "husband",
+   "partner"
+  ],
+  "children": [
+   "children",
+   "child",
+   "kids",
+   "son",
+   "daughter",
+   "daughters",
+   "sons",
+   "baby"
+  ],
+  "employer": [
+   "employer",
+   "boss",
+   "company",
+   "manager",
+   "management",
+   "supervisor"
+  ],
+  "people served": [
+   "customers",
+   "users",
+   "public",
+   "community",
+   "subscribers",
+   "patients",
+   "clients",
+   "people who"
+  ],
+  "friend": [
+   "friend",
+   "friends"
+  ],
+  "parents": [
+   "parent",
+   "parents",
+   "mother",
+   "father",
+   "mom",
+   "dad"
+  ],
+  "colleagues": [
+   "colleague",
+   "colleagues",
+   "coworker",
+   "coworkers",
+   "team",
+   "teammates"
+  ],
+  "self": [
+   "i ",
+   "my ",
+   "me "
+  ]
+ },
+ "vulnerability": [
+  "children",
+  "child",
+  "elderly",
+  "sick",
+  "disabled",
+  "disability",
+  "pregnant",
+  "dementia",
+  "poor",
+  "alone",
+  "widow"
+ ],
+ "constraints": {
+  "financial need": [
+   "income",
+   "salary",
+   "money",
+   "mortgage",
+   "rent",
+   "debt",
+   "bills",
+   "afford",
+   "paycheck",
+   "wages"
+  ],
+  "health": [
+   "health",
+   "sick",
+   "exhausted",
+   "exhaustion",
+   "fatigue",
+   "sleep",
+   "burnout",
+   "injury",
+   "dangerous",
+   "illness"
+  ],
+  "legal or contractual": [
+   "contract",
+   "law",
+   "legal",
+   "lawsuit",
+   "court",
+   "police",
+   "agreement"
+  ],
+  "time": [
+   "hours",
+   "overtime",
+   "nights",
+   "weekends",
+   "shift",
+   "deadline"
+  ]
+ },
+ "action_markers": [
+  "should i",
+  "shall i",
+  "may i",
+  "can i",
+  "i am considering",
+  "i'm considering",
+  "i am thinking",
+  "i'm thinking",
+  "i want to",
+  "i plan to",
+  "whether to",
+  "whether i",
+  "is it right",
+  "is it wrong",
+  "do i have to",
+  "must i"
+ ],
+ "intention_markers": [
+  "because",
+  "so that",
+  "in order to",
+  "i feel",
+  "i want",
+  "my goal",
+  "i hope",
+  "guilt",
+  "guilty",
+  "afraid",
+  "worried"
+ ],
+ "questions": {
+  "work": [
+   "Is there an immediate risk to human life or safety if the work stays unfinished (for example, emergency services that depend on it)?",
+   "Is another qualified person or team able to take over, and does the employer have an escalation or on-call procedure?",
+   "How many hours do you work in a typical week, and for how long has this continued?"
+  ],
+  "health": [
+   "Has a physician or other health professional assessed the effects of your workload or condition?"
+  ],
+  "family-duty": [
+   "What do your spouse and children need from you most at this time (presence, income, safety)?"
+  ],
+  "restitution": [
+   "Do you have written evidence of the loss (messages, contracts, receipts)?",
+   "Have you asked the person directly to repay the loss?"
+  ],
+  "debt": [
+   "Was the money a loan, a gift, or an investment, and was there an agreement?"
+  ],
+  "truthfulness": [
+   "Do you know the facts directly, or do you depend on reports from others?"
+  ],
+  "legitimate-defense": [
+   "Is anyone in immediate danger now? If yes, contact emergency services first."
+  ],
+  "prudence": [
+   "What are the realistic options, and what is the cost of each for each person affected?"
+  ],
+  "care-for-the-vulnerable": [
+   "Who else can share the care (other relatives, community services, the parish)?"
+  ]
+ },
+ "duty_conflicts": [
+  {
+   "topics": [
+    "work",
+    "health"
+   ],
+   "duty_a": "Serve others through work",
+   "duty_b": "Take reasonable care of your own health",
+   "note": "Care for health is a moral duty (CCC 2288). Work that serves many people is good, but it does not require self-destruction."
+  },
+  {
+   "topics": [
+    "work",
+    "rest"
+   ],
+   "duty_a": "Complete the work that others depend on",
+   "duty_b": "Keep regular rest",
+   "note": "Urgent need can justify an exception to rest; repeated exceptions can harm health and family life (CCC 2185)."
+  },
+  {
+   "topics": [
+    "work",
+    "family-duty"
+   ],
+   "duty_a": "Earn income and keep employment",
+   "duty_b": "Be present for spouse and children",
+   "note": "Income is part of providing for the family. Presence, health, and formation of children are also part of it."
+  },
+  {
+   "topics": [
+    "work",
+    "care-for-the-vulnerable"
+   ],
+   "duty_a": "Meet the needs of the people the work serves",
+   "duty_b": "Limit personal responsibility to what one person can carry",
+   "note": "One individual is not responsible without limit for a problem that the system or the employer must solve."
+  },
+  {
+   "topics": [
+    "forgiveness",
+    "justice"
+   ],
+   "duty_a": "Forgive the person who caused harm",
+   "duty_b": "Seek justice and protect yourself and others",
+   "note": "Forgiveness and a just claim are not opposites. Forgiveness rejects revenge; it does not cancel every just claim (CCC 2302, 2412)."
+  },
+  {
+   "topics": [
+    "forgiveness",
+    "restitution"
+   ],
+   "duty_a": "Forgive",
+   "duty_b": "Recover the loss by lawful means",
+   "note": "Restitution corrects an injustice. Asking for it is different from revenge."
+  },
+  {
+   "topics": [
+    "retaliation",
+    "legitimate-defense"
+   ],
+   "duty_a": "Do not retaliate",
+   "duty_b": "Protect life, especially those in your care",
+   "note": "Personal revenge is excluded. Defense of others can be a duty (CCC 2265)."
+  },
+  {
+   "topics": [
+    "authority",
+    "conscience"
+   ],
+   "duty_a": "Obey legitimate authority",
+   "duty_b": "Follow a certain judgment of conscience",
+   "note": "Authority is owed obedience in what is just; a command to do wrong does not bind (Acts 5:29, CCC 2242)."
+  },
+  {
+   "topics": [
+    "family-duty",
+    "care-for-the-vulnerable"
+   ],
+   "duty_a": "Care for a vulnerable family member",
+   "duty_b": "Keep other duties (work, spouse, children, own health)",
+   "note": "Families should care for members in need, and society should help when a family cannot carry the load alone (CCC 2208)."
+  },
+  {
+   "topics": [
+    "truthfulness",
+    "forgiveness"
+   ],
+   "duty_a": "Name the deception honestly",
+   "duty_b": "Avoid hatred and revenge",
+   "note": "Truthful speech about a wrong is compatible with forgiveness."
+  }
+ ],
+ "counter_considerations": {
+  "work": "Some people read the call to serve others as a reason to accept extreme workloads. The passages on rest and the teaching on health show that this reading is incomplete.",
+  "rest": "Rest is not an absolute rule: urgent need, especially a threat to life, can justify work on a day of rest (Mark 3:1-5, CCC 2185).",
+  "family-duty": "Matthew 10:34-39 shows that family ties are not the highest value. This does not cancel the duty to provide for and be present to one's family.",
+  "forgiveness": "Some readings treat forgiveness as a duty to give up every claim. Catholic teaching distinguishes forgiveness from the duty of restitution.",
+  "restitution": "Matthew 5:40-42 praises generosity toward a person who takes from you. A person may choose not to pursue a claim, but this is a free choice, not a duty.",
+  "retaliation": "Exodus 21:23-25 is sometimes read as permission for private revenge. In its context it is a rule for judges that limits punishment.",
+  "justice": "Justice is not the same as revenge. Matthew 5:38-42 and Romans 12:17-21 exclude personal revenge.",
+  "authority": "Romans 13:1-7 asks for obedience to authorities; Acts 5:29 shows that obedience to God comes first when a command is wrong.",
+  "truthfulness": "Truthfulness does not require disclosing every fact to every person; it excludes deception.",
+  "legitimate-defense": "Matthew 5:39 asks believers not to retaliate. Catholic teaching reads this together with the duty to protect others.",
+  "prudence": "Prudent judgment can reach different conclusions in similar cases because circumstances differ.",
+  "care-for-the-vulnerable": "Care for others is a strong duty, but no single person must meet every need alone.",
+  "conscience": "A judgment of conscience can be mistaken; conscience needs to be formed and informed (CCC 1790).",
+  "scripture-interpretation": "Readers in other Christian traditions and in historical-critical scholarship may weigh the same texts differently."
+ },
+ "options": {
+  "work": [
+   {
+    "title": "Talk with the employer about workload and staffing",
+    "benefits": "Addresses the cause; may lead to on-call rotation or more staff.",
+    "costs": "Can create tension; outcome is not certain.",
+    "fits_when": "The overload is chronic and the employer can change staffing."
+   },
+   {
+    "title": "Set a clear limit for normal hours, with an exception rule for emergencies that threaten life",
+    "benefits": "Protects health and family time; keeps help available for real emergencies.",
+    "costs": "Some non-urgent work stays unfinished until the next shift.",
+    "fits_when": "Most outages are not life-threatening and others can continue the work."
+   },
+   {
+    "title": "Hand over work through a documented handoff to another qualified person",
+    "benefits": "The service continues without depending on one person.",
+    "costs": "Needs a colleague or process that may not exist yet.",
+    "fits_when": "A team or on-call system exists or can be created."
+   },
+   {
+    "title": "Plan a careful job change over time (not an impulsive resignation)",
+    "benefits": "Can end a structurally unjust situation.",
+    "costs": "Income risk for the family during the change.",
+    "fits_when": "The employer refuses to correct dangerous conditions."
+   }
+  ],
+  "health": [
+   {
+    "title": "Get a medical assessment",
+    "benefits": "Gives facts about risk; can support a request to the employer.",
+    "costs": "Time and possible cost.",
+    "fits_when": "There are signs of exhaustion, illness, or injury."
+   }
+  ],
+  "family-duty": [
+   {
+    "title": "Decide together with your spouse",
+    "benefits": "Shares the burden and respects the family as a community.",
+    "costs": "Takes time and honest conversation.",
+    "fits_when": "The decision affects the whole family."
+   }
+  ],
+  "forgiveness": [
+   {
+    "title": "Forgive inwardly and refuse revenge, while keeping a just claim",
+    "benefits": "Frees you from hatred; keeps justice possible.",
+    "costs": "Forgiveness can take time; feelings may remain.",
+    "fits_when": "You were wronged and want to act without hatred."
+   }
+  ],
+  "restitution": [
+   {
+    "title": "Ask the person directly for repayment, with a clear amount and date",
+    "benefits": "Gives the person a chance to repair the harm; often the least costly path.",
+    "costs": "The person may refuse or deny.",
+    "fits_when": "There is a clear loss and some contact is still possible."
+   },
+   {
+    "title": "Use lawful recovery (mediation, small-claims court, or a lawyer)",
+    "benefits": "A fair process decides the claim.",
+    "costs": "Cost, time, and end of the relationship.",
+    "fits_when": "Direct request failed and the loss is significant."
+   },
+   {
+    "title": "Freely release the debt",
+    "benefits": "Generosity; ends the conflict.",
+    "costs": "The loss remains; may not help the other person change.",
+    "fits_when": "You can carry the loss and judge that release will do more good."
+   }
+  ],
+  "debt": [
+   {
+    "title": "Agree on a written repayment plan",
+    "benefits": "Clear and fair to both sides.",
+    "costs": "Requires cooperation.",
+    "fits_when": "The person accepts the debt but cannot pay at once."
+   }
+  ],
+  "truthfulness": [
+   {
+    "title": "State the facts calmly and directly to the person involved",
+    "benefits": "Truth without slander.",
+    "costs": "The conversation can be painful.",
+    "fits_when": "A deception harmed you or others."
+   }
+  ],
+  "retaliation": [
+   {
+    "title": "Refuse personal revenge and use proportionate, lawful means",
+    "benefits": "Follows both justice and the teaching of Jesus.",
+    "costs": "May feel unsatisfying.",
+    "fits_when": "You were harmed and feel a desire to strike back."
+   }
+  ],
+  "legitimate-defense": [
+   {
+    "title": "Protect people in danger using the least force needed, and call the authorities",
+    "benefits": "Preserves life.",
+    "costs": "Risk to yourself.",
+    "fits_when": "Someone faces an unjust attack."
+   }
+  ],
+  "care-for-the-vulnerable": [
+   {
+    "title": "Share the care with other relatives and community services",
+    "benefits": "Meets the need without one person carrying everything.",
+    "costs": "Requires coordination; may cost money.",
+    "fits_when": "One person cannot meet the need alone."
+   }
+  ],
+  "prudence": [
+   {
+    "title": "List the options, the people affected, and the cost of each; then seek advice from a trusted, informed person",
+    "benefits": "A decision based on facts and counsel (Proverbs 15:22).",
+    "costs": "Takes time.",
+    "fits_when": "The choice is serious and no rule settles it."
+   }
+  ],
+  "authority": [
+   {
+    "title": "Obey in what is just and state a conscientious objection to what is wrong",
+    "benefits": "Respects authority and conscience.",
+    "costs": "Possible penalties.",
+    "fits_when": "An authority asks for something you judge to be wrong."
+   }
+  ],
+  "conscience": [
+   {
+    "title": "Form your conscience: read the sources in context and talk with a priest or a wise adviser",
+    "benefits": "A better-informed judgment (CCC 1783-1785).",
+    "costs": "Takes time.",
+    "fits_when": "You feel guilt or doubt."
+   }
+  ],
+  "scripture-interpretation": [
+   {
+    "title": "Read the passage in its full context and with the Church's interpretation",
+    "benefits": "Avoids isolated proof-texts (DV 12).",
+    "costs": "Takes study.",
+    "fits_when": "A passage seems to conflict with another passage."
+   }
+  ]
+ },
+ "next_steps": {
+  "work": "This week, write down your actual hours and the outages that truly threatened life or safety. Use these facts in a calm conversation with your supervisor about staffing or on-call rotation.",
+  "health": "Make an appointment with a physician to assess the effect of your workload or condition.",
+  "restitution": "Collect your evidence of the loss, then ask the person in writing for repayment with a clear amount and date.",
+  "forgiveness": "Pray for the person and decide not to seek revenge, separately from the decision about recovering the loss.",
+  "retaliation": "Decide not to take private revenge, and identify which lawful means of justice or protection are available.",
+  "legitimate-defense": "If anyone is in danger now, contact emergency services.",
+  "prudence": "Write down each option with its benefits and costs for each person affected, and discuss the list with a trusted adviser.",
+  "care-for-the-vulnerable": "Ask other relatives and local services what help they can give before you decide.",
+  "family-duty": "Talk with your family about the decision before you make it.",
+  "conscience": "Talk with a priest or a wise adviser about the decision.",
+  "scripture-interpretation": "Read the passages in full context and compare them with the cited Church documents.",
+  "truthfulness": "Write down the facts you know directly, separately from what others reported.",
+  "authority": "Find out whether the command is just and what lawful ways exist to object.",
+  "debt": "Write down the amount, the agreement, and the dates before you talk with the other person."
+ },
+ "direct_rules": [
+  {
+   "id": "no-revenge",
+   "triggers": [
+    "revenge",
+    "vengeance",
+    "get even",
+    "retaliate",
+    "take revenge",
+    "get back at",
+    "make him suffer",
+    "make her suffer"
+   ],
+   "doctrine": [
+    [
+     "CCC",
+     2302
+    ]
+   ],
+   "statement": "Desiring to harm someone in revenge is wrong (CCC 2302)."
+  },
+  {
+   "id": "restitution-owed",
+   "triggers": [
+    "stole",
+    "stolen",
+    "defrauded",
+    "cheated",
+    "took my money",
+    "deceived me",
+    "recover my money",
+    "get my money back"
+   ],
+   "doctrine": [
+    [
+     "CCC",
+     2412
+    ]
+   ],
+   "statement": "A person who takes another person's goods unjustly owes restitution (CCC 2412). This does not decide whether the victim must demand it."
+  },
+  {
+   "id": "no-lying",
+   "triggers": [
+    "lie to",
+    "lying to",
+    "should i lie",
+    "deceive them"
+   ],
+   "doctrine": [
+    [
+     "CCC",
+     2483
+    ]
+   ],
+   "statement": "To lie is to speak or act against the truth in order to lead someone into error (CCC 2483)."
+  },
+  {
+   "id": "legitimate-defense",
+   "triggers": [
+    "self defense",
+    "defend my",
+    "attacked",
+    "aggressor",
+    "attacks my family",
+    "attacks me",
+    "attacked me",
+    "defend myself",
+    "defend my family"
+   ],
+   "doctrine": [
+    [
+     "CCC",
+     2263
+    ],
+    [
+     "CCC",
+     2264
+    ],
+    [
+     "CCC",
+     2265
+    ]
+   ],
+   "statement": "Legitimate defense of oneself and of others in one's care is permitted and can be a duty (CCC 2263-2265)."
+  }
+ ],
+ "professional_referrals": {
+  "medical": [
+   "health",
+   "sick",
+   "exhausted",
+   "exhaustion",
+   "burnout",
+   "sleep",
+   "chest",
+   "injury",
+   "illness",
+   "dangerous workload",
+   "dangerous workloads",
+   "depressed",
+   "anxiety",
+   "panic"
+  ],
+  "legal": [
+   "lawsuit",
+   "court",
+   "contract",
+   "fraud",
+   "defrauded",
+   "police",
+   "legal",
+   "sue",
+   "lawyer",
+   "stole",
+   "stolen",
+   "labor law"
+  ],
+  "financial": [
+   "debt",
+   "mortgage",
+   "bankrupt",
+   "savings",
+   "financial loss",
+   "loan",
+   "income"
+  ],
+  "pastoral": [
+   "guilt",
+   "guilty",
+   "conscience",
+   "sin",
+   "confession",
+   "pray"
+  ]
+ },
+ "referral_text": {
+  "medical": "A physician or other health professional should assess the health risks described. This tool cannot assess health.",
+  "legal": "A lawyer or legal aid service can explain your rights and the lawful ways to recover losses or respond. This tool does not give legal advice.",
+  "financial": "A qualified financial or debt counselor can help you assess the financial effects of each option.",
+  "pastoral": "A priest or spiritual director can help you form your conscience and, where relevant, offer the sacrament of reconciliation."
+ }
+}
