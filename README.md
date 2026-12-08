@@ -1,0 +1,105 @@
+# Living by the Bible
+
+A local, command-line study and decision-support tool. You describe a personal dilemma. The tool organizes evidence from Scripture in the original languages (Hebrew, Aramaic, and Greek) and from official Catholic teaching, and shows you options and questions. It does not speak for God, does not act as a priest, and does not give binding moral verdicts. You make the decision.
+
+The project goals and rules are in [`bible-north-star.md`](bible-north-star.md).
+
+## What it does
+
+1. **Safety triage first.** If the text describes immediate danger (for example self-harm or violence), the tool shows emergency guidance before any analysis.
+2. **Facts and duties.** It lists recognized topics, stakeholders, constraints, vulnerable people, and details that could change the analysis.
+3. **Scriptural evidence.** It quotes the original-language text from local pinned sources, with surrounding context verses and counter-passages.
+4. **Catholic teaching.** It cites Catechism (CCC) and Dei Verbum paragraph numbers with project-written summaries and links to vatican.va.
+5. **Options and next steps**, with the moral considerations for each option.
+6. **Audit.** Every claim has one authority label and is checked against local evidence. Claims that fail the check are removed and reported.
+
+Authority labels: `SCRIPTURE`, `CATHOLIC DOCTRINE`, `SCHOLARLY INTERPRETATION`, `AI INFERENCE`, `UNCERTAINTY`. See [`docs/glossary.md`](docs/glossary.md).
+
+## Requirements
+
+- Python 3.12 or later. The core runtime and the tests use only the standard library.
+- Network access only for `fetch` (one time). Analysis runs offline; a socket guard blocks network use during `ask`.
+
+## Setup
+
+```sh
+git clone https://github.com/davy3331/living-by-the-bible
+cd living-by-the-bible
+export PYTHONPATH=src
+python3 -m livingbible fetch     # download the 92 pinned source files and verify SHA-256 hashes
+python3 -m livingbible import    # build data/corpus.sqlite (SQLite FTS5)
+```
+
+Optionally install it as a command: `pip install -e .` (then use `livingbible ...`).
+
+## Use
+
+```sh
+python3 -m livingbible ask --file case.txt          # text report
+python3 -m livingbible ask --json < case.txt         # structured result
+python3 -m livingbible lookup "Mark 6:31"
+python3 -m livingbible lookup "sblgnt:Jn 8:1-3"
+python3 -m livingbible search ἀγάπη
+python3 -m livingbible history list                 # only if you used --save
+```
+
+Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
+
+| File | Case |
+|---|---|
+| `scenario-A.txt` | Overwork, family duty, health, and guilt |
+| `scenario-B.txt` | Exodus 21:24 and Matthew 5:38–42; defense of one's family |
+| `scenario-C.txt` | Textual authenticity of John 7:53–8:11 |
+| `scenario-D.txt` | A friend's deception, forgiveness, and restitution |
+| `scenario-E.txt` | A job abroad and care for an elderly mother |
+
+## Privacy
+
+- The default mode is offline and deterministic. Your case text does not leave your computer.
+- History is off by default. `--save` stores the session in a local SQLite file (`$LIVINGBIBLE_HOME` or `~/.local/share/livingbible/history.sqlite`, file mode 0600). Use `history delete` or `history purge` to remove it.
+- The optional external provider (`--provider anthropic`) sends your case text to the Anthropic API. It runs only with `--allow-external`, and the tool prints a notice first. Install it with `pip install -e '.[anthropic]'`.
+
+## Sources and licenses
+
+- Hebrew/Aramaic Old Testament: TAHOT (STEPBible.org, Tyndale House Cambridge), CC BY 4.0.
+- Greek New Testament: SBLGNT v1.2, CC BY 4.0.
+- Greek Old Testament including the deuterocanonical books: Swete's Septuagint (lxx-swete), CC BY-SA 4.0.
+- Catholic documents are referenced by paragraph number and link; their text is not copied.
+
+Code is MIT. Project documentation and curated data are CC BY 4.0. Details: [`NOTICE.md`](NOTICE.md), [`docs/sources.md`](docs/sources.md), [`docs/coverage-matrix.json`](docs/coverage-matrix.json).
+
+## Tests
+
+```sh
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
+
+The suite uses small fixtures and does not need the network. The acceptance tests in `tests/acceptance/` run the five scenarios against the full corpus and are skipped if `data/corpus.sqlite` does not exist. The last recorded run is in [`docs/test-log.txt`](docs/test-log.txt).
+
+## Known limitations
+
+- **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. A full English translation layer is an open decision.
+- **Psalm numbering.** Most Psalm verses are aligned only at chapter level. A Catholic-numbered reference such as `Psalms 82:3` can return no text. Use a source reference such as `tahot:Psa 82:3`.
+- **Keyword matching.** Topic recognition uses curated keywords and phrases, not language understanding. Unusual wording can miss a topic or match a wrong one.
+- **Safety triage** uses phrase lists. It can give false positives (use `--i-am-safe` when you are not in danger) and can miss indirect descriptions of danger.
+- **Comparison editions not consulted:** NA28, UBS6, BHS, BHQ, the Dead Sea Scrolls, and the Göttingen Septuagint.
+- **The external provider was not tested live**; it is tested with a fake SDK only.
+- The curated doctrine catalog is small (selected CCC and Dei Verbum paragraphs).
+
+See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation check.
+
+## Future work (priority order)
+
+1. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
+2. An English reading layer from a license-compatible translation (owner decision).
+3. A larger, audited doctrine catalog (for example Compendium, Gaudium et Spes, Catholic social teaching).
+4. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
+5. Textual-variant data beyond the SBLGNT apparatus.
+6. A live, opt-in test of the external provider.
+
+## Project documents
+
+- [`bible-north-star.md`](bible-north-star.md): mission and principles.
+- [`docs/master-implementation-prompt.md`](docs/master-implementation-prompt.md): the original brief.
+- [`docs/agent-feedback-round1.md`](docs/agent-feedback-round1.md): feedback from Codex, Antigravity (agy), and Claude Code.
+- [`docs/schema.md`](docs/schema.md), [`docs/retrieval.md`](docs/retrieval.md), [`docs/deliberation.md`](docs/deliberation.md): design.

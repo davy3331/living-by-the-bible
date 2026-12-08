@@ -226,7 +226,10 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
     for p in passages:
         if not p["available"]:
             claims.append(_claim("evidence_audit", "UNCERTAINTY",
-                                 f"{p['reference']} is not available in the local corpus database; it was not used."))
+                                 f"{p['reference']} was not found under Catholic numbering in the local database, so it "
+                                 "was not used. The text may exist under source numbering when the verse alignment for "
+                                 "this book is not yet verified (for example most Psalms); try a source reference such "
+                                 "as 'tahot:Psa 82:3' with the lookup command, and see docs/coverage-matrix.json."))
             continue
         section = "adversarial_check" if p["role"] == "counter" else "scripture"
         for w in p["witnesses"]:
@@ -265,9 +268,12 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
         if bracketed:
             claims.append(_claim("evidence_audit", "SCRIPTURE",
                                  f"Edition observation for {record['passage']}: the SBLGNT text retrieved here marks the "
-                                 "passage with double brackets (⟦ at the start and ⟧ at the end). In this edition the "
-                                 "brackets mark text that the editors regard as a later addition.",
+                                 "passage with double brackets (⟦ at the start and ⟧ at the end).",
                                  [c for _, c in bracketed]))
+            claims.append(_claim("evidence_audit", "UNCERTAINTY",
+                                 "In Greek critical editions, double brackets usually mark passages that the editors "
+                                 "regard as later additions. This project did not check the SBLGNT introduction for "
+                                 "its own definition of the brackets."))
         dv11 = _doctrine(ctx, ("DV", 11))
         claims.append(_claim("catholic_teaching", "CATHOLIC DOCTRINE",
                              f"Canonical status of {record['passage']}: {record['canonical_status']['summary']}",
@@ -333,6 +339,10 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
         for option in rules["options"].get(tid, []):
             if option["title"] not in {o["title"] for o in options}:
                 options.append({**option, "topic": tid})
+    if not options:
+        # A case without a matched topic still receives a general, actionable option.
+        fallback = "scripture-interpretation" if refs else "prudence"
+        options = [{**option, "topic": fallback} for option in rules["options"][fallback]]
     options = options[:6]
     result["options"] = options
     direct_found = bool(direct)

@@ -5,7 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "livingbible"
 version = "0.1.0"
-description = "Local tools for original-language Bible study"
+description = "Local study and decision support based on original-language Scripture and Catholic teaching"
+readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.12"
 dependencies = []
 
