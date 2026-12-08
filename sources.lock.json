@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "tahot": {
+      "edition": "Translators Amalgamated Hebrew Old Testament",
+      "publisher": "STEPBible.org and Tyndale House Cambridge",
+      "repository": "https://github.com/STEPBible/STEPBible-Data",
+      "revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+      "languages": [
+        "he",
+        "arc"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": [
+        "README.md",
+        "Headers of all four TAHOT text files"
+      ],
+      "attribution": "Translators Amalgamated Hebrew Old Testament (TAHOT) by STEPBible.org and Tyndale House Cambridge, CC BY 4.0. Source https://STEPBible.github.io/STEPBible-Data.",
+      "license_scope": "Pinned TAHOT text and annotations",
+      "discrepancies": [
+        "GitHub reports no repository license. The pinned README and all four TAHOT headers assign CC BY 4.0.",
+        "TAHOT follows a Leningrad-based translator text. Its headers describe Qere choices, selected restorations, and Hebrew reconstructions of short Septuagint readings.",
+        "The pinned files contain 39 Catholic book entries. The seven deuterocanonical book entries and the canonical additions to Esther and Daniel are absent.",
+        "tahot chapter audit Gen has English-to-Hebrew chapter changes for some text (31 to 32).",
+        "tahot chapter audit Exod has English-to-Hebrew chapter changes for some text (8 to 7, 22 to 21).",
+        "tahot chapter audit Lev has English-to-Hebrew chapter changes for some text (6 to 5).",
+        "tahot chapter audit Num has English-to-Hebrew chapter changes for some text (16 to 17, 26 to 25, 29 to 30).",
+        "tahot chapter audit Deut has English-to-Hebrew chapter changes for some text (12 to 13, 22 to 23, 29 to 28).",
+        "tahot chapter audit 1Sam has English-to-Hebrew chapter changes for some text (20 to 21, 23 to 24).",
+        "tahot chapter audit 2Sam has English-to-Hebrew chapter changes for some text (18 to 19).",
+        "tahot chapter audit 1Kgs has English-to-Hebrew chapter changes for some text (4 to 5).",
+        "tahot chapter audit 2Kgs has English-to-Hebrew chapter changes for some text (11 to 12).",
+        "tahot chapter audit 1Chr has English-to-Hebrew chapter changes for some text (6 to 5).",
+        "tahot chapter audit 2Chr has English-to-Hebrew chapter changes for some text (2 to 1, 14 to 13).",
+        "tahot chapter audit Neh has English-to-Hebrew chapter changes for some text (4 to 3, 9 to 10).",
+        "tahot chapter audit Tob has no text entry and all 14 chapters are absent.",
+        "tahot chapter audit Jdt has no text entry and all 16 chapters are absent.",
+        "tahot chapter audit 1Macc has no text entry and all 16 chapters are absent.",
+        "tahot chapter audit 2Macc has no text entry and all 15 chapters are absent.",
+        "tahot chapter audit Job has English-to-Hebrew chapter changes for some text (41 to 40).",
+        "tahot chapter audit Eccl has English-to-Hebrew chapter changes for some text (5 to 4).",
+        "tahot chapter audit Song has English-to-Hebrew chapter changes for some text (6 to 7).",
+        "tahot chapter audit Wis has no text entry and all 19 chapters are absent.",
+        "tahot chapter audit Sir has no text entry and all 51 chapters are absent.",
+        "tahot chapter audit Isa has English-to-Hebrew chapter changes for some text (9 to 8, 64 to 63).",
+        "tahot chapter audit Jer has English-to-Hebrew chapter changes for some text (9 to 8).",
+        "tahot chapter audit Bar has no text entry and all 6 chapters are absent.",
+        "tahot chapter audit Ezek has English-to-Hebrew chapter changes for some text (20 to 21).",
+        "tahot chapter audit Dan (Hebrew labels) labels show missing 13, 14.",
+        "tahot chapter audit Dan has English-to-Hebrew chapter changes for some text (4 to 3, 5 to 6).",
+        "tahot chapter audit Dan labels show missing 13, 14.",
+        "tahot chapter audit Dan has no labels for chapters 13 and 14. Its chapter 3 also lacks the Greek prayer and song.",
+        "tahot chapter audit Hos has English-to-Hebrew chapter changes for some text (1 to 2, 11 to 12, 13 to 14).",
+        "tahot chapter audit Joel has English-to-Hebrew chapter changes for some text (2 to 3, 3 to 4).",
+        "tahot chapter audit Joel labels show missing 4.",
+        "tahot chapter audit Joel uses English 2:28–32 for Catholic chapter 3 and English chapter 3 for Catholic chapter 4. Its alternate Hebrew labels include chapter 4.",
+        "tahot chapter audit Jonah has English-to-Hebrew chapter changes for some text (1 to 2).",
+        "tahot chapter audit Mic has English-to-Hebrew chapter changes for some text (5 to 4).",
+        "tahot chapter audit Nah has English-to-Hebrew chapter changes for some text (1 to 2).",
+        "tahot chapter audit Zech has English-to-Hebrew chapter changes for some text (1 to 2).",
+        "tahot chapter audit Mal has English-to-Hebrew chapter changes for some text (4 to 3).",
+        "tahot chapter audit Mal labels show extra 4.",
+        "tahot chapter audit Mal uses English chapter 4 for Catholic 3:19–24. Its alternate Hebrew labels have three chapters."
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "261d5157c0ffeadeedad3f734db945a4c3642e3e4ce5fa28002985b6c52437b1",
+          "kind": "evidence"
+        },
+        {
+          "path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+          "sha256": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+          "kind": "text"
+        },
+        {
+          "path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+          "sha256": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540",
+          "kind": "text"
+        },
+        {
+          "path": "Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+          "sha256": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+          "kind": "text"
+        },
+        {
+          "path": "Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+          "sha256": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+          "kind": "text"
+        }
+      ]
+    },
+    "sblgnt": {
+      "edition": "SBL Greek New Testament v1.2",
+      "publisher": "Society of Biblical Literature and Logos Bible Software",
+      "repository": "https://github.com/Faithlife/SBLGNT",
+      "revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+      "languages": [
+        "grc"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": [
+        "README.md",
+        "LICENSE"
+      ],
+      "attribution": "SBL Greek New Testament, edited by Michael W. Holmes. Copyright 2010 by the Society of Biblical Literature and Logos Bible Software. CC BY 4.0.",
+      "license_scope": "Pinned SBLGNT Greek text",
+      "discrepancies": [
+        "No git tags were listed. The pinned README gives the v1.2 date as 2023-07-10.",
+        "John 7:53 through 8:11 is present and double-bracketed in the v1.2 XML.",
+        "All 27 New Testament books are present. Some reference labels found in other editions are absent, including Matthew 17:21, Matthew 18:11, Matthew 23:14, and Acts 8:37.",
+        "sblgnt chapter audit Luke (Lu) skips verse numbers at the end of chapters (17.35 to 17.37)."
+      ],
+      "files": [
+        {
+          "path": "About.md",
+          "sha256": "c9220bb3d5f051100751816f15d87a73e8dabe53c9cd828c0f743039ff669101",
+          "kind": "evidence"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+          "kind": "evidence"
+        },
+        {
+          "path": "README.md",
+          "sha256": "1a7fd439985954433900efb2b432273bc651b69976f2f41225359f7f46519942",
+          "kind": "evidence"
+        },
+        {
+          "path": "data/sblgnt/xml/1Cor.xml",
+          "sha256": "5a12d44dd6a9c7c236da21dc85a1d60915c54c988c59ba456f27bf528da1812b",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/1John.xml",
+          "sha256": "3786d543f13a83d0e5f3cc1fd645c3b9e240a4c14fd412e0b2fa304d27d4a66b",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/1Pet.xml",
+          "sha256": "82693ac93851f9f415fa126508f6e893dfb4b2f8131ee953c822a342eb78d5fa",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/1Thess.xml",
+          "sha256": "22a5dcf8e0cc80d06fcb8fcd01aef72860058cfab4b7b42cfa94dd229e2c7065",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/1Tim.xml",
+          "sha256": "7078cf18cf4325e4fb093785da774b48cc8306fd24dd2aa00041335c1bc88efc",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/2Cor.xml",
+          "sha256": "897a92f3f010f796b8549e643c0ae96957827020a890808a689c6ba389085a43",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/2John.xml",
+          "sha256": "132d3e497afb40247097175b9de4a8791de14366a0c5a923ed59f05a7c0d9586",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/2Pet.xml",
+          "sha256": "59612036f3847ddd1e6f5435b62458a9c1aa7eff4c6fc6107659e980346275b2",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/2Thess.xml",
+          "sha256": "3b7fbae3d238039f11bb599e1b99139a2d2a8626f293ccefc601d1a50a03d433",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/2Tim.xml",
+          "sha256": "6d3add4060e870089d71e4621bcec5cc12759ebb4689fe6864368ae56c76b6fc",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/3John.xml",
+          "sha256": "389c6751dc8e5de45c9173fdd3b499aa8574d425345055723ff2a46b2d8d173f",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Acts.xml",
+          "sha256": "5040d5a8570ce8f391209f228707c560e83fccc439f364d0a8baf89666025ea3",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Col.xml",
+          "sha256": "87079753db107d3034b8af8a91ccb0495da393389a02df4588cff3a4de4cd837",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Eph.xml",
+          "sha256": "9edf592842f0a94d35790ad999ed51049a19510178bd2b858c3f29849d44df45",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Gal.xml",
+          "sha256": "02188ec87b20a983424693971f2710b7b77c53ae0a7d6c4bd95a7fc293f2f17a",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Heb.xml",
+          "sha256": "50ee82c41b032b4b786ca7790eb3ce412865bd80e823d9cfdc22a812a1d6a865",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Jas.xml",
+          "sha256": "5cb6fdeefb734ef842e102938f0f10791415276ae09cbd33215a359e1025f7e5",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/John.xml",
+          "sha256": "11fa4ec61127f109f4582845737963dc66a532e33dca7d489875b9dd91da00e2",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Jude.xml",
+          "sha256": "b83680c0d23b032273ec0e0c858f3c24ba684114b78ebddb2475dd78aac7165b",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Luke.xml",
+          "sha256": "960c0f7743f6ee68b7ee341991b76e14e83143eac4ba1f2df179327ec4bae8d5",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Mark.xml",
+          "sha256": "5901ccefcd7d9aedfaf228b1f99c3a13f37b4509c1b38d16123a860247a59d76",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Matt.xml",
+          "sha256": "98030ff7ddec7d1b89811c912b64e52a6c6a5806048e619abc708fe19a416424",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Phil.xml",
+          "sha256": "2f8933cdf0f8f459a6e192ad99c8aa07cb06e94d400875f88e64290bf489ed54",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Phlm.xml",
+          "sha256": "5e055c7dbe6b8326b559f6d7d135a39e6da0b499271f1eec6eae87fd93590ef3",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Rev.xml",
+          "sha256": "f6ba340dfd9010436aac55a17246ed45ef24c6b8e4510dc4bcb62c0a9ac4bc83",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Rom.xml",
+          "sha256": "99f8cced61efe841d146bd1e0c67333d7a4cca78a55e14da8c9390166e0a6209",
+          "kind": "text"
+        },
+        {
+          "path": "data/sblgnt/xml/Titus.xml",
+          "sha256": "4c66c26c8ce316056d0423018d3497501e1a9ef033a1fc1ebd5829ba2d177fd9",
+          "kind": "text"
+        }
+      ]
+    },
+    "swete": {
+      "edition": "The Old Testament in Greek According to the Septuagint, edited by Henry Barclay Swete",
+      "publisher": "nathans/lxx-swete, derived from Open Greek and Latin First1KGreek",
+      "repository": "https://github.com/nathans/lxx-swete",
+      "revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+      "languages": [
+        "grc"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_evidence": [
+        "README.md (Greek text and annotations; COPYING-Code covers build code)"
+      ],
+      "attribution": "The Old Testament in Greek According to the Septuagint, edited by Henry Barclay Swete. Digitized by Open Greek and Latin First1KGreek and converted by Nathan D. Smith (lxx-swete). CC BY-SA 4.0.",
+      "license_scope": "Greek text and annotations in the data directory. The build code has a separate MIT license.",
+      "discrepancies": [
+        "GitHub reports MIT. The pinned README assigns CC BY-SA 4.0 to text and annotations. COPYING-Code applies to build code.",
+        "Ecclesiastes is absent from the pinned digitization. TAHOT supplies its Hebrew text.",
+        "Some flat-file labels require crosswalk review. Examples include Esther 4.1a1, Psalm 150.9, and the absent Theodotion Daniel labels 3.71 and 3.72.",
+        "Theodotion Daniel (file 57) ends at 12:4. Old Greek Daniel (file 56) contains the source labels 12:5 through 12:13. Exact verse alignment is unverified.",
+        "swete chapter audit Exod reorders passages across chapter labels 36–40 relative to the Hebrew order. For example, Greek 36:8b–40 corresponds to Hebrew 39:1–31.",
+        "swete chapter audit Num (4) has unusual last verse labels in file order (6.26, 10.34).",
+        "swete chapter audit Josh places the altar passage associated with Hebrew Joshua 8:30–35 in source chapter 9. Exact verse correspondence is unverified.",
+        "swete chapter audit 1Sam (11) has unusual first verse labels in file order (13.2, 18.6).",
+        "swete chapter audit 2Sam (12) has unusual last verse labels in file order (23.31a).",
+        "swete chapter audit 1Kgs (13) has unusual first verse labels in file order (3.2).",
+        "swete chapter audit 1Kgs (13) has unusual last verse labels in file order (2.46l).",
+        "swete chapter audit 1Kgs reorders material across chapters 5–10 and swaps the chapters numbered 20 and 21 in the Catholic baseline. Source chapter 20 opens with Naboth's vineyard, and source chapter 21 opens with Ben-hadad's attack.",
+        "swete chapter audit 1Chr (15) has unusual last verse labels in file order (16.43).",
+        "swete chapter audit 2Chr (16) has unusual last verse labels in file order (4.22, 17.19).",
+        "swete chapter audit Neh (18) has unusual last verse labels in file order (17.73).",
+        "swete chapter audit Neh (18) skips verse numbers at the end of chapters (21.31 to 21.36).",
+        "swete chapter audit Neh labels show missing 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 and extra 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.",
+        "swete chapter audit Neh (18) uses source labels 11–23 for Catholic chapters 1–13.",
+        "swete chapter audit Jdt (20) skips verse numbers at the end of chapters (9.13 to 9.19).",
+        "swete chapter audit Esth (19) has unusual first verse labels in file order (5.3, 10.1a).",
+        "swete chapter audit Esth (19) has unusual last verse labels in file order (4.16b, 8.17).",
+        "swete chapter audit Esth labels show extra prologue.",
+        "swete chapter audit Esth uses prologue for addition A and lettered or reused labels in chapters 3, 4, 8, and 10 for additions B–F.",
+        "swete chapter audit Job (32) has unusual first verse labels in file order (16.35).",
+        "swete chapter audit Job (32) has unusual last verse labels in file order (16.23).",
+        "swete chapter audit Job (32) skips verse numbers at the end of chapters (33.31 to 33.33).",
+        "swete chapter audit Ps (27) has unusual first verse labels in file order (14.7, 15.5, 16.11, 22.32, 23.6, 24.10, 25.22, 26.12, 27.14, 28.9, 31.25, 32.11, 34.23, 36.13, 42.12, 49.21, 71.24, 72.20, 73.28, 77.21, 78.72, 81.17, 85.14, 86.17, 89.53, 90.17, 92.15, 93.5, 94.23, 95.11, 96.13, 97.12, 98.9, 99.9, 100.5, 102.29, 103.22, 104.35, 105.45, 108.14, 109.31, 110.7, 111.10, 112.10, 113.9, 114.26, 115.9, 116.10, 117.2, 118.29, 119.176, 120.7, 121.8, 122.9, 123.4, 124.8, 126.6, 127.5, 128.6, 129.8, 130.8, 131.3, 132.18, 133.3, 134.3, 135.21, 136.26, 137.9, 138.8, 140.14, 142.8, 143.12, 144.15, 145.21, 146.10, 147.11, 148.9, 149.14, 150.9, 151.6).",
+        "swete chapter audit Ps (27) has unusual last verse labels in file order (14.5, 22.6, 25.12, 27.9, 31.11, 42.5, 71.20, 73.23, 78.13, 81.8, 86.7, 88.53, 89.17, 90.16, 92.5, 94.11, 96.12, 97.9, 99.5, 102.22, 109.7, 112.9, 114.9, 116.2, 119.7, 122.4, 124.5, 126.5, 130.3, 132.3, 136.9, 137.8, 140.10, 145.10, 147.9, 149.9, 150.6).",
+        "swete chapter audit Ps labels show extra 151.",
+        "swete chapter audit Ps combines Catholic Psalms 9 and 10 as source 9, uses source 10–112 for Catholic 11–113, combines 114 and 115 as source 113, splits Catholic 116 across source 114 and 115, uses source 116–145 for Catholic 117–146, and splits Catholic 147 across source 146 and 147. Source 151 is outside the Catholic Psalter.",
+        "swete chapter audit Prov (29) has unusual last verse labels in file order (25.28).",
+        "swete chapter audit Prov (29) skips verse numbers at the end of chapters (22.26 to 22.28).",
+        "swete chapter audit Prov labels show missing 30, 31.",
+        "swete chapter audit Prov moves material between source chapters 15 and 16. Material from Catholic chapter 30 and from 31:1–9 occurs in source chapter 24. Material from Catholic 31:10–31 occurs at source 29:28–49.",
+        "swete chapter audit Eccl has no text entry and all 12 chapters are absent.",
+        "swete chapter audit Song (31) has unusual first verse labels in file order (7.12).",
+        "swete chapter audit Wis (33) labels show skipped within the source range 15.",
+        "swete chapter audit Wis labels show missing 15 and extra 20.",
+        "swete chapter audit Wis (33) uses source labels 16–20 for Catholic chapters 15–19.",
+        "swete chapter audit Sir (34) has unusual last verse labels in file order (30.13b).",
+        "swete chapter audit Sir (34) skips verse numbers at the end of chapters (40.29 to 40.31).",
+        "swete chapter audit Sir labels show extra 0.",
+        "swete chapter audit Sir uses chapter 0 for the separate prologue. The openings of chapters 30–36 match the corresponding Nova Vulgata chapter openings.",
+        "swete chapter audit Jer (49) has unusual first verse labels in file order (2.2, 7.2, 17.5).",
+        "swete chapter audit Jer (49) has unusual last verse labels in file order (23.8).",
+        "swete chapter audit Jer reorders chapters and passages from source chapter 25 through 51. Source 25–31 includes the foreign-nation oracles, source 32 resumes Catholic chapter 25, and source 39–50 follows material in Catholic 32–43. Source 51 includes material in Catholic 44 and 45. See Swete's detailed comparison for chapter and verse subdivisions.",
+        "swete chapter audit Bar labels show missing 6 and extra 0.",
+        "swete chapter audit Bar uses the separate Letter of Jeremiah file 52 at source chapter 0 for Catholic Baruch 6.",
+        "swete chapter audit Dan labels show missing 13, 14.",
+        "swete chapter audit Dan keeps Susanna and Bel and the Dragon in separate files. Source chapter 1 in files 54 and 55 is Catholic Daniel 13. Source chapter 1 in files 58 and 59 is Catholic Daniel 14.",
+        "swete chapter audit Joel labels show missing 4.",
+        "swete chapter audit Joel uses source 2:28–32 for Catholic chapter 3 and source chapter 3 for Catholic chapter 4.",
+        "swete chapter audit Zech (46) skips verse numbers at the end of chapters (11.16 to 11.18).",
+        "swete chapter audit Mal labels show extra 4.",
+        "swete chapter audit Mal uses source chapter 4 for the closing portion of Catholic chapter 3. Verse order differs within that portion.",
+        "swete chapter audit Esdras A (Greek 1 Esdras) (17) has unusual last verse labels in file order (5.70).",
+        "swete chapter audit 3 Maccabees (25) has unusual first verse labels in file order (2.2).",
+        "swete chapter audit Odes (28) labels show skipped within the source range 4.",
+        "swete chapter audit Odes (28) has unusual first verse labels in file order (2.19, 3.43, iva.10, ivb.9, 5.20, 7.19, 8.20, 9.15, 10.51, 11.88, 12.55, 13.32, 14.79).",
+        "swete chapter audit Odes (28) has unusual last verse labels in file order (3.10, iva.9, 5.10, 8.15, 11.55, 12.32).",
+        "swete chapter audit Odes (28) uses labels iva and ivb for the two parts of Ode 4.",
+        "swete chapter audit Psalms of Solomon (35) has unusual first verse labels in file order (2.8, 3.41, 4.16, 5.29, 6.22, 7.9, 8.9, 9.40, 10.20, 11.9, 12.9, 13.8, 14.11, 15.6, 16.15, 17.15, 18.51).",
+        "swete chapter audit Psalms of Solomon (35) has unusual last verse labels in file order (3.16, 5.22, 6.9, 9.20, 10.9, 12.8, 14.6, 18.14)."
+      ],
+      "files": [
+        {
+          "path": "COPYING-Code",
+          "sha256": "ae21033db0eb664b0be84881d8993a32357e0cf66e6961a37bba0844b8e695d2",
+          "kind": "evidence"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ca5869019f542d01ae0ecd9e0381ddbfe6bd0a6c14ed7edf52b8d0973634c325",
+          "kind": "evidence"
+        },
+        {
+          "path": "data/01.Genesis.txt",
+          "sha256": "b5abf507f757de3c96f3e44944515dba46d6e5b9edd8e653d7ce6096588c5ce6",
+          "kind": "text"
+        },
+        {
+          "path": "data/02.Exodus.txt",
+          "sha256": "4bb3c26c12eca623d9a046a9555b64d02ece86395e80fd0771bd6a73da544b3f",
+          "kind": "text"
+        },
+        {
+          "path": "data/03.Leviticus.txt",
+          "sha256": "128bed9e2c43b66d66bd8346625b88a316e97f8beef52eddb951659e4b0889ea",
+          "kind": "text"
+        },
+        {
+          "path": "data/04.Numeri.txt",
+          "sha256": "0df68398862fdf9cba702d389cd35addde8a7e4abc242f65e4a2dc6087745d0a",
+          "kind": "text"
+        },
+        {
+          "path": "data/05.Deuteronomium.txt",
+          "sha256": "acd34130bb39d38761394187037519887c854beb4756213e86f71f3e4ac46a2d",
+          "kind": "text"
+        },
+        {
+          "path": "data/06.Josue.txt",
+          "sha256": "eed9d9f69c4d00d7a4f69b57b2363996534abaa032782a4e32a477df747e3718",
+          "kind": "text"
+        },
+        {
+          "path": "data/08.Judices.txt",
+          "sha256": "cbd80deb4b5277f4677eed288e6c42286f50cb4ccb7d47656e543502785ad6a5",
+          "kind": "text"
+        },
+        {
+          "path": "data/10.Ruth.txt",
+          "sha256": "74c76b5c6ce7e4743454012fb0d3d34b46422a3e763dca1ef072677c1f808ff2",
+          "kind": "text"
+        },
+        {
+          "path": "data/11.Regnorum_I.txt",
+          "sha256": "c09643dab2d81c2ec1b9f79d3804ab6d2487dc0629e8a2a10dc1dd33f7360aa8",
+          "kind": "text"
+        },
+        {
+          "path": "data/12.Regnorum_II.txt",
+          "sha256": "328d750ec1d4e913d49f14d853cf7b5494a5fd97f27b2a429245e749a5a121c6",
+          "kind": "text"
+        },
+        {
+          "path": "data/13.Regnorum_III.txt",
+          "sha256": "4b129f8d93e675c87974581febbac076cf42cba65d044fede612afe6efb06ac7",
+          "kind": "text"
+        },
+        {
+          "path": "data/14.Regnorum_IV.txt",
+          "sha256": "7303b2cd6ccdb6dab85a4db6c081f913a84ac15fe9b52c09b3e7a56a5a049859",
+          "kind": "text"
+        },
+        {
+          "path": "data/15.Paralipomenon_I.txt",
+          "sha256": "fb7410ec4fc50e7be9c8bb9bf156f90bf5ae011490b47636be0554be5cead132",
+          "kind": "text"
+        },
+        {
+          "path": "data/16.Paralipomenon_II.txt",
+          "sha256": "e9386c1e42b1b341af9bc5c70d531c3b55851ed1dcff7297afba0f39f6e8936b",
+          "kind": "text"
+        },
+        {
+          "path": "data/17.Esdras_A.txt",
+          "sha256": "f6c5eb90525214da21f03fce1cef9aa27d8c953fc0ad1c3808a4923bd291141c",
+          "kind": "text"
+        },
+        {
+          "path": "data/18.Esdras_B.txt",
+          "sha256": "d621cf1c1c9d5fc6b4c96aa1458e27c729f7d90afaff0eb826a6f7fb6a3dafd9",
+          "kind": "text"
+        },
+        {
+          "path": "data/19.Esther.txt",
+          "sha256": "1c0cddd3f52475f02041b629fd852aefbe3f7187de4767f22ca581a4d0df74b3",
+          "kind": "text"
+        },
+        {
+          "path": "data/20.Judith.txt",
+          "sha256": "ba3754992acd36d62bb33deb9e55d36c0afff9a0bd85a0477a6faa6346d14b65",
+          "kind": "text"
+        },
+        {
+          "path": "data/21.Tobias.txt",
+          "sha256": "8579c33a068422a483a0ed9f8a8c18ca4e47a939a8ed905cfeb781870fcd47a5",
+          "kind": "text"
+        },
+        {
+          "path": "data/23.Machabaeorum_i.txt",
+          "sha256": "eadb7e31bef384a95c04f1e87215161e888adcb0a1eb7c3b8ad622538f21d2dd",
+          "kind": "text"
+        },
+        {
+          "path": "data/24.Machabaeorum_ii.txt",
+          "sha256": "dfc6fa72df82fc9f7b7dddfba217bd9d23f594f2becbc842cea06ab67bef20e0",
+          "kind": "text"
+        },
+        {
+          "path": "data/25.Machabaeorum_iii.txt",
+          "sha256": "d25c51be1121d1bffa81f4ce9438c43f840aa3f8629be7fd903c0ca9434fda56",
+          "kind": "text"
+        },
+        {
+          "path": "data/26.Machabaeorum_iv.txt",
+          "sha256": "1e5ff49eb9a28401d97a23f876e42ff51b07871c7d28dd8668608f6549f50146",
+          "kind": "text"
+        },
+        {
+          "path": "data/27.Psalmi.txt",
+          "sha256": "d9a8fe86689e23c8b5b04d8edc857a1861362eccb03514e92560b7f048785e2e",
+          "kind": "text"
+        },
+        {
+          "path": "data/28.Odae.txt",
+          "sha256": "4bf8082210d4564fca47c9914401346dc50b36ce606f8f5559b863c799b477b3",
+          "kind": "text"
+        },
+        {
+          "path": "data/29.Proverbia.txt",
+          "sha256": "2141b7c391b9573761693b099434f697707c90b6e2d34327cec428de9f4147cf",
+          "kind": "text"
+        },
+        {
+          "path": "data/31.Canticum.txt",
+          "sha256": "44bb7caeefcf5b71c7c20ac2703461588df00c7f53b92dd9cb6b4753140288bb",
+          "kind": "text"
+        },
+        {
+          "path": "data/32.Job.txt",
+          "sha256": "9ec5ee80fdb7d13ee50a570204500d07a250db49005244948b34b7ded7590420",
+          "kind": "text"
+        },
+        {
+          "path": "data/33.Sapientia_Salomonis.txt",
+          "sha256": "7cc9ee8002a4779df009da3882cc375326326e30fad7e0d08554de9cb1577d49",
+          "kind": "text"
+        },
+        {
+          "path": "data/34.Ecclesiasticus.txt",
+          "sha256": "2f7dc2f23fee709008d56c25d8bcd55f708bc8c0412872463c46dbde876b3482",
+          "kind": "text"
+        },
+        {
+          "path": "data/35.Psalmi_Salomonis.txt",
+          "sha256": "c1fc63b38fa47c4122c748c25a00031072403622a4a8cf2c2028ce8404ac4855",
+          "kind": "text"
+        },
+        {
+          "path": "data/36.Osee.txt",
+          "sha256": "2395840e963c3ec4b1bae52f59fe6500c4fe89b12de290dff566eb60d1a45de9",
+          "kind": "text"
+        },
+        {
+          "path": "data/37.Amos.txt",
+          "sha256": "0381589d6b31fa0b7bf383ce84e03954922952884b06b29cf7bcf8962c0e394b",
+          "kind": "text"
+        },
+        {
+          "path": "data/38.Michaeas.txt",
+          "sha256": "1730de10cf2c11a98558ec51766b6e75f313cdfae02961b64c50e8a3ad5a8c1d",
+          "kind": "text"
+        },
+        {
+          "path": "data/39.Joel.txt",
+          "sha256": "82f9238818b107cf76ef9a85dbe3f7944b90b2916f5ba5e290e097c23084f03a",
+          "kind": "text"
+        },
+        {
+          "path": "data/40.Abdias.txt",
+          "sha256": "f2b8a9677b1db371cd8b1d2e4a0b397368f3b8dcc49408ab4315cca159646901",
+          "kind": "text"
+        },
+        {
+          "path": "data/41.Jonas.txt",
+          "sha256": "bbb412a35e93837ffa5c86b2a2a82cf3d03004e486f9da2b99dc0067691ca803",
+          "kind": "text"
+        },
+        {
+          "path": "data/42.Nahum.txt",
+          "sha256": "8d770110c51a202f704a3b8f12cf9006088e31bee1e507a09e3139e8b96a8430",
+          "kind": "text"
+        },
+        {
+          "path": "data/43.Habacuc.txt",
+          "sha256": "a15ef89d9cda964dd30f9c89a8c2938f71dced39ba988335e2bee2015294f0f7",
+          "kind": "text"
+        },
+        {
+          "path": "data/44.Sophonias.txt",
+          "sha256": "750e4ced569de1b40b1b9729ec50cd36f494dc0d61a06f7552c47bf7ec510514",
+          "kind": "text"
+        },
+        {
+          "path": "data/45.Aggaeus.txt",
+          "sha256": "5082f5767446b107cc06be42eacdf1130b0e2f676c263319bfed75d6a1ce9b70",
+          "kind": "text"
+        },
+        {
+          "path": "data/46.Zacharias.txt",
+          "sha256": "6d1c90bfc984ee5edec67185bf017c3fec4adeeee18f8584e0da2e86de84fc6a",
+          "kind": "text"
+        },
+        {
+          "path": "data/47.Malachias.txt",
+          "sha256": "658319fa9df4c1190f2fd311c0584069091f43034b407a373994758320f4f5be",
+          "kind": "text"
+        },
+        {
+          "path": "data/48.Isaias.txt",
+          "sha256": "e552647fd45e3c06ee506659536be1193fc88779e2c225ee8d963f97ecd4c5e0",
+          "kind": "text"
+        },
+        {
+          "path": "data/49.Jeremias.txt",
+          "sha256": "65eb6935b8c739b4043193d3086b069065672bb3ae54f450b763691d4266e49b",
+          "kind": "text"
+        },
+        {
+          "path": "data/50.Baruch.txt",
+          "sha256": "7bfcb974fee799e9494e3db0892c6d28f90e90e20f5bb8ec6c2125fb263f0b65",
+          "kind": "text"
+        },
+        {
+          "path": "data/51.Threni_seu_Lamentationes.txt",
+          "sha256": "9954dfed87259610e3a13505b920c36d3f476a41f1e587c54bd25efa2538a91d",
+          "kind": "text"
+        },
+        {
+          "path": "data/52.Epistula_Jeremiae.txt",
+          "sha256": "9259f2bf8f623730fe5c0ecb3c874c1433a71e3e8e38a48d3d4f51b5d1bbe587",
+          "kind": "text"
+        },
+        {
+          "path": "data/53.Ezechiel.txt",
+          "sha256": "3cadcb2c2e714c5af7a937d253b545c9f5982b77811910870529bf9d5c5c3dd6",
+          "kind": "text"
+        },
+        {
+          "path": "data/54.Susanna_translatio_Graeca.txt",
+          "sha256": "d2bb68ccf067fb56c89189a19e2a4c8ba3aa39ff2094597c3f49fcbbdef91d7a",
+          "kind": "text"
+        },
+        {
+          "path": "data/55.Susanna_Theodotionis_versio.txt",
+          "sha256": "6cda918133aac828d9bb80b1c2bc56ee8409bf242a916ef566e9c2a8e1e8c633",
+          "kind": "text"
+        },
+        {
+          "path": "data/56.Daniel_translatio_Graeca.txt",
+          "sha256": "7886e521a698af3fd2619b199fd2e1f1f6977bbd927ca66b79a3b50b64304c00",
+          "kind": "text"
+        },
+        {
+          "path": "data/57.Daniel_Theodotionis_versio.txt",
+          "sha256": "4d9fbcabb7991a1cbab6e703e2a5b906a630424fa60dd0011cc9cf21fb01569f",
+          "kind": "text"
+        },
+        {
+          "path": "data/58.Bel_et_Draco_translatio_Graeca.txt",
+          "sha256": "32c0d1d26d98cd93ceb57ba3b82f6ef9352deae12a79d17da2e03fb44f0d4df5",
+          "kind": "text"
+        },
+        {
+          "path": "data/59.Bel_et_Draco_Theodotionis_versio.txt",
+          "sha256": "53158038827e0b0d1c288ad7f9a759632d9a0cf5ab6bf7852d4211181e919f72",
+          "kind": "text"
+        }
+      ]
+    }
+  },
+  "reference_sources": {
+    "catechism": {
+      "title": "Catechism of the Catholic Church",
+      "url": "https://www.vatican.va/content/catechism/en.html",
+      "use": "reference_only",
+      "bulk_reuse_rights": "unverified",
+      "canon_paragraph_url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html"
+    },
+    "dei-verbum": {
+      "title": "Dei Verbum",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+      "use": "reference_only",
+      "bulk_reuse_rights": "unverified"
+    },
+    "nova-vulgata": {
+      "title": "Nova Vulgata, second typical edition",
+      "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_index_lt.html",
+      "use": "reference_only",
+      "bulk_reuse_rights": "unverified"
+    }
+  }
+}

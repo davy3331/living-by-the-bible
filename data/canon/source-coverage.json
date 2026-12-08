@@ -1,0 +1,2736 @@
+{
+  "completeness": "unverified",
+  "revisions": {
+    "tahot": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "sblgnt": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "swete": "26bad3eb42bba98471d154c954e36a6f30a0279d"
+  },
+  "licenses": {
+    "tahot": "CC-BY-4.0",
+    "sblgnt": "CC-BY-4.0",
+    "swete": "CC-BY-SA-4.0"
+  },
+  "chapter_discrepancies": {
+    "tahot": [
+      "tahot chapter audit Gen has English-to-Hebrew chapter changes for some text (31 to 32).",
+      "tahot chapter audit Exod has English-to-Hebrew chapter changes for some text (8 to 7, 22 to 21).",
+      "tahot chapter audit Lev has English-to-Hebrew chapter changes for some text (6 to 5).",
+      "tahot chapter audit Num has English-to-Hebrew chapter changes for some text (16 to 17, 26 to 25, 29 to 30).",
+      "tahot chapter audit Deut has English-to-Hebrew chapter changes for some text (12 to 13, 22 to 23, 29 to 28).",
+      "tahot chapter audit 1Sam has English-to-Hebrew chapter changes for some text (20 to 21, 23 to 24).",
+      "tahot chapter audit 2Sam has English-to-Hebrew chapter changes for some text (18 to 19).",
+      "tahot chapter audit 1Kgs has English-to-Hebrew chapter changes for some text (4 to 5).",
+      "tahot chapter audit 2Kgs has English-to-Hebrew chapter changes for some text (11 to 12).",
+      "tahot chapter audit 1Chr has English-to-Hebrew chapter changes for some text (6 to 5).",
+      "tahot chapter audit 2Chr has English-to-Hebrew chapter changes for some text (2 to 1, 14 to 13).",
+      "tahot chapter audit Neh has English-to-Hebrew chapter changes for some text (4 to 3, 9 to 10).",
+      "tahot chapter audit Tob has no text entry and all 14 chapters are absent.",
+      "tahot chapter audit Jdt has no text entry and all 16 chapters are absent.",
+      "tahot chapter audit 1Macc has no text entry and all 16 chapters are absent.",
+      "tahot chapter audit 2Macc has no text entry and all 15 chapters are absent.",
+      "tahot chapter audit Job has English-to-Hebrew chapter changes for some text (41 to 40).",
+      "tahot chapter audit Eccl has English-to-Hebrew chapter changes for some text (5 to 4).",
+      "tahot chapter audit Song has English-to-Hebrew chapter changes for some text (6 to 7).",
+      "tahot chapter audit Wis has no text entry and all 19 chapters are absent.",
+      "tahot chapter audit Sir has no text entry and all 51 chapters are absent.",
+      "tahot chapter audit Isa has English-to-Hebrew chapter changes for some text (9 to 8, 64 to 63).",
+      "tahot chapter audit Jer has English-to-Hebrew chapter changes for some text (9 to 8).",
+      "tahot chapter audit Bar has no text entry and all 6 chapters are absent.",
+      "tahot chapter audit Ezek has English-to-Hebrew chapter changes for some text (20 to 21).",
+      "tahot chapter audit Dan (Hebrew labels) labels show missing 13, 14.",
+      "tahot chapter audit Dan has English-to-Hebrew chapter changes for some text (4 to 3, 5 to 6).",
+      "tahot chapter audit Dan labels show missing 13, 14.",
+      "tahot chapter audit Dan has no labels for chapters 13 and 14. Its chapter 3 also lacks the Greek prayer and song.",
+      "tahot chapter audit Hos has English-to-Hebrew chapter changes for some text (1 to 2, 11 to 12, 13 to 14).",
+      "tahot chapter audit Joel has English-to-Hebrew chapter changes for some text (2 to 3, 3 to 4).",
+      "tahot chapter audit Joel labels show missing 4.",
+      "tahot chapter audit Joel uses English 2:28\u201332 for Catholic chapter 3 and English chapter 3 for Catholic chapter 4. Its alternate Hebrew labels include chapter 4.",
+      "tahot chapter audit Jonah has English-to-Hebrew chapter changes for some text (1 to 2).",
+      "tahot chapter audit Mic has English-to-Hebrew chapter changes for some text (5 to 4).",
+      "tahot chapter audit Nah has English-to-Hebrew chapter changes for some text (1 to 2).",
+      "tahot chapter audit Zech has English-to-Hebrew chapter changes for some text (1 to 2).",
+      "tahot chapter audit Mal has English-to-Hebrew chapter changes for some text (4 to 3).",
+      "tahot chapter audit Mal labels show extra 4.",
+      "tahot chapter audit Mal uses English chapter 4 for Catholic 3:19\u201324. Its alternate Hebrew labels have three chapters."
+    ],
+    "sblgnt": [
+      "sblgnt chapter audit Luke (Lu) skips verse numbers at the end of chapters (17.35 to 17.37)."
+    ],
+    "swete": [
+      "swete chapter audit Exod reorders passages across chapter labels 36\u201340 relative to the Hebrew order. For example, Greek 36:8b\u201340 corresponds to Hebrew 39:1\u201331.",
+      "swete chapter audit Num (4) has unusual last verse labels in file order (6.26, 10.34).",
+      "swete chapter audit Josh places the altar passage associated with Hebrew Joshua 8:30\u201335 in source chapter 9. Exact verse correspondence is unverified.",
+      "swete chapter audit 1Sam (11) has unusual first verse labels in file order (13.2, 18.6).",
+      "swete chapter audit 2Sam (12) has unusual last verse labels in file order (23.31a).",
+      "swete chapter audit 1Kgs (13) has unusual first verse labels in file order (3.2).",
+      "swete chapter audit 1Kgs (13) has unusual last verse labels in file order (2.46l).",
+      "swete chapter audit 1Kgs reorders material across chapters 5\u201310 and swaps the chapters numbered 20 and 21 in the Catholic baseline. Source chapter 20 opens with Naboth's vineyard, and source chapter 21 opens with Ben-hadad's attack.",
+      "swete chapter audit 1Chr (15) has unusual last verse labels in file order (16.43).",
+      "swete chapter audit 2Chr (16) has unusual last verse labels in file order (4.22, 17.19).",
+      "swete chapter audit Neh (18) has unusual last verse labels in file order (17.73).",
+      "swete chapter audit Neh (18) skips verse numbers at the end of chapters (21.31 to 21.36).",
+      "swete chapter audit Neh labels show missing 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 and extra 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.",
+      "swete chapter audit Neh (18) uses source labels 11\u201323 for Catholic chapters 1\u201313.",
+      "swete chapter audit Jdt (20) skips verse numbers at the end of chapters (9.13 to 9.19).",
+      "swete chapter audit Esth (19) has unusual first verse labels in file order (5.3, 10.1a).",
+      "swete chapter audit Esth (19) has unusual last verse labels in file order (4.16b, 8.17).",
+      "swete chapter audit Esth labels show extra prologue.",
+      "swete chapter audit Esth uses prologue for addition A and lettered or reused labels in chapters 3, 4, 8, and 10 for additions B\u2013F.",
+      "swete chapter audit Job (32) has unusual first verse labels in file order (16.35).",
+      "swete chapter audit Job (32) has unusual last verse labels in file order (16.23).",
+      "swete chapter audit Job (32) skips verse numbers at the end of chapters (33.31 to 33.33).",
+      "swete chapter audit Ps (27) has unusual first verse labels in file order (14.7, 15.5, 16.11, 22.32, 23.6, 24.10, 25.22, 26.12, 27.14, 28.9, 31.25, 32.11, 34.23, 36.13, 42.12, 49.21, 71.24, 72.20, 73.28, 77.21, 78.72, 81.17, 85.14, 86.17, 89.53, 90.17, 92.15, 93.5, 94.23, 95.11, 96.13, 97.12, 98.9, 99.9, 100.5, 102.29, 103.22, 104.35, 105.45, 108.14, 109.31, 110.7, 111.10, 112.10, 113.9, 114.26, 115.9, 116.10, 117.2, 118.29, 119.176, 120.7, 121.8, 122.9, 123.4, 124.8, 126.6, 127.5, 128.6, 129.8, 130.8, 131.3, 132.18, 133.3, 134.3, 135.21, 136.26, 137.9, 138.8, 140.14, 142.8, 143.12, 144.15, 145.21, 146.10, 147.11, 148.9, 149.14, 150.9, 151.6).",
+      "swete chapter audit Ps (27) has unusual last verse labels in file order (14.5, 22.6, 25.12, 27.9, 31.11, 42.5, 71.20, 73.23, 78.13, 81.8, 86.7, 88.53, 89.17, 90.16, 92.5, 94.11, 96.12, 97.9, 99.5, 102.22, 109.7, 112.9, 114.9, 116.2, 119.7, 122.4, 124.5, 126.5, 130.3, 132.3, 136.9, 137.8, 140.10, 145.10, 147.9, 149.9, 150.6).",
+      "swete chapter audit Ps labels show extra 151.",
+      "swete chapter audit Ps combines Catholic Psalms 9 and 10 as source 9, uses source 10\u2013112 for Catholic 11\u2013113, combines 114 and 115 as source 113, splits Catholic 116 across source 114 and 115, uses source 116\u2013145 for Catholic 117\u2013146, and splits Catholic 147 across source 146 and 147. Source 151 is outside the Catholic Psalter.",
+      "swete chapter audit Prov (29) has unusual last verse labels in file order (25.28).",
+      "swete chapter audit Prov (29) skips verse numbers at the end of chapters (22.26 to 22.28).",
+      "swete chapter audit Prov labels show missing 30, 31.",
+      "swete chapter audit Prov moves material between source chapters 15 and 16. Material from Catholic chapter 30 and from 31:1\u20139 occurs in source chapter 24. Material from Catholic 31:10\u201331 occurs at source 29:28\u201349.",
+      "swete chapter audit Eccl has no text entry and all 12 chapters are absent.",
+      "swete chapter audit Song (31) has unusual first verse labels in file order (7.12).",
+      "swete chapter audit Wis (33) labels show skipped within the source range 15.",
+      "swete chapter audit Wis labels show missing 15 and extra 20.",
+      "swete chapter audit Wis (33) uses source labels 16\u201320 for Catholic chapters 15\u201319.",
+      "swete chapter audit Sir (34) has unusual last verse labels in file order (30.13b).",
+      "swete chapter audit Sir (34) skips verse numbers at the end of chapters (40.29 to 40.31).",
+      "swete chapter audit Sir labels show extra 0.",
+      "swete chapter audit Sir uses chapter 0 for the separate prologue. The openings of chapters 30\u201336 match the corresponding Nova Vulgata chapter openings.",
+      "swete chapter audit Jer (49) has unusual first verse labels in file order (2.2, 7.2, 17.5).",
+      "swete chapter audit Jer (49) has unusual last verse labels in file order (23.8).",
+      "swete chapter audit Jer reorders chapters and passages from source chapter 25 through 51. Source 25\u201331 includes the foreign-nation oracles, source 32 resumes Catholic chapter 25, and source 39\u201350 follows material in Catholic 32\u201343. Source 51 includes material in Catholic 44 and 45. See Swete's detailed comparison for chapter and verse subdivisions.",
+      "swete chapter audit Bar labels show missing 6 and extra 0.",
+      "swete chapter audit Bar uses the separate Letter of Jeremiah file 52 at source chapter 0 for Catholic Baruch 6.",
+      "swete chapter audit Dan labels show missing 13, 14.",
+      "swete chapter audit Dan keeps Susanna and Bel and the Dragon in separate files. Source chapter 1 in files 54 and 55 is Catholic Daniel 13. Source chapter 1 in files 58 and 59 is Catholic Daniel 14.",
+      "swete chapter audit Joel labels show missing 4.",
+      "swete chapter audit Joel uses source 2:28\u201332 for Catholic chapter 3 and source chapter 3 for Catholic chapter 4.",
+      "swete chapter audit Zech (46) skips verse numbers at the end of chapters (11.16 to 11.18).",
+      "swete chapter audit Mal labels show extra 4.",
+      "swete chapter audit Mal uses source chapter 4 for the closing portion of Catholic chapter 3. Verse order differs within that portion.",
+      "swete chapter audit Esdras A (Greek 1 Esdras) (17) has unusual last verse labels in file order (5.70).",
+      "swete chapter audit 3 Maccabees (25) has unusual first verse labels in file order (2.2).",
+      "swete chapter audit Odes (28) labels show skipped within the source range 4.",
+      "swete chapter audit Odes (28) has unusual first verse labels in file order (2.19, 3.43, iva.10, ivb.9, 5.20, 7.19, 8.20, 9.15, 10.51, 11.88, 12.55, 13.32, 14.79).",
+      "swete chapter audit Odes (28) has unusual last verse labels in file order (3.10, iva.9, 5.10, 8.15, 11.55, 12.32).",
+      "swete chapter audit Odes (28) uses labels iva and ivb for the two parts of Ode 4.",
+      "swete chapter audit Psalms of Solomon (35) has unusual first verse labels in file order (2.8, 3.41, 4.16, 5.29, 6.22, 7.9, 8.9, 9.40, 10.20, 11.9, 12.9, 13.8, 14.11, 15.6, 16.15, 17.15, 18.51).",
+      "swete chapter audit Psalms of Solomon (35) has unusual last verse labels in file order (3.16, 5.22, 6.9, 9.20, 10.9, 12.8, 14.6, 18.14)."
+    ]
+  },
+  "books": [
+    {
+      "id": "Gen",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Gen",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1533,
+              "chapter_label_count": 50,
+              "first_reference": "Gen.1.1",
+              "last_reference": "Gen.50.26"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1",
+              "cache_path": "swete/data/01.Genesis.txt",
+              "reference_count": 1523,
+              "chapter_label_count": 50,
+              "first_reference": "1.1.1",
+              "last_reference": "1.50.26"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Exod",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Exo",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1213,
+              "chapter_label_count": 40,
+              "first_reference": "Exo.1.1",
+              "last_reference": "Exo.40.38"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2",
+              "cache_path": "swete/data/02.Exodus.txt",
+              "reference_count": 1160,
+              "chapter_label_count": 40,
+              "first_reference": "2.1.1",
+              "last_reference": "2.40.32"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Lev",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Lev",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 859,
+              "chapter_label_count": 27,
+              "first_reference": "Lev.1.1",
+              "last_reference": "Lev.27.34"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "3",
+              "cache_path": "swete/data/03.Leviticus.txt",
+              "reference_count": 858,
+              "chapter_label_count": 27,
+              "first_reference": "3.1.1",
+              "last_reference": "3.27.34"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Num",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Num",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1288,
+              "chapter_label_count": 36,
+              "first_reference": "Num.1.1",
+              "last_reference": "Num.36.13"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "4",
+              "cache_path": "swete/data/04.Numeri.txt",
+              "reference_count": 1285,
+              "chapter_label_count": 36,
+              "first_reference": "4.1.1",
+              "last_reference": "4.36.13"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Deut",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Deu",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 959,
+              "chapter_label_count": 34,
+              "first_reference": "Deu.1.1",
+              "last_reference": "Deu.34.12"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "5",
+              "cache_path": "swete/data/05.Deuteronomium.txt",
+              "reference_count": 947,
+              "chapter_label_count": 34,
+              "first_reference": "5.1.1",
+              "last_reference": "5.34.12"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Josh",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jos",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 658,
+              "chapter_label_count": 24,
+              "first_reference": "Jos.1.1",
+              "last_reference": "Jos.24.33"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "6",
+              "cache_path": "swete/data/06.Josue.txt",
+              "reference_count": 661,
+              "chapter_label_count": 24,
+              "first_reference": "6.1.1",
+              "last_reference": "6.24.33b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Judg",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jdg",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 618,
+              "chapter_label_count": 21,
+              "first_reference": "Jdg.1.1",
+              "last_reference": "Jdg.21.25"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "8",
+              "cache_path": "swete/data/08.Judices.txt",
+              "reference_count": 618,
+              "chapter_label_count": 21,
+              "first_reference": "8.1.1",
+              "last_reference": "8.21.25"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Ruth",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Rut",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 85,
+              "chapter_label_count": 4,
+              "first_reference": "Rut.1.1",
+              "last_reference": "Rut.4.22"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "10",
+              "cache_path": "swete/data/10.Ruth.txt",
+              "reference_count": 85,
+              "chapter_label_count": 4,
+              "first_reference": "10.1.1",
+              "last_reference": "10.4.22"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1Sam",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Sa",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 810,
+              "chapter_label_count": 31,
+              "first_reference": "1Sa.1.1",
+              "last_reference": "1Sa.31.13"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "11",
+              "cache_path": "swete/data/11.Regnorum_I.txt",
+              "reference_count": 767,
+              "chapter_label_count": 31,
+              "first_reference": "11.1.1",
+              "last_reference": "11.31.13"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2Sam",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Sa",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 695,
+              "chapter_label_count": 24,
+              "first_reference": "2Sa.1.1",
+              "last_reference": "2Sa.24.25"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "12",
+              "cache_path": "swete/data/12.Regnorum_II.txt",
+              "reference_count": 695,
+              "chapter_label_count": 24,
+              "first_reference": "12.1.1",
+              "last_reference": "12.24.25"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1Kgs",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Ki",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 816,
+              "chapter_label_count": 22,
+              "first_reference": "1Ki.1.1",
+              "last_reference": "1Ki.22.53"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "13",
+              "cache_path": "swete/data/13.Regnorum_III.txt",
+              "reference_count": 829,
+              "chapter_label_count": 22,
+              "first_reference": "13.1.1",
+              "last_reference": "13.22.54"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2Kgs",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Ki",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 719,
+              "chapter_label_count": 25,
+              "first_reference": "2Ki.1.1",
+              "last_reference": "2Ki.25.30"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "14",
+              "cache_path": "swete/data/14.Regnorum_IV.txt",
+              "reference_count": 721,
+              "chapter_label_count": 25,
+              "first_reference": "14.1.1",
+              "last_reference": "14.25.30"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1Chr",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Ch",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 942,
+              "chapter_label_count": 29,
+              "first_reference": "1Ch.1.1",
+              "last_reference": "1Ch.29.30"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "15",
+              "cache_path": "swete/data/15.Paralipomenon_I.txt",
+              "reference_count": 922,
+              "chapter_label_count": 29,
+              "first_reference": "15.1.1",
+              "last_reference": "15.29.30"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2Chr",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Ch",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 822,
+              "chapter_label_count": 36,
+              "first_reference": "2Ch.1.1",
+              "last_reference": "2Ch.36.23"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "16",
+              "cache_path": "swete/data/16.Paralipomenon_II.txt",
+              "reference_count": 827,
+              "chapter_label_count": 36,
+              "first_reference": "16.1.1",
+              "last_reference": "16.36.23"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Ezra",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Ezr",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 280,
+              "chapter_label_count": 10,
+              "first_reference": "Ezr.1.1",
+              "last_reference": "Ezr.10.44"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "18",
+              "chapter_range": [
+                1,
+                10
+              ],
+              "cache_path": "swete/data/18.Esdras_B.txt",
+              "reference_count": 273,
+              "chapter_label_count": 10,
+              "first_reference": "18.1.1",
+              "last_reference": "18.10.43"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Neh",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Neh",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 406,
+              "chapter_label_count": 13,
+              "first_reference": "Neh.1.1",
+              "last_reference": "Neh.13.31"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "18",
+              "chapter_range": [
+                11,
+                23
+              ],
+              "cache_path": "swete/data/18.Esdras_B.txt",
+              "reference_count": 376,
+              "chapter_label_count": 13,
+              "first_reference": "18.11.1",
+              "last_reference": "18.23.31"
+            }
+          ]
+        }
+      },
+      "verified_chapter_shifts": [
+        {
+          "source": "swete",
+          "code": "18",
+          "source_range": [
+            11,
+            23
+          ],
+          "catholic_range": [
+            1,
+            13
+          ],
+          "evidence": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_nehemiae_lt.html"
+        }
+      ]
+    },
+    {
+      "id": "Tob",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "21",
+              "cache_path": "swete/data/21.Tobias.txt",
+              "reference_count": 243,
+              "chapter_label_count": 14,
+              "first_reference": "21.1.1",
+              "last_reference": "21.14.15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Jdt",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "20",
+              "cache_path": "swete/data/20.Judith.txt",
+              "reference_count": 339,
+              "chapter_label_count": 16,
+              "first_reference": "20.1.1",
+              "last_reference": "20.16.25"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Esth",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Est",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 167,
+              "chapter_label_count": 10,
+              "first_reference": "Est.1.1",
+              "last_reference": "Est.10.3"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "19",
+              "cache_path": "swete/data/19.Esther.txt",
+              "reference_count": 266,
+              "chapter_label_count": 11,
+              "first_reference": "19.prologue.1",
+              "last_reference": "19.10.11"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1Macc",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "23",
+              "cache_path": "swete/data/23.Machabaeorum_i.txt",
+              "reference_count": 921,
+              "chapter_label_count": 16,
+              "first_reference": "23.1.1",
+              "last_reference": "23.16.24"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2Macc",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "24",
+              "cache_path": "swete/data/24.Machabaeorum_ii.txt",
+              "reference_count": 553,
+              "chapter_label_count": 15,
+              "first_reference": "24.1.1",
+              "last_reference": "24.15.39"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Job",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Job",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1070,
+              "chapter_label_count": 42,
+              "first_reference": "Job.1.1",
+              "last_reference": "Job.42.17"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "32",
+              "cache_path": "swete/data/32.Job.txt",
+              "reference_count": 1078,
+              "chapter_label_count": 42,
+              "first_reference": "32.1.1",
+              "last_reference": "32.42.17e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Ps",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Psa",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 2577,
+              "chapter_label_count": 150,
+              "first_reference": "Psa.1.1",
+              "last_reference": "Psa.150.6"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "27",
+              "chapter_range": [
+                1,
+                150
+              ],
+              "cache_path": "swete/data/27.Psalmi.txt",
+              "reference_count": 2544,
+              "chapter_label_count": 150,
+              "first_reference": "27.1.1",
+              "last_reference": "27.150.6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Prov",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Pro",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 915,
+              "chapter_label_count": 31,
+              "first_reference": "Pro.1.1",
+              "last_reference": "Pro.31.31"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "29",
+              "cache_path": "swete/data/29.Proverbia.txt",
+              "reference_count": 928,
+              "chapter_label_count": 29,
+              "first_reference": "29.1.1",
+              "last_reference": "29.29.49"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Eccl",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Ecc",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 222,
+              "chapter_label_count": 12,
+              "first_reference": "Ecc.1.1",
+              "last_reference": "Ecc.12.14"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      },
+      "verified_alternatives": [
+        {
+          "source": "nova-vulgata",
+          "use": "reference_only",
+          "language": "la",
+          "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_ecclesiastes_lt.html"
+        }
+      ]
+    },
+    {
+      "id": "Song",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Sng",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 117,
+              "chapter_label_count": 8,
+              "first_reference": "Sng.1.1",
+              "last_reference": "Sng.8.14"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "31",
+              "cache_path": "swete/data/31.Canticum.txt",
+              "reference_count": 116,
+              "chapter_label_count": 8,
+              "first_reference": "31.1.1",
+              "last_reference": "31.8.14"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Wis",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "33",
+              "cache_path": "swete/data/33.Sapientia_Salomonis.txt",
+              "reference_count": 424,
+              "chapter_label_count": 19,
+              "first_reference": "33.1.1",
+              "last_reference": "33.20.22"
+            }
+          ]
+        }
+      },
+      "verified_chapter_shifts": [
+        {
+          "source": "swete",
+          "code": "33",
+          "source_range": [
+            16,
+            20
+          ],
+          "catholic_range": [
+            15,
+            19
+          ],
+          "evidence": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_sapientiae_lt.html#15"
+        }
+      ]
+    },
+    {
+      "id": "Sir",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "34",
+              "cache_path": "swete/data/34.Ecclesiasticus.txt",
+              "reference_count": 1370,
+              "chapter_label_count": 52,
+              "first_reference": "34.0.0",
+              "last_reference": "34.51.30"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Isa",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Isa",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1292,
+              "chapter_label_count": 66,
+              "first_reference": "Isa.1.1",
+              "last_reference": "Isa.66.24"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "48",
+              "cache_path": "swete/data/48.Isaias.txt",
+              "reference_count": 1279,
+              "chapter_label_count": 66,
+              "first_reference": "48.1.0",
+              "last_reference": "48.66.24"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Jer",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jer",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1364,
+              "chapter_label_count": 52,
+              "first_reference": "Jer.1.1",
+              "last_reference": "Jer.52.34"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "49",
+              "cache_path": "swete/data/49.Jeremias.txt",
+              "reference_count": 1293,
+              "chapter_label_count": 52,
+              "first_reference": "49.1.1",
+              "last_reference": "49.52.34"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Lam",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Lam",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 154,
+              "chapter_label_count": 5,
+              "first_reference": "Lam.1.1",
+              "last_reference": "Lam.5.22"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "51",
+              "cache_path": "swete/data/51.Threni_seu_Lamentationes.txt",
+              "reference_count": 151,
+              "chapter_label_count": 5,
+              "first_reference": "51.1.0",
+              "last_reference": "51.5.22"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Bar",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "50",
+              "part": "Baruch 1\u20135",
+              "cache_path": "swete/data/50.Baruch.txt",
+              "reference_count": 141,
+              "chapter_label_count": 5,
+              "first_reference": "50.1.1",
+              "last_reference": "50.5.9"
+            },
+            {
+              "code": "52",
+              "part": "Letter of Jeremiah (Baruch 6)",
+              "cache_path": "swete/data/52.Epistula_Jeremiae.txt",
+              "reference_count": 73,
+              "chapter_label_count": 1,
+              "first_reference": "52.0.0",
+              "last_reference": "52.0.72"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Ezek",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Ezk",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 1273,
+              "chapter_label_count": 48,
+              "first_reference": "Ezk.1.1",
+              "last_reference": "Ezk.48.35"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "53",
+              "cache_path": "swete/data/53.Ezechiel.txt",
+              "reference_count": 1262,
+              "chapter_label_count": 48,
+              "first_reference": "53.1.1",
+              "last_reference": "53.48.35"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Dan",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Dan",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 357,
+              "chapter_label_count": 12,
+              "first_reference": "Dan.1.1",
+              "last_reference": "Dan.12.13"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "56",
+              "part": "Old Greek Daniel",
+              "cache_path": "swete/data/56.Daniel_translatio_Graeca.txt",
+              "reference_count": 416,
+              "chapter_label_count": 12,
+              "first_reference": "56.1.1",
+              "last_reference": "56.12.13"
+            },
+            {
+              "code": "57",
+              "part": "Theodotion Daniel",
+              "cache_path": "swete/data/57.Daniel_Theodotionis_versio.txt",
+              "reference_count": 412,
+              "chapter_label_count": 12,
+              "first_reference": "57.1.1",
+              "last_reference": "57.12.4"
+            },
+            {
+              "code": "54",
+              "part": "Old Greek Susanna (Daniel 13)",
+              "cache_path": "swete/data/54.Susanna_translatio_Graeca.txt",
+              "reference_count": 46,
+              "chapter_label_count": 1,
+              "first_reference": "54.1.1",
+              "last_reference": "54.1.62b"
+            },
+            {
+              "code": "55",
+              "part": "Theodotion Susanna (Daniel 13)",
+              "cache_path": "swete/data/55.Susanna_Theodotionis_versio.txt",
+              "reference_count": 64,
+              "chapter_label_count": 1,
+              "first_reference": "55.1.1",
+              "last_reference": "55.1.64"
+            },
+            {
+              "code": "58",
+              "part": "Old Greek Bel and the Dragon (Daniel 14)",
+              "cache_path": "swete/data/58.Bel_et_Draco_translatio_Graeca.txt",
+              "reference_count": 35,
+              "chapter_label_count": 1,
+              "first_reference": "58.1.1",
+              "last_reference": "58.1.42"
+            },
+            {
+              "code": "59",
+              "part": "Theodotion Bel and the Dragon (Daniel 14)",
+              "cache_path": "swete/data/59.Bel_et_Draco_Theodotionis_versio.txt",
+              "reference_count": 36,
+              "chapter_label_count": 1,
+              "first_reference": "59.1.1",
+              "last_reference": "59.1.36"
+            }
+          ]
+        }
+      },
+      "known_source_gaps": [
+        {
+          "source": "swete",
+          "code": "57",
+          "chapter": "12",
+          "verse_range": [
+            5,
+            13
+          ],
+          "alternative_code": "56",
+          "verse_alignment": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "Hos",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Hos",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 197,
+              "chapter_label_count": 14,
+              "first_reference": "Hos.1.1",
+              "last_reference": "Hos.14.9"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "36",
+              "cache_path": "swete/data/36.Osee.txt",
+              "reference_count": 197,
+              "chapter_label_count": 14,
+              "first_reference": "36.1.1",
+              "last_reference": "36.14.10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Joel",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jol",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 73,
+              "chapter_label_count": 3,
+              "first_reference": "Jol.1.1",
+              "last_reference": "Jol.3.21"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "39",
+              "cache_path": "swete/data/39.Joel.txt",
+              "reference_count": 73,
+              "chapter_label_count": 3,
+              "first_reference": "39.1.1",
+              "last_reference": "39.3.21"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Amos",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Amo",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 146,
+              "chapter_label_count": 9,
+              "first_reference": "Amo.1.1",
+              "last_reference": "Amo.9.15"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "37",
+              "cache_path": "swete/data/37.Amos.txt",
+              "reference_count": 146,
+              "chapter_label_count": 9,
+              "first_reference": "37.1.1",
+              "last_reference": "37.9.15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Obad",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Oba",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 21,
+              "chapter_label_count": 1,
+              "first_reference": "Oba.1.1",
+              "last_reference": "Oba.1.21"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "40",
+              "cache_path": "swete/data/40.Abdias.txt",
+              "reference_count": 22,
+              "chapter_label_count": 1,
+              "first_reference": "40.1.0",
+              "last_reference": "40.1.21"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Jonah",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jon",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 48,
+              "chapter_label_count": 4,
+              "first_reference": "Jon.1.1",
+              "last_reference": "Jon.4.11"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "41",
+              "cache_path": "swete/data/41.Jonas.txt",
+              "reference_count": 48,
+              "chapter_label_count": 4,
+              "first_reference": "41.1.1",
+              "last_reference": "41.4.11"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Mic",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Mic",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 105,
+              "chapter_label_count": 7,
+              "first_reference": "Mic.1.1",
+              "last_reference": "Mic.7.20"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "38",
+              "cache_path": "swete/data/38.Michaeas.txt",
+              "reference_count": 105,
+              "chapter_label_count": 7,
+              "first_reference": "38.1.1",
+              "last_reference": "38.7.20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Nah",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Nam",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 47,
+              "chapter_label_count": 3,
+              "first_reference": "Nam.1.1",
+              "last_reference": "Nam.3.19"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "42",
+              "cache_path": "swete/data/42.Nahum.txt",
+              "reference_count": 48,
+              "chapter_label_count": 3,
+              "first_reference": "42.1.1",
+              "last_reference": "42.3.19"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Hab",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Hab",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 56,
+              "chapter_label_count": 3,
+              "first_reference": "Hab.1.1",
+              "last_reference": "Hab.3.19"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "43",
+              "cache_path": "swete/data/43.Habacuc.txt",
+              "reference_count": 56,
+              "chapter_label_count": 3,
+              "first_reference": "43.1.1",
+              "last_reference": "43.3.19"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Zeph",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Zep",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 53,
+              "chapter_label_count": 3,
+              "first_reference": "Zep.1.1",
+              "last_reference": "Zep.3.20"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "44",
+              "cache_path": "swete/data/44.Sophonias.txt",
+              "reference_count": 51,
+              "chapter_label_count": 3,
+              "first_reference": "44.1.1",
+              "last_reference": "44.3.20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Hag",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Hag",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 38,
+              "chapter_label_count": 2,
+              "first_reference": "Hag.1.1",
+              "last_reference": "Hag.2.23"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "45",
+              "cache_path": "swete/data/45.Aggaeus.txt",
+              "reference_count": 37,
+              "chapter_label_count": 2,
+              "first_reference": "45.1.1",
+              "last_reference": "45.2.23"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Zech",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Zec",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 211,
+              "chapter_label_count": 14,
+              "first_reference": "Zec.1.1",
+              "last_reference": "Zec.14.21"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "46",
+              "cache_path": "swete/data/46.Zacharias.txt",
+              "reference_count": 210,
+              "chapter_label_count": 14,
+              "first_reference": "46.1.1",
+              "last_reference": "46.14.21"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Mal",
+      "sources": {
+        "tahot": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Mal",
+              "cache_path": "tahot/Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+              "reference_count": 55,
+              "chapter_label_count": 4,
+              "first_reference": "Mal.1.1",
+              "last_reference": "Mal.4.6"
+            }
+          ]
+        },
+        "sblgnt": {
+          "present": false,
+          "locations": []
+        },
+        "swete": {
+          "present": true,
+          "locations": [
+            {
+              "code": "47",
+              "cache_path": "swete/data/47.Malachias.txt",
+              "reference_count": 55,
+              "chapter_label_count": 4,
+              "first_reference": "47.1.1",
+              "last_reference": "47.4.6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "Matt",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Mt",
+              "cache_path": "sblgnt/data/sblgnt/xml/Matt.xml",
+              "reference_count": 1068,
+              "chapter_label_count": 28,
+              "first_reference": "Mt.1.1",
+              "last_reference": "Mt.28.20"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Mark",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Mk",
+              "cache_path": "sblgnt/data/sblgnt/xml/Mark.xml",
+              "reference_count": 673,
+              "chapter_label_count": 16,
+              "first_reference": "Mk.1.1",
+              "last_reference": "Mk.16.20"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Luke",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Lu",
+              "cache_path": "sblgnt/data/sblgnt/xml/Luke.xml",
+              "reference_count": 1149,
+              "chapter_label_count": 24,
+              "first_reference": "Lu.1.1",
+              "last_reference": "Lu.24.53"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "John",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jn",
+              "cache_path": "sblgnt/data/sblgnt/xml/John.xml",
+              "reference_count": 878,
+              "chapter_label_count": 21,
+              "first_reference": "Jn.1.1",
+              "last_reference": "Jn.21.25"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Acts",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Ac",
+              "cache_path": "sblgnt/data/sblgnt/xml/Acts.xml",
+              "reference_count": 1002,
+              "chapter_label_count": 28,
+              "first_reference": "Ac.1.1",
+              "last_reference": "Ac.28.31"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Rom",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Ro",
+              "cache_path": "sblgnt/data/sblgnt/xml/Rom.xml",
+              "reference_count": 430,
+              "chapter_label_count": 16,
+              "first_reference": "Ro.1.1",
+              "last_reference": "Ro.16.24"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "1Cor",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Co",
+              "cache_path": "sblgnt/data/sblgnt/xml/1Cor.xml",
+              "reference_count": 437,
+              "chapter_label_count": 16,
+              "first_reference": "1Co.1.1",
+              "last_reference": "1Co.16.24"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "2Cor",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Co",
+              "cache_path": "sblgnt/data/sblgnt/xml/2Cor.xml",
+              "reference_count": 256,
+              "chapter_label_count": 13,
+              "first_reference": "2Co.1.1",
+              "last_reference": "2Co.13.13"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Gal",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Gal",
+              "cache_path": "sblgnt/data/sblgnt/xml/Gal.xml",
+              "reference_count": 149,
+              "chapter_label_count": 6,
+              "first_reference": "Gal.1.1",
+              "last_reference": "Gal.6.18"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Eph",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Eph",
+              "cache_path": "sblgnt/data/sblgnt/xml/Eph.xml",
+              "reference_count": 155,
+              "chapter_label_count": 6,
+              "first_reference": "Eph.1.1",
+              "last_reference": "Eph.6.24"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Phil",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Php",
+              "cache_path": "sblgnt/data/sblgnt/xml/Phil.xml",
+              "reference_count": 104,
+              "chapter_label_count": 4,
+              "first_reference": "Php.1.1",
+              "last_reference": "Php.4.23"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Col",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Col",
+              "cache_path": "sblgnt/data/sblgnt/xml/Col.xml",
+              "reference_count": 95,
+              "chapter_label_count": 4,
+              "first_reference": "Col.1.1",
+              "last_reference": "Col.4.18"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "1Thess",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Th",
+              "cache_path": "sblgnt/data/sblgnt/xml/1Thess.xml",
+              "reference_count": 89,
+              "chapter_label_count": 5,
+              "first_reference": "1Th.1.1",
+              "last_reference": "1Th.5.28"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "2Thess",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Th",
+              "cache_path": "sblgnt/data/sblgnt/xml/2Thess.xml",
+              "reference_count": 47,
+              "chapter_label_count": 3,
+              "first_reference": "2Th.1.1",
+              "last_reference": "2Th.3.18"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "1Tim",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Tim",
+              "cache_path": "sblgnt/data/sblgnt/xml/1Tim.xml",
+              "reference_count": 113,
+              "chapter_label_count": 6,
+              "first_reference": "1Tim.1.1",
+              "last_reference": "1Tim.6.21"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "2Tim",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Tim",
+              "cache_path": "sblgnt/data/sblgnt/xml/2Tim.xml",
+              "reference_count": 83,
+              "chapter_label_count": 4,
+              "first_reference": "2Tim.1.1",
+              "last_reference": "2Tim.4.22"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Titus",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Tit",
+              "cache_path": "sblgnt/data/sblgnt/xml/Titus.xml",
+              "reference_count": 46,
+              "chapter_label_count": 3,
+              "first_reference": "Tit.1.1",
+              "last_reference": "Tit.3.15"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Phlm",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Phm",
+              "cache_path": "sblgnt/data/sblgnt/xml/Phlm.xml",
+              "reference_count": 25,
+              "chapter_label_count": 1,
+              "first_reference": "Phm.1.1",
+              "last_reference": "Phm.1.25"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Heb",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Heb",
+              "cache_path": "sblgnt/data/sblgnt/xml/Heb.xml",
+              "reference_count": 303,
+              "chapter_label_count": 13,
+              "first_reference": "Heb.1.1",
+              "last_reference": "Heb.13.25"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Jas",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jam",
+              "cache_path": "sblgnt/data/sblgnt/xml/Jas.xml",
+              "reference_count": 108,
+              "chapter_label_count": 5,
+              "first_reference": "Jam.1.1",
+              "last_reference": "Jam.5.20"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "1Pet",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Pe",
+              "cache_path": "sblgnt/data/sblgnt/xml/1Pet.xml",
+              "reference_count": 105,
+              "chapter_label_count": 5,
+              "first_reference": "1Pe.1.1",
+              "last_reference": "1Pe.5.14"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "2Pet",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Pe",
+              "cache_path": "sblgnt/data/sblgnt/xml/2Pet.xml",
+              "reference_count": 61,
+              "chapter_label_count": 3,
+              "first_reference": "2Pe.1.1",
+              "last_reference": "2Pe.3.18"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "1John",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "1Jn",
+              "cache_path": "sblgnt/data/sblgnt/xml/1John.xml",
+              "reference_count": 105,
+              "chapter_label_count": 5,
+              "first_reference": "1Jn.1.1",
+              "last_reference": "1Jn.5.21"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "2John",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "2Jn",
+              "cache_path": "sblgnt/data/sblgnt/xml/2John.xml",
+              "reference_count": 13,
+              "chapter_label_count": 1,
+              "first_reference": "2Jn.1.1",
+              "last_reference": "2Jn.1.13"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "3John",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "3Jn",
+              "cache_path": "sblgnt/data/sblgnt/xml/3John.xml",
+              "reference_count": 15,
+              "chapter_label_count": 1,
+              "first_reference": "3Jn.1.1",
+              "last_reference": "3Jn.1.15"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Jude",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Jud",
+              "cache_path": "sblgnt/data/sblgnt/xml/Jude.xml",
+              "reference_count": 25,
+              "chapter_label_count": 1,
+              "first_reference": "Jud.1.1",
+              "last_reference": "Jud.1.25"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    },
+    {
+      "id": "Rev",
+      "sources": {
+        "tahot": {
+          "present": false,
+          "locations": []
+        },
+        "sblgnt": {
+          "present": true,
+          "locations": [
+            {
+              "code": "Re",
+              "cache_path": "sblgnt/data/sblgnt/xml/Rev.xml",
+              "reference_count": 405,
+              "chapter_label_count": 22,
+              "first_reference": "Re.1.1",
+              "last_reference": "Re.22.21"
+            }
+          ]
+        },
+        "swete": {
+          "present": false,
+          "locations": []
+        }
+      }
+    }
+  ],
+  "additions": [
+    {
+      "id": "Esth.A",
+      "name": "Mordecai's dream and the plot",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 17,
+          "chapter_label_count": 1,
+          "first_reference": "19.prologue.1",
+          "last_reference": "19.prologue.17"
+        }
+      ]
+    },
+    {
+      "id": "Esth.B",
+      "name": "First royal decree",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 7,
+          "chapter_label_count": 1,
+          "first_reference": "19.3.1a",
+          "last_reference": "19.3.7a"
+        }
+      ]
+    },
+    {
+      "id": "Esth.C",
+      "name": "Prayers of Mordecai and Esther",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 30,
+          "chapter_label_count": 1,
+          "first_reference": "19.4.1a",
+          "last_reference": "19.4.30a"
+        }
+      ]
+    },
+    {
+      "id": "Esth.D",
+      "name": "Esther appears before the king",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 16,
+          "chapter_label_count": 1,
+          "first_reference": "19.4.1b",
+          "last_reference": "19.4.16b"
+        }
+      ]
+    },
+    {
+      "id": "Esth.E",
+      "name": "Second royal decree",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 24,
+          "chapter_label_count": 1,
+          "first_reference": "19.8.1a",
+          "last_reference": "19.8.24a"
+        }
+      ]
+    },
+    {
+      "id": "Esth.F",
+      "name": "Interpretation of Mordecai's dream and colophon",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "19",
+          "cache_path": "swete/data/19.Esther.txt",
+          "reference_count": 11,
+          "chapter_label_count": 1,
+          "first_reference": "19.10.1",
+          "last_reference": "19.10.11"
+        }
+      ]
+    },
+    {
+      "id": "Dan.3",
+      "name": "Prayer of Azariah and Song of the Three Young Men",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "56",
+          "cache_path": "swete/data/56.Daniel_translatio_Graeca.txt",
+          "reference_count": 67,
+          "chapter_label_count": 1,
+          "first_reference": "56.3.24",
+          "last_reference": "56.3.90"
+        },
+        {
+          "code": "57",
+          "cache_path": "swete/data/57.Daniel_Theodotionis_versio.txt",
+          "reference_count": 65,
+          "chapter_label_count": 1,
+          "first_reference": "57.3.24",
+          "last_reference": "57.3.90"
+        }
+      ]
+    },
+    {
+      "id": "Dan.13",
+      "name": "Susanna",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "54",
+          "cache_path": "swete/data/54.Susanna_translatio_Graeca.txt",
+          "reference_count": 46,
+          "chapter_label_count": 1,
+          "first_reference": "54.1.1",
+          "last_reference": "54.1.62b"
+        },
+        {
+          "code": "55",
+          "cache_path": "swete/data/55.Susanna_Theodotionis_versio.txt",
+          "reference_count": 64,
+          "chapter_label_count": 1,
+          "first_reference": "55.1.1",
+          "last_reference": "55.1.64"
+        }
+      ]
+    },
+    {
+      "id": "Dan.14",
+      "name": "Bel and the Dragon",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "58",
+          "cache_path": "swete/data/58.Bel_et_Draco_translatio_Graeca.txt",
+          "reference_count": 35,
+          "chapter_label_count": 1,
+          "first_reference": "58.1.1",
+          "last_reference": "58.1.42"
+        },
+        {
+          "code": "59",
+          "cache_path": "swete/data/59.Bel_et_Draco_Theodotionis_versio.txt",
+          "reference_count": 36,
+          "chapter_label_count": 1,
+          "first_reference": "59.1.1",
+          "last_reference": "59.1.36"
+        }
+      ]
+    },
+    {
+      "id": "Bar.6",
+      "name": "Letter of Jeremiah",
+      "presence": "verified",
+      "verse_alignment": "unverified",
+      "locations": [
+        {
+          "code": "52",
+          "cache_path": "swete/data/52.Epistula_Jeremiae.txt",
+          "reference_count": 73,
+          "chapter_label_count": 1,
+          "first_reference": "52.0.0",
+          "last_reference": "52.0.72"
+        }
+      ]
+    }
+  ],
+  "swete_other": [
+    {
+      "code": "17",
+      "name": "Esdras A (Greek 1 Esdras)",
+      "canon_status": "outside_catholic_canon",
+      "cache_path": "swete/data/17.Esdras_A.txt",
+      "reference_count": 430,
+      "chapter_label_count": 9,
+      "first_reference": "17.1.1",
+      "last_reference": "17.9.55"
+    },
+    {
+      "code": "25",
+      "name": "3 Maccabees",
+      "canon_status": "outside_catholic_canon",
+      "cache_path": "swete/data/25.Machabaeorum_iii.txt",
+      "reference_count": 227,
+      "chapter_label_count": 7,
+      "first_reference": "25.1.1",
+      "last_reference": "25.7.23"
+    },
+    {
+      "code": "26",
+      "name": "4 Maccabees",
+      "canon_status": "outside_catholic_canon",
+      "cache_path": "swete/data/26.Machabaeorum_iv.txt",
+      "reference_count": 481,
+      "chapter_label_count": 18,
+      "first_reference": "26.1.1",
+      "last_reference": "26.18.24"
+    },
+    {
+      "code": "28",
+      "name": "Odes",
+      "canon_status": "mixed_collection_outside_catholic_book_list",
+      "chapter_numbering_note": "uses labels iva and ivb for the two parts of Ode 4.",
+      "cache_path": "swete/data/28.Odae.txt",
+      "reference_count": 238,
+      "chapter_label_count": 15,
+      "first_reference": "28.1.0",
+      "last_reference": "28.14.79"
+    },
+    {
+      "code": "35",
+      "name": "Psalms of Solomon",
+      "canon_status": "outside_catholic_canon",
+      "cache_path": "swete/data/35.Psalmi_Salomonis.txt",
+      "reference_count": 340,
+      "chapter_label_count": 18,
+      "first_reference": "35.1.1",
+      "last_reference": "35.18.14"
+    },
+    {
+      "code": "27.151",
+      "name": "Psalm 151",
+      "canon_status": "outside_catholic_canon",
+      "swete_code": "27",
+      "chapter_range": [
+        151,
+        151
+      ],
+      "cache_path": "swete/data/27.Psalmi.txt",
+      "reference_count": 7,
+      "chapter_label_count": 1,
+      "first_reference": "27.151.6",
+      "last_reference": "27.151.7"
+    }
+  ]
+}
