@@ -1,6 +1,7 @@
 """Read verses, context, and text search results from the local corpus."""
 
 from collections import defaultdict
+from functools import lru_cache
 import json
 import sqlite3
 
@@ -212,18 +213,56 @@ def _reference_matches(db, reference, chapters):
     """, (reference.book, *chapters))
 
 
+def _scan_numbering_differences(db):
+    blocked = defaultdict(set)
+    rows = _rows(db, """
+        WITH repeated AS (
+            SELECT source_id, source_book, source_chapter, source_verse
+            FROM verse_text
+            GROUP BY source_id, source_book, source_chapter, source_verse
+            HAVING COUNT(*) > 1
+        )
+        SELECT DISTINCT x.book_id, v.source_chapter, v.hebrew_chapter, x.catholic_chapter
+        FROM verse_text v JOIN crosswalk x ON x.verse_id = v.id
+        LEFT JOIN repeated r USING (source_id, source_book, source_chapter, source_verse)
+        WHERE x.canon_status = 'catholic' AND (
+            r.source_id IS NOT NULL
+            OR v.hebrew_chapter <> v.source_chapter OR v.hebrew_verse <> v.source_verse
+            OR v.source_verse GLOB '*[^0-9]*' OR v.source_chapter GLOB '*[^0-9]*'
+            OR x.status IN ('chapter_only', 'boundary_differs')
+            OR x.catholic_chapter <> v.source_chapter OR x.catholic_verse <> v.source_verse
+        )
+    """)
+    for row in rows:
+        book = row.pop("book_id")
+        blocked[book].update(chapter for chapter in row.values() if chapter is not None)
+    return {book: frozenset(chapters) for book, chapters in blocked.items()}
+
+
+@lru_cache(maxsize=16)
+def _cached_numbering_differences(db, total_changes, data_version):
+    return _scan_numbering_differences(db)
+
+
+def _numbering_differences(db):
+    # A transaction can expose changes that a later rollback removes.
+    if db.in_transaction:
+        return _scan_numbering_differences(db)
+    cursor = db.cursor()
+    cursor.row_factory = None
+    data_version, = cursor.execute("PRAGMA data_version").fetchone()
+    return _cached_numbering_differences(db, db.total_changes, data_version)
+
+
 def _same_label_matches(db, canon, ref, chapters, mapped):
     source_location = same_label_source(canon, ref.book, chapters)
     if source_location is None:
-        return []
+        return [], set()
     source, code, eligible = source_location
-    chapter_only = _rows(db, """
-        SELECT DISTINCT x.catholic_chapter, v.source_chapter
-        FROM crosswalk x JOIN verse_text v ON v.id = x.verse_id
-        WHERE x.book_id = ? AND x.status = 'chapter_only'
-    """, (ref.book,))
-    blocked = {chapter for row in chapter_only for chapter in row.values()}
+    blocked = _numbering_differences(db).get(ref.book, frozenset()).intersection(eligible)
     chapters = [chapter for chapter in eligible if chapter not in blocked]
+    if not chapters:
+        return [], blocked
     rows = _rows(db, """
         SELECT v.id, v.source_chapter AS chapter, v.source_verse AS verse
         FROM verse_text v JOIN crosswalk x ON x.verse_id = v.id
@@ -235,8 +274,8 @@ def _same_label_matches(db, canon, ref, chapters, mapped):
     """, (source, code, json.dumps(chapters), ref.book))
     mapped_labels = {(row["chapter"], row["verse"]) for row in mapped}
     start, end = location_key(ref.start), location_key(ref.end)
-    return [row for row in rows if (row["chapter"], row["verse"]) not in mapped_labels
-            and start <= location_key((row["chapter"], row["verse"])) <= end]
+    return ([row for row in rows if (row["chapter"], row["verse"]) not in mapped_labels
+             and start <= location_key((row["chapter"], row["verse"])) <= end], blocked)
 
 
 def same_label_disclosure(source_id):
@@ -385,10 +424,11 @@ def lookup(db, canon, reference, *, context=2):
         and start <= location_key((row["chapter"], row["verse"])) <= end
     ]
     fallback_ids = set()
+    blocked = set()
     if ref.source_id:
         segments = _source_segments(db, ref, candidates, start, end)
     else:
-        fallback = _same_label_matches(db, canon, ref, chapters, candidates)
+        fallback, blocked = _same_label_matches(db, canon, ref, chapters, candidates)
         candidates.extend(fallback)
         fallback_ids = {row["id"] for row in fallback}
         segments = [{"status": "exact", "matches": candidates}] if candidates else []
@@ -417,12 +457,16 @@ def lookup(db, canon, reference, *, context=2):
             segment["matches"] = matches
     nearby = _context(db, matches, context)
     missing = _missing_labels(ref, chapters, labels, observed)
+    notice = _psalm_alignment_notice(db, ref, missing)
+    if any(label.partition(":")[0] in blocked for label in missing):
+        notice = ("Numbering not verified. There is no fallback for the missing labels in chapters "
+                  "with a recorded numbering difference.")
     return {
         "matches": matches,
         "segments": segments,
         "context": nearby,
         "missing": missing,
-        "alignment_notice": _psalm_alignment_notice(db, ref, missing),
+        "alignment_notice": notice,
         "variant_ids": sorted({item for row in matches + nearby for item in row["variant_ids"]}),
     }
 

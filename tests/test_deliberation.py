@@ -565,6 +565,41 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences(self):
+        code, raw, err = run_cli("lookup", "1 Kings 18:33", "--json", "--context", "0",
+                                 "--project-root", str(ROOT))
+        result = json.loads(raw)
+        self.assertEqual(code, 0, err)
+        self.assertFalse(any(row.get("fallback") for row in result["matches"]))
+        if not result["matches"]:
+            self.assertIn("no fallback", result["alignment_notice"])
+            self.assertIn("recorded numbering difference", result["alignment_notice"])
+
+    def test_ask_identifies_each_fallback_citation_in_a_mixed_range(self):
+        question = "How should I read Matthew 5:31-35?"
+        options = ("--context", "0", "--project-root", str(ROOT))
+        code, raw, err = run_cli("ask", "--json", *options, stdin=question)
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        claims = result["claims"]
+        direct = next(c for c in claims if c["label"] == "SCRIPTURE" and c["text"].startswith("Matthew 5:31-35"))
+        self.assertEqual([(c["source_verse"], c.get("fallback")) for c in direct["citations"]],
+                         [("31", "same_label"), ("32", "same_label"), ("33", "same_label"),
+                          ("34", None), ("35", None)])
+        disclosures = [c["text"] for c in claims if c["label"] == "UNCERTAINTY"
+                       and "same chapter and verse label" in c["text"]]
+        self.assertEqual(len(disclosures), 1)
+        self.assertIn("Matthew", disclosures[0])
+        self.assertEqual(re.findall(r"\b5:(\d+)\b", disclosures[0]), ["31", "32", "33"])
+        code, out, err = run_cli("ask", *options, stdin=question)
+        self.assertEqual(code, 0, err)
+        scripture = out.split("2. Scriptural evidence")[1].split("3. Catholic teaching")[0]
+        for verse in ("31", "32", "33"):
+            self.assertRegex(scripture, rf"(?m)^ +\[5:{verse}\] \(numbering not verified\)")
+        for verse in ("34", "35"):
+            self.assertIn(f"[5:{verse}]", scripture)
+            self.assertNotIn(f"[5:{verse}] (numbering not verified)", scripture)
+
     def test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment(self):
         disclosure = ("Numbering not verified: this is the SBLGNT verse with the same chapter and verse label. "
                       "Verse boundaries were not checked.")

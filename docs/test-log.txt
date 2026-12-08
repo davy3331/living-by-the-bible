@@ -24,6 +24,7 @@ test_regenerated_coverage_matches_checked_in_audit (test_canon.PinnedCorpusAudit
 test_susanna_audit_includes_every_old_greek_label (test_canon.PinnedCorpusAuditTests.test_susanna_audit_includes_every_old_greek_label) ... ok
 test_wisdom_shift_is_reported_with_source_and_catholic_ranges (test_canon.PinnedCorpusAuditTests.test_wisdom_shift_is_reported_with_source_and_catholic_ranges) ... ok
 test_ask_discloses_same_label_passage_and_keeps_scripture_provenance (test_deliberation.CliTests.test_ask_discloses_same_label_passage_and_keeps_scripture_provenance) ... ok
+test_ask_identifies_each_fallback_citation_in_a_mixed_range (test_deliberation.CliTests.test_ask_identifies_each_fallback_citation_in_a_mixed_range) ... ok
 test_ask_text_has_six_sections_and_no_network (test_deliberation.CliTests.test_ask_text_has_six_sections_and_no_network) ... ok
 test_cli_passes_corpus_path_to_history_save (test_deliberation.CliTests.test_cli_passes_corpus_path_to_history_save) ... ok
 test_external_provider_prints_notice_and_cannot_add_citations (test_deliberation.CliTests.test_external_provider_prints_notice_and_cannot_add_citations) ... ok
@@ -37,6 +38,7 @@ test_network_guard_blocks_connections_during_analysis (test_deliberation.CliTest
 test_partial_variant_reports_only_the_retrieved_boundary (test_deliberation.CliTests.test_partial_variant_reports_only_the_retrieved_boundary) ... ok
 test_psalm_numbering_gap_is_reported_in_lookup_and_ask (test_deliberation.CliTests.test_psalm_numbering_gap_is_reported_in_lookup_and_ask) ... ok
 test_range_uses_same_label_only_for_missing_mappings (test_deliberation.CliTests.test_range_uses_same_label_only_for_missing_mappings) ... ok
+test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences (test_deliberation.CliTests.test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences) ... ok
 test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows (test_deliberation.CliTests.test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows) ... ok
 test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment (test_deliberation.CliTests.test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment) ... ok
 test_text_audit_shows_verse_hashes_and_full_revisions (test_deliberation.CliTests.test_text_audit_shows_verse_hashes_and_full_revisions) ... ok
@@ -108,6 +110,7 @@ test_fixtures_are_exact_ranges_of_the_pinned_files (test_import.ImportVerificati
 test_full_import_matches_audit_and_report (test_import.ImportVerificationTests.test_full_import_matches_audit_and_report) ... ok
 test_import_command_reports_missing_lock_for_selected_root (test_import.ImportVerificationTests.test_import_command_reports_missing_lock_for_selected_root) ... ok
 test_addition_lookup_excludes_heading_groups (test_retrieval.CuratedDataTests.test_addition_lookup_excludes_heading_groups) ... ok
+test_all_fallback_eligible_chapters_have_no_imported_numbering_anomaly (test_retrieval.CuratedDataTests.test_all_fallback_eligible_chapters_have_no_imported_numbering_anomaly) ... ok
 test_all_topic_passages_and_doctrine_links_resolve_in_full_corpus (test_retrieval.CuratedDataTests.test_all_topic_passages_and_doctrine_links_resolve_in_full_corpus) ... ok
 test_doctrine_audit_recognizes_paragraph_markers_instead_of_bare_numbers (test_retrieval.CuratedDataTests.test_doctrine_audit_recognizes_paragraph_markers_instead_of_bare_numbers) ... ok
 test_doctrine_catalog_stores_no_official_text (test_retrieval.CuratedDataTests.test_doctrine_catalog_stores_no_official_text) ... ok
@@ -149,6 +152,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 149 tests in 99.051s
+Ran 152 tests in 122.583s
 
 OK

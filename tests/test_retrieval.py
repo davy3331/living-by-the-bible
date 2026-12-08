@@ -1,3 +1,4 @@
+from collections import Counter
 from copy import deepcopy
 import json
 from pathlib import Path
@@ -301,6 +302,46 @@ class RetrievalTests(unittest.TestCase):
 
 
 class CuratedDataTests(unittest.TestCase):
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
+    def test_all_fallback_eligible_chapters_have_no_imported_numbering_anomaly(self):
+        from contextlib import closing
+
+        from livingbible.canon import load_canon
+        from livingbible.crosswalk import same_label_source
+        from livingbible.retrieval import _numbering_differences
+
+        canon = load_canon(ROOT)
+        with closing(sqlite3.connect(ROOT / "data" / "corpus.sqlite")) as db:
+            labels = Counter(db.execute(
+                "SELECT source_id, source_book, source_chapter, source_verse FROM verse_text"
+            ))
+            blocked = _numbering_differences(db)
+            eligible = set()
+            for book in canon["books"]:
+                chapters = [str(n) for n in range(1, book["chapter_count"] + 1)]
+                source = same_label_source(canon, book["id"], chapters)
+                if source:
+                    eligible.update((book["id"], chapter) for chapter in source[2]
+                                    if chapter not in blocked.get(book["id"], ()))
+            self.assertIn(("Matt", "5"), eligible)
+            self.assertNotIn(("1Kgs", "18"), eligible)
+            for book, sid, code, chapter, verse, hc, hv, cc, cv, status in db.execute("""
+                SELECT x.book_id, v.source_id, v.source_book, v.source_chapter, v.source_verse,
+                       v.hebrew_chapter, v.hebrew_verse, x.catholic_chapter, x.catholic_verse, x.status
+                FROM verse_text v JOIN crosswalk x ON x.verse_id = v.id
+                WHERE x.canon_status = 'catholic'
+            """):
+                has_difference = (
+                    labels[sid, code, chapter, verse] > 1
+                    or not (chapter.isdecimal() and verse.isdecimal())
+                    or hc not in (None, chapter) or hv not in (None, verse)
+                    or cc not in (None, chapter) or cv not in (None, verse)
+                    or status in {"chapter_only", "boundary_differs"}
+                )
+                if has_difference:
+                    self.assertTrue(eligible.isdisjoint({(book, chapter), (book, hc), (book, cc)}),
+                                    (book, sid, chapter, verse, hc, hv, cc, cv))
+
     @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
     def test_swete_ranges_pair_eligible_occurrences_in_source_order(self):
         from contextlib import closing

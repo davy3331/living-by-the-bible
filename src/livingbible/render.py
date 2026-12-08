@@ -25,7 +25,11 @@ def _wrap(text, indent="  "):
 
 def _claim_line(claim, *, show_id=False):
     prefix = f"[{claim['id']}] " if show_id else ""
-    return _wrap(f"{prefix}[{claim['label']}] {claim['text']}")
+    text = f"{prefix}[{claim['label']}] {claim['text']}"
+    if not any(c.get("fallback") == "same_label" for c in claim.get("citations", ())):
+        return _wrap(text)
+    lines = text.split("\n")
+    return "\n".join([_wrap(lines[0]), *(_wrap(line, "    ") for line in lines[1:])])
 
 
 def _scripture_audit(claims):

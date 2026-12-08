@@ -56,7 +56,10 @@ def summary_removal_reason(canon, summary, claims):
 
 
 def scripture_citation(row):
-    return {"kind": "scripture", **{field: row[field] for field in _SCRIPTURE_FIELDS}}
+    citation = {"kind": "scripture", **{field: row[field] for field in _SCRIPTURE_FIELDS}}
+    if row.get("fallback") == "same_label":
+        citation["fallback"] = "same_label"
+    return citation
 
 
 def doctrine_citation(entry):
@@ -75,7 +78,13 @@ def _scripture_label(db, citation):
     if not all(isinstance(field, str) and field for field in location):
         return None
     for row in source_rows(db, *location):
-        if citation == scripture_citation(row):
+        stored = scripture_citation(row)
+        if citation.get("fallback") == "same_label" and any(
+            a["status"] == "unverified" and a["canon_status"] == "catholic"
+            and a["kind"] == "text" and a["addition_id"] is None for a in row["alignments"]
+        ):
+            stored["fallback"] = "same_label"
+        if citation == stored:
             digest = sha256(row["text"].encode("utf-8")).hexdigest()
             if digest != row["content_hash"]:
                 return None

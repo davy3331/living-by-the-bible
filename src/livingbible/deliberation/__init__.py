@@ -8,7 +8,7 @@ and listed in the evidence audit (north star NS-1, NS-3, NS-10).
 import json
 import re
 
-from ..canon import load_canon
+from ..canon import load_canon, resolve_book
 from ..doctrine import load_doctrine, load_variants
 from ..refs import label_key, parse_reference, reference_candidates
 from ..retrieval import is_verse, lookup, same_label_disclosure
@@ -145,10 +145,16 @@ def retrieve_passage(ctx, reference, role, topic=None, context=2):
     if not result["matches"]:
         return passage
     sources = {}
+    fallback_labels = []
     for row in result["matches"]:
         sources.setdefault(row["source_id"], []).append(row)
         if row.get("fallback") == "same_label":
-            passage["fallback_disclosure"] = same_label_disclosure(row["source_id"])
+            fallback_labels.append(_short(row))
+            disclosure = same_label_disclosure(row["source_id"])
+    if fallback_labels:
+        book_id = parse_reference(ctx.canon, reference).book
+        book = resolve_book(ctx.canon, book_id)["name"]
+        passage["fallback_disclosure"] = f"Same-label fallback in {book} for {', '.join(fallback_labels)}. {disclosure}"
     statuses = sorted({a["status"] for row in result["matches"] for a in row["alignments"]
                        if a.get("canon_status") == "catholic"})
     glosses = " / ".join(row["glosses"] for row in result["matches"] if row.get("glosses"))
@@ -320,7 +326,7 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
         if p["alignment_notice"]:
             claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['alignment_notice']}"))
         if p.get("fallback_disclosure"):
-            claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['fallback_disclosure']}"))
+            claims.append(_claim("evidence_audit", "UNCERTAINTY", p["fallback_disclosure"]))
         if not p["available"]:
             if not p["alignment_notice"]:
                 claims.append(_claim("evidence_audit", "UNCERTAINTY",
@@ -329,8 +335,14 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
             continue
         section = "adversarial_check" if p["role"] == "counter" else "scripture"
         for w in p["witnesses"]:
-            text_part = " ".join(f"[{v['label']}] {v['text']}" for v in w["verses"])
-            claims.append(_claim(section, "SCRIPTURE", f"{p['reference']} — {w['source']}: {text_part}", w["citations"]))
+            lines = []
+            has_fallback = any(c.get("fallback") == "same_label" for c in w["citations"])
+            for verse, citation in zip(w["verses"], w["citations"]):
+                marker = " (numbering not verified)" if citation.get("fallback") == "same_label" else ""
+                lines.append(f"[{verse['label']}]{marker} {verse['text']}")
+            separator = "\n" if has_fallback else " "
+            evidence_text = f"{p['reference']} — {w['source']}:" + separator + separator.join(lines)
+            claims.append(_claim(section, "SCRIPTURE", evidence_text, w["citations"]))
         if p["context"]:
             text_part = " ".join(f"[{c['source_id']} {c['label']}] {c['text']}" for c in p["context"])
             claims.append(_claim(section, "SCRIPTURE", f"Surrounding verses of {p['reference']} (context, not the "
