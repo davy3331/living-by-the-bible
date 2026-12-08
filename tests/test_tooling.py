@@ -1,4 +1,5 @@
-from contextlib import redirect_stderr, redirect_stdout
+import builtins
+from contextlib import contextmanager, redirect_stderr, redirect_stdout
 from io import StringIO
 import json
 import os
@@ -16,7 +17,7 @@ from unittest.mock import Mock, patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from livingbible.cli import main
+from livingbible.cli import NetworkBlocked, main, no_network
 from livingbible.db import import_corpus
 from livingbible.providers import AnthropicProvider
 
@@ -70,17 +71,35 @@ class AskToolingTests(unittest.TestCase):
 
     def test_anthropic_preview_matches_sdk_request_and_saves_offline_audit(self):
         history = self.directory / "history.sqlite"
-        with (patch.dict(sys.modules, {"anthropic": None}),
-              patch.object(socket.socket, "connect") as connect,
-              patch.object(socket.socket, "connect_ex") as connect_ex,
-              patch.object(socket, "create_connection") as create_connection):
+        connect = Mock(side_effect=NetworkBlocked)
+        sdk_import = Mock(side_effect=ModuleNotFoundError("anthropic"))
+        original_import = builtins.__import__
+
+        def watch_import(name, *args, **kwargs):
+            if name == "anthropic" or name.startswith("anthropic."):
+                return sdk_import(name)
+            return original_import(name, *args, **kwargs)
+
+        @contextmanager
+        def watch_connections():
+            with (patch.object(socket.socket, "connect", connect),
+                  patch.object(socket.socket, "connect_ex", connect),
+                  patch.object(socket, "create_connection", connect)):
+                yield
+
+        @contextmanager
+        def watch_offline_connections():
+            with no_network(), watch_connections():
+                yield
+
+        with (patch("builtins.__import__", watch_import), watch_connections(),
+              patch("livingbible.cli.no_network", watch_offline_connections)):
             code, out, err = self.ask("--show-external-payload", "--provider", "anthropic", "--model", "test-model",
                                       "--save", "--history", str(history), stdin=CASE)
+        connect.assert_not_called()
+        sdk_import.assert_not_called()
         self.assertEqual(code, 0, err)
         self.assertIn("Nothing was sent.", err)
-        connect.assert_not_called()
-        connect_ex.assert_not_called()
-        create_connection.assert_not_called()
 
         _, offline, _ = self.ask("--json", stdin=CASE)
         create = Mock(return_value=SimpleNamespace(stop_reason="refusal"))
@@ -176,7 +195,7 @@ class CheckDataTests(unittest.TestCase):
         original = "tahot:Pro 15:22"
         self.assertIn(original, text)
         for reference in ("Acts 5:29-", "Acts 5:29 - 6:", "Acts 5:", "Acts :29", "Acts 5:29:30",
-                          "Acts 99:29-"):
+                          "Acts 99:29-", "Acts 5:29, 30"):
             with self.subTest(reference=reference):
                 path.write_text(text.replace(original, reference, 1), encoding="utf-8")
                 code, out, err = run_cli("check-data", root=self.root)
@@ -185,11 +204,11 @@ class CheckDataTests(unittest.TestCase):
                 self.assertIn(reference, out)
                 self.assertEqual(len(out.splitlines()), 2, out)
 
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
     def test_reports_incomplete_passage_ranges(self):
         path = self.copy_curated_data() / "topics.json"
         topics = json.loads(path.read_text(encoding="utf-8"))
         database = ROOT / "data" / "corpus.sqlite"
-        self.assertTrue(database.is_file(), "Run the full corpus import first.")
         for reference in ("Proverbs 14:35-15:1", "Acts 5:42-43"):
             with self.subTest(reference=reference):
                 topics[0]["primary_passages"][0] = reference
@@ -198,9 +217,9 @@ class CheckDataTests(unittest.TestCase):
                 self.assertEqual(code, 1, out + err)
                 self.assertIn(f"{reference!r} does not resolve to a complete passage", out)
 
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
     def test_real_data_passes_with_full_corpus(self):
         database = ROOT / "data" / "corpus.sqlite"
-        self.assertTrue(database.is_file(), "Run the full corpus import first.")
         result = subprocess.run(
             [sys.executable, "-m", "livingbible", "check-data", "--db", str(database)],
             cwd=ROOT, env={**os.environ, "PYTHONPATH": str(ROOT / "src")},
