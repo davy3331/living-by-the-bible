@@ -303,6 +303,28 @@ class RetrievalTests(unittest.TestCase):
 
 class CuratedDataTests(unittest.TestCase):
     @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
+    def test_verifier_rejects_a_fallback_flag_on_an_ineligible_source_row(self):
+        from contextlib import closing
+
+        from livingbible.canon import load_canon
+        from livingbible.retrieval import lookup
+        from livingbible.verify import scripture_citation, verify_claim
+
+        canon = load_canon(ROOT)
+        with closing(sqlite3.connect(ROOT / "data" / "corpus.sqlite")) as db:
+            matches = lookup(db, canon, "tahot:1Ki 18:33", context=0)["matches"]
+            row, = (row for row in matches if row["hebrew_verse"] == "34")
+            citation = scripture_citation(row)
+            claim = {"label": "SCRIPTURE", "citations": [citation]}
+            self.assertEqual(verify_claim(db, {}, claim, canon=canon), [])
+            forced = {**claim, "citations": [{**citation, "fallback": "same_label"}]}
+            self.assertTrue(verify_claim(db, {}, forced, canon=canon))
+            fallback, = lookup(db, canon, "Matthew 5:31", context=0)["matches"]
+            valid = {**claim, "citations": [scripture_citation(fallback)]}
+            self.assertEqual(verify_claim(db, {}, valid, canon=canon), [])
+            self.assertTrue(verify_claim(db, {}, valid))
+
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
     def test_all_fallback_eligible_chapters_have_no_imported_numbering_anomaly(self):
         from contextlib import closing
 

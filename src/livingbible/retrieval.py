@@ -255,14 +255,16 @@ def _numbering_differences(db):
 
 
 def _same_label_matches(db, canon, ref, chapters, mapped):
-    source_location = same_label_source(canon, ref.book, chapters)
+    source_location = same_label_source(canon, ref.book, chapters, include_blocked=True)
     if source_location is None:
-        return [], set()
+        return [], None
     source, code, eligible = source_location
-    blocked = _numbering_differences(db).get(ref.book, frozenset()).intersection(eligible)
+    imported_differences = _numbering_differences(db).get(ref.book, ())
+    blocked = {chapter for chapter in chapters if chapter not in eligible or chapter in imported_differences}
+    exclusion = (source, code, blocked) if blocked else None
     chapters = [chapter for chapter in eligible if chapter not in blocked]
     if not chapters:
-        return [], blocked
+        return [], exclusion
     rows = _rows(db, """
         SELECT v.id, v.source_chapter AS chapter, v.source_verse AS verse
         FROM verse_text v JOIN crosswalk x ON x.verse_id = v.id
@@ -275,7 +277,22 @@ def _same_label_matches(db, canon, ref, chapters, mapped):
     mapped_labels = {(row["chapter"], row["verse"]) for row in mapped}
     start, end = location_key(ref.start), location_key(ref.end)
     return ([row for row in rows if (row["chapter"], row["verse"]) not in mapped_labels
-             and start <= location_key((row["chapter"], row["verse"])) <= end], blocked)
+             and start <= location_key((row["chapter"], row["verse"])) <= end], exclusion)
+
+
+def _withheld_references(db, exclusion, missing):
+    if exclusion is None:
+        return {}
+    source, code, blocked = exclusion
+    missing_set = {label for label in missing if label.partition(":")[0] in blocked}
+    if not missing_set:
+        return {}
+    rows = _source_candidates(db, """
+        v.source_id = ? AND v.source_book = ? AND v.source_chapter IN (SELECT value FROM json_each(?))
+    """, (source, code, json.dumps(sorted(blocked))))
+    present = {f"{r['chapter']}:{r['verse']}" for r in rows if r["is_text"] and not _is_swete_heading(r)}
+    withheld = missing_set & present
+    return {label: f"{source}:{code} {label}" for label in missing if label in withheld}
 
 
 def same_label_disclosure(source_id):
@@ -424,11 +441,11 @@ def lookup(db, canon, reference, *, context=2):
         and start <= location_key((row["chapter"], row["verse"])) <= end
     ]
     fallback_ids = set()
-    blocked = set()
+    exclusion = None
     if ref.source_id:
         segments = _source_segments(db, ref, candidates, start, end)
     else:
-        fallback, blocked = _same_label_matches(db, canon, ref, chapters, candidates)
+        fallback, exclusion = _same_label_matches(db, canon, ref, chapters, candidates)
         candidates.extend(fallback)
         fallback_ids = {row["id"] for row in fallback}
         segments = [{"status": "exact", "matches": candidates}] if candidates else []
@@ -457,15 +474,20 @@ def lookup(db, canon, reference, *, context=2):
             segment["matches"] = matches
     nearby = _context(db, matches, context)
     missing = _missing_labels(ref, chapters, labels, observed)
+    withheld = _withheld_references(db, exclusion, missing)
     notice = _psalm_alignment_notice(db, ref, missing)
-    if any(label.partition(":")[0] in blocked for label in missing):
-        notice = ("Numbering not verified. There is no fallback for the missing labels in chapters "
-                  "with a recorded numbering difference.")
+    if withheld:
+        withheld_labels = ", ".join(withheld)
+        references = ", ".join(withheld.values())
+        notice = (f"Numbering not verified. There is no fallback for these withheld verse labels: {withheld_labels}. "
+                  "Their chapters have a recorded numbering difference. "
+                  f"To read the source text, use {references}.")
     return {
         "matches": matches,
         "segments": segments,
         "context": nearby,
         "missing": missing,
+        "withheld": withheld,
         "alignment_notice": notice,
         "variant_ids": sorted({item for row in matches + nearby for item in row["variant_ids"]}),
     }

@@ -52,8 +52,8 @@ _NO_SAME_LABEL_CHAPTERS = {
 }
 
 
-def same_label_source(canon, book_id, chapters):
-    """Return the preferred whole-book source and eligible chapters for fallback."""
+def same_label_source(canon, book_id, chapters, *, include_blocked=False):
+    """Return the whole-book source and chapters that pass the canon audit."""
     if book_id in _NO_SAME_LABEL_BOOKS:
         return None
     book = next(book for book in canon["books"] if book["id"] == book_id)
@@ -71,7 +71,7 @@ def same_label_source(canon, book_id, chapters):
         for start, end in (shift["source_range"], shift["catholic_range"]):
             blocked.update(range(start, end + 1))
     eligible = [chapter for chapter in chapters if chapter.isdecimal() and int(chapter) not in blocked]
-    return (source, code, eligible) if eligible else None
+    return (source, code, eligible) if eligible or include_blocked else None
 
 
 # Numbering rules for the acceptance passages and their context.

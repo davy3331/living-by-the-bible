@@ -581,6 +581,19 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_ask_explains_withheld_verses_and_names_an_available_source_reference(self):
+        question = "How should I read 1 Kings 17:24-18:1?"
+        options = ("--context", "0", "--project-root", str(ROOT))
+        code, raw, err = run_cli("ask", "--json", *options, stdin=question)
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        audit = [c["text"] for c in result["claims"] if c["section"] == "evidence_audit"]
+        notices = [text for text in audit if "recorded numbering difference" in text and "withheld" in text]
+        self.assertEqual(len(notices), 1)
+        self.assertIn("18:1", notices[0])
+        self.assertIn("tahot:1Ki 18:1", notices[0])
+        self.assertFalse(any("18:1" in text.partition("were not found")[2] for text in audit))
+
     def test_same_label_lookup_excludes_a_chapter_with_imported_numbering_differences(self):
         code, raw, err = run_cli("lookup", "1 Kings 18:33", "--json", "--context", "0",
                                  "--project-root", str(ROOT))

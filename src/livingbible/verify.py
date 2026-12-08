@@ -73,18 +73,29 @@ def variant_citation(record, section):
             "retrieved_on": record["retrieved_on"], **deepcopy(record[section])}
 
 
-def _scripture_label(db, citation):
+def _matches_fallback(db, canon, row):
+    chapter, verse = row["source_chapter"], row["source_verse"]
+    book_ids = {a["book_id"] for a in row["alignments"]}
+    for book in canon["books"]:
+        if book["id"] in book_ids:
+            reference = f"{book['id']} {chapter}:{verse}"
+            matches = lookup(db, canon, reference, context=0)["matches"]
+            if any(match["id"] == row["id"] and match.get("fallback") == "same_label" for match in matches):
+                return True
+    return False
+
+
+def _scripture_label(db, canon, citation):
     location = tuple(citation.get(field) for field in _SOURCE_REFERENCE)
     if not all(isinstance(field, str) and field for field in location):
         return None
     for row in source_rows(db, *location):
         stored = scripture_citation(row)
-        if citation.get("fallback") == "same_label" and any(
-            a["status"] == "unverified" and a["canon_status"] == "catholic"
-            and a["kind"] == "text" and a["addition_id"] is None for a in row["alignments"]
-        ):
+        if citation.get("fallback") == "same_label":
             stored["fallback"] = "same_label"
         if citation == stored:
+            if "fallback" in stored and not _matches_fallback(db, canon, row):
+                return None
             digest = sha256(row["text"].encode("utf-8")).hexdigest()
             if digest != row["content_hash"]:
                 return None
@@ -96,12 +107,12 @@ def _scripture_label(db, citation):
     return None
 
 
-def _citation_label(db, catalog, variants, citation):
+def _citation_label(db, canon, catalog, variants, citation):
     if not isinstance(citation, dict):
         return None
     kind = citation.get("kind")
     if kind == "scripture":
-        return _scripture_label(db, citation)
+        return _scripture_label(db, canon, citation)
     if kind == "doctrine":
         document, paragraph = citation.get("document_id"), citation.get("paragraph")
         if isinstance(document, str) and type(paragraph) is int:
@@ -146,7 +157,7 @@ def verify_claim(db, catalog, claim, *, variants=None, reference=None, canon=Non
     verified = set()
     for index, citation in enumerate(citations, 1):
         try:
-            error, evidence_label = _check_citation(db, catalog, variants or {}, citation, scope, bounds, scoped)
+            error, evidence_label = _check_citation(db, canon, catalog, variants or {}, citation, scope, bounds, scoped)
         except (ValueError, TypeError, KeyError, OverflowError):
             # Fabricated or malformed fields must produce a citation error, never stop verification.
             error, evidence_label = "is malformed.", None
@@ -161,7 +172,7 @@ def verify_claim(db, catalog, claim, *, variants=None, reference=None, canon=Non
     return errors
 
 
-def _check_citation(db, catalog, variants, citation, scope, bounds, scoped):
+def _check_citation(db, canon, catalog, variants, citation, scope, bounds, scoped):
     """Return (error, evidence label) for one citation."""
     if scope and isinstance(citation, dict) and citation.get("kind") == "scripture":
         if scope.source_id:
@@ -172,4 +183,4 @@ def _check_citation(db, catalog, variants, citation, scope, bounds, scoped):
                 return "is outside the requested reference.", None
         if citation not in scoped:
             return "is outside the direct matches for the requested reference.", None
-    return None, _citation_label(db, catalog, variants, citation)
+    return None, _citation_label(db, canon, catalog, variants, citation)

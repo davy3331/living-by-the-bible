@@ -59,6 +59,8 @@ In lookup JSON, each fallback match has `"fallback": "same_label"` and keeps its
 
 `ask` applies the same rule to explicit references and topic passages. Its `UNCERTAINTY` claim names the book and lists only the verse labels that used the fallback. Each fallback `SCRIPTURE` citation keeps its full source provenance and has `"fallback": "same_label"` in JSON. Text output marks each fallback verse with “(numbering not verified)”.
 
+When lookup withholds an available same-label verse because of a recorded numbering difference, `withheld` maps its label to an explicit source reference. The label still appears in lookup's `missing` list because the Catholic reference has no direct match. The `ask` evidence audit gives the reason and the source reference separately from its list of missing source labels.
+
 ## Curated references
 
 The [Catholic doctrine catalog](../data/curated/doctrine.json) uses paragraph IDs `CCC` for the *Catechism of the Catholic Church* and `DV` for *Dei Verbum*. Each entry has a project-written summary, topic tags, the official Vatican page, and the source inspection date. The official text remains reference-only. The catalog contains no copied paragraph text or direct quotations. It covers selected conscience, virtue, truthfulness, and family paragraphs. It includes every paragraph in the other ranges specified for S3. The English index form of the economic activity page supplies CCC 2436. The Vatican English archive supplies CCC 2840–2845.
@@ -75,7 +77,7 @@ The [John variant record](../data/curated/variants.json) reports what was observ
 
 Use `scripture_citation(row)` and `doctrine_citation(entry)` to construct structured citations. Use `variant_citation(record, "textual_authenticity")` with `variants=load_variants(root)` for the recorded scholarly evidence. The variant's Catholic sections are reference notes. Doctrine claims require direct citations to catalog entries, such as *Dei Verbum* 11 and 12. *Misericordia et misera* 1 remains an unverified reference outside the catalog.
 
-The verifier requires an allowed label and validates each citation against local evidence. For Scripture it checks the source location, imported block and source order, text, SHA-256, provenance, and alignment. Pass the requested reference as `verify_claim(db, catalog, claim, reference=reference, canon=canon)` to require that Scripture citations match an occurrence in a direct segment. For doctrine it checks the document, paragraph, official URL, retrieval date, and project summary.
+The verifier requires an allowed label and validates each citation against local evidence. For Scripture it checks the source location, imported block and source order, text, SHA-256, provenance, and alignment. A fallback citation requires `canon` and must resolve to the same row through Catholic lookup's fallback. Pass the requested reference as `verify_claim(db, catalog, claim, reference=reference, canon=canon)` to require that Scripture citations match an occurrence in a direct segment. For doctrine it checks the document, paragraph, official URL, retrieval date, and project summary.
 
 These checks validate references and evidence metadata. Interpreting a passage, judging whether it supports a claim, and deciding how it applies to a particular case require further reasoning.
 

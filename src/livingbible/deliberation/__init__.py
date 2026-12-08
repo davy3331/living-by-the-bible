@@ -141,7 +141,10 @@ def _short(row):
 def retrieve_passage(ctx, reference, role, topic=None, context=2):
     result = lookup(ctx.db, ctx.canon, reference, context=context)
     passage = {"reference": reference, "role": role, "topic": topic, "available": bool(result["matches"]),
-               "missing": result["missing"], "alignment_notice": result["alignment_notice"]}
+               "missing": [label for label in result["missing"] if label not in result["withheld"]],
+               "alignment_notice": result["alignment_notice"]}
+    if result["withheld"]:
+        passage["withheld"] = result["withheld"]
     if not result["matches"]:
         return passage
     sources = {}
@@ -327,6 +330,10 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
             claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['alignment_notice']}"))
         if p.get("fallback_disclosure"):
             claims.append(_claim("evidence_audit", "UNCERTAINTY", p["fallback_disclosure"]))
+        if p["missing"] and (p["available"] or p.get("withheld")):
+            claims.append(_claim("evidence_audit", "UNCERTAINTY",
+                                 f"{p['reference']}: these verse labels were not found in the local source: "
+                                 f"{', '.join(p['missing'])}."))
         if not p["available"]:
             if not p["alignment_notice"]:
                 claims.append(_claim("evidence_audit", "UNCERTAINTY",
@@ -353,10 +360,6 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
                                  f"{p['note']['summary']}"))
             if p["note"]["context_note"]:
                 claims.append(_claim(section, "AI INFERENCE", f"Context of {p['reference']}: {p['note']['context_note']}"))
-        if p["missing"]:
-            claims.append(_claim("evidence_audit", "UNCERTAINTY",
-                                 f"{p['reference']}: these verse labels were not found in the local source: "
-                                 f"{', '.join(p['missing'])}."))
         statuses = set(p["alignment_status"])
         if p.get("fallback_disclosure"):
             statuses.discard("unverified")

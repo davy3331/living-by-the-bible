@@ -24,6 +24,7 @@ test_regenerated_coverage_matches_checked_in_audit (test_canon.PinnedCorpusAudit
 test_susanna_audit_includes_every_old_greek_label (test_canon.PinnedCorpusAuditTests.test_susanna_audit_includes_every_old_greek_label) ... ok
 test_wisdom_shift_is_reported_with_source_and_catholic_ranges (test_canon.PinnedCorpusAuditTests.test_wisdom_shift_is_reported_with_source_and_catholic_ranges) ... ok
 test_ask_discloses_same_label_passage_and_keeps_scripture_provenance (test_deliberation.CliTests.test_ask_discloses_same_label_passage_and_keeps_scripture_provenance) ... ok
+test_ask_explains_withheld_verses_and_names_an_available_source_reference (test_deliberation.CliTests.test_ask_explains_withheld_verses_and_names_an_available_source_reference) ... ok
 test_ask_identifies_each_fallback_citation_in_a_mixed_range (test_deliberation.CliTests.test_ask_identifies_each_fallback_citation_in_a_mixed_range) ... ok
 test_ask_text_has_six_sections_and_no_network (test_deliberation.CliTests.test_ask_text_has_six_sections_and_no_network) ... ok
 test_cli_passes_corpus_path_to_history_save (test_deliberation.CliTests.test_cli_passes_corpus_path_to_history_save) ... ok
@@ -125,6 +126,7 @@ test_full_corpus_source_lookups_and_citations_respect_source_intervals (test_ret
 test_misclassified_swete_heading_is_never_scripture (test_retrieval.CuratedDataTests.test_misclassified_swete_heading_is_never_scripture) ... ok
 test_source_range_uses_verses_when_a_heading_repeats_an_endpoint (test_retrieval.CuratedDataTests.test_source_range_uses_verses_when_a_heading_repeats_an_endpoint) ... ok
 test_swete_ranges_pair_eligible_occurrences_in_source_order (test_retrieval.CuratedDataTests.test_swete_ranges_pair_eligible_occurrences_in_source_order) ... ok
+test_verifier_rejects_a_fallback_flag_on_an_ineligible_source_row (test_retrieval.CuratedDataTests.test_verifier_rejects_a_fallback_flag_on_an_ineligible_source_row) ... ok
 test_additions_keep_source_numbering (test_retrieval.RetrievalTests.test_additions_keep_source_numbering) ... ok
 test_canonical_psalm_overlap_keeps_each_source_group_once (test_retrieval.RetrievalTests.test_canonical_psalm_overlap_keeps_each_source_group_once) ... ok
 test_canonical_text_and_context_preserve_provenance (test_retrieval.RetrievalTests.test_canonical_text_and_context_preserve_provenance) ... ok
@@ -153,6 +155,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 153 tests in 129.544s
+Ran 155 tests in 126.466s
 
 OK
