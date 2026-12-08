@@ -17,7 +17,7 @@ _REQUIRED_FILES = {
     "passage-notes.json", "topics.json", "variants.json",
 }
 # Detect a location left over after the shared scanner finds references in prose.
-_LOCATION_IN_PROSE = re.compile(r"\b[0-9]+\s*:|(?<![0-9]):\s*[0-9]")
+_LOCATION_IN_PROSE = re.compile(r"[0-9]\s*:|(?<![0-9]):\s*[0-9]")
 _LOCATION_CONTINUATION = re.compile(r"\s*[-–—−:/]|\.[0-9]")
 _COMMA_CONTINUATION = re.compile(r"(?:\s*,\s*[0-9]+\w*)+")
 _RELATIVE_REFERENCE = re.compile(r"(\(\s*|\b(?:that|including|see|compare)\s+)(?=[0-9]+\s*:\s*[0-9])")

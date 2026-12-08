@@ -196,7 +196,7 @@ class SafetyTests(unittest.TestCase):
         self.assertIsNone(summary_removal_reason(canon, "The first option [C2] protects the child.", claims))
         # Coordinator decision (round 3): a summary may contain no digit outside a claim ID.
         for summary in ("Compare shifts with 2 15-minute breaks [C2].", "The first 2FA setup [C2] protects the account.",
-                        "See hezekiah three 1a1 for support [C2]."):
+                        "See hezekiah three 1a1 for support [C2].", "See hezekiah three ¹a¹ for support [C2]."):
             with self.subTest(summary=summary):
                 self.assertEqual(summary_removal_reason(canon, summary, claims),
                                  "The summary contains a digit outside a claim ID.")
