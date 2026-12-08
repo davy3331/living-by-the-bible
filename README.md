@@ -95,16 +95,21 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 
 ## Future work (priority order)
 
-1. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
-2. An English reading layer from a license-compatible translation (owner decision).
-3. A larger, audited doctrine catalog. The theft topic uses Scripture alone. CCC 2401, 2408, and 2409 are missing from the local catalog. Verify those paragraphs before adding them with the existing CCC 2412.
-4. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
-5. Textual-variant data beyond the SBLGNT apparatus.
-6. A live, opt-in test of the external provider.
+1. A safety evaluation set reviewed by a crisis-support professional, with measured false-negative and false-positive rates, and an independent review of `src/livingbible/safety.py` against it. The round-2 safety rule was accepted without a final independent review.
+2. An independent evaluation set for answer meaning (new dilemmas, pairs that differ in one decisive fact, relevance of counter-evidence), written by a reviewer who did not write the rules.
+3. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
+4. An English reading layer from a license-compatible translation (owner decision).
+5. A larger, audited doctrine catalog. The theft topic uses Scripture alone. CCC 2401, 2408, and 2409 are missing from the local catalog. Verify those paragraphs before adding them with the existing CCC 2412.
+6. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
+7. Textual-variant data beyond the SBLGNT apparatus.
+8. A live, opt-in test of the external provider.
+
+See [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md) for more suggestions and open owner decisions.
 
 ## Project documents
 
 - [`bible-north-star.md`](bible-north-star.md): mission and principles.
 - [`docs/master-implementation-prompt.md`](docs/master-implementation-prompt.md): the original brief.
 - [`docs/agent-feedback-round1.md`](docs/agent-feedback-round1.md): feedback from Codex, Antigravity (agy), and Claude Code.
+- [`docs/agent-feedback-round2.md`](docs/agent-feedback-round2.md): feedback after the MVP from Codex and Claude Code, the catch-up review results, and a reserved section for Antigravity (agy).
 - [`docs/schema.md`](docs/schema.md), [`docs/retrieval.md`](docs/retrieval.md), [`docs/deliberation.md`](docs/deliberation.md): design.
