@@ -1,6 +1,6 @@
 # Living by the Bible — North Star
 
-**Status:** Anchor document. Version 1.1 (2026-12-08). Created in round 1.
+**Status:** Anchor document. Version 1.2 (2026-12-08). Created in round 1.
 **Purpose:** Keep every development round aligned with the same goals, principles, and scope.
 **Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
 
@@ -105,6 +105,8 @@ English is the default for code, documentation, research notes, and answers. Use
 
 - Multi-round, staged work with the `multi-agent-lean` workflow: Codex plans, implements, and integrates; fresh Codex sessions review routine stages; Claude Code reviews selected milestone stages; Antigravity (`agy`) may give independent design feedback.
 - Round 1 stages: S1 source and canon audit; S2 schema, import, crosswalk, coverage matrix; S3 retrieval, citation verifier, doctrine catalog, topic index; S4 deliberation pipeline, offline mode, safety triage, privacy, CLI; S5 acceptance A–E, citation audit, documentation, release.
+- Round 2 stages: S6 hardening from the Codex catch-up review of S4 and S5 (safety triage order and rules, model-summary filter, history isolation, honest wording, reference grammar, per-verse provenance in text output); S7 labeled fallback for Catholic references whose numbering is not verified.
+- A stage that was reviewed by a substitute reviewer is reviewed again by the planned reviewer when it becomes available. Test inputs from an accepted commit are not edited to make a test pass.
 - Each round ends with a handoff file that names the current stage, open decisions, test status, and next steps.
 - Outward actions (publishing, license decisions with legal impact) need the project owner's approval.
 
@@ -114,3 +116,4 @@ English is the default for code, documentation, research notes, and answers. Use
 |---|---|---|---|
 | 2026-12-08 | Version 1 created from the project-owner-approved Master Implementation Prompt (2026-11-21). | Round 1 anchor. | Project owner (brief); drafted by Claude Code |
 | 2026-12-08 | Version 1.1: safety triage (NS-6), label definitions, English reading layer, known discrepancies, bounded crosswalk scope, stage list. | Independent feedback from Codex, agy, and Claude Code (`docs/agent-feedback-round1.md`). The project owner authorized agents to propose optimizations. The core mission is unchanged. | Claude Code under the project owner's instruction |
+| 2026-12-08 | Version 1.2: round-2 stages S6 and S7 in section 9; two process rules (re-review after a substitute reviewer; do not edit accepted test inputs). The contract Constraints now name the opt-in provider call in `ask` as the only network use outside `fetch`, which matches NS-7. Mission and principles are unchanged. | Codex catch-up review of S4 and S5 (`docs/agent-feedback-round2.md`). | Claude Code under the project owner's instruction |
