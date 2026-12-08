@@ -1,0 +1,132 @@
+"""Verify structured claims and citations against local evidence."""
+
+from copy import deepcopy
+from hashlib import sha256
+
+from .refs import location_key, parse_reference
+from .retrieval import is_verse, lookup, source_rows
+
+
+LABELS = frozenset({
+    "SCRIPTURE", "CATHOLIC DOCTRINE", "SCHOLARLY INTERPRETATION", "AI INFERENCE", "UNCERTAINTY",
+})
+_SOURCE_REFERENCE = ("source_id", "source_path", "source_book", "source_chapter", "source_verse")
+_SCRIPTURE_FIELDS = _SOURCE_REFERENCE + (
+    "source_order", "source_block", "edition", "revision", "license", "license_url",
+    "attribution", "publisher", "url",
+    "file_hash", "content_hash", "language", "text", "hebrew_chapter", "hebrew_verse",
+    "alignments", "word_provenance", "variant_ids",
+)
+_DOCTRINE_FIELDS = ("document_id", "document", "paragraph", "url", "retrieved_on", "summary")
+_VARIANT_SECTIONS = ("textual_authenticity", "canonical_status", "doctrinal_authority")
+
+
+def scripture_citation(row):
+    return {"kind": "scripture", **{field: row[field] for field in _SCRIPTURE_FIELDS}}
+
+
+def doctrine_citation(entry):
+    return {"kind": "doctrine", **{field: entry[field] for field in _DOCTRINE_FIELDS}}
+
+
+def variant_citation(record, section):
+    if section not in _VARIANT_SECTIONS:
+        raise ValueError(f"Unrecognized variant section {section!r}.")
+    return {"kind": "variant", "variant_id": record["id"], "section": section,
+            "retrieved_on": record["retrieved_on"], **deepcopy(record[section])}
+
+
+def _scripture_label(db, citation):
+    location = tuple(citation.get(field) for field in _SOURCE_REFERENCE)
+    if not all(isinstance(field, str) and field for field in location):
+        return None
+    for row in source_rows(db, *location):
+        if citation == scripture_citation(row):
+            digest = sha256(row["text"].encode("utf-8")).hexdigest()
+            if digest != row["content_hash"]:
+                return None
+            if not is_verse(row):
+                return None
+            if any(a["canon_status"] == "catholic" and a["kind"] == "text" for a in row["alignments"]):
+                return "SCRIPTURE"
+            return "SOURCE TEXT"
+    return None
+
+
+def _citation_label(db, catalog, variants, citation):
+    if not isinstance(citation, dict):
+        return None
+    kind = citation.get("kind")
+    if kind == "scripture":
+        return _scripture_label(db, citation)
+    if kind == "doctrine":
+        document, paragraph = citation.get("document_id"), citation.get("paragraph")
+        if isinstance(document, str) and type(paragraph) is int:
+            entry = catalog.get((document, paragraph))
+            if entry and citation == doctrine_citation(entry):
+                return "CATHOLIC DOCTRINE"
+    if kind == "variant":
+        identity, section = citation.get("variant_id"), citation.get("section")
+        if isinstance(identity, str) and section in _VARIANT_SECTIONS:
+            record = variants.get(identity)
+            if (record and record[section]["label"] == "SCHOLARLY INTERPRETATION"
+                    and citation == variant_citation(record, section)):
+                return "SCHOLARLY INTERPRETATION"
+    return None
+
+
+def verify_claim(db, catalog, claim, *, variants=None, reference=None, canon=None):
+    """Return validation errors. An empty list means the structured checks passed."""
+    if not isinstance(claim, dict):
+        return ["The claim must be an object."]
+    label = claim.get("label")
+    if not isinstance(label, str) or label not in LABELS:
+        return ["The claim has a missing or invalid authority label."]
+    citations = claim.get("citations", [])
+    if not isinstance(citations, list):
+        return ["The claim's citations must be a list."]
+    canon = {"books": []} if canon is None else canon
+    scope = None
+    if reference is not None:
+        if not isinstance(reference, str):
+            return ["The requested reference must be a string."]
+        try:
+            scope = parse_reference(canon, reference)
+        except ValueError as exc:
+            return [str(exc)]
+    bounds = (location_key(scope.start), location_key(scope.end)) if scope else None
+    scoped = None
+    if scope:
+        segments = lookup(db, canon, reference, context=0)["segments"]
+        scoped = [scripture_citation(row) for segment in segments for row in segment["matches"]]
+    errors = []
+    verified = set()
+    for index, citation in enumerate(citations, 1):
+        try:
+            error, evidence_label = _check_citation(db, catalog, variants or {}, citation, scope, bounds, scoped)
+        except (ValueError, TypeError, KeyError, OverflowError):
+            # Fabricated or malformed fields must produce a citation error, never stop verification.
+            error, evidence_label = "is malformed.", None
+        if error:
+            errors.append(f"Citation {index} {error}")
+        elif evidence_label:
+            verified.add(evidence_label)
+        else:
+            errors.append(f"Citation {index} does not match local evidence.")
+    if label not in {"AI INFERENCE", "UNCERTAINTY"} and label not in verified:
+        errors.append(f"The claim requires verified {label} evidence.")
+    return errors
+
+
+def _check_citation(db, catalog, variants, citation, scope, bounds, scoped):
+    """Return (error, evidence label) for one citation."""
+    if scope and isinstance(citation, dict) and citation.get("kind") == "scripture":
+        if scope.source_id:
+            chapter, verse = citation.get("source_chapter"), citation.get("source_verse")
+            if (citation.get("source_id") != scope.source_id or citation.get("source_book") != scope.book
+                    or not isinstance(chapter, str) or not isinstance(verse, str)
+                    or not bounds[0] <= location_key((chapter, verse)) <= bounds[1]):
+                return "is outside the requested reference.", None
+        if citation not in scoped:
+            return "is outside the direct matches for the requested reference.", None
+    return None, _citation_label(db, catalog, variants, citation)

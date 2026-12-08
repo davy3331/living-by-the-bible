@@ -1,0 +1,74 @@
+# Local evidence retrieval
+
+Use Python 3.12 with SQLite FTS5 and JSON functions. From the repository root, run the pinned fetch and offline import in the [schema instructions](schema.md). The retrieval API reads the imported database locally.
+
+```sh
+PYTHONPATH=src python3 - <<'PY'
+from contextlib import closing
+from pathlib import Path
+import sqlite3
+
+from livingbible.canon import load_canon
+from livingbible.doctrine import load_doctrine, load_variants
+from livingbible.retrieval import lookup
+from livingbible.verify import scripture_citation, verify_claim
+
+root = Path.cwd()
+uri = (root / "data/corpus.sqlite").as_uri() + "?mode=ro"
+with closing(sqlite3.connect(uri, uri=True)) as db:
+    canon = load_canon(root)
+    reference = "John 7:53–8:11"
+    result = lookup(db, canon, reference, context=2)
+    variants = load_variants(root)
+    claim = {"label": "SCRIPTURE", "citations": [
+        scripture_citation(row) for row in result["matches"]
+    ]}
+    errors = verify_claim(db, load_doctrine(root), claim, reference=reference, canon=canon)
+    print("Unresolved labels", result["missing"])
+    print("Citation errors", errors)
+    for variant_id in result["variant_ids"]:
+        print(variants[variant_id]["textual_authenticity"]["summary"])
+PY
+```
+
+## Reference forms and context
+
+- `1 Timothy 5:8`, `Matthew 5:38-42`, and `John 7:53–8:11` use the Catholic baseline and the aliases in the [canon map](../data/canon/catholic.json). `Esther 4:17m` shows a verse suffix.
+- `sblgnt:Lu 17:35-37`, `tahot:Gen 4:8`, and `swete:27 9:29` use exact source codes and labels. TAHOT's primary source labels use its English numbering. The alternate Hebrew numbering is available on each row where supplied.
+- `lookup_addition(db, canon, "Esth.C")` returns the source groups for the named addition. `Dan.13` returns both Greek forms of Susanna when they are available.
+- `search(db, "Cain")` and `search(db, "Ζακχαῖος")` use FTS5 over original text and available TAHOT word glosses. Each whitespace-delimited word is treated literally, and all words must match. The topic index supplies a separate English route to relevant evidence.
+
+Each matched verse or context group keeps its source labels, language, edition, revision, license, URL, file hash, content hash, and crosswalk records. One group can have several Catholic alignments. Context follows source order within the same file, source book, and imported block. The default is two groups before and after each match. Separate fixture excerpts stay separate. The `variant_ids` field links to the local variant record when a match or its context includes part of the bracketed passage.
+
+Catholic lookup uses the imported crosswalk. Source lookup can retrieve text with `unverified` or `chapter_only` alignment. Chapter and verse numbers sort numerically, and suffixes sort alphabetically with uppercase first for otherwise equal suffixes. A requested range uses inclusive label bounds.
+
+A source segment pairs an eligible start row with the first eligible end row before the next start in the same file and import block. Each occurrence in a single-verse lookup pairs with itself. Each segment reports its inclusive `start_order` and `end_order`. Direct matches must meet both the source-order interval and the requested label bounds. The segment reports out-of-range labels inside its interval in `interrupting_labels`, with each label's chapter, verse, and source order. One pair with all anchors paired has status `exact`. Multiple pairs or any unpaired anchor give every segment status `ambiguous_label`. Each unpaired anchor forms its own segment. The flat `matches` list combines the direct matches.
+
+Heading-only groups remain available through source rows and context. They are excluded from the anchors, ambiguity checks, and direct matches. A label listed in `missing` has no direct match across the segments. It may reflect a verse division, an edition difference, an excerpt boundary, a crosswalk gap, or a row outside the paired intervals. For an intermediate chapter in a range, the gap report extends to the last observed label. See the [crosswalk evidence and coverage notes](schema.md).
+
+## Curated references
+
+The [Catholic doctrine catalog](../data/curated/doctrine.json) uses paragraph IDs `CCC` for the *Catechism of the Catholic Church* and `DV` for *Dei Verbum*. Each entry has a project-written summary, topic tags, the official Vatican page, and the source inspection date. The official text remains reference-only. The catalog contains no copied paragraph text or direct quotations. It covers selected conscience, virtue, truthfulness, and family paragraphs. It includes every paragraph in the other ranges specified for S3. The English index form of the economic activity page supplies CCC 2436. The Vatican English archive supplies CCC 2840–2845.
+
+Run `PYTHONPATH=src python3 -m livingbible fetch --audit-doctrine` from the repository root to refresh the [doctrine audit](../data/curated/doctrine-audit.json). This fetch mode reads the official pages and locates the paragraph numbers. It records the retrieval date, page SHA-256, paragraph-location result, and catalog summary SHA-256. The manual comparison record identifies the reviewer, session, date, and result. A complete refresh retains that record when the URL, page hash, and summary hash still match. A partial refresh preserves prior records for failed checks and defers updates that would remove an existing manual comparison. The audit publishes updates atomically.
+
+Offline tests check those records for every current catalog entry. Comparing the meaning of a summary with the official paragraph still requires reading the source. The audit stores metadata and hashes, with the official text kept out of the repository.
+
+The [English topic index](../data/curated/topics.json) associates each topic with keywords, primary passages, passages that add limits or competing duties, and links to doctrine entries. Use `load_topics(root)` and `match_topics(index, case_text)` to get candidates. Matching uses whole English words and phrases. Both passage lists use the reference syntax above. Full-corpus tests check every reference and every doctrine link. Some topic passages require source references because the Catholic alignment is still unverified.
+
+The [John variant record](../data/curated/variants.json) reports what was observed in the pinned John XML and README, the manuscript history summarized by the NABRE editorial note, Catholic canonical reception, and doctrinal use. Individual manuscripts and critical editions such as NA28 and UBS6 have the status `not consulted / unavailable`.
+
+## Citation verification
+
+Use `scripture_citation(row)` and `doctrine_citation(entry)` to construct structured citations. Use `variant_citation(record, "textual_authenticity")` with `variants=load_variants(root)` for the recorded scholarly evidence. The variant's Catholic sections are reference notes. Doctrine claims require direct citations to catalog entries, such as *Dei Verbum* 11 and 12. *Misericordia et misera* 1 remains an unverified reference outside the catalog.
+
+The verifier requires an allowed label and validates each citation against local evidence. For Scripture it checks the source location, imported block and source order, text, SHA-256, provenance, and alignment. Pass the requested reference as `verify_claim(db, catalog, claim, reference=reference, canon=canon)` to require that Scripture citations match an occurrence in a direct segment. For doctrine it checks the document, paragraph, official URL, retrieval date, and project summary.
+
+These checks validate references and evidence metadata. Interpreting a passage, judging whether it supports a claim, and deciding how it applies to a particular case require further reasoning.
+
+## Catechism edition basis
+
+The official English Catechism on vatican.va is a translation of the 1994 edition. The 1997 Latin typical edition (editio typica) is the definitive text, and it changed some paragraphs. Each doctrine entry has an `edition_basis` field that states which text the summary was checked against.
+
+- CCC 2483 was checked against the Latin typical edition. The 1994 English text defines a lie with a condition about a person's right to know the truth. The Latin typical edition does not contain this condition. The summary follows the Latin typical edition.
+- The other entries were checked against the official English text only. A full check of every entry against the Latin typical edition is future work.

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "john-7-53-8-11",
+    "passage": "John 7:53–8:11",
+    "retrieved_on": "2026-12-08",
+    "edition_observation": {
+      "summary": "The pinned SBLGNT John XML contains the passage. A double bracket opens at John 7:53 and closes at 8:11. The README records that version 1.2 added the passage on 2023-07-10.",
+      "sources": [
+        {"title": "SBLGNT John XML", "url": "https://github.com/Faithlife/SBLGNT/blob/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml"},
+        {"title": "SBLGNT README, version history", "url": "https://github.com/Faithlife/SBLGNT/blob/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/README.md"}
+      ]
+    },
+    "textual_authenticity": {
+      "label": "SCHOLARLY INTERPRETATION",
+      "summary": "The NABRE editorial note describes the passage as a later insertion in this location. The note reports its absence from early Greek manuscripts and its presence at different locations in later manuscript transmission. This record relies on that scholarly summary. Individual manuscript images and a full critical apparatus were not consulted.",
+      "sources": [
+        {"title": "NABRE editorial note on John 7:53–8:11, USCCB", "url": "https://bible.usccb.org/bible/john/8"}
+      ]
+    },
+    "canonical_status": {
+      "label": "CATHOLIC DOCTRINE",
+      "summary": "The Catholic Church receives this passage as canonical Scripture, as the NABRE note expressly states. The Vatican's Nova Vulgata includes the passage.",
+      "sources": [
+        {"title": "NABRE note on Catholic reception, USCCB", "url": "https://bible.usccb.org/bible/john/8"},
+        {"title": "Nova Vulgata, John 7", "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html#7"},
+        {"title": "Nova Vulgata, John 8", "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html#8"}
+      ]
+    },
+    "doctrinal_authority": {
+      "label": "CATHOLIC DOCTRINE",
+      "summary": "Catholic teaching receives all parts of the canonical books as inspired and reads each passage in the context of Scripture as a whole and the Church's Tradition.",
+      "sources": [
+        {"title": "Second Vatican Council, Dei Verbum 11–12", "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html#11"}
+      ]
+    },
+    "unverified_references": [
+      {
+        "title": "Pope Francis, Misericordia et misera 1",
+        "paragraph": 1,
+        "url": "https://www.vatican.va/content/francesco/en/apost_letters/documents/papa-francesco-lettera-ap_20161120_misericordia-et-misera.html",
+        "status": "unverified reference outside the doctrine catalog"
+      }
+    ],
+    "editions": {
+      "SBLGNT v1.2": "pinned John XML and README consulted",
+      "NA28": "not consulted / unavailable",
+      "UBS6": "not consulted / unavailable",
+      "UBS5": "not consulted / unavailable",
+      "ECM John": "not consulted / unavailable"
+    }
+  }
+]

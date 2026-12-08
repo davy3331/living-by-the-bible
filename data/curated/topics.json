@@ -1,0 +1,128 @@
+[
+  {
+    "id": "work",
+    "keywords": ["work", "job", "employment", "employee", "employer", "wages", "overtime", "overwork", "workload", "shift", "staffing", "labor"],
+    "primary_passages": ["sblgnt:2Th 3:10-13", "sblgnt:Col 3:23-24", "sblgnt:Jam 5:4-6"],
+    "counter_passages": ["Mark 6:30-34", "1 Timothy 5:4-8", "sblgnt:Col 4:1"],
+    "doctrine": [["CCC", 2184], ["CCC", 2288], ["CCC", 2427], ["CCC", 2428], ["CCC", 2430], ["CCC", 2432], ["CCC", 2433], ["CCC", 2434], ["CCC", 2435], ["CCC", 2436]]
+  },
+  {
+    "id": "rest",
+    "keywords": ["rest", "resting", "exhaustion", "fatigue", "sabbath", "sleep", "break", "overworked", "recovery", "burnout"],
+    "primary_passages": ["Mark 6:30-32", "tahot:Exo 20:8-11"],
+    "counter_passages": ["Mark 6:33-34", "sblgnt:Mk 3:1-5"],
+    "doctrine": [["CCC", 2184], ["CCC", 2185], ["CCC", 2186], ["CCC", 2288]]
+  },
+  {
+    "id": "health",
+    "keywords": ["health", "sick", "illness", "injury", "fatigue", "exhausted", "exhaustion", "medicine", "disability", "physical safety", "wellbeing", "well being"],
+    "primary_passages": ["Mark 6:30-32", "sblgnt:1Co 6:19-20"],
+    "counter_passages": ["sblgnt:Lu 10:30-37", "sblgnt:1Tim 4:8"],
+    "doctrine": [["CCC", 1809], ["CCC", 2288], ["CCC", 2289], ["CCC", 2290], ["CCC", 2291]]
+  },
+  {
+    "id": "family-duty",
+    "keywords": ["family", "spouse", "husband", "wife", "parent", "parents", "children", "child", "dependent", "caregiving", "household"],
+    "primary_passages": ["1 Timothy 5:3-8", "sblgnt:Eph 6:1-4"],
+    "counter_passages": ["1 Timothy 5:9-16", "sblgnt:Mt 10:34-39"],
+    "doctrine": [["CCC", 2203], ["CCC", 2206], ["CCC", 2208], ["CCC", 2218], ["CCC", 2228], ["CCC", 2230], ["CCC", 2232]]
+  },
+  {
+    "id": "justice",
+    "keywords": ["justice", "just", "unfair", "fairness", "equity", "rights", "proportionate", "harm", "penalty", "punish"],
+    "primary_passages": ["Exodus 21:23-25", "tahot:Lev 19:15-18", "sblgnt:Jam 5:4-6"],
+    "counter_passages": ["Matthew 5:38-42", "Matthew 18:21-35"],
+    "doctrine": [["CCC", 1807], ["CCC", 2264], ["CCC", 2302], ["CCC", 2304], ["CCC", 2411], ["CCC", 2412], ["CCC", 2446], ["DV", 12], ["DV", 15], ["DV", 16]]
+  },
+  {
+    "id": "retaliation",
+    "keywords": ["retaliation", "retaliate", "revenge", "vengeance", "anger", "hatred", "eye for an eye", "get even"],
+    "primary_passages": ["Matthew 5:38-48", "sblgnt:Ro 12:17-21"],
+    "counter_passages": ["Exodus 21:23-25", "Matthew 18:15-17"],
+    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2303], ["CCC", 2306], ["DV", 12], ["DV", 15], ["DV", 16]]
+  },
+  {
+    "id": "forgiveness",
+    "keywords": ["forgiveness", "forgive", "forgiven", "mercy", "reconciliation", "reconcile", "apology", "resentment", "pardon"],
+    "primary_passages": ["Matthew 18:21-35", "John 7:53–8:11", "sblgnt:Mt 6:14-15"],
+    "counter_passages": ["Matthew 18:15-17", "Luke 19:7-10"],
+    "doctrine": [["CCC", 1459], ["CCC", 1829], ["CCC", 2302], ["CCC", 2487], ["CCC", 2840], ["CCC", 2841], ["CCC", 2842], ["CCC", 2843], ["CCC", 2844], ["CCC", 2845]]
+  },
+  {
+    "id": "restitution",
+    "keywords": ["restitution", "repay", "repayment", "repair", "compensation", "financial loss", "stolen", "defrauded", "refund", "recover losses", "make amends"],
+    "primary_passages": ["Luke 19:1-10", "tahot:Num 5:5-8"],
+    "counter_passages": ["Matthew 18:21-35", "Matthew 5:38-42"],
+    "doctrine": [["CCC", 1459], ["CCC", 2302], ["CCC", 2412], ["CCC", 2487]]
+  },
+  {
+    "id": "truthfulness",
+    "keywords": ["truth", "truthful", "truthfulness", "lying", "lie", "lied", "deception", "deceived", "dishonest", "fraud", "slander", "perjury", "privacy"],
+    "primary_passages": ["sblgnt:Eph 4:25", "sblgnt:Col 3:9-10", "Matthew 5:34-37"],
+    "counter_passages": ["Matthew 18:15-17", "tahot:Pro 11:13"],
+    "doctrine": [["CCC", 1753], ["CCC", 2410], ["CCC", 2464], ["CCC", 2468], ["CCC", 2476], ["CCC", 2477], ["CCC", 2484], ["CCC", 2487], ["CCC", 2488], ["CCC", 2489]]
+  },
+  {
+    "id": "debt",
+    "keywords": ["debt", "debtors", "debts", "loan", "borrow", "borrowed", "lend", "interest", "repay", "creditor"],
+    "primary_passages": ["sblgnt:Ro 13:7-8", "Luke 19:7-10"],
+    "counter_passages": ["Matthew 18:21-35", "tahot:Deu 15:1-11", "Matthew 5:42"],
+    "doctrine": [["CCC", 2410], ["CCC", 2411], ["CCC", 2412], ["CCC", 2449], ["CCC", 2845]]
+  },
+  {
+    "id": "care-for-the-vulnerable",
+    "keywords": ["poor", "poverty", "vulnerable", "hungry", "homeless", "widow", "widows", "orphan", "elderly", "disability", "caregiving", "food insecurity", "prisoner"],
+    "primary_passages": ["sblgnt:Mt 25:34-40", "sblgnt:Lu 10:30-37", "1 Timothy 5:3-8"],
+    "counter_passages": ["1 Timothy 5:9-16", "1 Corinthians 10:23-24"],
+    "doctrine": [["CCC", 1825], ["CCC", 2186], ["CCC", 2208], ["CCC", 2288], ["CCC", 2443], ["CCC", 2444], ["CCC", 2445], ["CCC", 2446], ["CCC", 2447], ["CCC", 2448], ["CCC", 2449]]
+  },
+  {
+    "id": "conscience",
+    "keywords": ["conscience", "guilt", "feel guilty", "moral doubt", "moral conviction", "scruple", "discern", "discernment"],
+    "primary_passages": ["1 Corinthians 10:25-30", "sblgnt:Ro 14:22-23"],
+    "counter_passages": ["1 Corinthians 10:23-24", "1 Corinthians 10:31-33", "sblgnt:Ro 14:13-19"],
+    "doctrine": [["CCC", 1776], ["CCC", 1778], ["CCC", 1782], ["CCC", 1783], ["CCC", 1784], ["CCC", 1785], ["CCC", 1786], ["CCC", 1787], ["CCC", 1789], ["CCC", 1790], ["CCC", 1791], ["CCC", 1793], ["CCC", 1794]]
+  },
+  {
+    "id": "authority",
+    "keywords": ["authority", "authorities", "order", "command", "obedience", "obey", "policy", "supervisor", "government", "rule", "rules"],
+    "primary_passages": ["sblgnt:Ro 13:1-7", "sblgnt:Eph 6:1-4"],
+    "counter_passages": ["sblgnt:Ac 5:27-29", "1 Corinthians 10:23-24"],
+    "doctrine": [["CCC", 1782], ["CCC", 2217], ["CCC", 2242], ["CCC", 2313], ["CCC", 2429], ["DV", 10]]
+  },
+  {
+    "id": "prudence",
+    "keywords": ["prudence", "prudent", "judgment", "discernment", "risk", "uncertain", "uncertainty", "consequences", "decide", "decision", "tradeoff", "tradeoffs"],
+    "primary_passages": ["sblgnt:Lu 14:28-32", "1 Corinthians 10:23-24", "tahot:Pro 15:22"],
+    "counter_passages": ["1 Corinthians 10:25-33", "sblgnt:Jam 4:13-17"],
+    "doctrine": [["CCC", 1750], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1786], ["CCC", 1787], ["CCC", 1806]]
+  },
+  {
+    "id": "legitimate-defense",
+    "keywords": ["self defense", "protect", "protection", "defend", "defense", "aggressor", "threat", "safety"],
+    "primary_passages": ["tahot:Psa 82:3-4", "Exodus 21:23-25"],
+    "counter_passages": ["Matthew 5:38-48", "sblgnt:Ro 12:17-21"],
+    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2306], ["CCC", 2308], ["CCC", 2309], ["CCC", 2312], ["CCC", 2313], ["DV", 12]]
+  },
+  {
+    "id": "moral-action",
+    "keywords": ["intention", "motive", "means", "moral choice", "moral act", "consequences", "circumstances", "pressure", "coercion"],
+    "primary_passages": ["sblgnt:Ro 3:5-8", "sblgnt:Mt 6:1-4"],
+    "counter_passages": ["1 Corinthians 10:23-24", "sblgnt:Jam 4:17"],
+    "doctrine": [["CCC", 1750], ["CCC", 1751], ["CCC", 1752], ["CCC", 1753], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1789]]
+  },
+  {
+    "id": "virtue",
+    "keywords": ["virtue", "virtues", "character", "integrity", "temperance", "fortitude", "moderation", "courage", "patience", "charity"],
+    "primary_passages": ["sblgnt:Gal 5:22-26", "sblgnt:Php 4:8-9"],
+    "counter_passages": ["sblgnt:Jam 1:22-25", "sblgnt:1Co 13:1-3"],
+    "doctrine": [["CCC", 1803], ["CCC", 1804], ["CCC", 1805], ["CCC", 1806], ["CCC", 1807], ["CCC", 1808], ["CCC", 1809], ["CCC", 1810], ["CCC", 1813], ["CCC", 1822], ["CCC", 1825], ["CCC", 1829]]
+  },
+  {
+    "id": "scripture-interpretation",
+    "keywords": ["textual variant", "textual criticism", "variant reading", "textual authenticity", "manuscript", "manuscripts", "canon", "canonical", "interpretation", "old testament", "new testament", "bible translation"],
+    "primary_passages": ["John 7:53–8:11", "sblgnt:2Tim 3:14-17"],
+    "counter_passages": ["John 8:12-13", "sblgnt:Mt 5:17-20"],
+    "doctrine": [["DV", 9], ["DV", 10], ["DV", 11], ["DV", 12], ["DV", 15], ["DV", 16]]
+  }
+]
