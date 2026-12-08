@@ -1,10 +1,3 @@
-$ livingbible ask < case.txt
-
-Case text:
-I am a telecom engineer. I restore connectivity for many people when the network fails. My employer, a private company, keeps pushing me into chronically dangerous workloads, often 70 hours a week. I need the income because I have a wife and two children. I feel guilt when I go home while outages remain. Should I keep working these hours?
-
-====================================================================================================
-
 LIVING BY THE BIBLE — study and decision support
 This tool does not speak for God, does not act as a priest, and does not give binding moral verdicts. It organizes evidence to help you form your own conscience. You make the decision.
 
@@ -302,9 +295,9 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   Option 6 [AI INFERENCE]: Form your conscience: read the sources in context and talk with a priest
     or a wise adviser. Benefits: A better-informed judgment (CCC 1783-1785). Costs: Takes time. Fits
     when: You feel guilt or doubt.
-  [UNCERTAINTY] No passage or doctrine paragraph in the local sources gives a direct rule for this
-    specific choice. The sources give principles. The decision requires prudent judgment, and
-    reasonable people can decide differently.
+  [UNCERTAINTY] The curated direct-rule list of this tool did not match a direct rule for this
+    choice. The local corpus was not fully searched for a direct rule. A direct rule can still
+    exist.
   [AI INFERENCE] Recommendation (a suggestion for your own judgment, not a command): choose an
     option that respects every duty listed above in proportion to its weight, avoids any act that is
     wrong in itself, and does not depend on neglecting your health or your family. A practical first
@@ -347,23 +340,65 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   [UNCERTAINTY] Local corpus: TAHOT, SBLGNT, and Swete at pinned commits. See
     docs/coverage-matrix.json for per-book coverage and gaps. Complete 73-book verse alignment is
     not verified.
-  Sources and links:
-    - sblgnt:2Th 3:10-13: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:Col 3:23-24: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
-    - 1 Timothy 5:3-8: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
-    - sblgnt:Eph 6:1-4: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Ro 14:22-23: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
-    - Mark 6:30-32: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
-    - Mark 6:30-34: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
-    - 1 Timothy 5:9-16: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+  Cited verses with full SHA-256 content hashes, licenses, and source file URLs:
+    - sblgnt:2Th 3:10  4c26ab4adff470ecdd6cb7d4251873fcc5b0d315e8bb2ed66d3e037af8afd8e3  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:11  78fc1116a30dc709cd2aef224479317ad38422b6321eb486a10c98f5c76d624e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:12  1b9ae8126f45b1448771fc0e067b94383794f00433ca5e9e4bc0c267f35c512d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:13  5b1b2ebb082baefe0b2544c7602cbe8cddbc946688ed4ae83e75a5e7ab1e40bf  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:8  8858697742bd403eb1ffd49fa71cd4377bd0c298fa598be7fca1d0b17bfbbfef  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:9  8cbdbe777baa8793f46749f59a6c340267eb7ed89a32635181c94e068ff2f44b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:14  a4a5635cb783b4a3982fb15d2f968303283117e9e94d6392aaba90b155da719a  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:2Th 3:15  cb31f55f98aa62c5be2dc0a774b2212973a2ce96da936db9eda9bc2e56a7fa78  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
+    - sblgnt:Col 3:23  823e32d4822c8787144dd061e9ec6cc4e6092fbb34558f35f879d7f48c3badab  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:Col 3:24  681771ffa1255a70d835d47e1f65114582b6b2e096ff2a668233d4f731f472d7  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:Col 3:21  30c77203848e293ac86771fe554557ab8df56be8ce13dbc9b4dbec0dd38fa8e4  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:Col 3:22  de389e17e362c79ae4a4b496c7f1784363b3003479eb9a74a65e95bd6dfc934c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:Col 3:25  6bdf90d0475149bad6aef9269aaab886deb54e9d48313bafc9da74b6615831ae  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:Col 4:1  c308fa8d5ba3415811687232c70a80599524bfcaae3782818c5b2379f33dc7cd  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Col.xml
+    - sblgnt:1Tim 5:3  18a6743b063548fcee3720e8c4ecd4b2d905b88a01e0982a85c614ff163de860  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:4  759f0e5a966d98998437fd92dd3ea8e0335e144a829ee451f6dfc550a3334e16  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:5  4bd93655865cd8070943d8ad6b5228755282ece89166636736c58211189bda59  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:6  b1d57e8f39fa8787ea56159c29c8dc3b4aa2e8dffad7298e119002716fdfc9c1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:7  5898253ae37896f7548cc519497654aaed914eb72ea4ceebaf75a9c118a3d29e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:8  3c095f4f32f028da95f59dcdd789efef7c7fb2b0885e3ccf03da131c88f90158  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:1  d271ae2de52f4823e82325b18e0e246d36b8df6c06bcae2f80fe9b1bab966bef  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:2  766825a586c67694da6c2b9deccd69635a338a28ac9b5d43a0b2f248ba807412  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:9  6d22d28045cba975c6c6bf51ddc22c0d42c558c34f02a34bae67ffc6bfaabdf1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:10  dda229ecf7a120679a67771014152fe4284a647e15eafd08662f855abd8250d2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:Eph 6:1  e4c100717e666b6f3a05796db13e1f3052829a7f372b2a41fb6a5e170be0490c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 6:2  9339b5d58e2d5ee4037c08c4317939d471ac1079c13c79ea7e0188132714892b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 6:3  0029617124cf42033bd8b1fa4a65a5d8774c0dde78def047bcb507d312a3fd5b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 6:4  7ef572debc2d4a2b0671bad9d93b23bdc689163398548d4a97bba939f0732a45  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 5:32  4cab36df4b60c950f59d64a516c390ed276977e54181c6ceb906143909ad300c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 5:33  62adaa40a6f5a8e03ec6a9a67ea043866f8fb1394616d32dd1c66e16b7e8b6c0  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 6:5  a6817b5e1ab63c61eaddfc2c32b277cbbeed254e9f6b838d443f7cea4a2f652f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Eph 6:6  2da9501f4ab0589c78707eff54380691c027e23ddaf3bd9b76f5d26ee409b698  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
+    - sblgnt:Ro 14:22  13b65cd720d91923f91ab63106d2a6c550c38ead3bfe2386beffa401c9195ab5  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 14:23  61cbf649f118e96d33de7bb2361118b66765bebb199788249a999db02e7e44d3  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 14:20  37bad7e839acb4409340efc108cbf9769b55e696c79fd9af4670a0787eebef35  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 14:21  0f1aa5907cc98e8279578212cf47c7a439f7e6389abd0f67721436b4d4327aaf  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 15:1  0da42dfd6e90ba584363b4128eda1ae96c8e62372b043a62260ecddd256abb18  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 15:2  10ff1d9e1de012958a31c0636df051d76fbf9805a024472168c25d8e6a4ecec9  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Mk 6:30  451a6213108a52193b0e906743857aa9708df3d6d1fa1d00ffd07ecb4b69ee3a  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:31  49e57742470be9a47652f4baa2e9c24bf309ef17525ee46023372b71934772b4  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:32  fc10a3bb0fb9ec57033058ad2ae184ea4aef53f5489a7cb7880103df270e6698  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:28  ae213bc02f9fe6755ed1ce88657a8c41228f8e1e5835501e441584ce8a8a5f4f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:29  9ef29316c08f86296b13637f08310d8e9cfae1850b77b84eba9f50dfe633c189  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:33  45c5bee680027d3fcc344c919637bfac9ec11837959665eb295d457a50a08e5e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:34  a7c79430ac00e6944b813bf77c841bdb4d8a4bc27bf232c814a06ce6257633b3  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:35  597adf9ed1943834ce95565ee7e5e2600927cd3779a09d50f2528239f3a6fad2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:Mk 6:36  dc11a7b0f45cc7fcef2626da70a2827423d83c3b9bd3d26bd6ffaa61f686682e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Mark.xml
+    - sblgnt:1Tim 5:11  d9e3b0915b979193e88b18257ebd52bd715d5dfc19f7c972106fb29c5ca41462  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:12  9d4b81566c403f4fac893ae34b20324acb5bbceba92725212f623bea15256e2b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:13  45ca5b8307672138793fef1056b01315c7b48c9c56508db8f18b10ba2c495288  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:14  04e66ae731f7f507b4310a6dfb7a48b412796ee0cd0f950fb349af813418524f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:15  f1411ba33eff3a716f7983f94c16417fac584a68a795b1999039022dbb89e632  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:16  22acc75a53a77d05e3ba3f17fd62a5b927360dd580ed29a2cec73be9df8a4817  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:17  5869c99a8deace2965d6fb20fd2a9ce22a68ac9844b352e38ddd0fc090a7ab4e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:18  c68030f693656423082d8535ecef27b3bf7fc55ac1ec3758b6695e4c5d7df285  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+  Scripture source revisions:
+    - sblgnt: SBL Greek New Testament v1.2, revision 1c804c41b98a92f4d3be04260d2e03e4cf7654fc
+  Doctrine links:
     - Catechism of the Catholic Church 2184:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.html
     - Catechism of the Catholic Church 2288:

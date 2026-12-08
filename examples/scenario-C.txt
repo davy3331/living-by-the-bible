@@ -1,10 +1,3 @@
-$ livingbible ask < case.txt
-
-Case text:
-Is the story of the woman caught in adultery in John 7:53–8:11 really part of the Bible? A friend says the oldest manuscripts do not have it. Can I still use it to argue that no one should ever judge?
-
-====================================================================================================
-
 LIVING BY THE BIBLE — study and decision support
 This tool does not speak for God, does not act as a priest, and does not give binding moral verdicts. It organizes evidence to help you form your own conscience. You make the decision.
 
@@ -137,9 +130,9 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   Option 1 [AI INFERENCE]: Read the passage in its full context and with the Church's
     interpretation. Benefits: Avoids isolated proof-texts (DV 12). Costs: Takes study. Fits when: A
     passage seems to conflict with another passage.
-  [UNCERTAINTY] No passage or doctrine paragraph in the local sources gives a direct rule for this
-    specific choice. The sources give principles. The decision requires prudent judgment, and
-    reasonable people can decide differently.
+  [UNCERTAINTY] The curated direct-rule list of this tool did not match a direct rule for this
+    choice. The local corpus was not fully searched for a direct rule. A direct rule can still
+    exist.
   [AI INFERENCE] Recommendation (a suggestion for your own judgment, not a command): choose an
     option that respects every duty listed above in proportion to its weight, avoids any act that is
     wrong in itself, and does not depend on neglecting your health or your family. A practical first
@@ -171,13 +164,36 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   [UNCERTAINTY] Local corpus: TAHOT, SBLGNT, and Swete at pinned commits. See
     docs/coverage-matrix.json for per-book coverage and gaps. Complete 73-book verse alignment is
     not verified.
-  Sources and links:
-    - John 7:53–8:11: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
-    - sblgnt:2Tim 3:14-17: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
-    - John 8:12-13: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+  Cited verses with full SHA-256 content hashes, licenses, and source file URLs:
+    - sblgnt:Jn 7:53  e43e46fd0c1f99e9afdbba07abbab0ce9ac458b187dcd9b6de5aeb40efa0d9c7  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:1  242eaca1d85291880b3d9de822352d8d31d7487b6532efee54b25b4fde9ce8aa  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:2  578c8dbff0d466cbae9476b82157bbd53f1c7e7a1c383519590f96dcca8ebe9e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:3  281470dd1c7f789f6b5807b130e6f2c6fb1e3728558559b1bc8b93a698837edf  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:4  1fa1195a56167b9c368dbb847ea817376fd33398185d894130a9d997aa0d1c59  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:5  3f1f7b36ccad9d83ffc377e641c7394572d3511be3b8a25cea6a869205a1c83e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:6  2906822cef72120bb2a9d177f3f93f0e87ad9801209207486f723336dab2863c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:7  86fac814fe258682c524538921c8d986f97bd4ea2f78d1ad0800c6698e649562  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:8  5c8572edb301490eb11d65af9cdcf9773dadbcd97db6f4932657e9799820c75f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:9  989ab28668de39e587dbc3650f02017896790e520f715563540389a53b8f8634  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:10  e3fcb305cfbbe5f5b0e78bde14b217ff9735116f402af942c1a812e14543b782  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:11  52e2a39b5c726d15c390d7eac51a44d7bc61543b76b6741b97c73191e2848df2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 7:51  2cc0ab26d143da8fb51d2c97c5e5516410bc1cd16b07e06eec941a7eebe226c0  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 7:52  258e2fc9ceb601c2e299a084ecc3f0effd29fb0beea7407e5896c323eda836e4  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:12  b7c0b5fbb44b757bfbe63dbca1aeffeb63df49fd53ed0fcca42d8006f493eed2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:13  7c0a8d3df029006ed008c7a143a46d87eebc6ea95ac2db24eaa47614d57c969b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:2Tim 3:14  6a981aabab71761fc91e5bca24df0898e4b560002ba6d97cd05c718221d11af1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 3:15  d329b47df3b1a76731afac7bd209ed4008d11eb6a6359e57b6a6255319d7a801  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 3:16  d0b86cd3da73b2abee9f8a13f605b1ee92fb3b8d6f561ba4ac7a14eb4d980aca  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 3:17  cb0badaa25d5d52a19beb802024fbffb68e539c04010be5383a68cace2ce0a7b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 3:12  f1ddac2075c34d3d5643575441103bd4fabf9bbdb4f89a7aa9553d0e2b8bf902  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 3:13  c849e4e3ada13ef186f51b390dde05fc4f5478e4c0a7a0fb3d29dbbba23917a6  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 4:1  06ed205a8303df7f35b16900a0e75f5b72494d18efbb8647bc3466dd42e2cb0a  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:2Tim 4:2  127e798b687caa8d1561d8da7c852d2de435f92b9e4727129e7016a5119305b5  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Tim.xml
+    - sblgnt:Jn 8:14  a678c6a1bdf19725e1f445a4070952aa50717819dc829556b3eb873772790530  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+    - sblgnt:Jn 8:15  ce4c244c26775cbbc12e2df9f6beff94b8d96cf4fb300758f9c979f34c48beb2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/John.xml
+  Scripture source revisions:
+    - sblgnt: SBL Greek New Testament v1.2, revision 1c804c41b98a92f4d3be04260d2e03e4cf7654fc
+  Doctrine links:
     - Dei Verbum 11:
       https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html#11
     - Dei Verbum 12:

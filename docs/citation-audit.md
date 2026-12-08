@@ -1,10 +1,10 @@
-# Citation audit (S5)
+# Citation audit
 
-Date: 2026-12-08. Auditor: Claude Code (stage owner after the Codex credits ran out). Reviewer: Antigravity (agy).
+Codex reran the automated audit on 2026-12-08 for the S6 examples. The manual checks below are from S5. Claude Code performed those checks and Antigravity reviewed them.
 
 ## Part 1: complete automated re-check
 
-Every Scripture citation in the five example scenarios (A–E) was re-checked by a separate script (not by `verify_claim`). For each cited verse row the script did two checks:
+The S5 audit script checked each distinct Scripture citation in the regenerated examples A–E. It checked two properties for every cited verse row.
 
 1. The citation's text, content hash, and source reference equal the row read directly from `data/corpus.sqlite` with SQL.
 2. The cited text (whitespace removed) appears in the printed example file `examples/scenario-X.txt`.
@@ -12,13 +12,13 @@ Every Scripture citation in the five example scenarios (A–E) was re-checked by
 | Scenario | Cited verse rows | Failures |
 |---|---|---|
 | A | 55 | 0 |
-| B | 54 | 0 |
+| B | 61 | 0 |
 | C | 26 | 0 |
 | D | 83 | 0 |
 | E | 69 | 0 |
-| Total | 287 | 0 |
+| Total | 294 | 0 |
 
-The cited verse rows include context verses. The full per-row table is in [`citation-audit-table.md`](citation-audit-table.md).
+The cited verse rows include context verses. S6 added counter-evidence in Scenario B. S6 also checked that the printed evidence audit includes each verse's source reference and full 64-character SHA-256 content hash, plus the full revision of each source used. See the [per-row audit table](citation-audit-table.md).
 
 Limit of Part 1: it proves that the output quotes the local database exactly. It does not prove that the local database is the correct text of the edition. Part 2 checks this for a sample.
 
@@ -37,7 +37,7 @@ The following passages were read by hand in the output, and their words were com
 | C | John 8:11 | SBLGNT | Reads "κρίνω". NA28 was not consulted for comparison. |
 | D | Luke 19:8 | SBLGNT | Matches. |
 
-Scenario E was not spot-checked by hand. It is covered by Part 1 only.
+Scenario E and the new Scenario B citations received the automated checks in Part 1.
 
 ## Doctrine references
 

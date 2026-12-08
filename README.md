@@ -18,7 +18,7 @@ Authority labels: `SCRIPTURE`, `CATHOLIC DOCTRINE`, `SCHOLARLY INTERPRETATION`, 
 ## Requirements
 
 - Python 3.12 or later. The core runtime and the tests use only the standard library.
-- Network access only for `fetch` (one time). Analysis runs offline; a socket guard blocks network use during `ask`.
+- `fetch` uses the network to obtain sources. A socket guard blocks connections during retrieval and deliberation. An optional provider can connect after offline deliberation finishes.
 
 ## Setup
 
@@ -56,8 +56,8 @@ Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 ## Privacy
 
 - The default mode is offline and deterministic. Your case text does not leave your computer.
-- History is off by default. `--save` stores the session in a local SQLite file (`$LIVINGBIBLE_HOME` or `~/.local/share/livingbible/history.sqlite`, file mode 0600). Use `history delete` or `history purge` to remove it.
-- The optional external provider (`--provider anthropic`) sends your case text to the Anthropic API. It runs only with `--allow-external`, and the tool prints a notice first. Install it with `pip install -e '.[anthropic]'`.
+- History is off by default. `--save` stores the session in `history.sqlite` in `$LIVINGBIBLE_HOME` or `~/.local/share/livingbible/` (file mode 0600). The corpus database cannot be used for history. Use `history delete` or `history purge` to remove stored sessions.
+- With `--provider anthropic --allow-external`, the tool finishes offline deliberation and prints a data-transmission notice before sending your case text and verified claims with their IDs to the Anthropic API. Install the optional provider with `pip install -e '.[anthropic]'`.
 
 ## Sources and licenses
 
@@ -78,12 +78,16 @@ The suite uses small fixtures and does not need the network. The acceptance test
 
 ## Known limitations
 
+- Safety triage and topic, reference, and care-subject detection use deterministic English heuristics with class-level rules that can still miss unusual wording, and an independent evaluation set is future work.
 - **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. A full English translation layer is an open decision.
-- **Psalm numbering.** Most Psalm verses are aligned only at chapter level. A Catholic-numbered reference such as `Psalms 82:3` can return no text. Use a source reference such as `tahot:Psa 82:3`.
-- **Keyword matching.** Topic recognition uses curated keywords and phrases, not language understanding. Unusual wording can miss a topic or match a wrong one.
-- **Safety triage** uses phrase lists. It can give false positives (use `--i-am-safe` when you are not in danger) and can miss indirect descriptions of danger.
+- **Psalm numbering.** Most Psalm verses lack verified verse alignment. For Catholic-numbered references with only chapter alignment, the tool reports the gap and suggests available source references. For example, `Psalms 82:3` suggests `tahot:Psa 82:3` and `swete:27 81:3`. The equivalence of those verse labels is unverified.
+- **Curated rules and topics.** Topic recognition uses English keywords and phrases. Unusual wording can miss a topic or match a wrong one. A direct rule can exist even when the curated list has no match.
+- **Safety triage** uses English phrases and runs before corpus or provider setup. It can flag quotations or past events and can miss indirect descriptions of danger.
+- Hypothetical questions that contain "rape" or "threatens to kill" trigger urgent guidance as a safety precaution.
+- Safety triage is deliberately conservative and can mark ordinary sentences such as "My partner is punching a bag." as urgent when they mention violence near a person word, so use `--i-am-safe` to continue when you are safe.
+- Care-subject detection can miss some phrasings. When it cannot identify the person who needs care, it uses "the family member who needs care".
 - **Comparison editions not consulted:** NA28, UBS6, BHS, BHQ, the Dead Sea Scrolls, and the Göttingen Septuagint.
-- **The external provider was not tested live**; it is tested with a fake SDK only.
+- **External summaries.** The model must refer to evidence only by existing claim IDs in square brackets, such as `[C3]`. The tool removes summaries that contain unknown IDs, book names or abbreviations, restricted source terms, or numeric patterns that could be references. The evidence audit records the reason. A displayed summary is labeled `AI INFERENCE`. Its meaning is unverified against the sources, and the verified claims take precedence. Provider tests use simulated responses. Live behavior is unverified.
 - The curated doctrine catalog is small (selected CCC and Dei Verbum paragraphs).
 
 See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation check.
@@ -92,7 +96,7 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 
 1. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
 2. An English reading layer from a license-compatible translation (owner decision).
-3. A larger, audited doctrine catalog (for example Compendium, Gaudium et Spes, Catholic social teaching).
+3. A larger, audited doctrine catalog. The theft topic uses Scripture alone. CCC 2401, 2408, and 2409 are missing from the local catalog. Verify those paragraphs before adding them with the existing CCC 2412.
 4. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
 5. Textual-variant data beyond the SBLGNT apparatus.
 6. A live, opt-in test of the external provider.

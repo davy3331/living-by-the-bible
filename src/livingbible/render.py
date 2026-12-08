@@ -14,6 +14,8 @@ SECTIONS = [
 
 DISCLAIMER = ("This tool does not speak for God, does not act as a priest, and does not give binding moral verdicts. "
               "It organizes evidence to help you form your own conscience. You make the decision.")
+SUMMARY_NOTICE = ("Model summary (AI INFERENCE). It is not verified against the sources. "
+                  "If it differs from the verified claims, the verified claims take precedence.")
 
 
 def _wrap(text, indent="  "):
@@ -21,8 +23,29 @@ def _wrap(text, indent="  "):
                          break_long_words=False, break_on_hyphens=False)
 
 
-def _claim_line(claim):
-    return _wrap(f"[{claim['label']}] {claim['text']}")
+def _claim_line(claim, *, show_id=False):
+    prefix = f"[{claim['id']}] " if show_id else ""
+    return _wrap(f"{prefix}[{claim['label']}] {claim['text']}")
+
+
+def _scripture_audit(claims):
+    verses, sources = {}, {}
+    for claim in claims:
+        for c in claim["citations"]:
+            if c["kind"] != "scripture":
+                continue
+            reference = "{source_id}:{source_book} {source_chapter}:{source_verse}".format(**c)
+            verses[reference, c["content_hash"], c["url"], c["license"]] = None
+            source = c["source_id"], c["edition"], c["revision"]
+            sources[source] = None
+    lines = []
+    if verses:
+        lines.append(_wrap("Cited verses with full SHA-256 content hashes, licenses, and source file URLs:"))
+        lines += [f"    - {ref}  {digest}  {license_id}  {url}" for ref, digest, url, license_id in verses]
+        lines.append(_wrap("Scripture source revisions:"))
+    for source_id, edition, revision in sources:
+        lines.append(_wrap(f"- {source_id}: {edition}, revision {revision}", "    "))
+    return lines
 
 
 def render_text(result):
@@ -33,6 +56,7 @@ def render_text(result):
         if not result["analysis_shown"]:
             return "\n".join(lines) + "\n"
     claims = result["claims"]
+    summary = result.get("model_summary")
     for key, title in SECTIONS:
         lines += [title, "-" * len(title)]
         if key == "facts":
@@ -58,7 +82,7 @@ def render_text(result):
             for n, option in enumerate(result["options"], 1):
                 lines.append(_wrap(f"Option {n} [AI INFERENCE]: {option['title']}. Benefits: {option['benefits']} "
                                    f"Costs: {option['costs']} Fits when: {option['fits_when']}"))
-        lines += [_claim_line(c) for c in claims if c["section"] == key]
+        lines += [_claim_line(c, show_id=bool(summary)) for c in claims if c["section"] == key]
         if key == "evidence_audit":
             audit = result["audit"]
             lines.append(_wrap(f"Claims verified against the local database and catalog: {audit['claims_verified']}. "
@@ -67,17 +91,15 @@ def render_text(result):
                 lines.append(_wrap(f"- removed {removed['id']}: {'; '.join(removed['errors'])}", "    "))
             lines.append(_wrap("[UNCERTAINTY] Not consulted: " + "; ".join(audit["not_consulted"]) + "."))
             lines.append(_wrap("[UNCERTAINTY] " + audit["corpus_note"]))
-            lines.append(_wrap("Sources and links:"))
-            for p in result["scripture"]:
-                for w in p.get("witnesses", []):
-                    lines.append(_wrap(f"- {p['reference']}: {w['edition']}, revision {w['revision'][:12]}, "
-                                       f"{w['license']}, {w['url']}", "    "))
+            lines.extend(_scripture_audit(claims))
+            lines.append(_wrap("Doctrine links:"))
             for d in result["doctrine"]:
                 lines.append(_wrap(f"- {d['document']} {d['paragraph']}: {d['url']}", "    "))
+            if reason := audit.get("model_summary_removed_reason"):
+                lines.append(_wrap(f"The model summary was removed. {reason}"))
             lines.append(_wrap(f"Network used during analysis: {'yes' if audit['network_used'] else 'no'}. "
                                f"Mode: {result['mode']}."))
         lines.append("")
-    if result.get("model_summary"):
-        title = "Model-written summary (optional external provider)"
-        lines += [title, "-" * len(title), _claim_line(result["model_summary"]), ""]
+    if summary:
+        lines += [SUMMARY_NOTICE, _claim_line(summary), ""]
     return "\n".join(lines) + "\n"

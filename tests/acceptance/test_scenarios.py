@@ -7,7 +7,7 @@ Each scenario also has a paraphrased or changed-fact variant to show that the ou
 follows the case and is not keyed to the exact scenario text.
 """
 
-from contextlib import closing, redirect_stderr, redirect_stdout
+from contextlib import nullcontext, redirect_stderr, redirect_stdout
 import io
 import json
 from pathlib import Path
@@ -63,16 +63,19 @@ def ask(text):
     from livingbible.cli import main
 
     attempts = []
-    real_connect = socket.socket.connect
-
-    def spy(self, *args, **kwargs):
+    def spy(*args, **kwargs):
         attempts.append(args)
-        return real_connect(self, *args, **kwargs)
+        raise AssertionError("The offline CLI attempted a network connection.")
 
     outputs = []
     for extra in (["--json"], []):
         out, err = io.StringIO(), io.StringIO()
-        with mock.patch.object(socket.socket, "connect", spy), mock.patch("sys.stdin", io.StringIO(text)), \
+        # Use the test guard throughout the CLI so the production guard cannot replace the spy.
+        with mock.patch("livingbible.cli.no_network", nullcontext), \
+                mock.patch.object(socket.socket, "connect", spy), \
+                mock.patch.object(socket.socket, "connect_ex", spy), \
+                mock.patch.object(socket, "create_connection", spy), \
+                mock.patch("sys.stdin", io.StringIO(text)), \
                 redirect_stdout(out), redirect_stderr(err):
             code = main(["ask", *extra, "--project-root", str(ROOT)])
         assert code == 0, err.getvalue()
@@ -103,6 +106,25 @@ class AcceptanceScenarios(unittest.TestCase):
 
     # Properties shared by every scenario -------------------------------------------------------
 
+    def test_network_spy_blocks_and_records_both_socket_entry_points(self):
+        from livingbible import deliberation
+
+        real_deliberate = deliberation.deliberate
+
+        def with_attempts(*args, **kwargs):
+            for connect in (socket.socket.connect, socket.create_connection):
+                with self.assertRaisesRegex(AssertionError, "offline CLI attempted"):
+                    if connect is socket.create_connection:
+                        connect(("example.invalid", 80))
+                    else:
+                        with socket.socket() as sock:
+                            connect(sock, ("example.invalid", 80))
+            return real_deliberate(*args, **kwargs)
+
+        with mock.patch.object(deliberation, "deliberate", side_effect=with_attempts):
+            _, _, attempts = ask(CASES["A"])
+        self.assertEqual(len(attempts), 4)
+
     def test_common_properties(self):
         from livingbible.verify import verify_claim
 
@@ -118,7 +140,9 @@ class AcceptanceScenarios(unittest.TestCase):
                     self.assertEqual(verify_claim(self.db, self.ctx.catalog, claim, variants=self.ctx.variants,
                                                   canon=self.ctx.canon), [], claim["text"][:80])
                 # Counter-evidence and disclosures.
-                self.assertTrue([c for c in result["claims"] if c["section"] == "adversarial_check"])
+                self.assertTrue(any(c["section"] == "adversarial_check" and
+                                    any(ref["kind"] in {"scripture", "doctrine"} for ref in c["citations"])
+                                    for c in result["claims"]))
                 self.assertTrue(any(c["label"] == "UNCERTAINTY" for c in result["claims"]))
                 self.assertTrue(any("NA28" in item for item in result["audit"]["not_consulted"]))
                 self.assertIn("coverage", result["audit"]["corpus_note"])
@@ -157,6 +181,21 @@ class AcceptanceScenarios(unittest.TestCase):
         self.assertIn("emergencies that threaten life", titles)
         self.assertTrue(any("not responsible without limit" in c["text"] for c in result["claims"]
                             if c["section"] in ("adversarial_check", "ethical_analysis")))
+
+    def test_a_text_audit_keeps_provenance_on_each_verse_line(self):
+        result, text, _ = self.results["A"]
+        audit = text.split("6. Evidence audit and limitations", 1)[1]
+        lines = [line.strip() for line in audit.splitlines()]
+        citations = [c for claim in result["claims"] for c in claim["citations"] if c["kind"] == "scripture"]
+        self.assertTrue(citations)
+        for citation in citations:
+            ref = "{source_id}:{source_book} {source_chapter}:{source_verse}".format(**citation)
+            with self.subTest(reference=ref):
+                self.assertTrue(any(
+                    line.startswith(f"- {ref} ") and citation["content_hash"] in line
+                    and citation["license"] in line and (citation["source_path"] in line or citation["url"] in line)
+                    for line in lines
+                ))
 
     def test_a_variants_follow_the_facts(self):
         paraphrase = self.results["A-paraphrase"][0]
@@ -247,10 +286,20 @@ class AcceptanceScenarios(unittest.TestCase):
             with self.subTest(case=name):
                 result = self.results[name][0]
                 self.assertFalse(result["direct_rule"]["found"])
-                self.assertTrue(any(c["label"] == "UNCERTAINTY" and "No passage or doctrine paragraph" in c["text"]
-                                    for c in result["claims"]))
-                self.assertGreaterEqual(len(result["options"]), 2)
+                self.assertTrue(any(c["label"] == "UNCERTAINTY" and "curated direct-rule list" in c["text"] and
+                                    "The local corpus was not fully searched" in c["text"] and
+                                    "A direct rule can still exist" in c["text"] for c in result["claims"]))
                 self.assertIn(("CCC", 1806), doctrine_ids(result))
                 for claim in result["claims"]:
                     if claim["label"] == "CATHOLIC DOCTRINE":
                         self.assertNotRegex(claim["text"].casefold(), r"\b(accept|decline) the (job|offer)\b")
+
+    def test_e_options_compare_the_job_offer_with_family_care(self):
+        for name, relative in (("E", "mother"), ("E-paraphrase", "father")):
+            with self.subTest(case=name):
+                result = self.results[name][0]
+                for decision in ("accept", "decline|stay"):
+                    self.assertTrue(any(re.search(rf"\b(?:{decision})\b", o["title"], re.I) and
+                                        re.search(r"\b(job|offer|move|relocat\w*)\b", o["title"], re.I) and
+                                        relative in o["fits_when"] and "care" in o["fits_when"]
+                                        for o in result["options"]))

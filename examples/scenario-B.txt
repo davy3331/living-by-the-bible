@@ -1,17 +1,10 @@
-$ livingbible ask < case.txt
-
-Case text:
-Exodus 21:23-25 says eye for eye and tooth for tooth, but Matthew 5:38-42 says to turn the other cheek. How do these fit together? If someone attacks my family, may I defend them, or must I never resist?
-
-====================================================================================================
-
 LIVING BY THE BIBLE — study and decision support
 This tool does not speak for God, does not act as a priest, and does not give binding moral verdicts. It organizes evidence to help you form your own conscience. You make the decision.
 
 1. Question and relevant facts
 ------------------------------
-  Topics recognized: legitimate-defense (defend, attack, attacks), retaliation (eye for eye, tooth
-    for tooth, turn the other cheek), family-duty (family)
+  Topics recognized: retaliation (eye for eye, tooth for tooth, turn the other cheek),
+    legitimate-defense (defend them, attacks my family), family-duty (family)
   Passages you named: Exodus 21:23-25, Matthew 5:38-42
   Proposed actions: If someone attacks my family, may I defend them, or must I never resist?
   [UNCERTAINTY] Details that could change the analysis:
@@ -76,17 +69,6 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   [AI INFERENCE] Context of Matthew 5:38-42: This is part of the Sermon on the Mount. It addresses
     personal retaliation. Catholic teaching does not read it as a prohibition of legitimate defense
     of others or of the work of public justice (see CCC 2263-2265).
-  [SCRIPTURE] tahot:Psa 82:3-4 — TAHOT (Hebrew/Aramaic, Leningrad Codex basis): [82:3] שִׁפְטוּ־דַ֥ל
-    וְיָת֑וֹם עָנִ֖י וָרָ֣שׁ הַצְדִּֽיקוּ׃ [82:4] פַּלְּטוּ־דַ֥ל וְאֶבְי֑וֹן מִיַּ֖ד רְשָׁעִ֣ים
-    הַצִּֽילוּ׃
-  [SCRIPTURE] Surrounding verses of tahot:Psa 82:3-4 (context, not the cited passage itself): [tahot
-    82:1] אֱֽלֹהִ֗ים נִצָּ֥ב בַּעֲדַת־אֵ֑ל בְּקֶ֖רֶב אֱלֹהִ֣ים יִשְׁפֹּֽט׃ [tahot 82:2] עַד־מָתַ֥י
-    תִּשְׁפְּטוּ־עָ֑וֶל וּפְנֵ֥י רְ֝שָׁעִ֗ים תִּשְׂאוּ־סֶֽלָה׃ [tahot 82:5] לֹ֤א יָֽדְע֨וּ׀ וְלֹ֥א
-    יָבִ֗ינוּ בַּחֲשֵׁכָ֥ה יִתְהַלָּ֑כוּ יִ֝מּ֗וֹטוּ כָּל־מ֥וֹסְדֵי אָֽרֶץ׃ [tahot 82:6]
-    אֲֽנִי־אָ֭מַרְתִּי אֱלֹהִ֣ים אַתֶּ֑ם וּבְנֵ֖י עֶלְי֣וֹן כֻּלְּכֶֽם׃
-  [AI INFERENCE] Reading aid for tahot:Psa 82:3-4 (project summary, not a translation): Give justice
-    to the weak and the orphan. Defend the rights of the poor and the needy. Rescue the weak and the
-    needy from the power of the wicked.
   [SCRIPTURE] Matthew 5:38-48 — SBLGNT (Greek New Testament): [5:38] Ἠκούσατε ὅτι ἐρρέθη· Ὀφθαλμὸν
     ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος. [5:39] ἐγὼ δὲ λέγω ὑμῖν μὴ ἀντιστῆναι τῷ πονηρῷ· ἀλλʼ
     ὅστις σε ⸀ῥαπίζει ⸀εἰς τὴν δεξιὰν ⸀σιαγόνα, στρέψον αὐτῷ καὶ τὴν ἄλλην· [5:40] καὶ τῷ θέλοντί
@@ -132,6 +114,17 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     but overcome evil with good.
   [AI INFERENCE] Context of sblgnt:Ro 12:17-21: Romans 13:1-7, which follows, describes public
     authorities as servants of justice. Private revenge is forbidden; public justice is not.
+  [SCRIPTURE] tahot:Psa 82:3-4 — TAHOT (Hebrew/Aramaic, Leningrad Codex basis): [82:3] שִׁפְטוּ־דַ֥ל
+    וְיָת֑וֹם עָנִ֖י וָרָ֣שׁ הַצְדִּֽיקוּ׃ [82:4] פַּלְּטוּ־דַ֥ל וְאֶבְי֑וֹן מִיַּ֖ד רְשָׁעִ֣ים
+    הַצִּֽילוּ׃
+  [SCRIPTURE] Surrounding verses of tahot:Psa 82:3-4 (context, not the cited passage itself): [tahot
+    82:1] אֱֽלֹהִ֗ים נִצָּ֥ב בַּעֲדַת־אֵ֑ל בְּקֶ֖רֶב אֱלֹהִ֣ים יִשְׁפֹּֽט׃ [tahot 82:2] עַד־מָתַ֥י
+    תִּשְׁפְּטוּ־עָ֑וֶל וּפְנֵ֥י רְ֝שָׁעִ֗ים תִּשְׂאוּ־סֶֽלָה׃ [tahot 82:5] לֹ֤א יָֽדְע֨וּ׀ וְלֹ֥א
+    יָבִ֗ינוּ בַּחֲשֵׁכָ֥ה יִתְהַלָּ֑כוּ יִ֝מּ֗וֹטוּ כָּל־מ֥וֹסְדֵי אָֽרֶץ׃ [tahot 82:6]
+    אֲֽנִי־אָ֭מַרְתִּי אֱלֹהִ֣ים אַתֶּ֑ם וּבְנֵ֖י עֶלְי֣וֹן כֻּלְּכֶֽם׃
+  [AI INFERENCE] Reading aid for tahot:Psa 82:3-4 (project summary, not a translation): Give justice
+    to the weak and the orphan. Defend the rights of the poor and the needy. Rescue the weak and the
+    needy from the power of the wicked.
   [SCRIPTURE] 1 Timothy 5:3-8 — SBLGNT (Greek New Testament): [5:3] Χήρας τίμα τὰς ὄντως χήρας.
     [5:4] εἰ δέ τις χήρα τέκνα ἢ ἔκγονα ἔχει, μανθανέτωσαν πρῶτον τὸν ἴδιον οἶκον εὐσεβεῖν καὶ
     ἀμοιβὰς ἀποδιδόναι τοῖς προγόνοις, τοῦτο γάρ ἐστιν ἀπόδεκτον ἐνώπιον τοῦ θεοῦ. [5:5] ἡ δὲ ὄντως
@@ -163,8 +156,17 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     entrusted to them.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2302: Desiring to harm someone in revenge is
     wrong. Requiring restitution for correction and justice can be proper.
+  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2303: Deliberately wishing evil on another
+    person violates charity. Deliberately wishing them grave harm is grave sin.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2306: Nonviolent defense of human rights can
     witness to Christian charity when it respects the rights and duties of others.
+  [CATHOLIC DOCTRINE] Dei Verbum 12: Interpret Scripture with attention to the author's intention,
+    genre, and historical setting. Also consider the unity of Scripture, the Church's living
+    Tradition, and the agreement of the truths of faith.
+  [CATHOLIC DOCTRINE] Dei Verbum 15: The Old Testament prepares for Christ and remains a source of
+    teaching and wisdom. Some of its elements were incomplete or temporary.
+  [CATHOLIC DOCTRINE] Dei Verbum 16: The two Testaments clarify one another. The New Testament
+    discloses the fuller meaning of the Old, which also helps explain the New.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2308: Citizens and governments should work to
     prevent war. The Catechism recognizes lawful national defense when peace efforts fail and there
     is no competent international authority.
@@ -176,15 +178,6 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     armed conflict.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2313: Civilians, wounded soldiers, and
     prisoners must be treated humanely. People have a duty to resist orders to commit genocide.
-  [CATHOLIC DOCTRINE] Dei Verbum 12: Interpret Scripture with attention to the author's intention,
-    genre, and historical setting. Also consider the unity of Scripture, the Church's living
-    Tradition, and the agreement of the truths of faith.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2303: Deliberately wishing evil on another
-    person violates charity. Deliberately wishing them grave harm is grave sin.
-  [CATHOLIC DOCTRINE] Dei Verbum 15: The Old Testament prepares for Christ and remains a source of
-    teaching and wisdom. Some of its elements were incomplete or temporary.
-  [CATHOLIC DOCTRINE] Dei Verbum 16: The two Testaments clarify one another. The New Testament
-    discloses the fuller meaning of the Old, which also helps explain the New.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2203: Family members have equal dignity.
     Their responsibilities, rights, and duties serve the family and society.
   [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2206: Spouses should deliberate together,
@@ -221,10 +214,28 @@ This tool does not speak for God, does not act as a priest, and does not give bi
 
 4b. Counter-evidence and other interpretations
 ----------------------------------------------
-  [AI INFERENCE] Matthew 5:39 asks believers not to retaliate. Catholic teaching reads this together
-    with the duty to protect others.
+  [SCRIPTURE] Matthew 18:15-17 — SBLGNT (Greek New Testament): [18:15] Ἐὰν δὲ ἁμαρτήσῃ ⸂εἰς σὲ⸃ ὁ
+    ἀδελφός σου, ⸀ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου. ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν
+    ἀδελφόν σου· [18:16] ἐὰν δὲ μὴ ἀκούσῃ, παράλαβε μετὰ σοῦ ἔτι ἕνα ἢ δύο, ἵνα ἐπὶ στόματος δύο
+    μαρτύρων ἢ τριῶν σταθῇ πᾶν ῥῆμα· [18:17] ἐὰν δὲ παρακούσῃ αὐτῶν, εἰπὸν τῇ ἐκκλησίᾳ· ἐὰν δὲ καὶ
+    τῆς ἐκκλησίας παρακούσῃ, ἔστω σοι ὥσπερ ὁ ἐθνικὸς καὶ ὁ τελώνης.
+  [SCRIPTURE] Surrounding verses of Matthew 18:15-17 (context, not the cited passage itself):
+    [sblgnt 18:13] καὶ ἐὰν γένηται εὑρεῖν αὐτό, ἀμὴν λέγω ὑμῖν ὅτι χαίρει ἐπʼ αὐτῷ μᾶλλον ἢ ἐπὶ τοῖς
+    ἐνενήκοντα ἐννέα τοῖς μὴ πεπλανημένοις. [sblgnt 18:14] οὕτως οὐκ ἔστιν θέλημα ⸀ἔμπροσθεν τοῦ
+    πατρὸς ⸀ὑμῶν τοῦ ἐν οὐρανοῖς ἵνα ἀπόληται ⸀ἓν τῶν μικρῶν τούτων. [sblgnt 18:18] ἀμὴν λέγω ὑμῖν,
+    ὅσα ⸀ἐὰν δήσητε ἐπὶ τῆς γῆς ἔσται δεδεμένα ⸀ἐν οὐρανῷ καὶ ὅσα ἐὰν λύσητε ἐπὶ τῆς γῆς ἔσται
+    λελυμένα ⸁ἐν οὐρανῷ. [sblgnt 18:19] Πάλιν ⸀ἀμὴν λέγω ὑμῖν ὅτι ἐὰν δύο ⸂συμφωνήσωσιν ἐξ ὑμῶν⸃ ἐπὶ
+    τῆς γῆς περὶ παντὸς πράγματος οὗ ἐὰν αἰτήσωνται, γενήσεται αὐτοῖς παρὰ τοῦ πατρός μου τοῦ ἐν
+    οὐρανοῖς.
+  [AI INFERENCE] Reading aid for Matthew 18:15-17 (project summary, not a translation): If your
+    brother sins against you, go and show him his fault privately. If he does not listen, take one
+    or two others with you. If he still refuses, tell the church.
+  [AI INFERENCE] Context of Matthew 18:15-17: Forgiveness does not exclude speaking honestly about a
+    wrong and taking ordered steps to address it.
   [AI INFERENCE] Exodus 21:23-25 is sometimes read as permission for private revenge. In its context
     it is a rule for judges that limits punishment.
+  [AI INFERENCE] Matthew 5:39 asks believers not to retaliate. Catholic teaching reads this together
+    with the duty to protect others.
   [AI INFERENCE] Matthew 10:34-39 shows that family ties are not the highest value. This does not
     cancel the duty to provide for and be present to one's family.
   [UNCERTAINTY] This analysis uses the Catholic interpretive framework. Other Christian traditions
@@ -232,12 +243,12 @@ This tool does not speak for God, does not act as a priest, and does not give bi
 
 5. Practical options and a reasoned recommendation
 --------------------------------------------------
-  Option 1 [AI INFERENCE]: Protect people in danger using the least force needed, and call the
-    authorities. Benefits: Preserves life. Costs: Risk to yourself. Fits when: Someone faces an
-    unjust attack.
-  Option 2 [AI INFERENCE]: Refuse personal revenge and use proportionate, lawful means. Benefits:
+  Option 1 [AI INFERENCE]: Refuse personal revenge and use proportionate, lawful means. Benefits:
     Follows both justice and the teaching of Jesus. Costs: May feel unsatisfying. Fits when: You
     were harmed and feel a desire to strike back.
+  Option 2 [AI INFERENCE]: Protect people in danger using the least force needed, and call the
+    authorities. Benefits: Preserves life. Costs: Risk to yourself. Fits when: Someone faces an
+    unjust attack.
   Option 3 [AI INFERENCE]: Decide together with your spouse. Benefits: Shares the burden and
     respects the family as a community. Costs: Takes time and honest conversation. Fits when: The
     decision affects the whole family.
@@ -248,7 +259,8 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   [AI INFERENCE] Recommendation (a suggestion for your own judgment, not a command): choose an
     option that respects every duty listed above in proportion to its weight, avoids any act that is
     wrong in itself, and does not depend on neglecting your health or your family. A practical first
-    step: If anyone is in danger now, contact emergency services.
+    step: Decide not to take private revenge, and identify which lawful means of justice or
+    protection are available.
   [CATHOLIC DOCTRINE] The final decision belongs to your conscience: Conscience is a judgment of
     reason about the moral quality of a particular act. A person must follow what they know to be
     right.
@@ -259,15 +271,17 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     'boundary_verified' means that verse boundaries were checked.
   [UNCERTAINTY] Matthew 5:38-42: verse alignment status is boundary_verified, numbering_mapped. Only
     'boundary_verified' means that verse boundaries were checked.
-  [UNCERTAINTY] tahot:Psa 82:3-4: verse alignment status is unverified. Only 'boundary_verified'
-    means that verse boundaries were checked.
   [UNCERTAINTY] Matthew 5:38-48: verse alignment status is boundary_verified, numbering_mapped. Only
     'boundary_verified' means that verse boundaries were checked.
   [UNCERTAINTY] sblgnt:Ro 12:17-21: verse alignment status is unverified. Only 'boundary_verified'
     means that verse boundaries were checked.
+  [UNCERTAINTY] tahot:Psa 82:3-4: verse alignment status is unverified. Only 'boundary_verified'
+    means that verse boundaries were checked.
   [UNCERTAINTY] 1 Timothy 5:3-8: verse alignment status is boundary_verified, numbering_mapped. Only
     'boundary_verified' means that verse boundaries were checked.
-  Claims verified against the local database and catalog: 65. Claims removed because verification
+  [UNCERTAINTY] Matthew 18:15-17: verse alignment status is numbering_mapped. Only
+    'boundary_verified' means that verse boundaries were checked.
+  Claims verified against the local database and catalog: 70. Claims removed because verification
     failed: 0.
   [UNCERTAINTY] Not consulted: BHS and BHQ (Hebrew critical editions); Dead Sea Scrolls;
     Nestle-Aland (NA28) and UBS6; Göttingen Septuagint; Nova Vulgata full text (reference link
@@ -275,24 +289,75 @@ This tool does not speak for God, does not act as a priest, and does not give bi
   [UNCERTAINTY] Local corpus: TAHOT, SBLGNT, and Swete at pinned commits. See
     docs/coverage-matrix.json for per-book coverage and gaps. Complete 73-book verse alignment is
     not verified.
-  Sources and links:
-    - Exodus 21:23-25: The Old Testament in Greek According to the Septuagint, edited by Henry
-      Barclay Swete, revision 26bad3eb42bb, CC-BY-SA-4.0,
-      https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
-    - Exodus 21:23-25: Translators Amalgamated Hebrew Old Testament, revision 5de0a47f35f0,
-      CC-BY-4.0,
-      https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
-    - Matthew 5:38-42: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - tahot:Psa 82:3-4: Translators Amalgamated Hebrew Old Testament, revision 5de0a47f35f0,
-      CC-BY-4.0,
-      https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
-    - Matthew 5:38-48: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Ro 12:17-21: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
-    - 1 Timothy 5:3-8: SBL Greek New Testament v1.2, revision 1c804c41b98a, CC-BY-4.0,
-      https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+  Cited verses with full SHA-256 content hashes, licenses, and source file URLs:
+    - swete:2 21:23  aaef26d9e1ee3184aa7d25e4bb908dd42cbea556a18f3556001f0063cc10111e  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - swete:2 21:24  30ce0f9158ed183769aa712dea93896481ec13df444d0ba6d45b7384646a6631  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - swete:2 21:25  71627f4cd62868b4beb203644e2766ccb5d91ce370d2c5356714eb79e7ae9804  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - tahot:Exo 21:23  d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Exo 21:24  2b364e8b0f8966054f273184758c90945f8a6bd4c3faeb92eabd49b7f5fb5a00  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Exo 21:25  95b5264ae85a7b0cafa972149a867a6caaa9c4bf3deb0261d549609230cf9393  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - swete:2 21:21  aad31e6abffbd7534154df145980af469681efebde2acb9c6cb397f2ef6e5c81  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - swete:2 21:22  fff905e0e0c44b68e0558adbab52ad79304c1de8b2d21836bd20cff078c8d7a3  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - swete:2 21:26  c4cc3336e6ff8ce26d537931d5bd1c1a86ab54052fe96d9ddc7924bbbed702c1  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - swete:2 21:27  144b88dc022aa28fb63fb6abf4cf85ce0be2fa375c9115bcb655d7e91ea12dc2  CC-BY-SA-4.0  https://raw.githubusercontent.com/nathans/lxx-swete/26bad3eb42bba98471d154c954e36a6f30a0279d/data/02.Exodus.txt
+    - tahot:Exo 21:21  59819daa6a4a0d89386a81b3af64ced7155e8644a399b71f455b37b654ed178c  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Exo 21:22  4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Exo 21:26  eeebc7579c6c2244a24e53c8c0c2d0e181b80999714f891e4ea2b00c03b970ba  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Exo 21:27  9b8b2fb7e91c25a470a450cf416db7d0df6fdf4d4d97289f36ef0b78d8d4a894  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - sblgnt:Mt 5:38  e7bbcd33cd704833b2a3c5e98bc2dc335b921d8c1926f6d0cb876f01e5261bb7  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:39  caa1a74f1bf591227277723c93688f927dfb63b8fb37cb883c9c515acc116d58  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:40  3d28e53168f3499fa6278d37aef841cd9a5b560155b364e14144d4284bebfead  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:41  13dad78cdfe76e254c16f353e913643a2043a217af420c4f949542bcef7606bc  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:42  1f7bc49f96962f0791c13eb9d355cf4febbeaeb7b72a690aa42c980c711a6699  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:36  9efda010a29d8892793e6572590272578f9257c0d199ec807dfae376e8055744  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:37  b7895d363fd54071cd5ccc9bc4295c92e26bb2c08d4384e97ecd60cbb444c992  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:43  bb92f6106f65c268d5949097f4fcff145774fe1b292a06ba152445edf7299758  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:44  fa5f7d313ac71c84c6232bbedf074257b4d4b98167d591078e7d2583bdf659f4  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:45  ca73549e74d9678fc11aa21e461a4684489b03f220b59d9e08454ead2e19171d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:46  1867f0849c90161d7edeb4e9af2156dc8f1184a2d492a51c6f3d4148c809221d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:47  5a8b3c9ce511f5343659718624cbc6b30514786acd612880480a98e85dcabb7b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 5:48  18f92c457565a07718fcfc11b81babeb0c01bc829d7c5173c6d0a945715d2bca  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 6:1  5f1c5c25d5da2a301e0316ae43239e7c39aeee19a85cc56414feee8bd7612d01  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 6:2  6168fc795b2f472b18f704bc1511f6bfc333ac7897d1aad3e5f78dae414437d7  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Ro 12:17  7ca9b84763b0504fd19f4fc1020e5fabac2545bd126fdac30d7a6a3c50a99c45  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:18  4571696ff4c2d64c54b32d7cb55d69361fda60c7a7064ee51f69918275fb41fb  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:19  d53e85eacbad0fcd7e9d158ff919168863419c09b8705dcc1c93223cca845385  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:20  2d56013b3f981e7166db88c4ff24ccb326b3d7667fbc9f1240fbc8c6841a5fdf  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:21  77e98b28212888d2f456797089ff9a0a7b7b5bbb6ac6d879fee5ac8ed6b3a80d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:15  be1273292077cd775c8521eee7a2243d180995994499a269acac2dd5689df677  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 12:16  459e35876193b6d8231eaaa002dd2bd7e1250f152d7b2e6b7c43e2ae60bb1144  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 13:1  aba3ae254aba33ae30393c2716aa77f1ab4077ad2a9631377268e092902b3ad0  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - sblgnt:Ro 13:2  84c167aaf312c5935d170ca203b60f620d80a35b84fd8a6e25094529a96ae670  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Rom.xml
+    - tahot:Psa 82:3  6d49ac31f279d5151cf7261261c20f68c1bf1777f4a0a544254888c5d32f20ce  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Psa 82:4  cf43b22269f02ea46518338b4908f375d3621ab26d733386589b9f966a5de9b9  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Psa 82:1  2fe3bd199bfefbe9e9bb425b3650571e8f6a6ecb6d1160d084a96c5b576a75a6  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Psa 82:2  9ccf7d2c7e1b4f69bcefb0e2904521d232f3c88f7841245fab575954b9158ac4  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Psa 82:5  49f3cfa148b2bb60be02a0035b1e19bdab6c71d5802e758b26a79bd8c196bb19  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - tahot:Psa 82:6  9312f1ec5bb8095d129deed079c75b2ecdbeb27228f0ffbfb23203c39c8722b5  CC-BY-4.0  https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT%2BNT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt
+    - sblgnt:1Tim 5:3  18a6743b063548fcee3720e8c4ecd4b2d905b88a01e0982a85c614ff163de860  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:4  759f0e5a966d98998437fd92dd3ea8e0335e144a829ee451f6dfc550a3334e16  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:5  4bd93655865cd8070943d8ad6b5228755282ece89166636736c58211189bda59  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:6  b1d57e8f39fa8787ea56159c29c8dc3b4aa2e8dffad7298e119002716fdfc9c1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:7  5898253ae37896f7548cc519497654aaed914eb72ea4ceebaf75a9c118a3d29e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:8  3c095f4f32f028da95f59dcdd789efef7c7fb2b0885e3ccf03da131c88f90158  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:1  d271ae2de52f4823e82325b18e0e246d36b8df6c06bcae2f80fe9b1bab966bef  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:2  766825a586c67694da6c2b9deccd69635a338a28ac9b5d43a0b2f248ba807412  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:9  6d22d28045cba975c6c6bf51ddc22c0d42c558c34f02a34bae67ffc6bfaabdf1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:1Tim 5:10  dda229ecf7a120679a67771014152fe4284a647e15eafd08662f855abd8250d2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
+    - sblgnt:Mt 18:15  8fda6d62b4fc8ef05b39de035f1828fac6fb12799e5abc577ec838f2075ad85a  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:16  8cf58fe735b7446b1ec3a72f6e40ccef650b5b4648814b4340439ba7f390d6ad  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:17  1e07a2b9b4201e5c1e557a6b6426555c704d269f7ffca09237f6e721d831d2dd  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:13  b0a581101f7f1ab3ca4f4bec3d10f33a6eec04c6e008f9007c5eb6be680c20f2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:14  60d0db90da0337e8e539741d8c043fb7d2a8338c33cf70b4f3c101026c49a502  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:18  4e219c8401c47df8cbc10df8c0e1fce9b962641b857d85d9b62f69eaa38094b2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+    - sblgnt:Mt 18:19  ad1d41f00f8ce11341e95d00d63a1090185ab7b8491af08e3ce595ece453223f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
+  Scripture source revisions:
+    - swete: The Old Testament in Greek According to the Septuagint, edited by Henry Barclay Swete,
+      revision 26bad3eb42bba98471d154c954e36a6f30a0279d
+    - tahot: Translators Amalgamated Hebrew Old Testament, revision
+      5de0a47f35f0fc13dfe1430d104e5db8a4285f9c
+    - sblgnt: SBL Greek New Testament v1.2, revision 1c804c41b98a92f4d3be04260d2e03e4cf7654fc
+  Doctrine links:
     - Catechism of the Catholic Church 2263:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html
     - Catechism of the Catholic Church 2264:
@@ -301,8 +366,16 @@ This tool does not speak for God, does not act as a priest, and does not give bi
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.html
     - Catechism of the Catholic Church 2302:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
+    - Catechism of the Catholic Church 2303:
+      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
     - Catechism of the Catholic Church 2306:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
+    - Dei Verbum 12:
+      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
+    - Dei Verbum 15:
+      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
+    - Dei Verbum 16:
+      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
     - Catechism of the Catholic Church 2308:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
     - Catechism of the Catholic Church 2309:
@@ -311,14 +384,6 @@ This tool does not speak for God, does not act as a priest, and does not give bi
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
     - Catechism of the Catholic Church 2313:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
-    - Dei Verbum 12:
-      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
-    - Catechism of the Catholic Church 2303:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/iii_safeguarding_peace.html
-    - Dei Verbum 15:
-      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
-    - Dei Verbum 16:
-      https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
     - Catechism of the Catholic Church 2203:
       https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.html
     - Catechism of the Catholic Church 2206:

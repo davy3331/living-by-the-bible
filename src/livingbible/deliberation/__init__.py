@@ -10,7 +10,7 @@ import re
 
 from ..canon import load_canon
 from ..doctrine import load_doctrine, load_variants
-from ..refs import parse_reference
+from ..refs import label_key, parse_reference, reference_candidates
 from ..retrieval import is_verse, lookup
 from ..safety import referrals, triage
 from ..topics import load_topics, match_topics
@@ -23,6 +23,24 @@ NOT_CONSULTED = [
 ]
 SOURCE_NAMES = {"tahot": "TAHOT (Hebrew/Aramaic, Leningrad Codex basis)", "sblgnt": "SBLGNT (Greek New Testament)",
                 "swete": "Swete Septuagint (Greek)"}
+_RELATIVE_WORD = r"mother|father|parent|spouse|child|grandmother|grandfather|brother|sister|husband|wife|son|daughter"
+_RELATIVE = re.compile(rf"\b(?:{_RELATIVE_WORD})\b")
+_CARE_SUBJECT = re.compile(
+    rf"^(?:my |our )?(?:(?:elderly|aging|older|young|sick|ill|disabled) )*"
+    rf"(?P<relative>{_RELATIVE_WORD})(?: (?:lives|stays|resides) (?:nearby|(?:near|with) (?:me|us)) and)?$"
+)
+_CARE_KIND = r"(?:(?!(?:and|needs?|requires?)\b)[\w-]+ ){0,4}?(?:help|care|support|assistance)"
+_CARE_SIGNAL = re.compile(
+    rf"\b(?:(?P<no_need>(?:(?:does|do) not|doesn't|don't) need {_CARE_KIND}|"
+    r"(?:is|remains) (?:independent|healthy))|"
+    rf"(?P<need>(?:needs?|requires?) {_CARE_KIND}|has a need for {_CARE_KIND}|"
+    r"has (?:[\w'-]+ )*?needs|requires (?:[\w'-]+ )*?care|"
+    r"is (?:ill|sick|elderly|disabled)|depends? on (?:me|us))|"
+    r"care for|look after)\b",
+)
+_CLAUSE_BREAK = re.compile(r"[.!?;,\n]+|\b(?:but|although|though|while|whereas|says?|said|reports?|reported|that)\b")
+_PRONOUN_RELATIVES = {"he": {"father", "grandfather", "brother", "husband", "son"},
+                      "she": {"mother", "grandmother", "sister", "wife", "daughter"}}
 
 
 class Context:
@@ -68,21 +86,16 @@ def understand(ctx, text):
 
 
 def explicit_references(ctx, text):
-    """Find references such as 'Mark 6:31' or 'John 7:53–8:11' that resolve in the canon map."""
-    names = sorted({alias for book in ctx.canon["books"] for alias in [book["name"], book["id"], *book["aliases"]]},
-                   key=len, reverse=True)
-    pattern = re.compile(r"\b(?:" + "|".join(re.escape(n) for n in names) + r")\.?\s+\d{1,3}\s*:\s*\d{1,3}"
-                         r"(?:\s*[-–—]\s*(?:\d{1,3}\s*:\s*)?\d{1,3})?")
-    found = []
-    for match in pattern.finditer(text):
-        candidate = match.group(0).replace(".", "", 1) if match.group(0).split()[0].endswith(".") else match.group(0)
+    """Keep the first spelling of parsed references and report rejected candidates."""
+    found, unrecognized = {}, {}
+    for candidate in reference_candidates(ctx.canon, text):
         try:
-            parse_reference(ctx.canon, candidate)
+            ref = parse_reference(ctx.canon, candidate)
         except ValueError:
+            unrecognized[candidate] = None
             continue
-        if candidate not in found:
-            found.append(candidate)
-    return found
+        found.setdefault(ref, candidate)
+    return list(found.values()), list(unrecognized)
 
 
 # Step 3 helpers -------------------------------------------------------------------------------
@@ -98,8 +111,8 @@ def _book_id(ctx, reference):
 
 def _span(ctx, text):
     ref = parse_reference(ctx.canon, text)
-    start = (int(ref.start[0]), int(re.match(r"\d+", ref.start[1])[0]))
-    end = (int(ref.end[0]), int(re.match(r"\d+", ref.end[1])[0]))
+    start = tuple(label_key(label)[0] for label in ref.start)
+    end = tuple(label_key(label)[0] for label in ref.end)
     return _book_id(ctx, ref), start, end
 
 
@@ -127,9 +140,10 @@ def _short(row):
 
 def retrieve_passage(ctx, reference, role, topic=None, context=2):
     result = lookup(ctx.db, ctx.canon, reference, context=context)
+    passage = {"reference": reference, "role": role, "topic": topic, "available": bool(result["matches"]),
+               "missing": result["missing"], "alignment_notice": result["alignment_notice"]}
     if not result["matches"]:
-        return {"reference": reference, "role": role, "topic": topic, "available": False,
-                "missing": result["missing"]}
+        return passage
     sources = {}
     for row in result["matches"]:
         sources.setdefault(row["source_id"], []).append(row)
@@ -137,7 +151,7 @@ def retrieve_passage(ctx, reference, role, topic=None, context=2):
                        if a.get("canon_status") == "catholic"})
     glosses = " / ".join(row["glosses"] for row in result["matches"] if row.get("glosses"))
     return {
-        "reference": reference, "role": role, "topic": topic, "available": True,
+        **passage,
         "witnesses": [{"source_id": sid, "source": SOURCE_NAMES.get(sid, sid), "language": rows[0]["language"],
                        "edition": rows[0]["edition"], "revision": rows[0]["revision"], "license": rows[0]["license"],
                        "url": rows[0]["url"],
@@ -146,7 +160,6 @@ def retrieve_passage(ctx, reference, role, topic=None, context=2):
         "context": [{"source_id": r["source_id"], "label": _short(r), "text": r["text"],
                      "citation": scripture_citation(r)} for r in result["context"] if is_verse(r)],
         "alignment_status": statuses,
-        "missing": result["missing"],
         "variant_ids": result["variant_ids"],
         "gloss_aid": glosses or None,
         "note": note_for(ctx, reference),
@@ -174,14 +187,78 @@ def _claim(section, label, text, citations=()):
     return {"section": section, "label": label, "text": text, "citations": list(citations)}
 
 
-def deliberate(ctx, text, *, context=2, i_am_safe=False):
-    """Run the pipeline and return a structured, verified result (a plain dict)."""
+def initial_result(text, *, i_am_safe=False):
     safety = triage(text)
-    result = {"schema_version": 1, "mode": "offline-deterministic", "safety": safety}
-    if safety["level"] == "urgent" and not i_am_safe:
-        result["analysis_shown"] = False
+    return {"schema_version": 1, "mode": "offline-deterministic", "safety": safety,
+            "analysis_shown": safety["level"] != "urgent" or i_am_safe}
+
+
+def _relocation_care(text):
+    needs_care, no_care = set(), set()
+    unknown = False
+    previous_relatives = set()
+    for clause in _CLAUSE_BREAK.split(text.casefold().replace("’", "'")):
+        clause = " ".join(clause.split())
+        if not clause:
+            continue
+        for signal in _CARE_SIGNAL.finditer(clause):
+            before = clause[:signal.start()].strip()
+            subject = _CARE_SUBJECT.fullmatch(before)
+            relative = subject["relative"] if subject else None
+            if signal["no_need"]:
+                # A separate statement of independence can use a pronoun for the preceding subject.
+                if not relative and len(previous_relatives) == 1:
+                    possible = previous_relatives & _PRONOUN_RELATIVES.get(before, set())
+                    relative = next(iter(possible), None)
+                if relative:
+                    no_care.add(relative)
+            elif signal["need"] and relative:
+                needs_care.add(relative)
+            else:
+                unknown = True
+        previous_relatives = set(_RELATIVE.findall(clause))
+    needs_care -= no_care
+    if len(needs_care) == 1 and not unknown:
+        return f"your {needs_care.pop()}'s care"
+    if needs_care or unknown:
+        return "care for the family member who needs care"
+    return None
+
+
+def _relocation_options(text, topic_ids):
+    if not {"work", "family-duty"} <= set(topic_ids):
+        return []
+    words = _words(text)
+    if not re.search(r"\b(?:job offer|offer of employment|offered\b(?: \w+){0,6} (?:job|position|role))\b", words):
+        return []
+    if not any(_has(words, phrase) for phrase in ("another country", "another city", "far away",
+                                                  "relocate", "if i move", "move for work", "move abroad")):
+        return []
+    care = _relocation_care(text)
+    if care is None:
+        return []
+    return [
+        {"topic": "family-duty", "title": "Accept the job offer and move with a care plan",
+         "benefits": "You can take the job while arranging regular help.",
+         "costs": f"Distance can make it harder to coordinate {care} and respond in an emergency.",
+         "fits_when": f"You have confirmed who can provide {care} on the days help is needed and as a backup."},
+        {"topic": "family-duty", "title": "Decline the job offer and stay nearby",
+         "benefits": f"You can assist with {care} in person.",
+         "costs": "You may lose the income or career benefits of the new job.",
+         "fits_when": f"Moving would put {care} at risk and you can manage on the income available locally."},
+        {"topic": "work", "title": "Ask for a delayed move or remote work",
+         "benefits": f"You have time to confirm an arrangement for {care} before deciding whether to move.",
+         "costs": "The employer may refuse or offer different terms.",
+         "fits_when": f"The job terms may be flexible and the extra time would help secure {care}."},
+    ]
+
+
+def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
+    """Run the pipeline and return a structured, verified result (a plain dict)."""
+    if result is None:
+        result = initial_result(text, i_am_safe=i_am_safe)
+    if not result["analysis_shown"]:
         return result
-    result["analysis_shown"] = True
     rules = ctx.rules
     claims = []
 
@@ -189,7 +266,7 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
     facts = understand(ctx, text)
     topics = match_topics(ctx.topics, text)[:MAX_TOPICS]
     topic_ids = [t["id"] for t in topics]
-    refs = explicit_references(ctx, text)
+    refs, unrecognized = explicit_references(ctx, text)
     questions = [q for tid in topic_ids for q in rules["questions"].get(tid, [])][:6]
     facts["missing_details"] = questions
     facts["matched_topics"] = [{"id": t["id"], "matched_keywords": t["matched_keywords"]} for t in topics]
@@ -199,6 +276,10 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
         claims.append(_claim("facts", "UNCERTAINTY",
                              "The tool did not match this case to any topic in its curated index. The evidence below "
                              "is limited to general principles. Add more detail, or name a passage you want to study."))
+    for reference in unrecognized:
+        claims.append(_claim("facts", "UNCERTAINTY",
+                             f"The reference {reference!r} was not recognized. Check the book name or use "
+                             "an explicit source reference."))
 
     # Step 2: competing duties.
     duties = [d for d in rules["duty_conflicts"] if all(t in topic_ids for t in d["topics"])]
@@ -208,28 +289,39 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
                              f"Competing duties: {duty['duty_a']} / {duty['duty_b']}. {duty['note']}"))
 
     # Step 3: Scripture with context, doctrine, variants.
-    passages = [retrieve_passage(ctx, ref, "explicit", context=context) for ref in refs]
+    passages, seen = [], set()
+
+    def add_passage(ref, role, topic=None):
+        parsed = parse_reference(ctx.canon, ref)
+        if parsed in seen:
+            return False
+        passage = retrieve_passage(ctx, ref, role, topic, context)
+        passages.append(passage)
+        seen.add(parsed)
+        return passage["available"]
+
+    for ref in refs:
+        add_passage(ref, "explicit")
     # Higher-ranked topics contribute more passages; lower-ranked topics contribute one.
     for rank, topic in enumerate(topics):
         for ref in topic["primary_passages"][:2 if rank < 2 else 1]:
-            passages.append(retrieve_passage(ctx, ref, "primary", topic["id"], context))
-    for topic in topics[:2]:
-        for ref in topic["counter_passages"][:1]:
-            passages.append(retrieve_passage(ctx, ref, "counter", topic["id"], context))
-    seen, unique = set(), []
-    for p in passages:
-        if p["reference"] not in seen:
-            seen.add(p["reference"])
-            unique.append(p)
-    passages = unique
+            add_passage(ref, "primary", topic["id"])
+    counter_topics = topics[:2]
+    if not counter_topics and any(p.get("variant_ids") for p in passages):
+        counter_topics = [ctx.topics["scripture-interpretation"]]
+    for topic in counter_topics:
+        for ref in topic["counter_passages"]:
+            if add_passage(ref, "counter", topic["id"]):
+                break
     result["scripture"] = passages
     for p in passages:
+        if p["alignment_notice"]:
+            claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['alignment_notice']}"))
         if not p["available"]:
-            claims.append(_claim("evidence_audit", "UNCERTAINTY",
-                                 f"{p['reference']} was not found under Catholic numbering in the local database, so it "
-                                 "was not used. The text may exist under source numbering when the verse alignment for "
-                                 "this book is not yet verified (for example most Psalms); try a source reference such "
-                                 "as 'tahot:Psa 82:3' with the lookup command, and see docs/coverage-matrix.json."))
+            if not p["alignment_notice"]:
+                claims.append(_claim("evidence_audit", "UNCERTAINTY",
+                                     f"The local corpus could not resolve {p['reference']}. See "
+                                     "docs/coverage-matrix.json for source coverage and verse alignment."))
             continue
         section = "adversarial_check" if p["role"] == "counter" else "scripture"
         for w in p["witnesses"]:
@@ -262,14 +354,20 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
         claims.append(_claim("scripture", "SCHOLARLY INTERPRETATION",
                              f"Textual authenticity of {record['passage']}: {record['textual_authenticity']['summary']}",
                              [variant_citation(record, "textual_authenticity")]))
-        bracketed = [(p, c) for p in passages if p["available"] and vid in p["variant_ids"]
-                     for w in p["witnesses"] if w["source_id"] == "sblgnt" for c in w["citations"]
-                     if "⟦" in c["text"] or "⟧" in c["text"]]
+        retrieved = [c for claim in claims if claim["label"] == "SCRIPTURE" for c in claim["citations"]]
+        bracketed = [c for c in retrieved if vid in c["variant_ids"]
+                     and ("⟦" in c["text"] or "⟧" in c["text"])]
         if bracketed:
+            opening = any("⟦" in c["text"] for c in bracketed)
+            closing = any("⟧" in c["text"] for c in bracketed)
+            if opening and closing:
+                observation = "marks the passage with double brackets (⟦ at the start and ⟧ at the end)."
+            else:
+                marker = "opening marker ⟦" if opening else "closing marker ⟧"
+                observation = f"contains the {marker}. The other boundary was not in the retrieved range."
             claims.append(_claim("evidence_audit", "SCRIPTURE",
-                                 f"Edition observation for {record['passage']}: the SBLGNT text retrieved here marks the "
-                                 "passage with double brackets (⟦ at the start and ⟧ at the end).",
-                                 [c for _, c in bracketed]))
+                                 f"Edition observation for {record['passage']}: the SBLGNT text retrieved here "
+                                 + observation, bracketed))
             claims.append(_claim("evidence_audit", "UNCERTAINTY",
                                  "In Greek critical editions, double brackets usually mark passages that the editors "
                                  "regard as later additions. This project did not check the SBLGNT introduction for "
@@ -334,11 +432,13 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
                          "historical-critical scholarship can read some of these passages differently."))
 
     # Step 6: options and recommendation.
-    options = []
-    for tid in topic_ids:
-        for option in rules["options"].get(tid, []):
-            if option["title"] not in {o["title"] for o in options}:
-                options.append({**option, "topic": tid})
+    options = _relocation_options(text, topic_ids)
+    is_relocation = bool(options)
+    if not options:
+        for tid in topic_ids:
+            for option in rules["options"].get(tid, []):
+                if option["title"] not in {o["title"] for o in options}:
+                    options.append({**option, "topic": tid})
     if not options:
         # A case without a matched topic still receives a general, actionable option.
         fallback = "scripture-interpretation" if refs else "prudence"
@@ -358,12 +458,14 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False):
                              "practical choice in this case; prudence must apply it to the circumstances."))
     else:
         claims.append(_claim("options", "UNCERTAINTY",
-                             "No passage or doctrine paragraph in the local sources gives a direct rule for this specific "
-                             "choice. The sources give principles. The decision requires prudent judgment, and reasonable "
-                             "people can decide differently."))
+                             "The curated direct-rule list of this tool did not match a direct rule for this choice. "
+                             "The local corpus was not fully searched for a direct rule. A direct rule can still exist."))
     step = next((rules["next_steps"][t] for t in topic_ids if t in rules["next_steps"]),
                 "Write down the concrete choice, the options, and the people affected, and discuss them with a "
                 "trusted adviser.")
+    if is_relocation:
+        step = ("Compare the job terms and income with the cost and availability of regular care. "
+                "Ask the people who might help what they can commit to before you decide.")
     recommendation = (
         "Recommendation (a suggestion for your own judgment, not a command): choose an option that respects every duty "
         "listed above in proportion to its weight, avoids any act that is wrong in itself, and does not depend on "

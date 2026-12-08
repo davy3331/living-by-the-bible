@@ -306,6 +306,38 @@ def _source_segments(db, ref, candidates, start, end):
     return segments
 
 
+def _psalm_alignment_notice(db, ref, missing):
+    if ref.source_id or ref.book != "Ps":
+        return None
+    for label in missing:
+        chapter, _, verse = label.partition(":")
+        chapter_rows = _rows(db, """
+            SELECT DISTINCT v.source_book, v.source_chapter
+            FROM crosswalk x JOIN verse_text v ON v.id = x.verse_id
+            WHERE x.book_id = 'Ps' AND x.catholic_chapter = ? AND x.status = 'chapter_only'
+                AND v.source_id = 'swete'
+            ORDER BY v.source_chapter
+        """, (chapter,))
+        if not chapter_rows:
+            continue
+        suggestions = []
+        if verse:
+            labels = [("tahot", "Psa", chapter),
+                      *(("swete", r["source_book"], r["source_chapter"]) for r in chapter_rows)]
+            for source, book, source_chapter in labels:
+                rows = _source_candidates(db, """
+                    v.source_id = ? AND v.source_book = ? AND v.source_chapter = ? AND v.source_verse = ?
+                """, (source, book, source_chapter, verse))
+                if any(r["is_text"] and not _is_swete_heading(r) for r in rows):
+                    suggestions.append(f"{source}:{book} {source_chapter}:{verse}")
+        lookup_tip = f"Try these source references: {', '.join(suggestions)}." if suggestions else (
+            "Use an explicit source reference from the edition you want to read.")
+        return ("The verse alignment between Hebrew, Greek, and Catholic Psalm numbering is not verified for "
+                f"this verse. {lookup_tip} The source verse labels indicate where to look in each edition. "
+                "Their equivalence is unverified.")
+    return None
+
+
 def lookup(db, canon, reference, *, context=2):
     """Return direct evidence in source segments, nearby groups, and unresolved labels."""
     if type(context) is not int or context < 0:
@@ -343,11 +375,13 @@ def lookup(db, canon, reference, *, context=2):
         else:
             segment["matches"] = matches
     nearby = _context(db, matches, context)
+    missing = _missing_labels(ref, chapters, labels, observed)
     return {
         "matches": matches,
         "segments": segments,
         "context": nearby,
-        "missing": _missing_labels(ref, chapters, labels, observed),
+        "missing": missing,
+        "alignment_notice": _psalm_alignment_notice(db, ref, missing),
         "variant_ids": sorted({item for row in matches + nearby for item in row["variant_ids"]}),
     }
 

@@ -1,6 +1,6 @@
 # Citation audit: full table
 
-Generated on 2026-12-08 by an independent re-check script over the five example scenarios. See [citation-audit.md](citation-audit.md).
+Regenerated on 2026-12-08 by applying the S5 audit script to the S6 example outputs. See [citation-audit.md](citation-audit.md).
 
 | Scenario | Source | Source reference | Text and hash equal the database row | Text printed in examples/ |
 |---|---|---|---|---|
@@ -84,6 +84,13 @@ Generated on 2026-12-08 by an independent re-check script over the five example 
 | B | sblgnt | Mt 5:48 | yes | yes |
 | B | sblgnt | Mt 6:1 | yes | yes |
 | B | sblgnt | Mt 6:2 | yes | yes |
+| B | sblgnt | Mt 18:13 | yes | yes |
+| B | sblgnt | Mt 18:14 | yes | yes |
+| B | sblgnt | Mt 18:15 | yes | yes |
+| B | sblgnt | Mt 18:16 | yes | yes |
+| B | sblgnt | Mt 18:17 | yes | yes |
+| B | sblgnt | Mt 18:18 | yes | yes |
+| B | sblgnt | Mt 18:19 | yes | yes |
 | B | sblgnt | Ro 12:15 | yes | yes |
 | B | sblgnt | Ro 12:16 | yes | yes |
 | B | sblgnt | Ro 12:17 | yes | yes |

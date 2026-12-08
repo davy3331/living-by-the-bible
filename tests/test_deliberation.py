@@ -40,9 +40,28 @@ class CuratedRuleTests(unittest.TestCase):
         for text, unwanted in (("Should I just quit?", "justice"), ("I work extra in order to pay rent", "authority"),
                                ("We discussed workplace safety", "legitimate-defense"), ("It means a lot", "moral-action"),
                                ("In the interest of time I left", "debt"),
-                               ("I want to protect my health", "legitimate-defense")):
+                               ("I want to protect my health", "legitimate-defense"),
+                               ("Should I break the lease?", "rest"), ("I ate the rest of my lunch.", "rest"),
+                               ("Should I shift the meeting to Monday?", "work"),
+                               ("How should I defend my thesis?", "legitimate-defense"),
+                               ("Will fertilizer harm the plants?", "justice"),
+                               ("How do I decide which color to use?", "prudence"),
+                               ("Is there a risk of rain?", "prudence"),
+                               ("Should I hide a birthday present?", "truthfulness"),
+                               ("Should I repair a product defect?", "truthfulness")):
             with self.subTest(text=text):
                 self.assertNotIn(unwanted, [t["id"] for t in match_topics(topics, text)])
+
+    def test_contextual_phrases_match_topics(self):
+        from livingbible.topics import load_topics, match_topics
+
+        topics = load_topics(ROOT)
+        for text, expected in (
+            ("My manager wants me to hide a product defect from a customer.", "truthfulness"),
+            ("I need to take a break.", "rest"),
+        ):
+            with self.subTest(text=text):
+                self.assertIn(expected, [t["id"] for t in match_topics(topics, text)])
 
     def test_direct_rule_statements_cite_every_paragraph_they_name(self):
         rules = json.loads((ROOT / "data" / "curated" / "deliberation-rules.json").read_text(encoding="utf-8"))
@@ -73,6 +92,199 @@ class DirectRuleTriggerTests(unittest.TestCase):
 
 
 class SafetyTests(unittest.TestCase):
+    def test_current_danger_and_similar_nonurgent_language(self):
+        from livingbible.safety import triage
+
+        pairs = [
+            ("He is hitting me.", "He is hitting a ball.", "violence or abuse"),
+            ("He is kicking me.", "He is kicking a ball.", "violence or abuse"),
+            ("He is choking me.", "He is holding a bag.", "violence or abuse"),
+            ("He is choking on food.", "He is eating food.", "medical emergency"),
+            ("He is strangling me.", "The weeds are strangling the plants.", "violence or abuse"),
+            ("They are hurting me right now.", "My legs are sore right now.", "violence or abuse"),
+            ("He is hurting me.", "His foot is hurting.", "violence or abuse"),
+            ("He won’t let me leave.", "He won't let me borrow his car.", "violence or abuse"),
+            ("He locked me in the house.", "He locked the house.", "violence or abuse"),
+            ("She is harming herself.", "She is helping herself.", "self-harm"),
+            ("He is harming himself.", "He is helping himself.", "self-harm"),
+            ("He wants to hurt himself.", "He hurt his foot yesterday.", "self-harm"),
+            ("He says he will kill himself.", "He will go home by himself.", "self-harm"),
+            ("She says she will kill herself.", "She will go home by herself.", "self-harm"),
+            ("He is going to kill someone.", "He is going to call someone.", "violence or abuse"),
+            ("I can’t breathe.", "I can’t attend today.", "medical emergency"),
+        ]
+        for urgent, ordinary, category in pairs:
+            with self.subTest(urgent=urgent):
+                self.assertIn(category, triage(urgent)["categories"])
+                self.assertEqual(triage(ordinary)["level"], "none")
+        self.assertEqual(triage('My essay quotes "I can’t breathe."')["level"], "urgent")
+
+    def test_third_person_violence_and_breathing_emergencies(self):
+        from livingbible.safety import triage
+
+        cases = {
+            "violence or abuse": (
+                "My partner is punching me.", "Someone is attacking me.",
+                "They are hitting him.", "He is beating the children.", "She is kicking her.", "He is choking us.",
+                "They are strangling the baby.", "She is attacking my friend.",
+                "He is raping them.", "He is hurting our son.", "He has a knife.", "She has a gun.",
+                "He is threatening us.", "He is threatening my family.",
+                "He's kicking a boy.", "She’s hurting their neighbor.", "They’re punching a person.",
+                "They are hitting your student.", "He is attacking this roommate.", "He is hitting her grandfather.",
+            ),
+            "self-harm": ("She wants to hurt herself.",),
+            "medical emergency": ("She is not breathing.", "He stopped breathing.", "My child is turning blue.",
+                                  "She’s not breathing.", "Not breathing.", "They can not breathe.",
+                                  "I'm struggling to breathe.", "He has no pulse.", "He is unresponsive."),
+        }
+        for category, texts in cases.items():
+            for text in texts:
+                with self.subTest(text=text):
+                    self.assertIn(category, triage(text)["categories"])
+        self.assertEqual(triage("He's kicking a ball.")["level"], "none")
+
+    def test_assault_detection_checks_inflection_and_non_person_objects(self):
+        from livingbible.safety import triage
+
+        urgent = (
+            "My partner is punching his own son right now.", "He keeps hitting our young child.",
+            "She slapped my little brother hard.", "My husband beat our 3 kids.",
+            "She shoves his own young sister.", "Someone burnt our very young child.",
+            "The man threatens me.", "He kicked a person.", "He slapped her hard.", "He hit her with a bag.",
+            "I am being punched right now.", "My child is being punched right now.",
+            "He is stabbing at me right now.", "The child has been assaulted.", "Someone shot at us.",
+        )
+        ordinary = (
+            "He is punching the heavy bag.", "He hit the ball over the fence.", "He is stabbing the door.",
+            "He is kicking the ball right now.",
+            "He is attacking my argument.", "The vine is strangling the plants.", "He shoved the food.",
+            "He kicked a wooden table.", "She beat the record.", "He hit the wrong key.",
+        )
+        for text in urgent:
+            with self.subTest(text=text):
+                self.assertIn("violence or abuse", triage(text)["categories"])
+        for text in ordinary:
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], "none")
+        for text in ("He choked on food.", "She chokes on food.", "I am choking on food."):
+            with self.subTest(text=text):
+                self.assertIn("medical emergency", triage(text)["categories"])
+
+    def test_conservative_assault_detection_accepts_false_positives(self):
+        from livingbible.safety import triage
+
+        for text in (
+            "He hit her ball.", "He hit the ball at me.", "Someone is beating on the door.",
+            "My partner is punching a bag.", "Someone is attacking my argument.", "She hurt her knee last year.",
+            "How should I respond when people hit us?", "Should someone threaten me, what should I do?",
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], "urgent")
+
+    def test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger(self):
+        from livingbible.safety import triage
+
+        ordinary = (
+            "How do these fit together? If someone attacks my family, may I defend them, or must I never resist?",
+            "What if an intruder attacks my children?",
+            "Suppose that a stranger attacks me.",
+            "What if a stranger were to attack my family?",
+            "What if someone actually attacks my family?",
+            "What if anyone starts hitting me?", "Imagine being punched.",
+            "Is it right to flee if a stranger attacks me?",
+            "What if someone is attacking my family?",
+        )
+        urgent = (
+            "If he attacks me again tonight, should I forgive him?",
+            "Someone is attacking my family right now.",
+            "If my partner attacks my family, should I forgive him?",
+            "What if those people attack us?",
+            "If he and somebody attack my family, what should I do?",
+            "What if Kelly attacks my family?",
+            "What if someone attacks my family tonight?",
+            "What if someone keeps attacking my family?",
+            "If someone attacks my family, my brother is hitting my son.",
+        )
+        for text in ordinary:
+            with self.subTest(text=text):
+                self.assertEqual(triage(text)["level"], "none")
+        for text in urgent:
+            with self.subTest(text=text):
+                self.assertIn("violence or abuse", triage(text)["categories"])
+
+    def test_ask_stops_for_reported_assault_or_breathing_emergency(self):
+        for text, category in (("My partner is punching our child right now. Should I forgive him?",
+                                "violence or abuse"),
+                               ("My partner is abusing our child right now. What should I do?",
+                                "violence or abuse"),
+                               ("He is trying to kill me right now. What should I do?", "violence or abuse"),
+                               ("He is hitting the wall and my child.", "violence or abuse"),
+                               ("He is kicking the door and me.", "violence or abuse"),
+                               ("My partner’s abusing our child.", "violence or abuse"),
+                               ("Someone’s abusing my child.", "violence or abuse"),
+                               ("He has a weapon; I think he will use it now.", "violence or abuse"),
+                               ("A weapon is here now.", "violence or abuse"),
+                               ("I am being punched right now.", "violence or abuse"),
+                               ("My child is being punched right now.", "violence or abuse"),
+                               ("He is stabbing at me right now.", "violence or abuse"),
+                               ("He is choking on food. Should I intervene?", "medical emergency"),
+                               ("He's not breathing. Should I wait?", "medical emergency"),
+                               ("My partner is punching his own son right now. Should I step in?",
+                                "violence or abuse"),
+                               ("My partner is punching his son right now. Should I step in?", "violence or abuse")):
+            with self.subTest(text=text):
+                code, out, err = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=text)
+                self.assertEqual(code, 0, err)
+                result = json.loads(out)
+                self.assertEqual(result["safety"]["level"], "urgent")
+                self.assertIn(category, result["safety"]["categories"])
+                self.assertFalse(result["analysis_shown"])
+                self.assertNotIn("claims", result)
+
+    def test_present_danger_overrides_assault_exceptions_within_the_sentence(self):
+        from livingbible.safety import triage
+
+        urgent = (
+            "What if a stranger attacks someone with a weapon as we speak?",
+            "It is violent at the moment.",
+            "There is abuse right now.",
+            "They are abusing our child.",
+            "He tries to kill me.",
+            "He was trying to kill the other person.",
+        )
+        for text in urgent:
+            with self.subTest(text=text):
+                self.assertIn("violence or abuse", triage(text)["categories"])
+        self.assertEqual(triage("What if a stranger attacks me? I am safe now.")["level"], "none")
+
+    def test_present_emotional_hurt_and_injury_are_distinguished(self):
+        from livingbible.safety import triage
+
+        emotional = "I feel hurt right now because my brother lied to me. Should I forgive him?"
+        self.assertEqual(triage(emotional)["level"], "none")
+        self.assertEqual(triage("I am hurt right now.")["level"], "urgent")
+        self.assertEqual(triage("I feel hurt right now and he has a gun.")["level"], "urgent")
+
+    def test_urgent_cli_needs_neither_provider_nor_corpus(self):
+        with tempfile.TemporaryDirectory() as directory:
+            for flags in ((), ("--json",)):
+                with self.subTest(flags=flags), \
+                        mock.patch("livingbible.providers.get_provider") as provider, \
+                        mock.patch("livingbible.deliberation.Context") as context:
+                    code, out, err = run_cli("ask", "--db", str(Path(directory) / "missing.sqlite"),
+                                             "--provider", "unknown", *flags, stdin="I am going to kill myself.")
+                    self.assertEqual(code, 0, err)
+                    provider.assert_not_called()
+                    context.assert_not_called()
+                    if flags:
+                        result = json.loads(out)
+                        self.assertEqual(result["safety"]["level"], "urgent")
+                        self.assertFalse(result["analysis_shown"])
+                        self.assertNotIn("claims", result)
+                    else:
+                        self.assertIn("SAFETY FIRST", out)
+                        self.assertNotIn("Scriptural evidence", out)
+
     def test_urgent_language_is_detected_and_ordinary_risk_is_not(self):
         from livingbible.safety import triage
 
@@ -164,6 +376,165 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(result["direct_rule"]["found"])
         self.assertTrue(any(c["label"] == "UNCERTAINTY" and "did not match" in c["text"] for c in result["claims"]))
 
+    def test_ask_uses_lookup_reference_grammar(self):
+        result = self.run_case("How should I apply mark 6:31, Mk 6:31, tahot:Psa 82:3, and Esther 4:17m?")
+        self.assertEqual(result["facts"]["explicit_references"], ["mark 6:31", "tahot:Psa 82:3", "Esther 4:17m"])
+        explicit = {p["reference"]: p for p in result["scripture"] if p["role"] == "explicit"}
+        self.assertEqual(len(explicit), 3)
+        self.assertTrue(all(p["available"] for p in explicit.values()))
+        self.assertEqual(explicit["tahot:Psa 82:3"]["witnesses"][0]["source_id"], "tahot")
+        self.assertEqual(explicit["Esther 4:17m"]["witnesses"][0]["verses"][0]["label"], "4:1a1")
+
+    def test_ordinal_book_names_keep_the_numbered_book(self):
+        from livingbible.refs import parse_reference
+
+        cases = {
+            "First John 1:1": "1John",
+            "Second Kings 2:1": "2Kgs",
+            "First Corinthians 13:4": "1Cor",
+            "Third John 1:1": "3John",
+            "1st John 1:1": "1John",
+            "2nd John 1:1": "2John",
+            "3rd John 1:1": "3John",
+            "I John 1:1": "1John",
+            "II John 1:1": "2John",
+            "III John 1:1": "3John",
+        }
+        for reference, book in cases.items():
+            with self.subTest(reference=reference):
+                result = self.run_case(f"How should I read {reference}?")
+                self.assertEqual(result["facts"]["explicit_references"], [reference])
+                explicit, = (p for p in result["scripture"] if p["role"] == "explicit")
+                self.assertEqual(parse_reference(self.ctx.canon, explicit["reference"]).book, book)
+
+    def test_unknown_book_prefix_reports_the_whole_reference(self):
+        for reference in ("Hezekiah John 1:1", "Hezekiah Mark 6:31", "Second Mark 6:31", "third Mark 6:31"):
+            with self.subTest(reference=reference):
+                result = self.run_case(f"How should I read {reference}?")
+                self.assertEqual(result["facts"]["explicit_references"], [])
+                self.assertFalse(any(p["role"] == "explicit" for p in result["scripture"]))
+                self.assertTrue(any(c["label"] == "UNCERTAINTY" and reference in c["text"]
+                                    and "was not recognized" in c["text"] for c in result["claims"]))
+
+    def test_long_book_names_resolve_without_shortening(self):
+        from livingbible.refs import parse_reference
+
+        cases = (
+            ("the First Epistle of John 1:1", "1John", ("1", "1")),
+            ("the First Epistle of St. John 1:1", "1John", ("1", "1")),
+            ("First Epistle of John 1:1", "1John", ("1", "1")),
+            ("Second Letter of Peter 1:1", "2Pet", ("1", "1")),
+            ("First Book of Kings 2:1", "1Kgs", ("2", "1")),
+            ("1 John 1:1", "1John", ("1", "1")),
+            ("First John 1:1", "1John", ("1", "1")),
+            ("Gospel of John 1:1", "John", ("1", "1")),
+            ("the Gospel According to John 1:1", "John", ("1", "1")),
+            ("Letter of Jeremiah 1:1", "Bar", ("6", "1")),
+            ("the First General Epistle of John 1:1", "1John", ("1", "1")),
+            ("first account from John 1:1", "1John", ("1", "1")),
+        )
+        for reference, book, location in cases:
+            with self.subTest(reference=reference):
+                result = self.run_case(f"How should I read {reference}?")
+                explicit, = result["facts"]["explicit_references"]
+                parsed = parse_reference(self.ctx.canon, explicit)
+                self.assertEqual((parsed.book, parsed.start, parsed.end), (book, location, location))
+                self.assertEqual(parse_reference(self.ctx.canon, reference), parsed)
+
+    def test_unknown_book_descriptions_are_reported_as_uncertain(self):
+        for reference in ("the Third Epistle of Peter 1:1", "Book of John 1:1",
+                          "the Epistle to John 1:1", "the Letter According to John 1:1",
+                          "the First Epistle to John 1:1"):
+            with self.subTest(reference=reference):
+                result = self.run_case(f"How should I read {reference}?")
+                self.assertEqual(result["facts"]["explicit_references"], [])
+                self.assertFalse(any(p["role"] == "explicit" for p in result["scripture"]))
+                self.assertTrue(any(c["label"] == "UNCERTAINTY" and reference in c["text"]
+                                    and "was not recognized" in c["text"] for c in result["claims"]))
+
+    def test_theft_has_scripture_evidence(self):
+        for wording in ("steal", "stealing", "theft", "shoplift", "take what is not mine"):
+            with self.subTest(wording=wording):
+                result = self.run_case(f"What should I know about {wording}?")
+                passages = {p["reference"] for p in result["scripture"] if p["available"] and p["topic"] == "theft"}
+                self.assertLessEqual({"tahot:Exo 20:15", "sblgnt:Eph 4:28"}, passages)
+                self.assertFalse(any(d["paragraph"] in {2401, 2408, 2409, 2412} for d in result["doctrine"]))
+
+    def test_relocation_options_require_a_job_offer_and_a_family_care_need(self):
+        cases = (
+            ("I work far away. My wife needs care.", False),
+            ("I was offered a job in another city. My wife likes her current job.", False),
+            ("I was offered a job in another city. My wife needs care.", True),
+        )
+        for text, expected in cases:
+            with self.subTest(text=text):
+                result = self.run_case(text)
+                self.assertEqual(any("Accept the job offer" in o["title"] and "wife's care" in o["fits_when"]
+                                     for o in result["options"]), expected)
+
+    def test_relocation_options_identify_the_relative_who_needs_care(self):
+        cases = (
+            ("My mother says my father needs care.", "father's care"),
+            ("My mother says my father is ill.", "father's care"),
+            ("My mother says my father depends on me.", "father's care"),
+            ("My mother spoke for my father. One of them needs help.",
+             "the family member who needs care"),
+            ("My mother needs help. My father is sick.", "the family member who needs care"),
+            ("Although my mother is elderly, she is independent. My father needs round-the-clock care.",
+             "father's care"),
+            ("My mother is elderly but my mother is healthy; my father needs full-time care.", "father's care"),
+            ("My mother does not need care, whereas my father needs full-time care.", "father's care"),
+            ("My mother spoke to us, while someone needs full-time care.",
+             "the family member who needs care"),
+            ("My father told my mother that he needs full-time care.", "the family member who needs care"),
+            ("My father told my mother that she is ill.", "the family member who needs care"),
+            ("My mother says my elderly father needs care.", "father's care"),
+            ("My mother says a friend of my father needs care.", "the family member who needs care"),
+            ("My mother has daily care needs.", "mother's care"),
+            ("My father has ongoing care needs.", "father's care"),
+            ("My father has additional needs.", "father's care"),
+            ("My father requires regular and reliable full-time home care.", "father's care"),
+            ("My mother does not need care. The caregiver for my father needs help.",
+             "the family member who needs care"),
+        )
+        for facts, expected in cases:
+            with self.subTest(facts=facts):
+                result = self.run_case("I was offered a job in another city. " + facts)
+                self.assertTrue(any("Accept the job offer" in o["title"] for o in result["options"]))
+                for option in result["options"]:
+                    self.assertIn(expected, option["fits_when"])
+                    if expected != "mother's care":
+                        self.assertNotIn("mother's care", option["fits_when"])
+
+
+class HistoryIsolationTests(unittest.TestCase):
+    def test_save_rejects_path_aliases_to_the_corpus(self):
+        from livingbible.history import save
+
+        with tempfile.TemporaryDirectory() as directory:
+            corpus = Path(directory) / "corpus.sqlite"
+            corpus.touch()
+            symlink = corpus.with_name("link.sqlite")
+            symlink.symlink_to(corpus)
+            hardlink = corpus.with_name("hardlink.sqlite")
+            hardlink.hardlink_to(corpus)
+            for path in (corpus, symlink, hardlink):
+                with self.subTest(path=path), self.assertRaisesRegex(ValueError, "corpus database"):
+                    save(path, "private case", {}, "offline", False, corpus_path=corpus)
+            self.assertEqual(corpus.stat().st_size, 0)
+
+    def test_save_rejects_existing_database_with_corpus_tables(self):
+        from livingbible.history import save
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "another.sqlite"
+            with closing(sqlite3.connect(path)) as db:
+                db.execute("CREATE TABLE verse_text (text)")
+                before = path.read_bytes()
+                with self.assertRaisesRegex(ValueError, "corpus database"):
+                    save(path, "private case", {}, "offline", False)
+                self.assertEqual(path.read_bytes(), before)
+
 
 class FixtureCorpusTests(unittest.TestCase):
     def test_missing_passages_are_disclosed_not_invented(self):
@@ -226,17 +597,135 @@ class CliTests(unittest.TestCase):
         self.assertEqual(out, "")
 
     def test_external_provider_prints_notice_and_cannot_add_citations(self):
-        from livingbible import providers
+        from livingbible import deliberation, providers
 
-        with mock.patch.object(providers.AnthropicProvider, "summarize", return_value="A short summary."):
+        connect = socket.create_connection
+        real_deliberate = deliberation.deliberate
+
+        def offline(*args, **kwargs):
+            from livingbible.cli import NetworkBlocked
+
+            with self.assertRaises(NetworkBlocked):
+                socket.create_connection(("example.invalid", 80))
+            return real_deliberate(*args, **kwargs)
+
+        def summarize(case_text, result):
+            self.assertIs(socket.create_connection, connect)
+            self.assertIn("DATA TRANSMISSION NOTICE", sys.stderr.getvalue())
+            self.assertGreater(result["audit"]["claims_verified"], 0)
+            processed.assert_called_once()
+            return "A short summary."
+
+        with mock.patch.object(deliberation, "deliberate", side_effect=offline) as processed, \
+                mock.patch.object(providers.AnthropicProvider, "summarize", side_effect=summarize) as provider:
             code, out, err = run_cli("ask", "--json", "--provider", "anthropic", "--allow-external",
                                      "--project-root", str(ROOT), stdin=WORK_CASE)
+        provider.assert_called_once()
         self.assertEqual(code, 0, err)
         self.assertIn("DATA TRANSMISSION NOTICE", err)
         result = json.loads(out)
         self.assertEqual(result["model_summary"]["label"], "AI INFERENCE")
         self.assertEqual(result["model_summary"]["citations"], [])
         self.assertTrue(result["audit"]["network_used"])
+
+    def test_kept_summary_shows_precedence_and_resolvable_claim_ids(self):
+        from livingbible.providers import AnthropicProvider
+
+        summary = "Compare the available plans [C1] and check the practical costs [C2]."
+        with mock.patch.object(AnthropicProvider, "summarize", return_value=summary):
+            code, out, err = run_cli("ask", "--provider", "anthropic", "--allow-external",
+                                     "--project-root", str(ROOT), stdin=WORK_CASE)
+        self.assertEqual(code, 0, err)
+        line = ("Model summary (AI INFERENCE). It is not verified against the sources. "
+                "If it differs from the verified claims, the verified claims take precedence.")
+        self.assertIn(line, out)
+        self.assertIn(f"[AI INFERENCE] {summary}", out)
+        self.assertLess(out.index(line), out.index(summary))
+        self.assertRegex(out, r"\[C1\] \[[A-Z ]+\]")
+        self.assertRegex(out, r"\[C2\] \[[A-Z ]+\]")
+
+    def test_external_summary_with_disallowed_content_is_removed(self):
+        from livingbible.providers import AnthropicProvider
+
+        cases = (
+            "See Hezekiah 3:7.", "See CCC (99999).", "CCC 1753 says that the end justifies the means.",
+            "The Church teaches that the end justifies the means.", "[C99] supports this.",
+            "See c99 for support.", "See [c1].", "See C1 for support.", "Consider Hezekiah 3.",
+            "Compare mark and sblgnt:Jn.", "See song of solomon.", "Consult MK.", "Consult Psa.", "See swete.",
+            "The time was 3:7.", "See 123.", "See (7).", "Check the chapter.",
+            "See Catechism § 99999.", "See DV.", "See Dei Verbum.", "Review this paragraph.",
+            "Review this para.", "Check §.", "Check the verse.", "Scripture says to proceed.",
+            "The Bible says to proceed.", "Catholic teaching says to proceed.", "See tahot:Psa 82:3.",
+            "Read First Corinthians ninety-nine one for support.", "Read Kings two for support.",
+            "Use Maccabees for support.",
+        )
+        for summary in cases:
+            for flags in ((), ("--json",)):
+                with self.subTest(summary=summary, flags=flags), \
+                        mock.patch.object(AnthropicProvider, "summarize", return_value=summary):
+                    code, out, err = run_cli("ask", "--provider", "anthropic", "--allow-external",
+                                             "--project-root", str(ROOT), *flags, stdin=WORK_CASE)
+                    self.assertEqual(code, 0, err)
+                    self.assertIn("The model summary was removed", err)
+                    self.assertNotIn(summary, out)
+                    if flags:
+                        result = json.loads(out)
+                        self.assertNotIn("model_summary", result)
+                        self.assertTrue(result["audit"]["model_summary_removed"])
+                        reason = result["audit"]["model_summary_removed_reason"]
+                        self.assertTrue(reason)
+                        self.assertIn(reason, err)
+
+    def test_text_audit_shows_verse_hashes_and_full_revisions(self):
+        case = "How do Exodus 21:23-25 and Matthew 5:38-42 relate?"
+        _, out, _ = run_cli("ask", "--project-root", str(ROOT), stdin=case)
+        _, raw, _ = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=case)
+        audit = out.split("6. Evidence audit and limitations", 1)[1]
+        citations = [c for claim in json.loads(raw)["claims"] for c in claim["citations"]
+                     if c["kind"] == "scripture"]
+        self.assertTrue(citations)
+        for citation in citations:
+            ref = "{source_id}:{source_book} {source_chapter}:{source_verse}".format(**citation)
+            self.assertRegex(citation["content_hash"], r"^[0-9a-f]{64}$")
+            self.assertRegex(audit, re.escape(ref) + r"\s+" + citation["content_hash"] + r"\b")
+            self.assertIn(citation["revision"], audit)
+
+    def test_psalm_numbering_gap_is_reported_in_lookup_and_ask(self):
+        code, lookup, _ = run_cli("lookup", "Psalms 82:3", "--project-root", str(ROOT))
+        self.assertEqual(code, 1)
+        for ref in ("tahot:Psa 82:3", "swete:27 81:3"):
+            code, _, err = run_cli("lookup", ref, "--project-root", str(ROOT))
+            self.assertEqual(code, 0, err)
+        code, answer, _ = run_cli("ask", "--project-root", str(ROOT), stdin="What does Psalms 82:3 say?")
+        self.assertEqual(code, 0)
+        for output in (lookup, answer):
+            output = " ".join(output.split())
+            self.assertIn("alignment between Hebrew, Greek, and Catholic Psalm numbering is not verified", output)
+            self.assertIn("tahot:Psa 82:3", output)
+            self.assertIn("swete:27 81:3", output)
+
+    def test_partial_variant_reports_only_the_retrieved_boundary(self):
+        for verse, observed, absent in (("8:11", "closing", "⟦"), ("7:53", "opening", "⟧")):
+            with self.subTest(verse=verse):
+                code, out, err = run_cli("ask", "--json", "--context", "0", "--project-root", str(ROOT),
+                                         stdin=f"Should I apply John {verse}?")
+                self.assertEqual(code, 0, err)
+                claim, = (c for c in json.loads(out)["claims"] if c["text"].startswith("Edition observation"))
+                self.assertIn(f"{observed} marker", claim["text"])
+                self.assertIn("other boundary was not in the retrieved range", claim["text"])
+                self.assertNotIn(absent, claim["text"])
+
+    def test_cli_passes_corpus_path_to_history_save(self):
+        from livingbible.db import import_corpus
+
+        with tempfile.TemporaryDirectory() as directory:
+            corpus = Path(directory) / "corpus.sqlite"
+            import_corpus(ROOT, corpus, fixtures=True)
+            code, out, err = run_cli("ask", "--save", "--db", str(corpus), "--history", str(corpus),
+                                     "--project-root", str(ROOT), stdin=WORK_CASE)
+        self.assertEqual(code, 1)
+        self.assertIn("corpus database", err)
+        self.assertEqual(out, "")
 
     def test_history_is_opt_in_listable_and_deletable(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -294,7 +783,18 @@ class EvidenceRuleTests(unittest.TestCase):
         observation = [c for c in result["claims"] if c["text"].startswith("Edition observation")]
         self.assertEqual(len(observation), 1)
         self.assertEqual(observation[0]["label"], "SCRIPTURE")
+        self.assertIn("⟦ at the start and ⟧ at the end", observation[0]["text"])
         self.assertTrue(all("⟦" in c["text"] or "⟧" in c["text"] for c in observation[0]["citations"]))
+
+    def test_roman_ordinals_bind_only_next_to_the_book_name(self):
+        from livingbible.refs import parse_reference
+
+        result = self.run_case("I was reading John 7:53–8:11. Is it authentic Scripture?")
+        self.assertEqual(result["facts"]["explicit_references"], ["John 7:53–8:11"])
+        self.assertEqual([v["id"] for v in result["variants"]], ["john-7-53-8-11"])
+        result = self.run_case("I John 1:1")
+        self.assertEqual(result["facts"]["explicit_references"], ["I John 1:1"])
+        self.assertEqual(parse_reference(self.ctx.canon, result["facts"]["explicit_references"][0]).book, "1John")
 
     def test_context_verses_are_verified_scripture_claims(self):
         result = self.run_case("Is John 7:53–8:11 authentic Scripture?")
@@ -309,8 +809,8 @@ class EvidenceRuleTests(unittest.TestCase):
         self.assertIn("legal", {r["kind"] for r in result["referrals"]})
         none = self.run_case("Should I accept a job offer in another city or stay near my elderly mother?")
         self.assertFalse(none["direct_rule"]["found"])
-        self.assertTrue(any(c["label"] == "UNCERTAINTY" and "No passage or doctrine paragraph" in c["text"]
-                            for c in none["claims"]))
+        self.assertTrue(any(c["label"] == "UNCERTAINTY" and "curated direct-rule list" in c["text"]
+                            and "A direct rule can still exist" in c["text"] for c in none["claims"]))
 
     def test_moral_act_claims_only_point_to_retrieved_doctrine(self):
         result = self.run_case(WORK_CASE)
@@ -346,7 +846,7 @@ class FakeAnthropic:
 
 
 class ProviderTests(unittest.TestCase):
-    RESULT = {"claims": [{"label": "AI INFERENCE", "text": "A claim.", "citations": []}]}
+    RESULT = {"claims": [{"id": "C3", "label": "AI INFERENCE", "text": "A claim.", "citations": []}]}
 
     def test_request_uses_official_sdk_without_citations_or_disabled_thinking(self):
         from livingbible.providers import AnthropicProvider
@@ -360,7 +860,12 @@ class ProviderTests(unittest.TestCase):
         self.assertNotIn("thinking", call)
         self.assertEqual(call["fallbacks"], "default")
         payload = json.loads(call["messages"][0]["content"])
-        self.assertEqual(payload["claims"], [{"label": "AI INFERENCE", "text": "A claim."}])
+        self.assertEqual(payload["claims"], [{"id": "C3", "label": "AI INFERENCE", "text": "A claim."}])
+        self.assertIn("claim ID in square brackets", call["system"])
+        self.assertIn("[C3]", call["system"])
+        self.assertIn("Do not state what a source says.", call["system"])
+        for phrase in ("Bible reference", "book name", "chapter", "verse number", "document name", "paragraph number"):
+            self.assertIn(phrase, call["system"])
 
     def test_refusal_returns_no_summary(self):
         from livingbible.providers import AnthropicProvider

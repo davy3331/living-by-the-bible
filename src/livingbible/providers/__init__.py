@@ -1,7 +1,7 @@
 """Model-provider adapter. The default provider is offline and sends nothing anywhere (NS-7).
 
 An external provider may only write a short plain-language summary of claims that were
-already verified. It cannot add citations, and its text is labeled AI INFERENCE.
+already verified. It refers to evidence by claim ID and its text is labeled AI INFERENCE.
 """
 
 import json
@@ -51,12 +51,13 @@ class AnthropicProvider:
             raise ProviderError("The 'anthropic' package is not installed. Install it with "
                                 "'pip install anthropic' to use this provider.", sent=False) from exc
 
-        claims = [{"label": c["label"], "text": c["text"]} for c in result["claims"]]
+        claims = [{"id": c["id"], "label": c["label"], "text": c["text"]} for c in result["claims"]]
         system = (
             "You write a short, plain-English summary (at most 200 words) of a moral-deliberation analysis. Use only "
-            "the claims provided. Do not add Bible verses, Church documents, or facts that are not in the claims. Do "
-            "not speak for God, do not command, and leave the decision to the user's conscience. Use simple, direct "
-            "sentences without idioms.")
+            "the claims provided. Refer to evidence only by claim ID in square brackets, for example [C3]. "
+            "Do not write any Bible reference, book name, chapter or verse number, document name, or paragraph number. "
+            "Do not state what a source says. Do not add facts or speak for God. Leave the decision to the user's "
+            "conscience and avoid commands. Use simple, direct sentences without idioms.")
         client = anthropic.Anthropic()
         try:
             response = client.beta.messages.create(

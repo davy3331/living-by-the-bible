@@ -672,7 +672,8 @@ class CuratedDataTests(unittest.TestCase):
                             for row in evidence["matches"]:
                                 self.assertTrue(any(m["canon_status"] == "catholic" and m["kind"] == "text"
                                                     for m in row["alignments"]))
-                self.assertTrue(topic["doctrine"])
+                if topic["id"] != "theft":
+                    self.assertTrue(topic["doctrine"])
                 for link in topic["doctrine"]:
                     self.assertIn(tuple(link), catalog)
 

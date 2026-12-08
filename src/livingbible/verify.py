@@ -2,8 +2,9 @@
 
 from copy import deepcopy
 from hashlib import sha256
+import re
 
-from .refs import location_key, parse_reference
+from .refs import base_book_names, book_names, location_key, parse_reference
 from .retrieval import is_verse, lookup, source_rows
 
 
@@ -19,6 +20,39 @@ _SCRIPTURE_FIELDS = _SOURCE_REFERENCE + (
 )
 _DOCTRINE_FIELDS = ("document_id", "document", "paragraph", "url", "retrieved_on", "summary")
 _VARIANT_SECTIONS = ("textual_authenticity", "canonical_status", "doctrinal_authority")
+_SOURCE_TERMS = re.compile(
+    r"\b(?:CCC|Catechism|Dei\s+Verbum|DV|paragraphs?|paras?|verses?|chapters?|Scripture\s+says|"
+    r"(?:the\s+)?Bible\s+says|(?:the\s+)?Church\s+teaches|Catholic\s+teaching\s+says|"
+    r"sblgnt|swete|tahot)\b|§",
+    re.IGNORECASE,
+)
+_BRACKETED_CLAIM_ID = re.compile(r"\[([Cc]\d+)\]")
+_BARE_CLAIM_ID = re.compile(r"\b[Cc]\d+\b")
+_REFERENCE_NUMBERS = re.compile(r"\d\s*:\s*\d|\d{3,}|\(\s*\d+\s*\)")
+_WORD_AND_NUMBER = re.compile(r"\b([^\W\d_][\w’'-]*)\s+\d")
+
+
+def summary_removal_reason(canon, summary, claims):
+    """Apply the summary format rules. This check does not verify the meaning of the prose."""
+    claim_ids = {claim["id"] for claim in claims}
+    if any(claim_id not in claim_ids for claim_id in _BRACKETED_CLAIM_ID.findall(summary)):
+        return "The summary contains an unknown claim ID."
+    prose = _BRACKETED_CLAIM_ID.sub(" ", summary)
+    if _BARE_CLAIM_ID.search(prose):
+        return "The summary contains a claim ID outside square brackets."
+    if _SOURCE_TERMS.search(prose):
+        return "The summary contains a restricted source term."
+    if _REFERENCE_NUMBERS.search(prose):
+        return "The summary contains a restricted numeric pattern."
+    names = book_names(canon) | base_book_names(canon)
+    names.update(location["code"] for book in canon["books"] for locations in book["sources"].values()
+                 for location in locations if not location["code"].isdecimal())
+    aliases = [r"\s+".join(map(re.escape, name.split())) for name in sorted(names)]
+    if aliases and re.search(r"(?<!\w)(?:" + "|".join(aliases) + r")(?!\w)", prose, re.IGNORECASE):
+        return "The summary contains a Bible book name or abbreviation."
+    if any(word[0].isupper() for word in _WORD_AND_NUMBER.findall(prose)):
+        return "The summary contains a capitalized word followed by a number."
+    return None
 
 
 def scripture_citation(row):

@@ -55,42 +55,57 @@ def _read_case(args):
 
 def _ask(args):
     from . import history
-    from .deliberation import Context, deliberate
+    from .deliberation import Context, deliberate, initial_result
     from .providers import ProviderError, get_provider, notice
-    from .render import render_text
+    from .verify import summary_removal_reason
 
     case_text = _read_case(args).strip()
     if not case_text:
         print("No case text was given.", file=sys.stderr)
         return 2
+    result = initial_result(case_text, i_am_safe=args.i_am_safe)
+    if not result["analysis_shown"]:
+        return _print_result(result, args.json)
     try:
         provider = get_provider(args.provider, allow_external=args.allow_external, model=args.model)
     except (ValueError, PermissionError) as exc:
         print(exc, file=sys.stderr)
         return 2
-    with closing(_open_corpus(args.project_root, args.db)) as db, no_network():
-        result = deliberate(Context(db, args.project_root), case_text, context=args.context,
-                            i_am_safe=args.i_am_safe)
-    external_sent = False
-    if provider.external and result.get("analysis_shown"):
-        print(notice(provider), file=sys.stderr)
+    corpus_path = args.db or args.project_root / "data" / "corpus.sqlite"
+    with no_network(), closing(_open_corpus(args.project_root, corpus_path)) as db:
+        ctx = Context(db, args.project_root)
+        result = deliberate(ctx, case_text, context=args.context, result=result)
+    if args.provider != "offline" and args.allow_external and provider.external:
+        print(notice(provider), file=sys.stderr, flush=True)
         try:
             summary = provider.summarize(case_text, result)
-            external_sent = True
+            result["audit"]["network_used"] = True
         except ProviderError as exc:
             print(f"External provider failed: {exc} The offline analysis is shown without a model summary.",
                   file=sys.stderr)
-            summary, external_sent = None, exc.sent
-        result["mode"] = f"offline-deterministic + {provider.name} summary"
-        result["audit"]["network_used"] = external_sent
+            summary = None
+            result["audit"]["network_used"] = exc.sent
         if summary:
-            result["model_summary"] = {"section": "model_summary", "label": "AI INFERENCE", "text": summary,
-                                       "citations": [], "provider": provider.name, "model": provider.model}
+            reason = summary_removal_reason(ctx.canon, summary, result["claims"])
+            if reason is None:
+                result["mode"] = f"offline-deterministic + {provider.name} summary"
+                result["model_summary"] = {"section": "model_summary", "label": "AI INFERENCE", "text": summary,
+                                           "citations": [], "provider": provider.name, "model": provider.model}
+            else:
+                result["audit"]["model_summary_removed"] = True
+                result["audit"]["model_summary_removed_reason"] = reason
+                print(f"The model summary was removed. {reason}", file=sys.stderr)
     if args.save:
         session_id = history.save(args.history or history.default_path(), case_text, result, provider.name,
-                                  external_sent)
+                                  result["audit"]["network_used"], corpus_path=corpus_path)
         print(f"Saved to local history as session {session_id}.", file=sys.stderr)
-    output = json.dumps(result, ensure_ascii=False, indent=2) if args.json else render_text(result)
+    return _print_result(result, args.json)
+
+
+def _print_result(result, as_json):
+    from .render import render_text
+
+    output = json.dumps(result, ensure_ascii=False, indent=2) if as_json else render_text(result)
     sys.stdout.write(output if output.endswith("\n") else output + "\n")
     return 0
 
@@ -114,6 +129,8 @@ def _lookup(args):
             print(f"  {row['source_id']} {row['source_chapter']}:{row['source_verse']}  {row['text']}")
     if result["missing"]:
         print("missing labels: " + ", ".join(result["missing"]))
+    if result["alignment_notice"]:
+        print(result["alignment_notice"])
     return 0 if result["matches"] else 1
 
 

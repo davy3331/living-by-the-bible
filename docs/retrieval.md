@@ -34,6 +34,7 @@ PY
 ## Reference forms and context
 
 - `1 Timothy 5:8`, `Matthew 5:38-42`, and `John 7:53–8:11` use the Catholic baseline and the aliases in the [canon map](../data/canon/catholic.json). `Esther 4:17m` shows a verse suffix.
+- `First John 1:1`, `2nd Kings 2:1`, and `III John 1:1` use ordinal book names. The scanner also recognizes longer forms such as `First Epistle of St. John 1:1`. Ordinary words before a reference can be left unquoted. `ask` reports an unrecognized numbered book as uncertainty.
 - `sblgnt:Lu 17:35-37`, `tahot:Gen 4:8`, and `swete:27 9:29` use exact source codes and labels. TAHOT's primary source labels use its English numbering. The alternate Hebrew numbering is available on each row where supplied.
 - `lookup_addition(db, canon, "Esth.C")` returns the source groups for the named addition. `Dan.13` returns both Greek forms of Susanna when they are available.
 - `search(db, "Cain")` and `search(db, "Ζακχαῖος")` use FTS5 over original text and available TAHOT word glosses. Each whitespace-delimited word is treated literally, and all words must match. The topic index supplies a separate English route to relevant evidence.
@@ -41,6 +42,8 @@ PY
 Each matched verse or context group keeps its source labels, language, edition, revision, license, URL, file hash, content hash, and crosswalk records. One group can have several Catholic alignments. Context follows source order within the same file, source book, and imported block. The default is two groups before and after each match. Separate fixture excerpts stay separate. The `variant_ids` field links to the local variant record when a match or its context includes part of the bracketed passage.
 
 Catholic lookup uses the imported crosswalk. Source lookup can retrieve text with `unverified` or `chapter_only` alignment. Chapter and verse numbers sort numerically, and suffixes sort alphabetically with uppercase first for otherwise equal suffixes. A requested range uses inclusive label bounds.
+
+When a Catholic Psalm verse is missing and the local crosswalk has only chapter alignment, `lookup` returns an `alignment_notice`. It explains the verse alignment gap and suggests source references where their labels are available. The notice leaves verse equivalence unverified.
 
 A source segment pairs an eligible start row with the first eligible end row before the next start in the same file and import block. Each occurrence in a single-verse lookup pairs with itself. Each segment reports its inclusive `start_order` and `end_order`. Direct matches must meet both the source-order interval and the requested label bounds. The segment reports out-of-range labels inside its interval in `interrupting_labels`, with each label's chapter, verse, and source order. One pair with all anchors paired has status `exact`. Multiple pairs or any unpaired anchor give every segment status `ambiguous_label`. Each unpaired anchor forms its own segment. The flat `matches` list combines the direct matches.
 

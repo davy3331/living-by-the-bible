@@ -1,14 +1,14 @@
 [
   {
     "id": "work",
-    "keywords": ["work", "job", "employment", "employee", "employer", "wages", "overtime", "overwork", "workload", "shift", "staffing", "labor", "long hours", "hours a week", "on call", "on-call", "unpaid overtime"],
+    "keywords": ["work", "job", "employment", "employee", "employer", "wages", "overtime", "overwork", "workload", "extra shift", "night shift", "work shift", "staffing", "unpaid labor", "long hours", "hours a week", "on call", "unpaid overtime", "paid position"],
     "primary_passages": ["sblgnt:2Th 3:10-13", "sblgnt:Col 3:23-24", "sblgnt:Jam 5:4-6"],
     "counter_passages": ["Mark 6:30-34", "1 Timothy 5:4-8", "sblgnt:Col 4:1"],
     "doctrine": [["CCC", 2184], ["CCC", 2288], ["CCC", 2427], ["CCC", 2428], ["CCC", 2430], ["CCC", 2432], ["CCC", 2433], ["CCC", 2434], ["CCC", 2435], ["CCC", 2436]]
   },
   {
     "id": "rest",
-    "keywords": ["rest", "resting", "exhaustion", "fatigue", "sabbath", "sleep", "break", "overworked", "recovery", "burnout", "go home", "time off", "day off", "vacation", "holiday"],
+    "keywords": ["need rest", "need to rest", "time to rest", "get some rest", "enough rest", "resting", "exhaustion", "fatigue", "sabbath", "sleep", "take a break", "rest break", "lunch break", "overworked", "time to recover", "burnout", "go home", "time off", "day off", "vacation", "holiday"],
     "primary_passages": ["Mark 6:30-32", "tahot:Exo 20:8-11"],
     "counter_passages": ["Mark 6:33-34", "sblgnt:Mk 3:1-5"],
     "doctrine": [["CCC", 2184], ["CCC", 2185], ["CCC", 2186], ["CCC", 2288]]
@@ -29,7 +29,7 @@
   },
   {
     "id": "justice",
-    "keywords": ["justice", "unfair", "fairness", "equity", "rights", "proportionate", "harm", "penalty", "punish"],
+    "keywords": ["justice", "unfair", "fairness", "equal treatment", "human rights", "workers rights", "proportionate", "harm to others", "repair the harm", "penalty", "punish"],
     "primary_passages": ["Exodus 21:23-25", "tahot:Lev 19:15-18", "sblgnt:Jam 5:4-6"],
     "counter_passages": ["Matthew 5:38-42", "Matthew 18:21-35"],
     "doctrine": [["CCC", 1807], ["CCC", 2264], ["CCC", 2302], ["CCC", 2304], ["CCC", 2411], ["CCC", 2412], ["CCC", 2446], ["DV", 12], ["DV", 15], ["DV", 16]]
@@ -57,7 +57,7 @@
   },
   {
     "id": "truthfulness",
-    "keywords": ["truth", "truthful", "truthfulness", "lying", "lie", "lied", "deception", "deceived", "dishonest", "fraud", "slander", "perjury", "privacy"],
+    "keywords": ["truth", "truthful", "truthfulness", "lying about", "tell a lie", "should i lie", "lied", "deception", "deceived", "dishonest", "fraud", "slander", "perjury", "privacy", "hide a product defect", "hide a defect", "conceal a defect", "cover up a defect", "mislead a customer", "mislead customers"],
     "primary_passages": ["sblgnt:Eph 4:25", "sblgnt:Col 3:9-10", "Matthew 5:34-37"],
     "counter_passages": ["Matthew 18:15-17", "tahot:Pro 11:13"],
     "doctrine": [["CCC", 1753], ["CCC", 2410], ["CCC", 2464], ["CCC", 2468], ["CCC", 2476], ["CCC", 2477], ["CCC", 2484], ["CCC", 2487], ["CCC", 2488], ["CCC", 2489]]
@@ -92,17 +92,24 @@
   },
   {
     "id": "prudence",
-    "keywords": ["prudence", "prudent", "judgment", "discernment", "risk", "uncertain", "uncertainty", "consequences", "decide", "decision", "tradeoff", "tradeoffs", "choose", "choice", "options", "accept the offer", "job offer"],
+    "keywords": ["prudence", "prudent", "moral judgment", "discernment", "risk to others", "risk to my family", "uncertainty", "weigh the consequences", "difficult decision", "tradeoff", "weigh my options", "accept the offer", "job offer"],
     "primary_passages": ["sblgnt:Lu 14:28-32", "1 Corinthians 10:23-24", "tahot:Pro 15:22"],
     "counter_passages": ["1 Corinthians 10:25-33", "sblgnt:Jam 4:13-17"],
     "doctrine": [["CCC", 1750], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1786], ["CCC", 1787], ["CCC", 1806]]
   },
   {
     "id": "legitimate-defense",
-    "keywords": ["self defense", "defend", "defense", "aggressor", "threat", "attack", "attacks", "protect my family", "protect my children", "protect myself", "protect them", "personal safety"],
+    "keywords": ["self defense", "defend myself", "defend my family", "defend them", "aggressor", "threat of violence", "attacks my family", "physical attack", "protect my family", "protect my children", "protect myself", "personal safety"],
     "primary_passages": ["tahot:Psa 82:3-4", "Exodus 21:23-25"],
     "counter_passages": ["Matthew 5:38-48", "sblgnt:Ro 12:17-21"],
     "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2306], ["CCC", 2308], ["CCC", 2309], ["CCC", 2312], ["CCC", 2313], ["DV", 12]]
+  },
+  {
+    "id": "theft",
+    "keywords": ["steal", "stealing", "theft", "shoplift", "shoplifting", "take what is not mine"],
+    "primary_passages": ["tahot:Exo 20:15", "sblgnt:Eph 4:28"],
+    "counter_passages": ["Luke 19:1-10"],
+    "doctrine": []
   },
   {
     "id": "moral-action",
