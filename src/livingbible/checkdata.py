@@ -8,7 +8,7 @@ import re
 import sqlite3
 
 from .canon import load_canon
-from .refs import parse_reference, reference_candidates
+from .refs import parse_reference, reference_spans
 from .retrieval import lookup
 
 
@@ -17,7 +17,8 @@ _REQUIRED_FILES = {
     "passage-notes.json", "topics.json", "variants.json",
 }
 # Detect a location left over after the shared scanner finds references in prose.
-_LOCATION_IN_PROSE = re.compile(r"\b[0-9]+\s*:\s*[0-9]+")
+_LOCATION_IN_PROSE = re.compile(r"\b[0-9]+\s*:|(?<!\S):\s*[0-9]")
+_LOCATION_CONTINUATION = re.compile(r"\s*[-–—−:/]|[.,][0-9]")
 _RELATIVE_REFERENCE = re.compile(r"(\(\s*|\b(?:that|including|see|compare)\s+)(?=[0-9]+\s*:\s*[0-9])")
 
 
@@ -97,12 +98,14 @@ def _prose_references(value, origin, canon, problems, *, book=None):
         if book:
             value = _RELATIVE_REFERENCE.sub(lambda match: f"{match[0]}{book} ", value)
         offset = 0
-        for reference in reference_candidates(canon, value):
-            start = value.index(reference, offset)
+        for start, end in reference_spans(canon, value):
             for _ in _LOCATION_IN_PROSE.finditer(value, offset, start):
                 problems.append(f"{origin}: unrecognized passage reference in {value!r}.")
-            offset = start + len(reference)
-            yield origin, reference
+            offset = end
+            if _LOCATION_CONTINUATION.match(value, end):
+                problems.append(f"{origin}: malformed passage reference in {value!r}.")
+            else:
+                yield origin, value[start:end]
         for _ in _LOCATION_IN_PROSE.finditer(value, offset):
             problems.append(f"{origin}: unrecognized passage reference in {value!r}.")
 
@@ -138,7 +141,7 @@ def _resolution_checks(database, canon, references, problems):
             except ValueError as exc:
                 problems.append(f"{origin}: {reference!r} cannot be resolved. {exc}")
                 continue
-            if not evidence["matches"] or evidence["missing"]:
+            if not evidence["matches"] or evidence["missing"] or evidence["withheld"]:
                 problems.append(f"{origin}: {reference!r} does not resolve to a complete passage.")
                 continue
             for row in evidence["matches"]:

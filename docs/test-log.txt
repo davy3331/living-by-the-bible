@@ -1,4 +1,4 @@
-Git commit: f0128551d9910b7e29cc0e09bb6230ed3cff37df
+Git commit: daf07aba27eab6600f0fdb50675026bca35613a1
 sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -176,13 +176,16 @@ test_positional_file_and_standard_input_have_the_same_result (test_tooling.AskTo
 test_positional_text_and_file_conflict (test_tooling.AskToolingTests.test_positional_text_and_file_conflict) ... ok
 test_preview_does_not_send_even_when_external_use_is_allowed (test_tooling.AskToolingTests.test_preview_does_not_send_even_when_external_use_is_allowed) ... ok
 test_urgent_preview_shows_only_the_safety_response (test_tooling.AskToolingTests.test_urgent_preview_shows_only_the_safety_response) ... ok
+test_real_data_passes_with_full_corpus (test_tooling.CheckDataTests.test_real_data_passes_with_full_corpus) ... ok
 test_real_data_passes_without_corpus (test_tooling.CheckDataTests.test_real_data_passes_without_corpus) ... ok
 test_reports_broken_doctrine_link_and_unknown_book_together (test_tooling.CheckDataTests.test_reports_broken_doctrine_link_and_unknown_book_together) ... ok
+test_reports_incomplete_passage_ranges (test_tooling.CheckDataTests.test_reports_incomplete_passage_ranges) ... ok
+test_reports_malformed_prose_references (test_tooling.CheckDataTests.test_reports_malformed_prose_references) ... ok
 test_reports_unknown_books_in_rules_and_passage_note_prose (test_tooling.CheckDataTests.test_reports_unknown_books_in_rules_and_passage_note_prose) ... ok
 test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
 
 ----------------------------------------------------------------------
-Ran 178 tests in 129.380s
+Ran 181 tests in 135.806s
 
 OK
 

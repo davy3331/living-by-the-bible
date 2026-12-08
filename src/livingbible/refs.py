@@ -179,8 +179,8 @@ def _description_start(text, words, index, start, lower_bound):
     return start
 
 
-def reference_candidates(canon, text):
-    """Find lookup reference syntax in prose."""
+def reference_spans(canon, text):
+    """Find the start and end offsets of lookup references in prose."""
     scanner = _scanner(tuple(sorted(book_names(canon) | base_book_names(canon))))
     words = list(_BOOK_WORD.finditer(text))
     offsets = [word.start() for word in words]
@@ -189,5 +189,11 @@ def reference_candidates(canon, text):
         start = match.start()
         if not match["source_book"]:
             start = _description_start(text, words, bisect_left(offsets, start), start, lower_bound)
-        yield text[start:match.end()]
+        yield start, match.end()
         lower_bound = match.end()
+
+
+def reference_candidates(canon, text):
+    """Find lookup reference syntax in prose."""
+    for start, end in reference_spans(canon, text):
+        yield text[start:end]

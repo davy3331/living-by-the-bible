@@ -1,10 +1,12 @@
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import runpy
 import shutil
 import socket
+import subprocess
 import sys
 import tempfile
 from types import SimpleNamespace
@@ -126,7 +128,7 @@ class AskToolingTests(unittest.TestCase):
 
 class CheckDataTests(unittest.TestCase):
     def setUp(self):
-        folder = tempfile.TemporaryDirectory()
+        folder = tempfile.TemporaryDirectory(dir=ROOT)
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
 
@@ -167,6 +169,45 @@ class CheckDataTests(unittest.TestCase):
                             for line in out.splitlines()), out)
         self.assertTrue(any("passage-notes.json" in line and "Unknown Book 13:1-7" in line
                             for line in out.splitlines()), out)
+
+    def test_reports_malformed_prose_references(self):
+        path = self.copy_curated_data() / "deliberation-rules.json"
+        text = path.read_text(encoding="utf-8")
+        original = "tahot:Pro 15:22"
+        self.assertIn(original, text)
+        for reference in ("Acts 5:29-", "Acts 5:29 - 6:", "Acts 5:", "Acts :29", "Acts 5:29:30",
+                          "Acts 99:29-"):
+            with self.subTest(reference=reference):
+                path.write_text(text.replace(original, reference, 1), encoding="utf-8")
+                code, out, err = run_cli("check-data", root=self.root)
+                self.assertEqual(code, 1, out + err)
+                self.assertIn("deliberation-rules.json", out)
+                self.assertIn(reference, out)
+                self.assertEqual(len(out.splitlines()), 2, out)
+
+    def test_reports_incomplete_passage_ranges(self):
+        path = self.copy_curated_data() / "topics.json"
+        topics = json.loads(path.read_text(encoding="utf-8"))
+        database = ROOT / "data" / "corpus.sqlite"
+        self.assertTrue(database.is_file(), "Run the full corpus import first.")
+        for reference in ("Proverbs 14:35-15:1", "Acts 5:42-43"):
+            with self.subTest(reference=reference):
+                topics[0]["primary_passages"][0] = reference
+                path.write_text(json.dumps(topics), encoding="utf-8")
+                code, out, err = run_cli("check-data", "--db", str(database), root=self.root)
+                self.assertEqual(code, 1, out + err)
+                self.assertIn(f"{reference!r} does not resolve to a complete passage", out)
+
+    def test_real_data_passes_with_full_corpus(self):
+        database = ROOT / "data" / "corpus.sqlite"
+        self.assertTrue(database.is_file(), "Run the full corpus import first.")
+        result = subprocess.run(
+            [sys.executable, "-m", "livingbible", "check-data", "--db", str(database)],
+            cwd=ROOT, env={**os.environ, "PYTHONPATH": str(ROOT / "src")},
+            capture_output=True, text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(result.stdout, "")
 
 
 class StrictRunnerTests(unittest.TestCase):
