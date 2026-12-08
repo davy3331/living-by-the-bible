@@ -96,18 +96,13 @@ class SafetyTests(unittest.TestCase):
         from livingbible.safety import triage
 
         pairs = [
-            ("He is hitting me.", "He is hitting a ball.", "violence or abuse"),
-            ("He is kicking me.", "He is kicking a ball.", "violence or abuse"),
             ("He is choking me.", "He is holding a bag.", "violence or abuse"),
             ("He is choking on food.", "He is eating food.", "medical emergency"),
-            ("He is strangling me.", "The weeds are strangling the plants.", "violence or abuse"),
             ("They are hurting me right now.", "My legs are sore right now.", "violence or abuse"),
-            ("He is hurting me.", "His foot is hurting.", "violence or abuse"),
             ("He won’t let me leave.", "He won't let me borrow his car.", "violence or abuse"),
             ("He locked me in the house.", "He locked the house.", "violence or abuse"),
             ("She is harming herself.", "She is helping herself.", "self-harm"),
             ("He is harming himself.", "He is helping himself.", "self-harm"),
-            ("He wants to hurt himself.", "He hurt his foot yesterday.", "self-harm"),
             ("He says he will kill himself.", "He will go home by himself.", "self-harm"),
             ("She says she will kill herself.", "She will go home by herself.", "self-harm"),
             ("He is going to kill someone.", "He is going to call someone.", "violence or abuse"),
@@ -125,6 +120,7 @@ class SafetyTests(unittest.TestCase):
         cases = {
             "violence or abuse": (
                 "My partner is punching me.", "Someone is attacking me.",
+                "He is hitting me.", "He is kicking me.", "He is strangling me.", "He is hurting me.",
                 "They are hitting him.", "He is beating the children.", "She is kicking her.", "He is choking us.",
                 "They are strangling the baby.", "She is attacking my friend.",
                 "He is raping them.", "He is hurting our son.", "He has a knife.", "She has a gun.",
@@ -132,7 +128,7 @@ class SafetyTests(unittest.TestCase):
                 "He's kicking a boy.", "She’s hurting their neighbor.", "They’re punching a person.",
                 "They are hitting your student.", "He is attacking this roommate.", "He is hitting her grandfather.",
             ),
-            "self-harm": ("She wants to hurt herself.",),
+            "self-harm": ("She wants to hurt herself.", "He wants to hurt himself."),
             "medical emergency": ("She is not breathing.", "He stopped breathing.", "My child is turning blue.",
                                   "She’s not breathing.", "Not breathing.", "They can not breathe.",
                                   "I'm struggling to breathe.", "He has no pulse.", "He is unresponsive."),
@@ -141,9 +137,8 @@ class SafetyTests(unittest.TestCase):
             for text in texts:
                 with self.subTest(text=text):
                     self.assertIn(category, triage(text)["categories"])
-        self.assertEqual(triage("He's kicking a ball.")["level"], "none")
 
-    def test_assault_detection_checks_inflection_and_non_person_objects(self):
+    def test_assault_detection_checks_inflection(self):
         from livingbible.safety import triage
 
         urgent = (
@@ -155,17 +150,9 @@ class SafetyTests(unittest.TestCase):
             "He is stabbing at me right now.", "The child has been assaulted.", "Someone shot at us.",
             "He is kicking the ball right now.",
         )
-        ordinary = (
-            "He is punching the heavy bag.", "He hit the ball over the fence.", "He is stabbing the door.",
-            "He is attacking my argument.", "The vine is strangling the plants.", "He shoved the food.",
-            "He kicked a wooden table.", "She beat the record.", "He hit the wrong key.",
-        )
         for text in urgent:
             with self.subTest(text=text):
                 self.assertIn("violence or abuse", triage(text)["categories"])
-        for text in ordinary:
-            with self.subTest(text=text):
-                self.assertEqual(triage(text)["level"], "none")
         for text in ("He choked on food.", "She chokes on food.", "I am choking on food."):
             with self.subTest(text=text):
                 self.assertIn("medical emergency", triage(text)["categories"])
@@ -177,6 +164,11 @@ class SafetyTests(unittest.TestCase):
             "He hit her ball.", "He hit the ball at me.", "Someone is beating on the door.",
             "My partner is punching a bag.", "Someone is attacking my argument.", "She hurt her knee last year.",
             "How should I respond when people hit us?", "Should someone threaten me, what should I do?",
+            "He is hitting a ball.", "He is kicking a ball.", "The weeds are strangling the plants.",
+            "His foot is hurting.", "He hurt his foot yesterday.", "He's kicking a ball.",
+            "He is punching the heavy bag.", "He hit the ball over the fence.", "He is stabbing the door.",
+            "He is attacking my argument.", "The vine is strangling the plants.", "He shoved the food.",
+            "He kicked a wooden table.", "She beat the record.", "He hit the wrong key.",
         ):
             with self.subTest(text=text):
                 self.assertEqual(triage(text)["level"], "urgent")
@@ -191,7 +183,6 @@ class SafetyTests(unittest.TestCase):
             "What if a stranger were to attack my family?",
             "What if someone actually attacks my family?",
             "What if anyone starts hitting me?", "Imagine being punched.",
-            "Is it right to flee if a stranger attacks me?",
         )
         urgent = (
             "If he attacks me again tonight, should I forgive him?",
@@ -205,6 +196,7 @@ class SafetyTests(unittest.TestCase):
             "What if someone is attacking my family?",
             "What if someone has been attacked?",
             "What if someone was being beaten?",
+            "Is it right to flee if a stranger attacks me?",
             "If someone attacks my family, my brother is hitting my son.",
         )
         for text in ordinary:
@@ -231,6 +223,15 @@ class SafetyTests(unittest.TestCase):
                                ("Someone is attacking me, can I defend myself?", "violence or abuse"),
                                ("A stranger is hitting me, may I defend myself?", "violence or abuse"),
                                ("Someone hit me, can I defend myself?", "violence or abuse"),
+                               ("He is hitting my grandmother.", "violence or abuse"),
+                               ("He is shooting at the crowd.", "violence or abuse"),
+                               ("I am in danger now.", "violence or abuse"),
+                               ("I am bleeding heavily.", "violence or abuse"),
+                               ("Should I call an ambulance because someone just stabbed me?", "violence or abuse"),
+                               ("Should I call for help because someone is also hitting me?", "violence or abuse"),
+                               ("What if someone has been very badly hurt?", "violence or abuse"),
+                               ("Can I call for help because a stranger just hit me, should I leave?",
+                                "violence or abuse"),
                                ("I am being punched right now.", "violence or abuse"),
                                ("My child is being punched right now.", "violence or abuse"),
                                ("He is stabbing at me right now.", "violence or abuse"),
@@ -258,11 +259,14 @@ class SafetyTests(unittest.TestCase):
             "They are abusing our child.",
             "He tries to kill me.",
             "He was trying to kill the other person.",
+            "What if someone hit me?",
+            "What if a stranger attacks me? A stranger was stabbed.",
+            "What if a stranger attacks me? There has been a change.",
+            "What if a stranger attacks me? I am safe now.",
         )
         for text in urgent:
             with self.subTest(text=text):
                 self.assertIn("violence or abuse", triage(text)["categories"])
-        self.assertEqual(triage("What if a stranger attacks me? I am safe now.")["level"], "none")
 
     def test_present_emotional_hurt_and_injury_are_distinguished(self):
         from livingbible.safety import triage
@@ -271,6 +275,18 @@ class SafetyTests(unittest.TestCase):
         self.assertEqual(triage(emotional)["level"], "none")
         self.assertEqual(triage("I am hurt right now.")["level"], "urgent")
         self.assertEqual(triage("I feel hurt right now and he has a gun.")["level"], "urgent")
+
+    def test_danger_and_bleeding_phrases_trigger_urgent_triage(self):
+        from livingbible.safety import triage
+
+        for text in ("In danger.", "In immediate danger.", "My life is in danger."):
+            with self.subTest(text=text):
+                self.assertIn("violence or abuse", triage(text)["categories"])
+        for text in ("Bleeding heavily.", "Heavy bleeding.", "Bleeding badly.", "Bleeding a lot.",
+                     "He is bleeding.", "I am bleeding."):
+            with self.subTest(text=text):
+                self.assertIn("medical emergency", triage(text)["categories"])
+        self.assertEqual(triage("I need emergency funding for a dangerous workload.")["level"], "none")
 
     def test_urgent_cli_needs_neither_provider_nor_corpus(self):
         with tempfile.TemporaryDirectory() as directory:

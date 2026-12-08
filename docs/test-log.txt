@@ -80,9 +80,10 @@ test_missing_sdk_is_a_clean_error_and_nothing_is_sent (test_deliberation.Provide
 test_refusal_returns_no_summary (test_deliberation.ProviderTests.test_refusal_returns_no_summary) ... ok
 test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deliberation.ProviderTests.test_request_uses_official_sdk_without_citations_or_disabled_thinking) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
-test_assault_detection_checks_inflection_and_non_person_objects (test_deliberation.SafetyTests.test_assault_detection_checks_inflection_and_non_person_objects) ... ok
+test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
+test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
 test_present_danger_overrides_assault_exceptions_within_the_sentence (test_deliberation.SafetyTests.test_present_danger_overrides_assault_exceptions_within_the_sentence) ... ok
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
@@ -152,6 +153,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 152 tests in 122.583s
+Ran 153 tests in 129.544s
 
 OK

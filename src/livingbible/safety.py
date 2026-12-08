@@ -18,18 +18,20 @@ _DANGER_WORDS = set("""
     shoot shoots shot shooting threaten threatens threatened threatening
     violent violence abuse abuses abusing abused weapon weapons knife knives gun guns
     kill kills killed killing murder murders murdered murdering harm harms harmed harming
+    bleed bleeds bled bleeding overdose overdoses overdosed overdosing unconscious
 """.split()) | set(_CHOKE_FORMS) | _HURT_FORMS
 _PERSON_NOUNS = frozenset("""
     child children son daughter baby babies kid wife wives husband partner mother father friend sister brother
     family families boy girl man men woman women neighbor neighbour roommate parent toddler infant student
-    someone somebody anyone anybody person people stranger attacker intruder thief thieves criminal
+    someone somebody anyone anybody person people stranger attacker intruder thief thieves criminal crowd
+    grandmother grandfather grandparent aunt uncle coworker colleague boss bosses
 """.split())
 _PERSON_WORDS = _PERSON_NOUNS | {word + "s" for word in _PERSON_NOUNS if not word.endswith("s")} | {
-    "me", "us", "myself", "him", "her", "them", "i", "we",
+    "i", "me", "my", "myself", "we", "us", "our", "you", "he", "him", "his", "she", "her",
+    "they", "them", "their", "everyone",
 }
 _TOKEN = re.compile(r"[^\W_]+(?:'[^\W_]+)?|-")
 _HYPOTHETICAL_START = re.compile(r"^(?:if|what if|suppose|supposing|imagine|in case)\b")
-_GENERAL_QUESTION = re.compile(r"\b(?:may i|can i|must i|should i|is it right|is it wrong|should a christian)\b")
 _GENERIC_ACTOR = re.compile(
     r"\b(?:someone|somebody|anyone|anybody|people|(?:a|an) (?:person|stranger|attacker|intruder|thief|criminal))\b"
 )
@@ -37,9 +39,14 @@ _SPECIFIC_ACTOR = re.compile(
     rf"\b(?:he|she|they|(?:my|our|his|her|their|these|those|the) (?:[\w-]+ ){{0,2}}"
     rf"(?:{'|'.join(sorted(_PERSON_NOUNS))})s?)\b"
 )
-_PRESENT_TIME = re.compile(r"\b(?:now|tonight|today|currently|at the moment|as we speak|keeps|again|(?:is|am|are) being)\b")
-_PROGRESSIVE_PREFIX = re.compile(r"\b(?:is|am|are)(?: (?:still|\w+ly))*$")
-_PASSIVE_PREFIX = re.compile(r"\b(?:been|(?:is|am|are|was|were) being)(?: (?:still|\w+ly))*$")
+_PRESENT_TIME = re.compile(
+    r"\b(?:now|tonight|today|currently|at the moment|as we speak|keeps|again|just|"
+    r"(?:is|am|are) being|(?:has|have) been)\b"
+)
+_ADVERBS = r"(?: (?:also|still|very|already|even|ever|never|\w+ly))*"
+_PROGRESSIVE_PREFIX = re.compile(rf"\b(?:is|am|are){_ADVERBS}$")
+_PASSIVE_PREFIX = re.compile(rf"\b(?:been|(?:is|am|are|was|were){_ADVERBS} being){_ADVERBS}$")
+_IRREGULAR_PAST = {"beat", "beaten", "bled", "burnt", "hurt", "shot"}
 _ACTORLESS_PREFIX = {"being", "been", "be", "to", "get", "getting", "suddenly", "actually"}
 
 # Signs of immediate danger. Matching is on whole words or phrases, case-insensitive.
@@ -52,10 +59,11 @@ URGENT = {
                           "threatens to kill", "threatened to kill", "afraid for my life", "in danger right now",
                           "domestic violence", "sexual abuse", "rape", "will not let me leave", "locked me in",
                           "going to kill", "has a knife", "has a gun", "trying to kill", "tries to kill me",
-                          "is abusing", "are abusing"],
+                          "is abusing", "are abusing", "in danger", "in immediate danger", "my life is in danger"],
     "medical emergency": ["chest pain", "cannot breathe", "can not breathe", "struggling to breathe", "overdose",
                           "unconscious", "stroke", "heart attack", "severe bleeding", *_CHOKE_FORMS, "not breathing",
-                          "stopped breathing", "turning blue", "no pulse", "unresponsive"],
+                          "stopped breathing", "turning blue", "no pulse", "unresponsive", "bleeding heavily",
+                          "heavy bleeding", "bleeding badly", "bleeding a lot", "is bleeding", "am bleeding"],
 }
 
 URGENT_MESSAGE = (
@@ -84,14 +92,11 @@ def _contains(words, phrase):
     return _tokens(phrase).replace(" - ", "-") in words.replace(" - ", "-")
 
 
-def _hypothetical_danger(before, verb, original_words):
-    prefix_pattern = _PROGRESSIVE_PREFIX if verb.endswith("ing") else _PASSIVE_PREFIX
-    if prefix_pattern.search(before):
-        return False
-    marker = _HYPOTHETICAL_START.match(before) or _GENERAL_QUESTION.search(before)
+def _hypothetical_danger(before, original_words):
+    marker = _HYPOTHETICAL_START.match(before)
     if not marker or _SPECIFIC_ACTOR.search(before):
         return False
-    opening = len(marker.group().split()) if marker.start() == 0 else 0
+    opening = len(marker.group().split())
     if any(word.istitle() and word not in {"I", "A", "An"} and not _GENERIC_ACTOR.fullmatch(word.casefold())
            for word in original_words[opening:]):
         return False
@@ -100,19 +105,29 @@ def _hypothetical_danger(before, verb, original_words):
 
 
 def _violence_toward_a_person(text):
+    hypothetical_danger = False
+    actual_context = False
     for sentence in re.split(r"[.!?\n]+", text):
         original_words = list(_words_with_case(sentence))
         words = [word.casefold() for word in original_words]
-        normalized = " ".join(words)
-        present = _PRESENT_TIME.search(normalized)
-        if not present and not _PERSON_WORDS.intersection(words):
-            continue
+        present = bool(_PRESENT_TIME.search(" ".join(words)))
+        has_person = bool(_PERSON_WORDS.intersection(words))
+        actual_context = actual_context or present
         for index, word in enumerate(words):
             if word not in _DANGER_WORDS or (word in _HURT_FORMS and index and words[index - 1] in _FEEL_FORMS):
                 continue
-            if present or not _hypothetical_danger(" ".join(words[:index]), word, original_words[:index]):
-                return True
-    return False
+            before = " ".join(words[:index])
+            progressive = word.endswith("ing") and bool(_PROGRESSIVE_PREFIX.search(before))
+            passive = not word.endswith("ing") and bool(_PASSIVE_PREFIX.search(before))
+            past_hit = word == "hit" and (words[index - 1:index] == ["just"]
+                                          or words[index + 1:index + 2] in (["me"], ["us"]))
+            past = word.endswith("ed") or word in _IRREGULAR_PAST or past_hit
+            actual_context = actual_context or progressive or passive or past
+            if has_person or present or progressive:
+                if actual_context or not _hypothetical_danger(before, original_words[:index]):
+                    return True
+                hypothetical_danger = True
+    return hypothetical_danger and actual_context
 
 
 def triage(text):
