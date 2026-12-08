@@ -35,6 +35,7 @@ Optionally install it as a command: `pip install -e .` (then use `livingbible ..
 ## Use
 
 ```sh
+python3 -m livingbible ask "My employer asks me to work overtime. Should I agree?"
 python3 -m livingbible ask --file case.txt          # text report
 python3 -m livingbible ask --json < case.txt         # structured result
 python3 -m livingbible lookup "Mark 6:31"
@@ -44,6 +45,8 @@ python3 -m livingbible lookup "sblgnt:Jn 8:1-3"
 python3 -m livingbible search ἀγάπη
 python3 -m livingbible history list                 # only if you used --save
 ```
+
+Use one quoted argument, `--file`, or standard input to provide the case. Combining a positional case with `--file` exits with code 2.
 
 Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 
@@ -60,6 +63,7 @@ Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 - The default mode is offline and deterministic. Your case text does not leave your computer.
 - History is off by default. `--save` stores the session in `history.sqlite` in `$LIVINGBIBLE_HOME` or `~/.local/share/livingbible/` (file mode 0600). The corpus database cannot be used for history. Use `history delete` or `history purge` to remove stored sessions.
 - With `--provider anthropic --allow-external`, the tool finishes offline deliberation and prints a data-transmission notice before sending your case text and verified claims with their IDs to the Anthropic API. Install the optional provider with `pip install -e '.[anthropic]'`.
+- Run `python3 -m livingbible ask --show-external-payload --provider anthropic --file case.txt` to preview the exact request. The JSON goes to standard output and the confirmation that nothing was sent goes to standard error. Preview works without the SDK, API credentials, or `--allow-external`. An urgent case shows only the safety response.
 
 ## Sources and licenses
 
@@ -70,13 +74,21 @@ Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 
 Code is MIT. Project documentation and curated data are CC BY 4.0. Details: [`NOTICE.md`](NOTICE.md), [`docs/sources.md`](docs/sources.md), [`docs/coverage-matrix.json`](docs/coverage-matrix.json).
 
-## Tests
+## Development
 
 ```sh
+PYTHONPATH=src python3 -m livingbible check-data
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-The suite uses small fixtures and does not need the network. The acceptance tests in `tests/acceptance/` run the five scenarios against the full corpus and are skipped if `data/corpus.sqlite` does not exist. The last recorded run is in [`docs/test-log.txt`](docs/test-log.txt).
+`check-data` validates the curated JSON, doctrine links and audits, and passage references. Use `--project-root DIR` to select a project directory and `--db PATH` to select a corpus database. If the database is missing, the command reports that it skipped passage resolution.
+
+GitHub Actions runs two jobs on Ubuntu with Python 3.12.
+
+- `fixtures` runs unit tests with the small source fixtures. Tests that require the full corpus are skipped.
+- `full-corpus` runs `fetch`, `import`, and `check-data`, then runs the full suite, including acceptance scenarios A–E. The strict runner fails on any skip and records the Git commit, source lock SHA-256, and Python and SQLite versions.
+
+To run the full suite locally, build the corpus using the setup commands above, then run `PYTHONPATH=src python3 scripts/run_tests_strict.py`. The last recorded local run is in [`docs/test-log.txt`](docs/test-log.txt).
 
 ## Known limitations
 

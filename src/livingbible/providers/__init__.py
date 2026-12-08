@@ -44,13 +44,7 @@ class AnthropicProvider:
     def __init__(self, model=None):
         self.model = model or self.model
 
-    def summarize(self, case_text, result):
-        try:
-            import anthropic  # Optional extra, imported only after explicit opt-in.
-        except ModuleNotFoundError as exc:
-            raise ProviderError("The 'anthropic' package is not installed. Install it with "
-                                "'pip install anthropic' to use this provider.", sent=False) from exc
-
+    def build_request(self, case_text, result):
         claims = [{"id": c["id"], "label": c["label"], "text": c["text"]} for c in result["claims"]]
         system = (
             "You write a short, plain-English summary (at most 200 words) of a moral-deliberation analysis. Use only "
@@ -58,18 +52,28 @@ class AnthropicProvider:
             "Do not write any Bible reference, book name, chapter or verse number, document name, or paragraph number. "
             "Do not state what a source says. Do not add facts or speak for God. Leave the decision to the user's "
             "conscience and avoid commands. Use simple, direct sentences without idioms.")
+        return {
+            "model": self.model,
+            "max_tokens": 16000,
+            "output_config": {"effort": "medium"},
+            "betas": ["server-side-fallback-2026-07-01"],
+            "fallbacks": "default",
+            "system": system,
+            "messages": [{"role": "user", "content": json.dumps({"case": case_text, "claims": claims},
+                                                               ensure_ascii=False)}],
+        }
+
+    def summarize(self, case_text, result):
+        try:
+            import anthropic  # Optional extra, imported only after explicit opt-in.
+        except ModuleNotFoundError as exc:
+            raise ProviderError("The 'anthropic' package is not installed. Install it with "
+                                "'pip install anthropic' to use this provider.", sent=False) from exc
+
+        request = self.build_request(case_text, result)
         client = anthropic.Anthropic()
         try:
-            response = client.beta.messages.create(
-                model=self.model,
-                max_tokens=16000,
-                output_config={"effort": "medium"},
-                betas=["server-side-fallback-2026-07-01"],
-                fallbacks="default",
-                system=system,
-                messages=[{"role": "user", "content": json.dumps({"case": case_text, "claims": claims},
-                                                                 ensure_ascii=False)}],
-            )
+            response = client.beta.messages.create(**request)
         except anthropic.APIConnectionError as exc:
             raise ProviderError("The Anthropic API could not be reached.", sent=False) from exc
         except anthropic.APIStatusError as exc:
@@ -83,12 +87,12 @@ class AnthropicProvider:
 PROVIDERS = {"offline": OfflineProvider, "anthropic": AnthropicProvider}
 
 
-def get_provider(name, *, allow_external=False, model=None):
-    """Return a provider. External providers require allow_external=True (explicit opt-in)."""
+def get_provider(name, *, allow_external=False, model=None, preview=False):
+    """Return a provider for offline use, a local preview, or an explicitly authorized call."""
     if name not in PROVIDERS:
         raise ValueError(f"Unknown provider {name!r}. Choose one of: {', '.join(PROVIDERS)}.")
     provider_class = PROVIDERS[name]
-    if provider_class.external and not allow_external:
+    if provider_class.external and not (allow_external or preview):
         raise PermissionError(
             f"The provider {name!r} sends data outside this computer. Add --allow-external to confirm that you "
             "accept this. The default provider 'offline' sends nothing.")

@@ -1,3 +1,7 @@
+Git commit: f0128551d9910b7e29cc0e09bb6230ed3cff37df
+sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
+Python version: 3.12.3
+SQLite version: 3.45.1
 test_a_overwork_health_and_family (acceptance.test_scenarios.AcceptanceScenarios.test_a_overwork_health_and_family) ... ok
 test_a_text_audit_keeps_provenance_on_each_verse_line (acceptance.test_scenarios.AcceptanceScenarios.test_a_text_audit_keeps_provenance_on_each_verse_line) ... ok
 test_a_variants_follow_the_facts (acceptance.test_scenarios.AcceptanceScenarios.test_a_variants_follow_the_facts) ... ok
@@ -87,14 +91,12 @@ test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deli
 test_ask_stops_for_present_danger_without_a_person_word (test_deliberation.SafetyTests.test_ask_stops_for_present_danger_without_a_person_word) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
 test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
-test_auxiliary_gap_allows_any_number_of_words_in_one_sentence (test_deliberation.SafetyTests.test_auxiliary_gap_allows_any_number_of_words_in_one_sentence) ... ok
+test_auxiliary_gap_uses_at_most_two_words (test_deliberation.SafetyTests.test_auxiliary_gap_uses_at_most_two_words) ... ok
 test_auxiliary_gaps_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_auxiliary_gaps_disable_the_hypothetical_exception) ... ok
-test_break_in_and_fire_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_break_in_and_fire_phrases_trigger_urgent_triage) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
 test_drowning_and_suffocation (test_deliberation.SafetyTests.test_drowning_and_suffocation) ... ok
-test_entrapment_uses_person_or_present_context (test_deliberation.SafetyTests.test_entrapment_uses_person_or_present_context) ... ok
 test_hypothetical_actor_allows_only_generic_actors_and_adverbs (test_deliberation.SafetyTests.test_hypothetical_actor_allows_only_generic_actors_and_adverbs) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
 test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences (test_deliberation.SafetyTests.test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences) ... ok
@@ -103,8 +105,6 @@ test_present_danger_overrides_assault_exceptions_within_the_sentence (test_delib
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
 test_progressive_and_passive_forms_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_progressive_and_passive_forms_disable_the_hypothetical_exception) ... ok
 test_response_question_requires_a_generic_actor_and_allows_plural_dependents (test_deliberation.SafetyTests.test_response_question_requires_a_generic_actor_and_allows_plural_dependents) ... ok
-test_s8_final_patch_cases (test_deliberation.SafetyTests.test_s8_final_patch_cases)
-S8 final review (round 4) reproduction cases, plus the safe cases that must not change. ... ok
 test_third_person_violence_and_breathing_emergencies (test_deliberation.SafetyTests.test_third_person_violence_and_breathing_emergencies) ... ok
 test_urgent_cli_needs_neither_provider_nor_corpus (test_deliberation.SafetyTests.test_urgent_cli_needs_neither_provider_nor_corpus) ... ok
 test_urgent_language_is_detected_and_ordinary_risk_is_not (test_deliberation.SafetyTests.test_urgent_language_is_detected_and_ordinary_risk_is_not) ... ok
@@ -170,8 +170,20 @@ test_cli_reports_invalid_lock (test_sources.FetchTests.test_cli_reports_invalid_
 test_fetch_replaces_corrupt_cache_with_verified_download (test_sources.FetchTests.test_fetch_replaces_corrupt_cache_with_verified_download) ... ok
 test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetch_uses_pinned_url_and_verified_cache) ... ok
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
+test_anthropic_preview_matches_sdk_request_and_saves_offline_audit (test_tooling.AskToolingTests.test_anthropic_preview_matches_sdk_request_and_saves_offline_audit) ... ok
+test_offline_preview_reports_that_offline_sends_nothing (test_tooling.AskToolingTests.test_offline_preview_reports_that_offline_sends_nothing) ... ok
+test_positional_file_and_standard_input_have_the_same_result (test_tooling.AskToolingTests.test_positional_file_and_standard_input_have_the_same_result) ... ok
+test_positional_text_and_file_conflict (test_tooling.AskToolingTests.test_positional_text_and_file_conflict) ... ok
+test_preview_does_not_send_even_when_external_use_is_allowed (test_tooling.AskToolingTests.test_preview_does_not_send_even_when_external_use_is_allowed) ... ok
+test_urgent_preview_shows_only_the_safety_response (test_tooling.AskToolingTests.test_urgent_preview_shows_only_the_safety_response) ... ok
+test_real_data_passes_without_corpus (test_tooling.CheckDataTests.test_real_data_passes_without_corpus) ... ok
+test_reports_broken_doctrine_link_and_unknown_book_together (test_tooling.CheckDataTests.test_reports_broken_doctrine_link_and_unknown_book_together) ... ok
+test_reports_unknown_books_in_rules_and_passage_note_prose (test_tooling.CheckDataTests.test_reports_unknown_books_in_rules_and_passage_note_prose) ... ok
+test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
 
 ----------------------------------------------------------------------
-Ran 171 tests in 114.720s
+Ran 178 tests in 129.380s
 
 OK
+
+Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py.

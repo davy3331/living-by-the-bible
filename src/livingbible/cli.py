@@ -45,6 +45,8 @@ def _open_corpus(root, path):
 
 
 def _read_case(args):
+    if args.case_text is not None:
+        return args.case_text
     if args.file:
         return Path(args.file).read_text(encoding="utf-8")
     if sys.stdin.isatty():
@@ -59,15 +61,19 @@ def _ask(args):
     from .providers import ProviderError, get_provider, notice
     from .verify import summary_removal_reason
 
+    if args.case_text is not None and args.file is not None:
+        print("Use either positional case text or --file.", file=sys.stderr)
+        return 2
     case_text = _read_case(args).strip()
     if not case_text:
         print("No case text was given.", file=sys.stderr)
         return 2
-    result = initial_result(case_text, i_am_safe=args.i_am_safe)
+    result = initial_result(case_text, i_am_safe=args.i_am_safe and not args.show_external_payload)
     if not result["analysis_shown"]:
         return _print_result(result, args.json)
     try:
-        provider = get_provider(args.provider, allow_external=args.allow_external, model=args.model)
+        provider = get_provider(args.provider, allow_external=args.allow_external, model=args.model,
+                                preview=args.show_external_payload)
     except (ValueError, PermissionError) as exc:
         print(exc, file=sys.stderr)
         return 2
@@ -75,7 +81,13 @@ def _ask(args):
     with no_network(), closing(_open_corpus(args.project_root, corpus_path)) as db:
         ctx = Context(db, args.project_root)
         result = deliberate(ctx, case_text, context=args.context, result=result)
-    if args.provider != "offline" and args.allow_external and provider.external:
+        if args.show_external_payload:
+            if provider.external:
+                print(json.dumps(provider.build_request(case_text, result), ensure_ascii=False, indent=2))
+                print("Nothing was sent.", file=sys.stderr)
+            else:
+                print("The offline provider sends nothing.", file=sys.stderr)
+    if not args.show_external_payload and args.allow_external and provider.external:
         print(notice(provider), file=sys.stderr, flush=True)
         try:
             summary = provider.summarize(case_text, result)
@@ -99,6 +111,8 @@ def _ask(args):
         session_id = history.save(args.history or history.default_path(), case_text, result, provider.name,
                                   result["audit"]["network_used"], corpus_path=corpus_path)
         print(f"Saved to local history as session {session_id}.", file=sys.stderr)
+    if args.show_external_payload and provider.external:
+        return 0
     return _print_result(result, args.json)
 
 
@@ -146,6 +160,19 @@ def _search(args):
     return 0 if rows else 1
 
 
+def _check_data(args):
+    from .checkdata import check_data
+
+    database = args.db or args.project_root / "data" / "corpus.sqlite"
+    with no_network():
+        problems, corpus_available = check_data(args.project_root, database)
+    for problem in problems:
+        print(problem)
+    if not corpus_available:
+        print("Corpus not available: passage resolution was not checked.")
+    return int(bool(problems))
+
+
 def _history(args):
     from . import history
 
@@ -180,8 +207,10 @@ def main(argv=None):
     fetch_parser.add_argument("--audit-doctrine", action="store_true",
                               help="Audit the official doctrine pages instead of downloading corpus files.")
     import_parser = commands.add_parser("import", help="Import the pinned text files into SQLite.")
-    ask = commands.add_parser("ask", help="Analyze a personal dilemma (reads the case from standard input or --file).")
-    ask.add_argument("--file", help="Read the case text from this file instead of standard input.")
+    check_parser = commands.add_parser("check-data", help="Check curated data and resolve passages if a corpus exists.")
+    ask = commands.add_parser("ask", help="Analyze case text from an argument, a file, or standard input.")
+    ask.add_argument("case_text", nargs="?", help="Case text as one quoted argument.")
+    ask.add_argument("--file", help="Read the case text from a file. Omit both inputs to read standard input.")
     ask.add_argument("--json", action="store_true", help="Print the structured result as JSON.")
     ask.add_argument("--save", action="store_true", help="Save the case and result in the local history file.")
     ask.add_argument("--history", type=Path, help="Path of the history file (default: ~/.local/share/livingbible).")
@@ -189,6 +218,8 @@ def main(argv=None):
     ask.add_argument("--model", help="Model ID for an external provider (default for anthropic: claude-opus-5-5).")
     ask.add_argument("--allow-external", action="store_true",
                      help="Confirm that an external provider may receive your case text.")
+    ask.add_argument("--show-external-payload", action="store_true",
+                     help="Show the provider request as JSON without sending it.")
     ask.add_argument("--context", type=int, default=2, help="Number of context verses on each side (default 2).")
     ask.add_argument("--i-am-safe", action="store_true",
                      help="Show the analysis after a safety notice, when you are not in immediate danger.")
@@ -203,9 +234,9 @@ def main(argv=None):
     history_parser.add_argument("action", choices=["list", "show", "delete", "purge"])
     history_parser.add_argument("session_id", nargs="?", type=int)
     history_parser.add_argument("--history", type=Path)
-    for command in (fetch_parser, import_parser, ask, lookup_parser, search_parser):
+    for command in (fetch_parser, import_parser, check_parser, ask, lookup_parser, search_parser):
         _root_argument(command)
-    for command in (ask, lookup_parser, search_parser):
+    for command in (check_parser, ask, lookup_parser, search_parser):
         command.add_argument("--db", type=Path, help="Corpus database path (default: data/corpus.sqlite).")
     args = parser.parse_args(argv)
 
@@ -214,6 +245,8 @@ def main(argv=None):
     try:
         if args.command == "ask":
             return _ask(args)
+        if args.command == "check-data":
+            return _check_data(args)
         if args.command == "lookup":
             return _lookup(args)
         if args.command == "search":

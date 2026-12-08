@@ -676,34 +676,10 @@ class CuratedDataTests(unittest.TestCase):
             self.assertEqual(heading["missing"], ["150:9"])
 
     def test_each_doctrine_entry_has_a_current_passing_audit_record(self):
-        from datetime import date
-        from hashlib import sha256
-        import json
+        from livingbible.checkdata import check_data
 
-        from livingbible.doctrine import load_doctrine
-
-        catalog = load_doctrine(ROOT)
-        path = ROOT / "data" / "curated" / "doctrine-audit.json"
-        records = json.loads(path.read_text(encoding="utf-8"))
-        audited = {(record["document_id"], record["paragraph"]): record for record in records}
-        self.assertEqual(len(audited), len(records))
-        self.assertEqual(audited.keys(), catalog.keys())
-        for identity, entry in catalog.items():
-            with self.subTest(document=identity):
-                record = audited[identity]
-                self.assertEqual(record["url"], entry["url"])
-                self.assertGreaterEqual(date.fromisoformat(record["retrieved_on"]),
-                                        date.fromisoformat(entry["retrieved_on"]))
-                self.assertRegex(record["page_sha256"], r"\A[0-9a-f]{64}\Z")
-                self.assertIs(record["paragraph_located"], True)
-                self.assertEqual(record["summary_sha256"],
-                                 sha256(entry["summary"].encode("utf-8")).hexdigest())
-                comparison = record["summary_comparison"]
-                self.assertTrue(comparison["reviewer"])
-                self.assertTrue(comparison["session_id"])
-                self.assertLessEqual(date.fromisoformat(comparison["date"]),
-                                     date.fromisoformat(record["retrieved_on"]))
-                self.assertEqual(comparison["result"], "pass")
+        problems, _ = check_data(ROOT)
+        self.assertEqual(problems, [], "\n".join(problems))
 
     def test_doctrine_entries_record_edition_basis_and_follow_the_latin_typical_edition(self):
         from livingbible.doctrine import load_doctrine
@@ -754,31 +730,18 @@ class CuratedDataTests(unittest.TestCase):
         from contextlib import closing
 
         from livingbible.canon import load_canon
-        from livingbible.doctrine import load_doctrine
+        from livingbible.checkdata import check_data
         from livingbible.retrieval import lookup
-        from livingbible.topics import load_topics
 
-        catalog = load_doctrine(ROOT)
+        database = ROOT / "data" / "corpus.sqlite"
+        problems, corpus_available = check_data(ROOT, database)
+        self.assertTrue(corpus_available)
+        self.assertEqual(problems, [], "\n".join(problems))
+
         canon = load_canon(ROOT)
-        uri = (ROOT / "data" / "corpus.sqlite").as_uri() + "?mode=ro"
+        uri = database.as_uri() + "?mode=ro"
         with closing(sqlite3.connect(uri, uri=True)) as db:
             self.assertEqual(db.execute("SELECT mode FROM corpus").fetchone()[0], "full")
-            for topic in load_topics(ROOT).values():
-                for field in ("primary_passages", "counter_passages"):
-                    self.assertTrue(topic[field], topic["id"])
-                    for reference in topic[field]:
-                        with self.subTest(topic=topic["id"], reference=reference):
-                            evidence = lookup(db, canon, reference, context=0)
-                            self.assertTrue(evidence["matches"])
-                            self.assertFalse(evidence["missing"])
-                            for row in evidence["matches"]:
-                                self.assertTrue(any(m["canon_status"] == "catholic" and m["kind"] == "text"
-                                                    for m in row["alignments"]))
-                if topic["id"] != "theft":
-                    self.assertTrue(topic["doctrine"])
-                for link in topic["doctrine"]:
-                    self.assertIn(tuple(link), catalog)
-
             row, = lookup(db, canon, "swete:13 2:35I", context=0)["matches"]
             self.assertEqual(row["source_verse"], "35I")
             for reference, labels, missing in (
