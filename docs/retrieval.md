@@ -41,13 +41,23 @@ PY
 
 Each matched verse or context group keeps its source labels, language, edition, revision, license, URL, file hash, content hash, and crosswalk records. One group can have several Catholic alignments. Context follows source order within the same file, source book, and imported block. The default is two groups before and after each match. Separate fixture excerpts stay separate. The `variant_ids` field links to the local variant record when a match or its context includes part of the bracketed passage.
 
-Catholic lookup uses the imported crosswalk. Source lookup can retrieve text with `unverified` or `chapter_only` alignment. Chapter and verse numbers sort numerically, and suffixes sort alphabetically with uppercase first for otherwise equal suffixes. A requested range uses inclusive label bounds.
+Catholic lookup uses the imported crosswalk and can use the same-label fallback for missing labels. Source lookup can retrieve text with `unverified` or `chapter_only` alignment. Chapter and verse numbers sort numerically, and suffixes sort alphabetically with uppercase first for otherwise equal suffixes. A requested range uses inclusive label bounds.
 
 When a Catholic Psalm verse is missing and the local crosswalk has only chapter alignment, `lookup` returns an `alignment_notice`. It explains the verse alignment gap and suggests source references where their labels are available. The notice leaves verse equivalence unverified.
 
 A source segment pairs an eligible start row with the first eligible end row before the next start in the same file and import block. Each occurrence in a single-verse lookup pairs with itself. Each segment reports its inclusive `start_order` and `end_order`. Direct matches must meet both the source-order interval and the requested label bounds. The segment reports out-of-range labels inside its interval in `interrupting_labels`, with each label's chapter, verse, and source order. One pair with all anchors paired has status `exact`. Multiple pairs or any unpaired anchor give every segment status `ambiguous_label`. Each unpaired anchor forms its own segment. The flat `matches` list combines the direct matches.
 
 Heading-only groups remain available through source rows and context. They are excluded from the anchors, ambiguity checks, and direct matches. A label listed in `missing` has no direct match across the segments. It may reflect a verse division, an edition difference, an excerpt boundary, a crosswalk gap, or a row outside the paired intervals. For an intermediate chapter in a range, the gap report extends to the last observed label. See the [crosswalk evidence and coverage notes](schema.md).
+
+## Same-label fallback
+
+For each requested Catholic verse, a mapped crosswalk row takes precedence. If it is missing, lookup can return an `unverified` text row from the same Catholic book whose source chapter and verse labels match exactly. It uses SBLGNT for the New Testament, TAHOT for Hebrew Old Testament books, and Swete for deuterocanonical books. A missing row in the preferred source remains missing.
+
+The fallback excludes Psalms, Esther, Daniel, Baruch (including the Letter of Jeremiah), Malachi, and Joel. The exclusion list in the crosswalk code covers chapters with numbering differences in the canon audit and chapters with label gaps in the coverage matrix. This includes both sides of chapter shifts and findings from other editions. A `chapter_only` row excludes its Catholic and source chapter labels. The preferred source must have a single whole-book mapping to that Catholic book. Headings and additions are excluded.
+
+In lookup JSON, each fallback match has `"fallback": "same_label"` and keeps its original `unverified` alignment and source provenance. In text output, each fallback match has a disclosure such as “Numbering not verified: this is the SBLGNT verse with the same chapter and verse label. Verse boundaries were not checked.” Context uses source order. An explicit source reference uses its own edition's labels directly.
+
+`ask` applies the same rule to explicit references and topic passages. It includes one fallback `UNCERTAINTY` claim per affected passage and retains full source provenance in its `SCRIPTURE` citations.
 
 ## Curated references
 

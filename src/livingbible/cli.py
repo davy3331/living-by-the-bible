@@ -112,7 +112,7 @@ def _print_result(result, as_json):
 
 def _lookup(args):
     from .canon import load_canon
-    from .retrieval import lookup
+    from .retrieval import lookup, same_label_disclosure
 
     with closing(_open_corpus(args.project_root, args.db)) as db:
         result = lookup(db, load_canon(args.project_root), args.reference, context=args.context)
@@ -121,6 +121,8 @@ def _lookup(args):
         return 0
     for row in result["matches"]:
         print(f"{row['source_id']} {row['source_book']} {row['source_chapter']}:{row['source_verse']}  {row['text']}")
+        if row.get("fallback") == "same_label":
+            print(same_label_disclosure(row["source_id"]))
         if row.get("glosses"):
             print(f"    glosses: {row['glosses']}")
     if result["context"]:

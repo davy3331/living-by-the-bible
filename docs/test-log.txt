@@ -23,6 +23,7 @@ test_every_detected_chapter_anomaly_is_in_the_lock_and_documentation (test_canon
 test_regenerated_coverage_matches_checked_in_audit (test_canon.PinnedCorpusAuditTests.test_regenerated_coverage_matches_checked_in_audit) ... ok
 test_susanna_audit_includes_every_old_greek_label (test_canon.PinnedCorpusAuditTests.test_susanna_audit_includes_every_old_greek_label) ... ok
 test_wisdom_shift_is_reported_with_source_and_catholic_ranges (test_canon.PinnedCorpusAuditTests.test_wisdom_shift_is_reported_with_source_and_catholic_ranges) ... ok
+test_ask_discloses_same_label_passage_and_keeps_scripture_provenance (test_deliberation.CliTests.test_ask_discloses_same_label_passage_and_keeps_scripture_provenance) ... ok
 test_ask_text_has_six_sections_and_no_network (test_deliberation.CliTests.test_ask_text_has_six_sections_and_no_network) ... ok
 test_cli_passes_corpus_path_to_history_save (test_deliberation.CliTests.test_cli_passes_corpus_path_to_history_save) ... ok
 test_external_provider_prints_notice_and_cannot_add_citations (test_deliberation.CliTests.test_external_provider_prints_notice_and_cannot_add_citations) ... ok
@@ -35,6 +36,9 @@ test_lookup_command_prints_original_text (test_deliberation.CliTests.test_lookup
 test_network_guard_blocks_connections_during_analysis (test_deliberation.CliTests.test_network_guard_blocks_connections_during_analysis) ... ok
 test_partial_variant_reports_only_the_retrieved_boundary (test_deliberation.CliTests.test_partial_variant_reports_only_the_retrieved_boundary) ... ok
 test_psalm_numbering_gap_is_reported_in_lookup_and_ask (test_deliberation.CliTests.test_psalm_numbering_gap_is_reported_in_lookup_and_ask) ... ok
+test_range_uses_same_label_only_for_missing_mappings (test_deliberation.CliTests.test_range_uses_same_label_only_for_missing_mappings) ... ok
+test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows (test_deliberation.CliTests.test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows) ... ok
+test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment (test_deliberation.CliTests.test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment) ... ok
 test_text_audit_shows_verse_hashes_and_full_revisions (test_deliberation.CliTests.test_text_audit_shows_verse_hashes_and_full_revisions) ... ok
 test_urgent_case_prints_safety_notice_only (test_deliberation.CliTests.test_urgent_case_prints_safety_notice_only) ... ok
 test_common_phrases_do_not_attach_unrelated_topics (test_deliberation.CuratedRuleTests.test_common_phrases_do_not_attach_unrelated_topics) ... ok
@@ -46,6 +50,7 @@ test_direct_rules_and_referrals_follow_the_case_text (test_deliberation.Evidence
 test_moral_act_claims_only_point_to_retrieved_doctrine (test_deliberation.EvidenceRuleTests.test_moral_act_claims_only_point_to_retrieved_doctrine) ... ok
 test_named_disputed_passage_brings_variant_record_and_sources (test_deliberation.EvidenceRuleTests.test_named_disputed_passage_brings_variant_record_and_sources) ... ok
 test_roman_ordinals_bind_only_next_to_the_book_name (test_deliberation.EvidenceRuleTests.test_roman_ordinals_bind_only_next_to_the_book_name) ... ok
+test_topic_passage_uses_the_same_label_fallback (test_deliberation.EvidenceRuleTests.test_topic_passage_uses_the_same_label_fallback) ... ok
 test_missing_passages_are_disclosed_not_invented (test_deliberation.FixtureCorpusTests.test_missing_passages_are_disclosed_not_invented) ... ok
 test_save_rejects_existing_database_with_corpus_tables (test_deliberation.HistoryIsolationTests.test_save_rejects_existing_database_with_corpus_tables) ... ok
 test_save_rejects_path_aliases_to_the_corpus (test_deliberation.HistoryIsolationTests.test_save_rejects_path_aliases_to_the_corpus) ... ok
@@ -123,6 +128,9 @@ test_cross_chapter_range_and_variant_context (test_retrieval.RetrievalTests.test
 test_cross_chapter_source_range_pairs_in_source_order (test_retrieval.RetrievalTests.test_cross_chapter_source_range_pairs_in_source_order) ... ok
 test_fts_search_uses_original_text_and_glosses (test_retrieval.RetrievalTests.test_fts_search_uses_original_text_and_glosses) ... ok
 test_parser_uses_canon_aliases_and_inclusive_ranges (test_retrieval.RetrievalTests.test_parser_uses_canon_aliases_and_inclusive_ranges) ... ok
+test_same_label_fallback_excludes_coverage_matrix_label_gap_chapters (test_retrieval.RetrievalTests.test_same_label_fallback_excludes_coverage_matrix_label_gap_chapters) ... ok
+test_same_label_fallback_requires_whole_book_preferred_source (test_retrieval.RetrievalTests.test_same_label_fallback_requires_whole_book_preferred_source) ... ok
+test_same_label_fallback_respects_chapter_only_rows (test_retrieval.RetrievalTests.test_same_label_fallback_respects_chapter_only_rows) ... ok
 test_source_anchors_in_separate_fixture_blocks_stay_unpaired (test_retrieval.RetrievalTests.test_source_anchors_in_separate_fixture_blocks_stay_unpaired) ... ok
 test_source_lookup_retains_unverified_alignment (test_retrieval.RetrievalTests.test_source_lookup_retains_unverified_alignment) ... ok
 test_sparse_source_range_reports_missing_labels_and_respects_fixture_blocks (test_retrieval.RetrievalTests.test_sparse_source_range_reports_missing_labels_and_respects_fixture_blocks) ... ok
@@ -141,6 +149,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 141 tests in 109.313s
+Ran 149 tests in 108.330s
 
 OK

@@ -4,6 +4,7 @@ from collections import defaultdict
 import json
 import sqlite3
 
+from .crosswalk import same_label_source
 from .refs import label_key, location_key, parse_reference
 
 
@@ -211,6 +212,39 @@ def _reference_matches(db, reference, chapters):
     """, (reference.book, *chapters))
 
 
+def _same_label_matches(db, canon, ref, chapters, mapped):
+    source_location = same_label_source(canon, ref.book, chapters)
+    if source_location is None:
+        return []
+    source, code, eligible = source_location
+    chapter_only = _rows(db, """
+        SELECT DISTINCT x.catholic_chapter, v.source_chapter
+        FROM crosswalk x JOIN verse_text v ON v.id = x.verse_id
+        WHERE x.book_id = ? AND x.status = 'chapter_only'
+    """, (ref.book,))
+    blocked = {chapter for row in chapter_only for chapter in row.values()}
+    chapters = [chapter for chapter in eligible if chapter not in blocked]
+    rows = _rows(db, """
+        SELECT v.id, v.source_chapter AS chapter, v.source_verse AS verse
+        FROM verse_text v JOIN crosswalk x ON x.verse_id = v.id
+        WHERE v.source_id = ? AND v.source_book = ?
+            AND v.source_chapter IN (SELECT value FROM json_each(?))
+            AND x.book_id = ? AND x.status = 'unverified' AND x.kind = 'text'
+            AND x.canon_status = 'catholic' AND x.addition_id IS NULL
+            AND NOT EXISTS (SELECT 1 FROM crosswalk WHERE verse_id = v.id AND kind = 'heading')
+    """, (source, code, json.dumps(chapters), ref.book))
+    mapped_labels = {(row["chapter"], row["verse"]) for row in mapped}
+    start, end = location_key(ref.start), location_key(ref.end)
+    return [row for row in rows if (row["chapter"], row["verse"]) not in mapped_labels
+            and start <= location_key((row["chapter"], row["verse"])) <= end]
+
+
+def same_label_disclosure(source_id):
+    source = "Swete" if source_id == "swete" else source_id.upper()
+    return (f"Numbering not verified: this is the {source} verse with the same chapter and verse label. "
+            "Verse boundaries were not checked.")
+
+
 def _missing_labels(reference, chapters, labels, observed):
     missing = []
     for chapter in chapters:
@@ -350,9 +384,13 @@ def lookup(db, canon, reference, *, context=2):
         if row["is_text"] and not _is_swete_heading(row)
         and start <= location_key((row["chapter"], row["verse"])) <= end
     ]
+    fallback_ids = set()
     if ref.source_id:
         segments = _source_segments(db, ref, candidates, start, end)
     else:
+        fallback = _same_label_matches(db, canon, ref, chapters, candidates)
+        candidates.extend(fallback)
+        fallback_ids = {row["id"] for row in fallback}
         segments = [{"status": "exact", "matches": candidates}] if candidates else []
 
     observed = defaultdict(set)
@@ -368,6 +406,9 @@ def lookup(db, canon, reference, *, context=2):
         SELECT * FROM verses WHERE id IN (SELECT value FROM json_each(?))
         ORDER BY source_id, source_path, source_order
     """, (json.dumps(sorted(ids)),)))
+    for row in matches:
+        if row["id"] in fallback_ids:
+            row["fallback"] = "same_label"
     evidence_by_id = {row["id"]: row for row in matches}
     for segment in segments:
         if ref.source_id:

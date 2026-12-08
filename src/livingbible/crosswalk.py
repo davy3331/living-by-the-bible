@@ -5,6 +5,75 @@ import json
 import re
 
 
+_NO_SAME_LABEL_BOOKS = {"Ps", "Esth", "Dan", "Bar", "Mal", "Joel"}
+
+# Chapter findings in data/canon/source-coverage.json and label gaps in docs/coverage-matrix.json.
+# Include both sides of shifts and findings from editions other than the preferred source.
+_NO_SAME_LABEL_CHAPTERS = {
+    "Gen": {31, 32},
+    "Exod": {4, 7, 8, 21, 22, *range(36, 41)},
+    "Lev": {5, 6},
+    "Num": {6, 10, 16, 17, 25, 26, 29, 30},
+    "Deut": {12, 13, 22, 23, 25, 28, 29},
+    "Josh": {8, 9, 20},
+    "1Sam": {13, 17, 18, 20, 21, 23, 24},
+    "2Sam": {18, 19, 23},
+    "1Kgs": {2, 3, 4, *range(5, 11), 12, 13, 14, 15, 20, 21, 22},
+    "2Kgs": {11, 12, 25},
+    "1Chr": {1, 5, 6, 12, 16, 20, 24, 27, 28},
+    "2Chr": {1, 2, 3, 4, 11, 13, 14, 17, 27, 31, 33},
+    "Ezra": {2, 5, 6, 8},
+    "Neh": set(range(1, 24)),
+    "Tob": {1},
+    "Jdt": {3, 9},
+    "1Macc": {1, 4, 9},
+    "2Macc": {7, 11},
+    "Job": {7, 14, 16, 33, 35, 40, 41},
+    "Prov": {1, 4, 7, 8, 11, 13, 15, 16, 21, 22, 23, 24, 25, 29, 30, 31},
+    "Eccl": {4, 5},
+    "Song": {4, 6, 7},
+    "Wis": {3},
+    "Sir": {0, 1, 3, 7, 10, 11, 13, 16, 17, 18, 19, 20, 22, 24, 25, 26, 29, 30, 33, 36, 40},
+    "Isa": {8, 9, 38, 40, 63, 64},
+    "Jer": {2, 7, 8, 9, 10, 11, 17, 23, *range(25, 53)},
+    "Lam": {3},
+    "Ezek": {1, 7, 8, 10, 11, 20, 21, 23, 27, 32, 33, 40},
+    "Hos": {1, 2, 11, 12, 13, 14},
+    "Jonah": {1, 2},
+    "Mic": {4, 5},
+    "Nah": {1, 2},
+    "Zeph": {3},
+    "Zech": {1, 2, 11, 12},
+    "Matt": {17, 18, 23},
+    "Mark": {7, 9, 11, 15},
+    "Luke": {17, 23},
+    "John": {5},
+    "Acts": {8, 15, 24, 28},
+}
+
+
+def same_label_source(canon, book_id, chapters):
+    """Return the preferred whole-book source and eligible chapters for fallback."""
+    if book_id in _NO_SAME_LABEL_BOOKS:
+        return None
+    book = next(book for book in canon["books"] if book["id"] == book_id)
+    sources = book["sources"]
+    source = "sblgnt" if book["testament"] == "NT" else "tahot" if sources["tahot"] else "swete"
+    locations = sources[source]
+    if len(locations) != 1 or locations[0].keys() != {"code"}:
+        return None
+    code = locations[0]["code"]
+    if any(other["id"] != book_id and any(location["code"] == code for location in other["sources"][source])
+           for other in canon["books"]):
+        return None
+    blocked = set(_NO_SAME_LABEL_CHAPTERS.get(book_id, ()))
+    for shift in book.get("verified_chapter_shifts", ()):
+        for start, end in (shift["source_range"], shift["catholic_range"]):
+            blocked.update(range(start, end + 1))
+    eligible = [chapter for chapter in chapters if chapter.isdecimal() and int(chapter) not in blocked]
+    return (source, code, eligible) if eligible else None
+
+
 # Numbering rules for the acceptance passages and their context.
 SBLGNT_RANGES = {
     ("Mark", "6"): range(27, 36),

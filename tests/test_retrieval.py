@@ -1,4 +1,5 @@
 from copy import deepcopy
+import json
 from pathlib import Path
 import sqlite3
 import sys
@@ -27,6 +28,41 @@ class RetrievalTests(unittest.TestCase):
         from livingbible.retrieval import lookup
 
         return lookup(self.db, self.canon, reference, **options)
+
+    def test_same_label_fallback_respects_chapter_only_rows(self):
+        reference = "Genesis 4:8"
+        match, = self.lookup(reference)["matches"]
+        self.assertEqual(match.get("fallback"), "same_label")
+        self.db.execute("SAVEPOINT chapter_alignment")
+        try:
+            self.db.execute("""
+                INSERT INTO crosswalk
+                    (verse_id, alignment_order, book_id, catholic_chapter, status, canon_status, kind)
+                VALUES (?, 1, 'Gen', '4', 'chapter_only', 'catholic', 'text')
+            """, (match["id"],))
+            self.assertEqual(self.lookup(reference)["matches"], [])
+        finally:
+            self.db.execute("ROLLBACK TO chapter_alignment")
+            self.db.execute("RELEASE chapter_alignment")
+
+    def test_same_label_fallback_requires_whole_book_preferred_source(self):
+        from livingbible.retrieval import lookup
+
+        canon = deepcopy(self.canon)
+        genesis = next(book for book in canon["books"] if book["id"] == "Gen")
+        genesis["sources"]["tahot"][0]["chapter_range"] = [1, 5]
+        self.assertEqual(lookup(self.db, canon, "Genesis 4:8")["matches"], [])
+
+    def test_same_label_fallback_excludes_coverage_matrix_label_gap_chapters(self):
+        from livingbible.crosswalk import same_label_source
+
+        matrix = json.loads((ROOT / "docs/coverage-matrix.json").read_text(encoding="utf-8"))
+        for book in matrix["books"]:
+            for source in book["sources"].values():
+                for gap in source["missing_portions"].get("internal_source_label_gaps", ()):
+                    chapter = gap["source_chapter"]
+                    with self.subTest(book=book["id"], chapter=chapter):
+                        self.assertIsNone(same_label_source(self.canon, book["id"], [chapter]))
 
     def test_parser_uses_canon_aliases_and_inclusive_ranges(self):
         from livingbible.refs import parse_reference
@@ -79,7 +115,10 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(row["alignments"][0]["status"], "unverified")
         self.assertTrue(any(word["text_type"] == "X" for word in row["word_provenance"]))
         self.assertEqual(result["context"], [])
-        self.assertEqual(self.lookup("Genesis 4:8")["missing"], ["4:8"])
+        self.assertNotIn("fallback", row)
+        catholic = self.lookup("Genesis 4:8")
+        self.assertEqual(catholic["missing"], [])
+        self.assertEqual(catholic["matches"], [{**row, "fallback": "same_label"}])
 
     def test_sparse_source_range_reports_missing_labels_and_respects_fixture_blocks(self):
         result = self.lookup("sblgnt:Lu 17:35-37", context=10)

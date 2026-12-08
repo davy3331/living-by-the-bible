@@ -38,6 +38,8 @@ Optionally install it as a command: `pip install -e .` (then use `livingbible ..
 python3 -m livingbible ask --file case.txt          # text report
 python3 -m livingbible ask --json < case.txt         # structured result
 python3 -m livingbible lookup "Mark 6:31"
+python3 -m livingbible lookup "Matthew 5:9"          # SBLGNT with a numbering notice
+python3 -m livingbible lookup "1 John 1:1" --json    # includes the same-label fallback flag
 python3 -m livingbible lookup "sblgnt:Jn 8:1-3"
 python3 -m livingbible search ἀγάπη
 python3 -m livingbible history list                 # only if you used --save
@@ -80,6 +82,7 @@ The suite uses small fixtures and does not need the network. The acceptance test
 
 - Safety triage and topic, reference, and care-subject detection use deterministic English heuristics with class-level rules that can still miss unusual wording, and an independent evaluation set is future work.
 - **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. A full English translation layer is an open decision.
+- **Unverified verse numbering.** When a Catholic verse lacks a mapped row, `lookup` and `ask` can show text with the same chapter and verse label from the preferred source. The output identifies the source and states that its numbering and verse boundaries are unverified. Chapters with known differences are excluded. See [the fallback rules](docs/retrieval.md#same-label-fallback).
 - **Psalm numbering.** Most Psalm verses lack verified verse alignment. For Catholic-numbered references with only chapter alignment, the tool reports the gap and suggests available source references. For example, `Psalms 82:3` suggests `tahot:Psa 82:3` and `swete:27 81:3`. The equivalence of those verse labels is unverified.
 - **Curated rules and topics.** Topic recognition uses English keywords and phrases. Unusual wording can miss a topic or match a wrong one. A direct rule can exist even when the curated list has no match.
 - **Safety triage** uses English phrases and runs before corpus or provider setup. It can flag quotations or past events and can miss indirect descriptions of danger.

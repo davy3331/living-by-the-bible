@@ -11,7 +11,7 @@ import re
 from ..canon import load_canon
 from ..doctrine import load_doctrine, load_variants
 from ..refs import label_key, parse_reference, reference_candidates
-from ..retrieval import is_verse, lookup
+from ..retrieval import is_verse, lookup, same_label_disclosure
 from ..safety import referrals, triage
 from ..topics import load_topics, match_topics
 from ..verify import doctrine_citation, scripture_citation, variant_citation, verify_claim
@@ -147,6 +147,8 @@ def retrieve_passage(ctx, reference, role, topic=None, context=2):
     sources = {}
     for row in result["matches"]:
         sources.setdefault(row["source_id"], []).append(row)
+        if row.get("fallback") == "same_label":
+            passage["fallback_disclosure"] = same_label_disclosure(row["source_id"])
     statuses = sorted({a["status"] for row in result["matches"] for a in row["alignments"]
                        if a.get("canon_status") == "catholic"})
     glosses = " / ".join(row["glosses"] for row in result["matches"] if row.get("glosses"))
@@ -317,6 +319,8 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
     for p in passages:
         if p["alignment_notice"]:
             claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['alignment_notice']}"))
+        if p.get("fallback_disclosure"):
+            claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['fallback_disclosure']}"))
         if not p["available"]:
             if not p["alignment_notice"]:
                 claims.append(_claim("evidence_audit", "UNCERTAINTY",
@@ -341,9 +345,12 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
             claims.append(_claim("evidence_audit", "UNCERTAINTY",
                                  f"{p['reference']}: these verse labels were not found in the local source: "
                                  f"{', '.join(p['missing'])}."))
-        if any(s != "boundary_verified" for s in p["alignment_status"]):
+        statuses = set(p["alignment_status"])
+        if p.get("fallback_disclosure"):
+            statuses.discard("unverified")
+        if statuses - {"boundary_verified"}:
             claims.append(_claim("evidence_audit", "UNCERTAINTY",
-                                 f"{p['reference']}: verse alignment status is {', '.join(p['alignment_status'])}. "
+                                 f"{p['reference']}: verse alignment status is {', '.join(sorted(statuses))}. "
                                  "Only 'boundary_verified' means that verse boundaries were checked."))
 
     variant_ids = sorted({v for p in passages if p["available"] for v in p["variant_ids"]})

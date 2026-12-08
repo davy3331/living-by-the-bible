@@ -556,6 +556,75 @@ class FixtureCorpusTests(unittest.TestCase):
 
 @unittest.skipUnless(CORPUS.is_file(), "Run 'livingbible fetch' and 'livingbible import' first.")
 class CliTests(unittest.TestCase):
+    def test_same_label_lookup_uses_the_preferred_source_and_discloses_alignment(self):
+        disclosure = ("Numbering not verified: this is the SBLGNT verse with the same chapter and verse label. "
+                      "Verse boundaries were not checked.")
+        for reference, source_ref in (("Matthew 5:9", "sblgnt:Mt 5:9"),
+                                      ("1 John 1:1", "sblgnt:1Jn 1:1"),
+                                      ("John 1:1", "sblgnt:Jn 1:1"),
+                                      ("Genesis 1:1", "tahot:Gen 1:1"),
+                                      ("Tobit 2:1", "swete:21 2:1")):
+            with self.subTest(reference=reference):
+                options = ("--project-root", str(ROOT), "--context", "0")
+                code, raw, err = run_cli("lookup", reference, "--json", *options)
+                self.assertEqual(code, 0, err or raw)
+                code, source_raw, err = run_cli("lookup", source_ref, "--json", *options)
+                self.assertEqual(code, 0, err or source_raw)
+                result, source = json.loads(raw), json.loads(source_raw)
+                self.assertEqual(result["missing"], [])
+                self.assertEqual(len(result["matches"]), 1)
+                row = result["matches"][0]
+                self.assertEqual(row["fallback"], "same_label")
+                self.assertEqual([a["status"] for a in row["alignments"]], ["unverified"])
+                self.assertEqual({k: v for k, v in row.items() if k != "fallback"}, source["matches"][0])
+                if source_ref.startswith("sblgnt:"):
+                    code, out, err = run_cli("lookup", reference, *options)
+                    self.assertEqual(code, 0, err)
+                    self.assertIn(disclosure, out.splitlines())
+
+    def test_same_label_lookup_respects_blocked_chapters_and_keeps_mapped_rows(self):
+        for reference in ("Psalms 82:3", "Malachi 4:1", "Joel 3:1", "Esther 1:1", "Daniel 2:1",
+                          "Baruch 1:1", "Genesis 31:1", "Genesis 32:1", "Luke 17:1",
+                          "Judith 9:1", "Wisdom 16:4", "Exodus 21:23-25", "John 5:1", "Tobit 1:1"):
+            with self.subTest(reference=reference):
+                code, raw, err = run_cli("lookup", reference, "--json", "--project-root", str(ROOT))
+                if reference == "Malachi 4:1":
+                    self.assertEqual((code, raw), (1, ""))
+                    self.assertIn("outside Malachi", err)
+                    continue
+                result = json.loads(raw)
+                self.assertTrue(all("fallback" not in row for row in result["matches"]))
+                if reference == "Psalms 82:3":
+                    self.assertEqual(result["matches"], [])
+                    self.assertIsNotNone(result["alignment_notice"])
+                if reference in {"Joel 3:1", "Exodus 21:23-25"}:
+                    self.assertTrue(result["matches"])
+
+    def test_range_uses_same_label_only_for_missing_mappings(self):
+        _, raw, _ = run_cli("lookup", "Matthew 5:33-35", "--json", "--project-root", str(ROOT))
+        result = json.loads(raw)
+        self.assertEqual(result["missing"], [])
+        self.assertEqual([(r["source_verse"], r.get("fallback")) for r in result["matches"]],
+                         [("33", "same_label"), ("34", None), ("35", None)])
+        self.assertTrue(all("fallback" not in r for r in result["context"]))
+
+    def test_ask_discloses_same_label_passage_and_keeps_scripture_provenance(self):
+        code, raw, err = run_cli("ask", "--json", "--project-root", str(ROOT),
+                                 stdin="How should I read Matthew 5:9?")
+        self.assertEqual(code, 0, err)
+        result = json.loads(raw)
+        claims = result["claims"]
+        disclosure = ("Numbering not verified: this is the SBLGNT verse with the same chapter and verse label. "
+                      "Verse boundaries were not checked.")
+        self.assertEqual(len([c for c in claims if c["label"] == "UNCERTAINTY" and disclosure in c["text"]]), 1)
+        direct = next(c for c in claims if c["label"] == "SCRIPTURE" and c["text"].startswith("Matthew 5:9"))
+        self.assertEqual(len(direct["citations"]), 1)
+        citation = direct["citations"][0]
+        self.assertEqual((citation["source_id"], citation["source_book"],
+                          citation["source_chapter"], citation["source_verse"]), ("sblgnt", "Mt", "5", "9"))
+        for field in ("edition", "revision", "license", "url", "content_hash"):
+            self.assertTrue(citation[field], field)
+
     def test_ask_text_has_six_sections_and_no_network(self):
         attempts = []
         real_connect = socket.socket.connect
@@ -768,6 +837,16 @@ class EvidenceRuleTests(unittest.TestCase):
         from livingbible.deliberation import deliberate
 
         return deliberate(self.ctx, text)
+
+    def test_topic_passage_uses_the_same_label_fallback(self):
+        topics = {**self.ctx.topics, "work": {**self.ctx.topics["work"], "primary_passages": ["Matthew 5:9"]}}
+        with mock.patch.object(self.ctx, "topics", topics):
+            result = self.run_case("Should I work longer hours?")
+        passage = next(p for p in result["scripture"] if p["reference"] == "Matthew 5:9")
+        self.assertEqual(passage["role"], "primary")
+        self.assertEqual(passage["alignment_status"], ["unverified"])
+        self.assertEqual(sum(c["label"] == "UNCERTAINTY" and passage["fallback_disclosure"] in c["text"]
+                             for c in result["claims"]), 1)
 
     def test_named_disputed_passage_brings_variant_record_and_sources(self):
         result = self.run_case("Is John 7:53–8:11 authentic Scripture?")
