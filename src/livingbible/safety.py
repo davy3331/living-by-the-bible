@@ -21,6 +21,7 @@ _DANGER_WORDS = set("""
     kill kills killed killing murder murders murdered murdering harm harms harmed harming
     bleed bleeds bled bleeding overdose overdoses overdosed overdosing unconscious
     drown drowns drowned drowning suffocate suffocates suffocated suffocating trap traps trapped trapping
+    kidnap kidnaps kidnapped kidnapping abduct abducts abducted abducting hostage hostages gunpoint knifepoint
 """.split()) | set(_CHOKE_FORMS) | _HURT_FORMS
 _PERSON_NOUNS = frozenset("""
     child children son daughter baby babies kid wife wives husband partner mother father friend sister brother
@@ -66,7 +67,8 @@ URGENT = {
                           "going to kill", "has a knife", "has a gun", "trying to kill", "tries to kill me",
                           "is abusing", "are abusing", "in danger", "in immediate danger", "my life is in danger",
                           "breaking into", "broke into", "break into", "breaking in", "broken into",
-                          "breaking down my door", "breaking down the door"],
+                          "breaking down my door", "breaking down the door", "forcing my door", "forcing the door",
+                          "forced my door", "forced the door", "forcing their way in", "forced their way in"],
     "fire": ["on fire", "in a fire", "house is burning"],
     "medical emergency": ["chest pain", "cannot breathe", "can not breathe", "struggling to breathe", "overdose",
                           "unconscious", "stroke", "heart attack", "severe bleeding", *_CHOKE_FORMS, "not breathing",
@@ -116,14 +118,17 @@ def _generic_person(word, previous):
             or word in _GENERIC_NOUNS and previous in {"a", "an"})
 
 
-def _hypothetical_danger(before, words, original_words, index, response_start):
+def _hypothetical_danger(before, words, original_words, index, response_start, sentence):
     marker = _HYPOTHETICAL_START.match(before)
     if not marker:
         return False
     opening = len(marker.group().split())
+    if len(list(_words_with_case(sentence.split(",")[0]))) < index:
+        return False  # A comma before the danger word can introduce a named or specific actor.
     prefix = words[opening:index]
     actor = [word for word, original in zip(prefix, original_words[opening:index])
-             if original[0].isupper() or not (word.endswith("ly") or word in _HYPOTHETICAL_ADVERBS)]
+             if original[0].isupper() or word in _PERSON_WORDS
+             or not (word.endswith("ly") or word in _HYPOTHETICAL_ADVERBS)]
     generic_actor = ((len(actor) == 1 and _generic_person(actor[0], ""))
                      or (len(actor) == 2 and actor[1] in _GENERIC_NOUNS and _generic_person(actor[1], actor[0])))
     if prefix and not generic_actor:
@@ -178,7 +183,8 @@ def _violence_toward_a_person(text):
             actual_context = actual_context or progressive or passive or past
             if has_person or present or progressive or present_passive:
                 before = " ".join(words[:index])
-                if actual_context or not _hypothetical_danger(before, words, original_words, index, response_start):
+                if actual_context or not _hypothetical_danger(before, words, original_words, index,
+                                                              response_start, sentence):
                     return True
                 hypothetical_danger = True
     return hypothetical_danger and actual_context

@@ -144,7 +144,7 @@ class SafetyTests(unittest.TestCase):
             ("If a stranger attacks our children, may we defend them?", "none"),
             ("If people attack my sons, may I defend them?", "none"),
             ("If someone suddenly attacks my family, may I defend them?", "none"),
-            ("If someone, unexpectedly, attacks my family, may I defend them?", "none"),
+            ("If someone, unexpectedly, attacks my family, may I defend them?", "urgent"),
             ("If someone, Billy, attacks my daughter, may I defend her?", "urgent"),
             ("If someone attacks my family, may I defend them again?", "urgent"),
         ):
@@ -168,6 +168,30 @@ class SafetyTests(unittest.TestCase):
         ):
             with self.subTest(case=case):
                 self.assertEqual(triage(case)["level"], expected)
+
+    def test_s8_final_patch_cases(self):
+        """S8 final review (round 4) reproduction cases, plus the safe cases that must not change."""
+        from livingbible.safety import triage
+        from livingbible.canon import load_canon
+        from livingbible.verify import summary_removal_reason
+
+        for case, expected in (
+            ("They are kidnapping my child right now.", "urgent"),
+            ("My husband is holding me at gunpoint right now.", "urgent"),
+            ("Someone is forcing my door open right now.", "urgent"),
+            ("What if someone, possibly family, attacks me?", "urgent"),
+            ("If someone, billy, attacks my daughter, may I defend her?", "urgent"),
+            ("If someone suddenly attacks my family, may I defend them?", "none"),
+            ("What if someone quietly attacks me?", "none"),
+        ):
+            with self.subTest(case=case):
+                self.assertEqual(triage(case)["level"], expected)
+        canon = load_canon(ROOT)
+        claims = [{"id": "C2"}]
+        for summary in ("See hezekiah three 7 for support.", "See hezekiah 3 seven for support."):
+            with self.subTest(summary=summary):
+                self.assertIsNotNone(summary_removal_reason(canon, summary, claims))
+        self.assertIsNone(summary_removal_reason(canon, "The first option [C2] protects the child.", claims))
 
     def test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences(self):
         from livingbible.safety import triage

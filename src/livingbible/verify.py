@@ -40,7 +40,7 @@ _NUMBER_WORD = rf"\b(?:{_CARDINAL_WORDS}|{_ORDINAL_WORDS})\b"
 _NUMBER_TOKEN = rf"(?:\d+|{_NUMBER_WORD})"
 _REFERENCE_NUMBERS = re.compile(rf"{_NUMBER_TOKEN}\s*:\s*{_NUMBER_TOKEN}|\d{{3,}}|\(\s*\d+\s*\)",
                                 re.IGNORECASE)
-_NUMBER_WORD_PAIR = re.compile(rf"{_NUMBER_WORD}\s+{_NUMBER_WORD}", re.IGNORECASE)
+_NUMBER_WORD_PAIR = re.compile(rf"{_NUMBER_TOKEN}\s+{_NUMBER_TOKEN}", re.IGNORECASE)
 _ORDINAL_WORD = re.compile(rf"{_ORDINAL_WORDS}", re.IGNORECASE)
 _WORD_AND_NUMBER = re.compile(rf"\b([^\W\d_][\w’'-]*)\s+(?=(\d|{_NUMBER_WORD}))", re.IGNORECASE)
 

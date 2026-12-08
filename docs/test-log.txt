@@ -103,6 +103,8 @@ test_present_danger_overrides_assault_exceptions_within_the_sentence (test_delib
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
 test_progressive_and_passive_forms_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_progressive_and_passive_forms_disable_the_hypothetical_exception) ... ok
 test_response_question_requires_a_generic_actor_and_allows_plural_dependents (test_deliberation.SafetyTests.test_response_question_requires_a_generic_actor_and_allows_plural_dependents) ... ok
+test_s8_final_patch_cases (test_deliberation.SafetyTests.test_s8_final_patch_cases)
+S8 final review (round 4) reproduction cases, plus the safe cases that must not change. ... ok
 test_third_person_violence_and_breathing_emergencies (test_deliberation.SafetyTests.test_third_person_violence_and_breathing_emergencies) ... ok
 test_urgent_cli_needs_neither_provider_nor_corpus (test_deliberation.SafetyTests.test_urgent_cli_needs_neither_provider_nor_corpus) ... ok
 test_urgent_language_is_detected_and_ordinary_risk_is_not (test_deliberation.SafetyTests.test_urgent_language_is_detected_and_ordinary_risk_is_not) ... ok
@@ -170,6 +172,6 @@ test_fetch_uses_pinned_url_and_verified_cache (test_sources.FetchTests.test_fetc
 test_fetch_validates_entire_lock_before_network_access (test_sources.FetchTests.test_fetch_validates_entire_lock_before_network_access) ... ok
 
 ----------------------------------------------------------------------
-Ran 170 tests in 118.089s
+Ran 171 tests in 120.708s
 
 OK
