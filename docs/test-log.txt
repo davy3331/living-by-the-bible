@@ -1,4 +1,4 @@
-Git commit: b9b482ef09eecacf23ec8902f7e81b3ef5d35504
+Git commit: c5477e97241ce9791c7cb74e2657f237808ffdf0
 sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -91,12 +91,14 @@ test_request_uses_official_sdk_without_citations_or_disabled_thinking (test_deli
 test_ask_stops_for_present_danger_without_a_person_word (test_deliberation.SafetyTests.test_ask_stops_for_present_danger_without_a_person_word) ... ok
 test_ask_stops_for_reported_assault_or_breathing_emergency (test_deliberation.SafetyTests.test_ask_stops_for_reported_assault_or_breathing_emergency) ... ok
 test_assault_detection_checks_inflection (test_deliberation.SafetyTests.test_assault_detection_checks_inflection) ... ok
-test_auxiliary_gap_uses_at_most_two_words (test_deliberation.SafetyTests.test_auxiliary_gap_uses_at_most_two_words) ... ok
+test_auxiliary_gap_allows_any_number_of_words_in_one_sentence (test_deliberation.SafetyTests.test_auxiliary_gap_allows_any_number_of_words_in_one_sentence) ... ok
 test_auxiliary_gaps_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_auxiliary_gaps_disable_the_hypothetical_exception) ... ok
+test_break_in_and_fire_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_break_in_and_fire_phrases_trigger_urgent_triage) ... ok
 test_conservative_assault_detection_accepts_false_positives (test_deliberation.SafetyTests.test_conservative_assault_detection_accepts_false_positives) ... ok
 test_current_danger_and_similar_nonurgent_language (test_deliberation.SafetyTests.test_current_danger_and_similar_nonurgent_language) ... ok
 test_danger_and_bleeding_phrases_trigger_urgent_triage (test_deliberation.SafetyTests.test_danger_and_bleeding_phrases_trigger_urgent_triage) ... ok
 test_drowning_and_suffocation (test_deliberation.SafetyTests.test_drowning_and_suffocation) ... ok
+test_entrapment_uses_person_or_present_context (test_deliberation.SafetyTests.test_entrapment_uses_person_or_present_context) ... ok
 test_hypothetical_actor_allows_only_generic_actors_and_adverbs (test_deliberation.SafetyTests.test_hypothetical_actor_allows_only_generic_actors_and_adverbs) ... ok
 test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger (test_deliberation.SafetyTests.test_hypothetical_assault_requires_a_generic_actor_and_no_present_danger) ... ok
 test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences (test_deliberation.SafetyTests.test_line_wrap_preserves_present_danger_but_blank_line_splits_sentences) ... ok
@@ -105,6 +107,8 @@ test_present_danger_overrides_assault_exceptions_within_the_sentence (test_delib
 test_present_emotional_hurt_and_injury_are_distinguished (test_deliberation.SafetyTests.test_present_emotional_hurt_and_injury_are_distinguished) ... ok
 test_progressive_and_passive_forms_disable_the_hypothetical_exception (test_deliberation.SafetyTests.test_progressive_and_passive_forms_disable_the_hypothetical_exception) ... ok
 test_response_question_requires_a_generic_actor_and_allows_plural_dependents (test_deliberation.SafetyTests.test_response_question_requires_a_generic_actor_and_allows_plural_dependents) ... ok
+test_s8_final_patch_cases (test_deliberation.SafetyTests.test_s8_final_patch_cases)
+S8 final review (round 4) reproduction cases, plus the safe cases that must not change. ... ok
 test_third_person_violence_and_breathing_emergencies (test_deliberation.SafetyTests.test_third_person_violence_and_breathing_emergencies) ... ok
 test_urgent_cli_needs_neither_provider_nor_corpus (test_deliberation.SafetyTests.test_urgent_cli_needs_neither_provider_nor_corpus) ... ok
 test_urgent_language_is_detected_and_ordinary_risk_is_not (test_deliberation.SafetyTests.test_urgent_language_is_detected_and_ordinary_risk_is_not) ... ok
@@ -182,11 +186,12 @@ test_reports_broken_doctrine_link_and_unknown_book_together (test_tooling.CheckD
 test_reports_incomplete_passage_ranges (test_tooling.CheckDataTests.test_reports_incomplete_passage_ranges) ... ok
 test_reports_malformed_prose_references (test_tooling.CheckDataTests.test_reports_malformed_prose_references) ... ok
 test_reports_unknown_books_in_rules_and_passage_note_prose (test_tooling.CheckDataTests.test_reports_unknown_books_in_rules_and_passage_note_prose) ... ok
+test_round3_review_reference_forms (test_tooling.CheckDataTests.test_round3_review_reference_forms) ... ok
 test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
 
 ----------------------------------------------------------------------
-Ran 181 tests in 127.242s
+Ran 185 tests in 124.752s
 
 OK
 
-Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py.
+Note: the GitHub Actions workflow (.github/workflows/tests.yml) was not run. This log is a local run of scripts/run_tests_strict.py. A run without data/corpus.sqlite on a copy of the tracked files passed with 78 skipped corpus tests.
