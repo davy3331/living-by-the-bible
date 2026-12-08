@@ -204,6 +204,16 @@ class CheckDataTests(unittest.TestCase):
                 self.assertIn(reference, out)
                 self.assertEqual(len(out.splitlines()), 2, out)
 
+    def test_round3_review_reference_forms(self):
+        path = self.copy_curated_data() / "deliberation-rules.json"
+        text = path.read_text(encoding="utf-8")
+        original = "tahot:Pro 15:22"
+        for reference, expected in (("Acts 5:29 , 30", 1), ("Acts:29", 1), ("Acts 5:29, 1 Corinthians 13:4", 0)):
+            with self.subTest(reference=reference):
+                path.write_text(text.replace(original, reference, 1), encoding="utf-8")
+                code, out, err = run_cli("check-data", root=self.root)
+                self.assertEqual(code, expected, out + err)
+
     @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
     def test_reports_incomplete_passage_ranges(self):
         path = self.copy_curated_data() / "topics.json"

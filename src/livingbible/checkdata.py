@@ -17,9 +17,9 @@ _REQUIRED_FILES = {
     "passage-notes.json", "topics.json", "variants.json",
 }
 # Detect a location left over after the shared scanner finds references in prose.
-_LOCATION_IN_PROSE = re.compile(r"\b[0-9]+\s*:|(?<!\S):\s*[0-9]")
+_LOCATION_IN_PROSE = re.compile(r"\b[0-9]+\s*:|(?<![0-9]):\s*[0-9]")
 _LOCATION_CONTINUATION = re.compile(r"\s*[-–—−:/]|\.[0-9]")
-_COMMA_CONTINUATION = re.compile(r"(?:,\s*[0-9]+\w*)+")
+_COMMA_CONTINUATION = re.compile(r"(?:\s*,\s*[0-9]+\w*)+")
 _RELATIVE_REFERENCE = re.compile(r"(\(\s*|\b(?:that|including|see|compare)\s+)(?=[0-9]+\s*:\s*[0-9])")
 
 
@@ -99,10 +99,13 @@ def _prose_references(value, origin, canon, problems, *, book=None):
         if book:
             value = _RELATIVE_REFERENCE.sub(lambda match: f"{match[0]}{book} ", value)
         offset = 0
-        for start, end in reference_spans(canon, value):
+        spans = list(reference_spans(canon, value))
+        for number, (start, end) in enumerate(spans):
             for _ in _LOCATION_IN_PROSE.finditer(value, offset, start):
                 problems.append(f"{origin}: unrecognized passage reference in {value!r}.")
-            continuation = _COMMA_CONTINUATION.match(value, end)
+            # A comma continuation stops where the next reference (for example "1 Corinthians 13:4") starts.
+            limit = spans[number + 1][0] if number + 1 < len(spans) else len(value)
+            continuation = _COMMA_CONTINUATION.match(value[:limit], end)
             offset = continuation.end() if continuation else end
             if not continuation and _LOCATION_CONTINUATION.match(value, end):
                 problems.append(f"{origin}: malformed passage reference in {value!r}.")
