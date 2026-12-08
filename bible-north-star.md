@@ -1,0 +1,116 @@
+# Living by the Bible — North Star
+
+**Status:** Anchor document. Version 1.1 (2026-12-08). Created in round 1.
+**Purpose:** Keep every development round aligned with the same goals, principles, and scope.
+**Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
+
+## 1. Mission
+
+Help a person understand Scripture responsibly, use their conscience, and live more wisely, justly, and compassionately.
+
+The system does not decide what God commands. The system does not speak for God, act as a priest, bind conscience, or give infallible moral verdicts. The user makes the decision.
+
+**Guiding principle:** Original sources are the evidence. Reason is the method. Conscience makes the decision. A wiser, more just, and more compassionate life is the goal.
+
+## 2. Product
+
+A local-first, private, non-commercial, personal study and decision-support tool.
+
+- The user submits a practical moral dilemma.
+- The tool returns English guidance supported by actually retrieved, precisely cited original-language biblical evidence and applicable Catholic teaching.
+- Every substantive claim has one label: `SCRIPTURE`, `CATHOLIC DOCTRINE`, `SCHOLARLY INTERPRETATION`, `AI INFERENCE`, or `UNCERTAINTY`. `CATHOLIC DOCTRINE` is the same category that the brief also calls "official Catholic teaching". `AI INFERENCE` means an inference produced by this software, by deterministic rules or by a language model.
+- The offline deterministic mode is a complete, useful path. A language model is optional and opt-in.
+- The project is public on GitHub and is designed for multilingual users.
+
+## 3. Non-negotiable principles (NS-1 to NS-10)
+
+Each round must check its work against these principles. Contracts cite them as `NS-x`.
+
+| ID | Principle |
+|---|---|
+| NS-1 | **Truthful evidence.** Never invent a verse, a Hebrew/Aramaic/Greek wording, a manuscript reading, a license, a doctrinal paragraph, an edition comparison, or a test result. If a source was not consulted, say "not consulted / unavailable". |
+| NS-2 | **Provenance on every chunk.** Each retrieved text keeps its source ID, edition, revision, license, URL, and content hash from import to final answer. |
+| NS-3 | **Separate authority levels.** Scripture, official Catholic teaching, scholarly interpretation, AI inference, and uncertainty are always labeled and never merged. |
+| NS-4 | **Separate three textual questions.** Textual authenticity (manuscript support), canonical status (Catholic reception as Scripture), and doctrinal authority are different questions. |
+| NS-5 | **Context, not proof-texting.** Read surrounding context. Search for counter-passages and reasonable alternative interpretations. Do not select verses to confirm what the user wants to hear. |
+| NS-6 | **User agency and safety.** Advice is non-coercive. Do not urge dangerous self-neglect. Do not promise divine protection. Say when a medical, legal, or other professional assessment is needed. If the user describes immediate danger, self-harm, or abuse, give emergency and professional-help guidance first, before any moral analysis. |
+| NS-7 | **Privacy.** Personal cases stay local by default. No case text goes to an external model without explicit opt-in configuration and documented data flow. |
+| NS-8 | **License compliance.** Import only data whose license permits it. Record attribution and share-alike duties. Store references or permitted excerpts for protected works. |
+| NS-9 | **Honest coverage.** Never claim complete 73-book Catholic canon coverage until the coverage matrix verifies it. A partial, clearly labeled MVP is acceptable. |
+| NS-10 | **Real verification.** Tests check citations, context, labeling, counter-evidence, disclosures, and actual execution. Never report a test that was not run. |
+
+## 4. Interpretive framework
+
+- The Catholic Christian tradition is the provisional interpretive framework. It is not presented as scientifically proven.
+- Target scope: the 73-book Catholic canon. Read the Old and New Testaments together.
+- Use Christ-centered Catholic hermeneutics with historical context, authorial intention, genre, Sacred Tradition, and the Magisterium (Dei Verbum 12).
+- Moral acts are assessed by object, intention, and circumstances (Catechism of the Catholic Church 1750–1756). Good consequences do not justify every means.
+- Popularity, number of followers, or national power is not evidence of theological truth.
+
+## 5. Fixed corpus (do not restart version selection)
+
+| Role | Source | Repository | Label rule |
+|---|---|---|---|
+| Hebrew/Aramaic Old Testament | STEPBible TAHOT | github.com/STEPBible/STEPBible-Data | Leningrad/Masoretic basis. Not a modern eclectic critical edition. |
+| Greek New Testament | SBLGNT (target v1.2) | github.com/Faithlife/SBLGNT | No full critical apparatus. Record major variants such as John 7:53–8:11. |
+| Greek Old Testament and deuterocanon | Swete Septuagint | github.com/nathans/lxx-swete | Historical scholarly edition. Not the Göttingen critical text. |
+| Official Latin reference | Nova Vulgata (1986) | vatican.va | Reference only unless reuse rights are verified. |
+| Doctrine | Catechism, Dei Verbum | vatican.va | Store stable references and permitted short excerpts. |
+
+Comparison authorities (BHS, BHQ, Dead Sea Scrolls, UBS6, Nestle–Aland, Göttingen Septuagint) are research references. They are not local datasets. Never claim that they were checked unless an authorized source was actually consulted.
+
+Each source must pass the license and provenance gate before import: publisher, exact revision (commit SHA), files, license scope, attribution, and checksum. Report discrepancies. Do not silently substitute data.
+
+Known discrepancies found in round 1 (to be verified in Phase 1):
+- STEPBible-Data has no repository-level license in GitHub metadata. The CC BY 4.0 notice is in the README and file headers. The repository is about 750 MB, so fetch only the required files.
+- The SBLGNT repository has no git tags. "v1.2" must be confirmed from repository content and pinned by commit SHA.
+- GitHub metadata for lxx-swete reports MIT (code). The README assigns CC BY-SA 4.0 to the Greek text. Share-alike duties apply to derived text data.
+
+**English reading layer.** The fixed corpus has no English Bible. English retrieval uses a curated topic index, licensed word glosses that the sources contain, and project-written English summaries that are labeled as summaries. Adding a full open-license English Bible is an open owner decision.
+
+## 6. Scope
+
+**In scope (MVP):**
+- Python package, SQLite with FTS5, structured reference indexes.
+- Complete 73-book canon map and machine-readable per-book coverage matrix. Verse-numbering crosswalk verified first for Psalms, Esther and Daniel (with Greek additions), Baruch 6 (Letter of Jeremiah), Hebrew/English chapter differences, and the scenario books. Other mappings are labeled `unverified`.
+- A curated English topic index and a curated Catholic doctrine catalog (paragraph references, official URLs, checked summaries, very short quotations only).
+- A deterministic safety triage step before deliberation.
+- Exact reference retrieval with context expansion, keyword search, citation verification.
+- A deliberation pipeline with the seven steps of the brief (facts, competing duties, evidence, moral act, adversarial check, options, citation verification).
+- A configurable model-provider adapter with an offline deterministic mode, a CLI, local reflection history.
+- Automated tests, including the five acceptance scenarios A–E.
+
+**Out of scope (MVP):**
+- Cloud services, user accounts, web hosting, heavyweight vector databases, multi-agent runtime inside the product.
+- Embeddings, unless an evaluation shows a real retrieval benefit.
+- Bulk copying of protected editions or official texts without verified rights.
+- Commercial use.
+
+## 7. Definition of done (MVP)
+
+A user can follow documented setup steps, submit a real moral dilemma, and receive English guidance that:
+1. cites actually retrieved original-language biblical evidence with exact references and provenance;
+2. cites applicable Catholic teaching by document and paragraph;
+3. labels text, doctrine, scholarship, inference, and uncertainty separately;
+4. discloses corpus gaps and major uncertainties;
+5. respects privacy and licenses;
+
+and the repository contains genuinely executed tests for acceptance scenarios A–E with a real test log.
+
+## 8. Language standard
+
+English is the default for code, documentation, research notes, and answers. Use simple, direct, unambiguous sentences that translate well between languages. Avoid idioms, metaphors, and slang. Keep technical terms consistent (see the glossary in `docs/` when it exists). Preserve ancient-language originals and exact citations.
+
+## 9. Development process
+
+- Multi-round, staged work with the `multi-agent-lean` workflow: Codex plans, implements, and integrates; fresh Codex sessions review routine stages; Claude Code reviews selected milestone stages; Antigravity (`agy`) may give independent design feedback.
+- Round 1 stages: S1 source and canon audit; S2 schema, import, crosswalk, coverage matrix; S3 retrieval, citation verifier, doctrine catalog, topic index; S4 deliberation pipeline, offline mode, safety triage, privacy, CLI; S5 acceptance A–E, citation audit, documentation, release.
+- Each round ends with a handoff file that names the current stage, open decisions, test status, and next steps.
+- Outward actions (publishing, license decisions with legal impact) need the project owner's approval.
+
+## 10. Change log
+
+| Date | Change | Reason | Decided by |
+|---|---|---|---|
+| 2026-12-08 | Version 1 created from the project-owner-approved Master Implementation Prompt (2026-11-21). | Round 1 anchor. | Project owner (brief); drafted by Claude Code |
+| 2026-12-08 | Version 1.1: safety triage (NS-6), label definitions, English reading layer, known discrepancies, bounded crosswalk scope, stage list. | Independent feedback from Codex, agy, and Claude Code (`docs/agent-feedback-round1.md`). The project owner authorized agents to propose optimizations. The core mission is unchanged. | Claude Code under the project owner's instruction |
