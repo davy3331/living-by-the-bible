@@ -1,5 +1,5 @@
-Git commit: ef3ab2fd5042c2fb618264caa38bed706b416c5e
-sources.lock.json SHA-256: 3b34e8ea4772c1ad3abb8c1e2f67aa6d3e01a91142050f427b3ce835a21633fe
+Git commit: c9c3e4ec3cbe955951ede466d0ece963dbb88bbc
+sources.lock.json SHA-256: 94ffb7ddcaeb8a8bb91a48d6baaee6cc859e4672fd6b1a24891d9675f87f73a4
 Python version: 3.12.3
 SQLite version: 3.45.1
 test_a_overwork_health_and_family (acceptance.test_scenarios.AcceptanceScenarios.test_a_overwork_health_and_family) ... ok
@@ -220,8 +220,25 @@ test_reports_malformed_prose_references (test_tooling.CheckDataTests.test_report
 test_reports_unknown_books_in_rules_and_passage_note_prose (test_tooling.CheckDataTests.test_reports_unknown_books_in_rules_and_passage_note_prose) ... ok
 test_round3_review_reference_forms (test_tooling.CheckDataTests.test_round3_review_reference_forms) ... ok
 test_runner_fails_when_a_test_is_skipped (test_tooling.StrictRunnerTests.test_runner_fails_when_a_test_is_skipped) ... ok
+test_check_data_reports_missing_reference_archives_without_failing (test_translation.StableSourceRecordTests.test_check_data_reports_missing_reference_archives_without_failing) ... ok
+test_reference_copy_check_and_gate_on_edition_fixtures (test_translation.StableSourceRecordTests.test_reference_copy_check_and_gate_on_edition_fixtures) ... ok
+test_same_source_records_resolve_in_full_and_fixture_imports (test_translation.StableSourceRecordTests.test_same_source_records_resolve_in_full_and_fixture_imports) ... ok
+test_copy_check_uses_pinned_text_and_word_limit (test_translation.TranslationTests.test_copy_check_uses_pinned_text_and_word_limit) ... ok
+test_fetch_reference_verifies_payload (test_translation.TranslationTests.test_fetch_reference_verifies_payload) ... ok
+test_preserves_verse_on_the_same_line_as_a_description_marker (test_translation.TranslationTests.test_preserves_verse_on_the_same_line_as_a_description_marker) ... ok
+test_rejects_changed_local_reference_file (test_translation.TranslationTests.test_rejects_changed_local_reference_file) ... ok
+test_rejects_unverified_edition (test_translation.TranslationTests.test_rejects_unverified_edition) ... ok
+test_reports_each_invalid_field (test_translation.TranslationTests.test_reports_each_invalid_field) ... ok
+test_valid_record_and_missing_database (test_translation.TranslationTests.test_valid_record_and_missing_database) ... ok
+test_yhwh_rendering_follows_the_strong_number (test_translation.TranslationTests.test_yhwh_rendering_follows_the_strong_number) ... ok
+test_yhwh_with_adonai_uses_the_compound_title_in_either_source_order (test_translation.TranslationTests.test_yhwh_with_adonai_uses_the_compound_title_in_either_source_order) ... ok
+test_divine_name_entries_distinguish_the_two_strong_numbers (test_translation_glossary.GlossaryEvidenceTests.test_divine_name_entries_distinguish_the_two_strong_numbers) ... ok
+test_exact_greek_forms_and_contiguous_phrases (test_translation_glossary.GlossaryEvidenceTests.test_exact_greek_forms_and_contiguous_phrases) ... ok
+test_glossary_evidence_against_full_corpus (test_translation_glossary.GlossaryEvidenceTests.test_glossary_evidence_against_full_corpus) ... ok
+test_hebrew_lemma_matches_expanded_tag_for_the_exact_strong (test_translation_glossary.GlossaryEvidenceTests.test_hebrew_lemma_matches_expanded_tag_for_the_exact_strong) ... ok
+test_occurrence_index_matches_repeated_labels_in_the_full_import (test_translation_glossary.GlossaryEvidenceTests.test_occurrence_index_matches_repeated_labels_in_the_full_import) ... ok
 
 ----------------------------------------------------------------------
-Ran 217 tests in 136.756s
+Ran 234 tests in 158.453s
 
 OK
