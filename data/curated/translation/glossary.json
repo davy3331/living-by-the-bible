@@ -646,6 +646,10 @@
       {
         "english": "avenge",
         "condition": "When the subject acts on behalf of someone harmed."
+      },
+      {
+        "english": "be avenged",
+        "condition": "When a passive form makes the person affected by the vengeance the subject."
       }
     ],
     "reason": "State the act explicitly and preserve who acts.",
@@ -1551,13 +1555,24 @@
       {
         "english": "soul",
         "condition": "When the context distinguishes the soul from bodily life."
+      },
+      {
+        "english": "soul",
+        "condition": "In the phrase every soul when an instruction or statement applies to each individual."
+      },
+      {
+        "english": "from [your] soul",
+        "condition": "For ἐκ ψυχῆς when it depicts the inward source of willing action. Bracket a possessive supplied in English."
       }
     ],
     "reason": "Distinguish life from the person or soul as the context requires.",
     "source_examples": [
       "Mk 3:4",
       "Ro 13:1",
-      "Swete 2 21:23"
+      "Swete 2 21:23",
+      "Ac 3:23",
+      "Col 3:23",
+      "Eph 6:6"
     ],
     "status": "draft",
     "source_forms": {
@@ -1569,6 +1584,15 @@
       ],
       "Swete 2 21:23": [
         "ψυχησ"
+      ],
+      "Ac 3:23": [
+        "ψυχὴ"
+      ],
+      "Col 3:23": [
+        "ἐκ ψυχῆς"
+      ],
+      "Eph 6:6": [
+        "ἐκ ψυχῆς"
       ]
     }
   },
@@ -1720,12 +1744,18 @@
       {
         "english": "older person",
         "condition": "When the word describes age without a community office."
+      },
+      {
+        "english": "older man or older woman",
+        "condition": "When the term is paired with younger men or women and the passage explicitly distinguishes the sexes."
       }
     ],
     "reason": "Distinguish age from office.",
     "source_examples": [
       "Jn 8:9",
-      "1Tim 5:17"
+      "1Tim 5:17",
+      "1Tim 5:1",
+      "1Tim 5:2"
     ],
     "source_forms": {
       "Jn 8:9": [
@@ -1733,6 +1763,12 @@
       ],
       "1Tim 5:17": [
         "πρεσβυτεροι"
+      ],
+      "1Tim 5:1": [
+        "Πρεσβυτέρῳ"
+      ],
+      "1Tim 5:2": [
+        "πρεσβυτέρας"
       ]
     }
   },
@@ -2285,11 +2321,18 @@
     "lemma": "ὀφείλω",
     "transliteration": "opheilo",
     "default_english": "owe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be obliged",
+        "condition": "When an infinitive states the action that the subject is obliged to do."
+      }
+    ],
     "reason": "State the obligation directly.",
     "source_examples": [
       "Mt 18:28",
-      "Ro 13:8"
+      "Ro 13:8",
+      "Jn 13:14",
+      "Ro 15:1"
     ],
     "source_forms": {
       "Mt 18:28": [
@@ -2297,6 +2340,12 @@
       ],
       "Ro 13:8": [
         "οφειλετε"
+      ],
+      "Jn 13:14": [
+        "ὀφείλετε"
+      ],
+      "Ro 15:1": [
+        "Ὀφείλομεν"
       ]
     }
   },
@@ -2494,11 +2543,18 @@
     "lemma": "ἐργάζομαι",
     "transliteration": "ergazomai",
     "default_english": "work",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "do",
+        "condition": "When the object names good or evil as conduct."
+      }
+    ],
     "reason": "Use a direct verb for doing work.",
     "source_examples": [
       "2Th 3:10-12",
-      "Col 3:23"
+      "Col 3:23",
+      "Ro 2:10",
+      "Ro 13:10"
     ],
     "source_forms": {
       "2Th 3:10-12": [
@@ -2506,6 +2562,12 @@
       ],
       "Col 3:23": [
         "εργαζεσθε"
+      ],
+      "Ro 2:10": [
+        "ἐργαζομένῳ"
+      ],
+      "Ro 13:10": [
+        "ἐργάζεται"
       ]
     }
   },
@@ -2935,7 +2997,12 @@
     "lemma": "πτωχός",
     "transliteration": "ptochos",
     "default_english": "poor person",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "the poor",
+        "condition": "When the substantive plural refers to poor people as a group."
+      }
+    ],
     "reason": "Name the person's lack of resources directly.",
     "source_examples": [
       "Lu 19:8"
@@ -4410,6 +4477,10 @@
       {
         "english": "creditor",
         "condition": "When the ownership concerns a loan owed to that person."
+      },
+      {
+        "english": "husband",
+        "condition": "When the following noun names the woman to whom the man is married."
       }
     ],
     "reason": "Keep the legal role clear.",
@@ -4891,6 +4962,14 @@
       {
         "english": "observe",
         "condition": "When the object is a law, commandment, or observance."
+      },
+      {
+        "english": "show",
+        "condition": "When faithful kindness is the object and the verb expresses showing it to someone."
+      },
+      {
+        "english": "commit",
+        "condition": "When the object is sin."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -4930,6 +5009,10 @@
       {
         "english": "fail",
         "condition": "When plans come to nothing."
+      },
+      {
+        "english": "break down",
+        "condition": "When the context pictures plans breaking or coming apart."
       }
     ],
     "reason": "Avoid treating failed plans as deliberate wrongdoing.",
@@ -5003,6 +5086,10 @@
       {
         "english": "succeed",
         "condition": "When plans stand or are established."
+      },
+      {
+        "english": "stand",
+        "condition": "When the context pictures plans coming to stand or being established."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
@@ -5408,12 +5495,18 @@
       {
         "english": "destroy",
         "condition": "When the object is a physical structure."
+      },
+      {
+        "english": "tear down",
+        "condition": "When a work or community is pictured as something built that can be torn down."
       }
     ],
     "reason": "Distinguish the legal and ordinary senses.",
     "source_examples": [
       "Mt 5:17",
-      "Lu 19:7"
+      "Lu 19:7",
+      "Ro 14:20",
+      "Gal 2:18"
     ],
     "source_forms": {
       "Mt 5:17": [
@@ -5421,6 +5514,12 @@
       ],
       "Lu 19:7": [
         "καταλυσαι"
+      ],
+      "Ro 14:20": [
+        "κατάλυε"
+      ],
+      "Gal 2:18": [
+        "κατέλυσα"
       ]
     }
   },
@@ -6126,7 +6225,10 @@
       "Jam 1:22",
       "Mt 18:23",
       "Mt 5:37",
-      "Mt 5:32"
+      "Mt 5:32",
+      "Ro 14:12",
+      "Mt 12:36",
+      "1Pe 4:5"
     ],
     "source_forms": {
       "Jam 1:22": [
@@ -6140,6 +6242,15 @@
       ],
       "Mt 5:32": [
         "λόγου"
+      ],
+      "Ro 14:12": [
+        "λόγον"
+      ],
+      "Mt 12:36": [
+        "λόγον"
+      ],
+      "1Pe 4:5": [
+        "λόγον"
       ]
     }
   },
@@ -6310,15 +6421,23 @@
       {
         "english": "harmful",
         "condition": "When the context emphasizes harm rather than evil as a moral category."
+      },
+      {
+        "english": "a wrong",
+        "condition": "When the substantival singular can refer to a wrongful act that is taken into account."
       }
     ],
     "reason": "Keep the contrast with good.",
     "source_examples": [
-      "Ro 12:21"
+      "Ro 12:21",
+      "1Co 13:5"
     ],
     "source_forms": {
       "Ro 12:21": [
         "κακου"
+      ],
+      "1Co 13:5": [
+        "τὸ κακόν"
       ]
     }
   },
@@ -6522,6 +6641,10 @@
       {
         "english": "give no offense",
         "condition": "When the instruction concerns the effect of conduct on others."
+      },
+      {
+        "english": "give no cause to stumble",
+        "condition": "When the command concerns conduct that can cause others to stumble. This keeps the image in the English command."
       }
     ],
     "reason": "Keep the relation to conduct toward others in view.",
@@ -6601,7 +6724,12 @@
     "lemma": "ἐκδικέω",
     "transliteration": "ekdikeo",
     "default_english": "take vengeance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be avenged",
+        "condition": "When a passive form makes the person affected by the vengeance the subject."
+      }
+    ],
     "reason": "Keep the link with vengeance and preserve who acts.",
     "source_examples": [
       "Ro 12:19"
@@ -8703,6 +8831,10 @@
       {
         "english": "respect",
         "condition": "When it describes the regard owed to a person in authority."
+      },
+      {
+        "english": "cause of fear",
+        "condition": "When the predicate identifies who or what inspires fear."
       }
     ],
     "reason": "Keep fear of punishment distinct from respect owed to an authority.",
@@ -9472,14 +9604,24 @@
     "lemma": "πλανάω",
     "transliteration": "planaō",
     "default_english": "stray",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lead astray",
+        "condition": "When the verb is active and the subject causes someone else to stray."
+      }
+    ],
     "reason": "The form describes the sheep that did not stray.",
     "source_examples": [
-      "Mt 18:13"
+      "Mt 18:13",
+      "2Tim 3:13"
     ],
     "source_forms": {
       "Mt 18:13": [
         "πεπλανημένοις"
+      ],
+      "2Tim 3:13": [
+        "πλανῶντες",
+        "πλανώμενοι"
       ]
     },
     "status": "draft"
@@ -10119,14 +10261,23 @@
     "lemma": "τρέφω",
     "transliteration": "trephō",
     "default_english": "feed",
-    "alternatives": [],
-    "reason": "The righteous ask when they fed the one they saw hungry.",
+    "alternatives": [
+      {
+        "english": "fatten",
+        "condition": "When the context describes feeding in preparation for slaughter."
+      }
+    ],
+    "reason": "The righteous ask when they fed the one they saw hungry. Feeding the heart is paired with the image of a day of slaughter.",
     "source_examples": [
-      "Mt 25:37"
+      "Mt 25:37",
+      "Jam 5:5"
     ],
     "source_forms": {
       "Mt 25:37": [
         "ἐθρέψαμεν"
+      ],
+      "Jam 5:5": [
+        "ἐθρέψατε"
       ]
     },
     "status": "draft"
@@ -10246,6 +10397,5791 @@
       "Mk 3:5": [
         "Ἔκτεινον",
         "ἐξέτεινεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαγγέλλω",
+    "transliteration": "apangellō",
+    "default_english": "report",
+    "alternatives": [],
+    "reason": "Report of the prisoners' location.",
+    "source_examples": [
+      "Ac 5:25"
+    ],
+    "source_forms": {
+      "Ac 5:25": [
+        "ἀπήγγειλεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λαός",
+    "transliteration": "laos",
+    "default_english": "people",
+    "alternatives": [],
+    "reason": "The people as a group in the temple account.",
+    "source_examples": [
+      "Ac 5:25"
+    ],
+    "source_forms": {
+      "Ac 5:25": [
+        "λαόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στρατηγός",
+    "transliteration": "stratēgos",
+    "default_english": "captain",
+    "alternatives": [],
+    "reason": "The official who goes with the officers in the temple account.",
+    "source_examples": [
+      "Ac 5:26"
+    ],
+    "source_forms": {
+      "Ac 5:26": [
+        "στρατηγὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπηρέτης",
+    "transliteration": "hypēretēs",
+    "default_english": "officer",
+    "alternatives": [],
+    "reason": "The officers accompanying the captain.",
+    "source_examples": [
+      "Ac 5:26"
+    ],
+    "source_forms": {
+      "Ac 5:26": [
+        "ὑπηρέταις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βία",
+    "transliteration": "bia",
+    "default_english": "force",
+    "alternatives": [],
+    "reason": "The force the officers avoided using.",
+    "source_examples": [
+      "Ac 5:26"
+    ],
+    "source_forms": {
+      "Ac 5:26": [
+        "βίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λιθάζω",
+    "transliteration": "lithazō",
+    "default_english": "stone",
+    "alternatives": [],
+    "reason": "The action the officers fear from the people.",
+    "source_examples": [
+      "Ac 5:26"
+    ],
+    "source_forms": {
+      "Ac 5:26": [
+        "λιθασθῶσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπερωτάω",
+    "transliteration": "eperōtaō",
+    "default_english": "question",
+    "alternatives": [],
+    "reason": "The high priest questions the men before the council.",
+    "source_examples": [
+      "Ac 5:27"
+    ],
+    "source_forms": {
+      "Ac 5:27": [
+        "ἐπηρώτησεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραγγελία",
+    "transliteration": "parangelia",
+    "default_english": "command",
+    "alternatives": [],
+    "reason": "The repeated wording emphasizes that an order was given.",
+    "source_examples": [
+      "Ac 5:28"
+    ],
+    "source_forms": {
+      "Ac 5:28": [
+        "Παραγγελίᾳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄνομα",
+    "transliteration": "onoma",
+    "default_english": "name",
+    "alternatives": [],
+    "reason": "The high priest forbids teaching in this name.",
+    "source_examples": [
+      "Ac 5:28"
+    ],
+    "source_forms": {
+      "Ac 5:28": [
+        "ὀνόματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἷμα",
+    "transliteration": "haima",
+    "default_english": "blood",
+    "alternatives": [],
+    "reason": "The accusation uses blood to express responsibility for a death.",
+    "source_examples": [
+      "Ac 5:28"
+    ],
+    "source_forms": {
+      "Ac 5:28": [
+        "αἷμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγείρω",
+    "transliteration": "egeirō",
+    "default_english": "raise",
+    "alternatives": [
+      {
+        "english": "arise",
+        "condition": "When the form has an intransitive sense, as with a prophet."
+      }
+    ],
+    "reason": "God raises Jesus in Peter's speech.",
+    "source_examples": [
+      "Ac 5:30"
+    ],
+    "source_forms": {
+      "Ac 5:30": [
+        "ἤγειρεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαχειρίζομαι",
+    "transliteration": "diacheirizomai",
+    "default_english": "kill",
+    "alternatives": [],
+    "reason": "Peter connects the verb with hanging Jesus.",
+    "source_examples": [
+      "Ac 5:30"
+    ],
+    "source_forms": {
+      "Ac 5:30": [
+        "διεχειρίσασθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρεμάννυμι",
+    "transliteration": "kremannymi",
+    "default_english": "hang",
+    "alternatives": [],
+    "reason": "Peter describes Jesus being hung on a tree.",
+    "source_examples": [
+      "Ac 5:30"
+    ],
+    "source_forms": {
+      "Ac 5:30": [
+        "κρεμάσαντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ξύλον",
+    "transliteration": "xylon",
+    "default_english": "tree",
+    "alternatives": [],
+    "reason": "The object on which Jesus was hung in Peter's speech.",
+    "source_examples": [
+      "Ac 5:30"
+    ],
+    "source_forms": {
+      "Ac 5:30": [
+        "ξύλου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρχηγός",
+    "transliteration": "archēgos",
+    "default_english": "leader",
+    "alternatives": [],
+    "reason": "A title paired with Savior in Peter's speech.",
+    "source_examples": [
+      "Ac 5:31"
+    ],
+    "source_forms": {
+      "Ac 5:31": [
+        "ἀρχηγὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σωτήρ",
+    "transliteration": "sōtēr",
+    "default_english": "savior",
+    "alternatives": [],
+    "reason": "A title paired with Leader in Peter's speech. The title is predicated of the living God.",
+    "source_examples": [
+      "Ac 5:31",
+      "1Tim 4:10"
+    ],
+    "source_forms": {
+      "Ac 5:31": [
+        "σωτῆρα"
+      ],
+      "1Tim 4:10": [
+        "σωτὴρ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑψόω",
+    "transliteration": "hypsoō",
+    "default_english": "exalt",
+    "alternatives": [],
+    "reason": "God exalts Jesus in the account.",
+    "source_examples": [
+      "Ac 5:31"
+    ],
+    "source_forms": {
+      "Ac 5:31": [
+        "ὕψωσεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετάνοια",
+    "transliteration": "metanoia",
+    "default_english": "repentance",
+    "alternatives": [],
+    "reason": "God gives it to Israel alongside forgiveness of sins.",
+    "source_examples": [
+      "Ac 5:31"
+    ],
+    "source_forms": {
+      "Ac 5:31": [
+        "μετάνοιαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄφεσις",
+    "transliteration": "aphesis",
+    "default_english": "forgiveness",
+    "alternatives": [],
+    "reason": "The object of forgiveness is sins in Peter's speech.",
+    "source_examples": [
+      "Ac 5:31"
+    ],
+    "source_forms": {
+      "Ac 5:31": [
+        "ἄφεσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐραυνάω",
+    "transliteration": "eraunaō",
+    "default_english": "search",
+    "alternatives": [],
+    "reason": "The Pharisees tell their interlocutor to search and see.",
+    "source_examples": [
+      "Jn 7:52"
+    ],
+    "source_forms": {
+      "Jn 7:52": [
+        "ἐραύνησον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσποιέομαι",
+    "transliteration": "prospoieomai",
+    "default_english": "pay attention",
+    "alternatives": [],
+    "reason": "The negative participle describes Jesus' response while writing. Its object is unstated.",
+    "source_examples": [
+      "Jn 8:6"
+    ],
+    "source_forms": {
+      "Jn 8:6": [
+        "προσποιούμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λίθος",
+    "transliteration": "lithos",
+    "default_english": "stone",
+    "alternatives": [],
+    "reason": "The object Jesus tells someone without sin to throw first.",
+    "source_examples": [
+      "Jn 8:7"
+    ],
+    "source_forms": {
+      "Jn 8:7": [
+        "λίθον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιπατέω",
+    "transliteration": "peripateō",
+    "default_english": "walk",
+    "alternatives": [],
+    "reason": "The image of walking occurs with darkness and with love. Walking in a disorderly way pictures how some in the community conduct themselves.",
+    "source_examples": [
+      "Jn 8:12",
+      "2Th 3:11"
+    ],
+    "source_forms": {
+      "Jn 8:12": [
+        "περιπατήσῃ"
+      ],
+      "2Th 3:11": [
+        "περιπατοῦντας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαρτυρέω",
+    "transliteration": "martyreō",
+    "default_english": "testify",
+    "alternatives": [
+      {
+        "english": "known for",
+        "condition": "When a passive form describes a person whose work is attested by others."
+      }
+    ],
+    "reason": "The Pharisees object to testimony about oneself. The passive form describes a widow whose good works others can attest. English can express this as “known for” the good works.",
+    "source_examples": [
+      "Jn 8:13",
+      "1Tim 5:10"
+    ],
+    "source_forms": {
+      "Jn 8:13": [
+        "μαρτυρεῖς"
+      ],
+      "1Tim 5:10": [
+        "μαρτυρουμένη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δικαιόω",
+    "transliteration": "dikaioō",
+    "default_english": "justify",
+    "alternatives": [],
+    "reason": "The questioner seeks to justify himself. Romans also uses the verb in the passive.",
+    "source_examples": [
+      "Lu 10:29"
+    ],
+    "source_forms": {
+      "Lu 10:29": [
+        "δικαιῶσαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιπίπτω",
+    "transliteration": "peripiptō",
+    "default_english": "encounter",
+    "alternatives": [],
+    "reason": "The traveler encounters robbers and is injured.",
+    "source_examples": [
+      "Lu 10:30"
+    ],
+    "source_forms": {
+      "Lu 10:30": [
+        "περιέπεσεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμπίπτω",
+    "transliteration": "empiptō",
+    "default_english": "fall into",
+    "alternatives": [
+      {
+        "english": "encounter",
+        "condition": "When it describes meeting the robbers in the account of the injured traveler."
+      }
+    ],
+    "reason": "The final question refers to the traveler who encountered the robbers.",
+    "source_examples": [
+      "Lu 10:36"
+    ],
+    "source_forms": {
+      "Lu 10:36": [
+        "ἐμπεσόντος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιπαρέρχομαι",
+    "transliteration": "antiparerchomai",
+    "default_english": "pass by on the other side",
+    "alternatives": [],
+    "reason": "The priest sees the man and passes on the opposite side.",
+    "source_examples": [
+      "Lu 10:31"
+    ],
+    "source_forms": {
+      "Lu 10:31": [
+        "ἀντιπαρῆλθεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταδέω",
+    "transliteration": "katadeō",
+    "default_english": "bandage",
+    "alternatives": [],
+    "reason": "The Samaritan binds the injured man's wounds.",
+    "source_examples": [
+      "Lu 10:34"
+    ],
+    "source_forms": {
+      "Lu 10:34": [
+        "κατέδησεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔλαιον",
+    "transliteration": "elaion",
+    "default_english": "oil",
+    "alternatives": [],
+    "reason": "The Samaritan pours oil and wine on the wounds.",
+    "source_examples": [
+      "Lu 10:34"
+    ],
+    "source_forms": {
+      "Lu 10:34": [
+        "ἔλαιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἶνος",
+    "transliteration": "oinos",
+    "default_english": "wine",
+    "alternatives": [],
+    "reason": "Wine is poured on the wounds in Luke and named as a drink in Romans.",
+    "source_examples": [
+      "Lu 10:34"
+    ],
+    "source_forms": {
+      "Lu 10:34": [
+        "οἶνον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πανδοχεῖον",
+    "transliteration": "pandocheion",
+    "default_english": "inn",
+    "alternatives": [],
+    "reason": "The Samaritan takes the wounded man there for care.",
+    "source_examples": [
+      "Lu 10:34"
+    ],
+    "source_forms": {
+      "Lu 10:34": [
+        "πανδοχεῖον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πανδοχεύς",
+    "transliteration": "pandocheus",
+    "default_english": "innkeeper",
+    "alternatives": [],
+    "reason": "The person who receives the 2 denarii and is asked to care for the wounded man.",
+    "source_examples": [
+      "Lu 10:35"
+    ],
+    "source_forms": {
+      "Lu 10:35": [
+        "πανδοχεῖ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποδέχομαι",
+    "transliteration": "hypodechomai",
+    "default_english": "welcome",
+    "alternatives": [],
+    "reason": "Martha receives Jesus as a guest.",
+    "source_examples": [
+      "Lu 10:38"
+    ],
+    "source_forms": {
+      "Lu 10:38": [
+        "ὑπεδέξατο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδελφή",
+    "transliteration": "adelphē",
+    "default_english": "sister",
+    "alternatives": [],
+    "reason": "The story names Mary's relationship to Martha.",
+    "source_examples": [
+      "Lu 10:39"
+    ],
+    "source_forms": {
+      "Lu 10:39": [
+        "ἀδελφὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαστάζω",
+    "transliteration": "bastazō",
+    "default_english": "carry",
+    "alternatives": [],
+    "reason": "The object is a cross in Luke and weaknesses in Romans. The verb preserves the image of carrying another's load.",
+    "source_examples": [
+      "Lu 14:27",
+      "Gal 6:2"
+    ],
+    "source_forms": {
+      "Lu 14:27": [
+        "βαστάζει"
+      ],
+      "Gal 6:2": [
+        "βαστάζετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεμέλιον",
+    "transliteration": "themelion",
+    "default_english": "foundation",
+    "alternatives": [],
+    "reason": "The builder lays it before completing the tower.",
+    "source_examples": [
+      "Lu 14:29"
+    ],
+    "source_forms": {
+      "Lu 14:29": [
+        "θεμέλιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποτάσσομαι",
+    "transliteration": "apotassomai",
+    "default_english": "give up",
+    "alternatives": [],
+    "reason": "The prospective disciple is told to give up possessions.",
+    "source_examples": [
+      "Lu 14:33"
+    ],
+    "source_forms": {
+      "Lu 14:33": [
+        "ἀποτάσσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπάρχοντα",
+    "transliteration": "hyparchonta",
+    "default_english": "possessions",
+    "alternatives": [],
+    "reason": "The things a prospective disciple gives up and of which Zacchaeus gives half.",
+    "source_examples": [
+      "Lu 14:33"
+    ],
+    "source_forms": {
+      "Lu 14:33": [
+        "ὑπάρχουσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἅλας",
+    "transliteration": "halas",
+    "default_english": "salt",
+    "alternatives": [],
+    "reason": "Jesus asks how the salt could be seasoned after it lost its flavor.",
+    "source_examples": [
+      "Lu 14:34"
+    ],
+    "source_forms": {
+      "Lu 14:34": [
+        "ἅλας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μωραίνω",
+    "transliteration": "mōrainō",
+    "default_english": "make foolish",
+    "alternatives": [
+      {
+        "english": "become foolish",
+        "condition": "For the passive form when the subject becomes foolish."
+      },
+      {
+        "english": "lose flavor",
+        "condition": "When salt is the subject."
+      }
+    ],
+    "reason": "Romans contrasts becoming foolish with claiming to be wise. First Corinthians describes God making the world’s wisdom foolish. Luke applies the passive verb to salt that can no longer season.",
+    "source_examples": [
+      "Lu 14:34",
+      "Ro 1:22",
+      "1Co 1:20"
+    ],
+    "source_forms": {
+      "Lu 14:34": [
+        "μωρανθῇ"
+      ],
+      "Ro 1:22": [
+        "ἐμωράνθησαν"
+      ],
+      "1Co 1:20": [
+        "ἐμώρανεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρτύω",
+    "transliteration": "artyō",
+    "default_english": "season",
+    "alternatives": [],
+    "reason": "The passive form asks what can season the salt.",
+    "source_examples": [
+      "Lu 14:34"
+    ],
+    "source_forms": {
+      "Lu 14:34": [
+        "ἀρτυθήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναβλέπω",
+    "transliteration": "anablepō",
+    "default_english": "regain sight",
+    "alternatives": [
+      {
+        "english": "look up",
+        "condition": "When the context describes the direction of a gaze."
+      }
+    ],
+    "reason": "The man asks for sight and Jesus answers with this verb.",
+    "source_examples": [
+      "Lu 18:42"
+    ],
+    "source_forms": {
+      "Lu 18:42": [
+        "Ἀνάβλεψον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἶνος",
+    "transliteration": "ainos",
+    "default_english": "praise",
+    "alternatives": [],
+    "reason": "The people give it to God after they see the man regain sight.",
+    "source_examples": [
+      "Lu 18:43"
+    ],
+    "source_forms": {
+      "Lu 18:43": [
+        "αἶνον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλούσιος",
+    "transliteration": "plousios",
+    "default_english": "rich",
+    "alternatives": [],
+    "reason": "The description of Zacchaeus alongside his occupation. It addresses people whose wealth and conduct the following verses describe.",
+    "source_examples": [
+      "Lu 19:2",
+      "Jam 5:1"
+    ],
+    "source_forms": {
+      "Lu 19:2": [
+        "πλούσιος"
+      ],
+      "Jam 5:1": [
+        "πλούσιοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἡλικία",
+    "transliteration": "hēlikia",
+    "default_english": "stature",
+    "alternatives": [],
+    "reason": "Zacchaeus' height explains why the crowd prevents him from seeing Jesus.",
+    "source_examples": [
+      "Lu 19:3"
+    ],
+    "source_forms": {
+      "Lu 19:3": [
+        "ἡλικίᾳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συκομορέα",
+    "transliteration": "sykomorea",
+    "default_english": "sycamore fig tree",
+    "alternatives": [],
+    "reason": "The tree that Zacchaeus climbs.",
+    "source_examples": [
+      "Lu 19:4"
+    ],
+    "source_forms": {
+      "Lu 19:4": [
+        "συκομορέαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τετραπλοῦς",
+    "transliteration": "tetraplous",
+    "default_english": "four times as much",
+    "alternatives": [],
+    "reason": "The measure of repayment Zacchaeus states.",
+    "source_examples": [
+      "Lu 19:8"
+    ],
+    "source_forms": {
+      "Lu 19:8": [
+        "τετραπλοῦν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραβολή",
+    "transliteration": "parabolē",
+    "default_english": "parable",
+    "alternatives": [],
+    "reason": "The account identifies the following story as a parable.",
+    "source_examples": [
+      "Lu 19:11"
+    ],
+    "source_forms": {
+      "Lu 19:11": [
+        "παραβολὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐγενής",
+    "transliteration": "eugenēs",
+    "default_english": "of noble birth",
+    "alternatives": [],
+    "reason": "The parable uses this word to describe the man who seeks a kingdom.",
+    "source_examples": [
+      "Lu 19:12"
+    ],
+    "source_forms": {
+      "Lu 19:12": [
+        "εὐγενὴς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπιστέω",
+    "transliteration": "apisteō",
+    "default_english": "be unfaithful",
+    "alternatives": [],
+    "reason": "Paul contrasts what some did with God's faithfulness.",
+    "source_examples": [
+      "Ro 3:3"
+    ],
+    "source_forms": {
+      "Ro 3:3": [
+        "ἠπίστησάν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπιστία",
+    "transliteration": "apistia",
+    "default_english": "unfaithfulness",
+    "alternatives": [],
+    "reason": "The question contrasts it with God's faithfulness.",
+    "source_examples": [
+      "Ro 3:3"
+    ],
+    "source_forms": {
+      "Ro 3:3": [
+        "ἀπιστία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταργέω",
+    "transliteration": "katargeō",
+    "default_english": "cancel",
+    "alternatives": [],
+    "reason": "The question asks if human unfaithfulness can cancel God's faithfulness.",
+    "source_examples": [
+      "Ro 3:3"
+    ],
+    "source_forms": {
+      "Ro 3:3": [
+        "καταργήσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψεύστης",
+    "transliteration": "pseustēs",
+    "default_english": "liar",
+    "alternatives": [],
+    "reason": "Paul contrasts every man described as a liar with God as true.",
+    "source_examples": [
+      "Ro 3:4"
+    ],
+    "source_forms": {
+      "Ro 3:4": [
+        "ψεύστης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνίστημι",
+    "transliteration": "synistēmi",
+    "default_english": "show",
+    "alternatives": [],
+    "reason": "The hypothetical argument asks whether unrighteousness shows God's righteousness.",
+    "source_examples": [
+      "Ro 3:5"
+    ],
+    "source_forms": {
+      "Ro 3:5": [
+        "συνίστησιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προέχω",
+    "transliteration": "proechō",
+    "default_english": "have an advantage",
+    "alternatives": [],
+    "reason": "The question leads into the charge that Jews and Greeks alike are under sin.",
+    "source_examples": [
+      "Ro 3:9"
+    ],
+    "source_forms": {
+      "Ro 3:9": [
+        "προεχόμεθα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προαιτιάομαι",
+    "transliteration": "proaitiaomai",
+    "default_english": "already charge",
+    "alternatives": [],
+    "reason": "Paul refers to a charge between the opening question and the quotation from Scripture.",
+    "source_examples": [
+      "Ro 3:9"
+    ],
+    "source_forms": {
+      "Ro 3:9": [
+        "προῃτιασάμεθα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρονέω",
+    "transliteration": "phroneō",
+    "default_english": "think",
+    "alternatives": [],
+    "reason": "The sentence addresses how members of the community think toward one another.",
+    "source_examples": [
+      "Ro 12:16"
+    ],
+    "source_forms": {
+      "Ro 12:16": [
+        "φρονοῦντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑψηλός",
+    "transliteration": "hypsēlos",
+    "default_english": "high",
+    "alternatives": [],
+    "reason": "The passage sets high things against the lowly.",
+    "source_examples": [
+      "Ro 12:16"
+    ],
+    "source_forms": {
+      "Ro 12:16": [
+        "ὑψηλὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταπεινός",
+    "transliteration": "tapeinos",
+    "default_english": "lowly",
+    "alternatives": [],
+    "reason": "The passage sets the lowly against high things.",
+    "source_examples": [
+      "Ro 12:16"
+    ],
+    "source_forms": {
+      "Ro 12:16": [
+        "ταπεινοῖς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναπάγω",
+    "transliteration": "synapagō",
+    "default_english": "associate with",
+    "alternatives": [],
+    "reason": "Paul directs the readers toward the lowly in contrast with high things.",
+    "source_examples": [
+      "Ro 12:16"
+    ],
+    "source_forms": {
+      "Ro 12:16": [
+        "συναπαγόμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρόνιμος",
+    "transliteration": "phronimos",
+    "default_english": "wise",
+    "alternatives": [],
+    "reason": "The final instruction concerns being wise in one's own judgment.",
+    "source_examples": [
+      "Ro 12:16"
+    ],
+    "source_forms": {
+      "Ro 12:16": [
+        "φρόνιμοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψωμίζω",
+    "transliteration": "psōmizō",
+    "default_english": "feed",
+    "alternatives": [],
+    "reason": "The action toward an enemy who is hungry. Paul imagines using all his possessions to feed others.",
+    "source_examples": [
+      "Ro 12:20",
+      "1Co 13:3"
+    ],
+    "source_forms": {
+      "Ro 12:20": [
+        "ψώμιζε"
+      ],
+      "1Co 13:3": [
+        "ψωμίσω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄνθραξ",
+    "transliteration": "anthrax",
+    "default_english": "coal",
+    "alternatives": [],
+    "reason": "The image joins coals with fire and places them on the enemy's head.",
+    "source_examples": [
+      "Ro 12:20"
+    ],
+    "source_forms": {
+      "Ro 12:20": [
+        "ἄνθρακας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τάσσω",
+    "transliteration": "tassō",
+    "default_english": "appoint",
+    "alternatives": [],
+    "reason": "The passive describes how the authorities were placed by God.",
+    "source_examples": [
+      "Ro 13:1"
+    ],
+    "source_forms": {
+      "Ro 13:1": [
+        "τεταγμέναι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιθυμέω",
+    "transliteration": "epithymeō",
+    "default_english": "desire",
+    "alternatives": [
+      {
+        "english": "covet",
+        "condition": "When the prohibition against coveting is quoted."
+      }
+    ],
+    "reason": "Romans quotes the negative command about coveting.",
+    "source_examples": [
+      "Ro 13:9"
+    ],
+    "source_forms": {
+      "Ro 13:9": [
+        "ἐπιθυμήσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνακεφαλαιόω",
+    "transliteration": "anakephalaioō",
+    "default_english": "sum up",
+    "alternatives": [],
+    "reason": "The commandments are summed up in the command to love one's neighbor.",
+    "source_examples": [
+      "Ro 13:9"
+    ],
+    "source_forms": {
+      "Ro 13:9": [
+        "ἀνακεφαλαιοῦται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλήρωμα",
+    "transliteration": "plērōma",
+    "default_english": "fulfillment",
+    "alternatives": [
+      {
+        "english": "all that fills",
+        "condition": "When the word names the contents of a place, for example the earth and all that fills it."
+      }
+    ],
+    "reason": "Paul names love as fulfillment of the law. The expression encompasses what fills the earth along with the earth itself.",
+    "source_examples": [
+      "Ro 13:10",
+      "1Co 10:26"
+    ],
+    "source_forms": {
+      "Ro 13:10": [
+        "πλήρωμα"
+      ],
+      "1Co 10:26": [
+        "πλήρωμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κάμπτω",
+    "transliteration": "kamptō",
+    "default_english": "bend",
+    "alternatives": [],
+    "reason": "The quotation says every knee will bend.",
+    "source_examples": [
+      "Ro 14:11"
+    ],
+    "source_forms": {
+      "Ro 14:11": [
+        "κάμψει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξομολογέομαι",
+    "transliteration": "exomologeomai",
+    "default_english": "acknowledge",
+    "alternatives": [
+      {
+        "english": "confess",
+        "condition": "When the verb expresses confession to a recipient named in the dative."
+      }
+    ],
+    "reason": "The quotation describes every tongue responding to God.",
+    "source_examples": [
+      "Ro 14:11"
+    ],
+    "source_forms": {
+      "Ro 14:11": [
+        "ἐξομολογήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λογίζομαι",
+    "transliteration": "logizomai",
+    "default_english": "consider",
+    "alternatives": [
+      {
+        "english": "count",
+        "condition": "When the object is a wrong or an evil done to someone, and the sense is to hold it against that person."
+      }
+    ],
+    "reason": "The person considers something unclean. The object is evil. The expression can describe holding a wrong against someone.",
+    "source_examples": [
+      "Ro 14:14",
+      "1Co 13:5",
+      "Php 4:8"
+    ],
+    "source_forms": {
+      "Ro 14:14": [
+        "λογιζομένῳ"
+      ],
+      "1Co 13:5": [
+        "λογίζεται"
+      ],
+      "Php 4:8": [
+        "λογίζεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βρῶμα",
+    "transliteration": "brōma",
+    "default_english": "food",
+    "alternatives": [],
+    "reason": "The food may grieve a brother in the community.",
+    "source_examples": [
+      "Ro 14:15"
+    ],
+    "source_forms": {
+      "Ro 14:15": [
+        "βρῶμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βρῶσις",
+    "transliteration": "brōsis",
+    "default_english": "eating",
+    "alternatives": [],
+    "reason": "It is paired with drinking in the contrast with God's kingdom.",
+    "source_examples": [
+      "Ro 14:17"
+    ],
+    "source_forms": {
+      "Ro 14:17": [
+        "βρῶσις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόσις",
+    "transliteration": "posis",
+    "default_english": "drinking",
+    "alternatives": [],
+    "reason": "It is paired with eating in the contrast with God's kingdom.",
+    "source_examples": [
+      "Ro 14:17"
+    ],
+    "source_forms": {
+      "Ro 14:17": [
+        "πόσις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθαρός",
+    "transliteration": "katharos",
+    "default_english": "clean",
+    "alternatives": [],
+    "reason": "The passage describes the status of what is eaten.",
+    "source_examples": [
+      "Ro 14:20"
+    ],
+    "source_forms": {
+      "Ro 14:20": [
+        "καθαρά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσκόπτω",
+    "transliteration": "proskoptō",
+    "default_english": "stumble",
+    "alternatives": [],
+    "reason": "The word describes what happens to a brother in the example about food and drink.",
+    "source_examples": [
+      "Ro 14:21"
+    ],
+    "source_forms": {
+      "Ro 14:21": [
+        "προσκόπτει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκανδαλίζω",
+    "transliteration": "skandalizō",
+    "default_english": "cause to stumble",
+    "alternatives": [],
+    "reason": "The form describes what may be done to a brother and follows stumble.",
+    "source_examples": [
+      "Ro 14:21"
+    ],
+    "source_forms": {
+      "Ro 14:21": [
+        "σκανδαλίζεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δυνατός",
+    "transliteration": "dynatos",
+    "default_english": "able",
+    "alternatives": [
+      {
+        "english": "strong",
+        "condition": "When the passage contrasts people who are strong with people who are weak."
+      }
+    ],
+    "reason": "The same term describes the able king and the strong members of the community.",
+    "source_examples": [
+      "Lu 14:31",
+      "Ro 15:1"
+    ],
+    "source_forms": {
+      "Lu 14:31": [
+        "δυνατός"
+      ],
+      "Ro 15:1": [
+        "δυνατοὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσθένημα",
+    "transliteration": "asthenēma",
+    "default_english": "weakness",
+    "alternatives": [],
+    "reason": "The strong are to carry the weaknesses named in this verse.",
+    "source_examples": [
+      "Ro 15:1"
+    ],
+    "source_forms": {
+      "Ro 15:1": [
+        "ἀσθενήματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδύνατος",
+    "transliteration": "adynatos",
+    "default_english": "weak",
+    "alternatives": [],
+    "reason": "The people whose weaknesses the strong must carry.",
+    "source_examples": [
+      "Ro 15:1"
+    ],
+    "source_forms": {
+      "Ro 15:1": [
+        "ἀδυνάτων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρέσκω",
+    "transliteration": "areskō",
+    "default_english": "please",
+    "alternatives": [],
+    "reason": "The verb contrasts pleasing oneself and pleasing one's neighbor.",
+    "source_examples": [
+      "Ro 15:2"
+    ],
+    "source_forms": {
+      "Ro 15:2": [
+        "ἀρεσκέτω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαίρω",
+    "transliteration": "chairō",
+    "default_english": "rejoice",
+    "alternatives": [],
+    "reason": "Paul tells the readers to share the rejoicing of others. Zacchaeus also acts with joy as he welcomes Jesus.",
+    "source_examples": [
+      "Ro 12:15",
+      "Lu 19:6"
+    ],
+    "source_forms": {
+      "Ro 12:15": [
+        "χαίρειν",
+        "χαιρόντων"
+      ],
+      "Lu 19:6": [
+        "χαίρων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλαίω",
+    "transliteration": "klaiō",
+    "default_english": "weep",
+    "alternatives": [],
+    "reason": "Paul tells the readers to share the weeping of others.",
+    "source_examples": [
+      "Ro 12:15"
+    ],
+    "source_forms": {
+      "Ro 12:15": [
+        "κλαίειν",
+        "κλαιόντων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάγκη",
+    "transliteration": "anankē",
+    "default_english": "necessity",
+    "alternatives": [],
+    "reason": "Paul uses the noun to say that submission is necessary.",
+    "source_examples": [
+      "Ro 13:5"
+    ],
+    "source_forms": {
+      "Ro 13:5": [
+        "ἀνάγκη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πληγή",
+    "transliteration": "plēgē",
+    "default_english": "blow",
+    "alternatives": [],
+    "reason": "The robbers inflict multiple blows before leaving the traveler half dead.",
+    "source_examples": [
+      "Lu 10:30"
+    ],
+    "source_forms": {
+      "Lu 10:30": [
+        "πληγὰς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιτάσσομαι",
+    "transliteration": "antitassomai",
+    "default_english": "oppose",
+    "alternatives": [],
+    "reason": "The participle identifies the person who opposes the authority.",
+    "source_examples": [
+      "Ro 13:2"
+    ],
+    "source_forms": {
+      "Ro 13:2": [
+        "ἀντιτασσόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κολλάω",
+    "transliteration": "kollaō",
+    "default_english": "be joined",
+    "alternatives": [],
+    "reason": "The participle describes union with the Lord.",
+    "source_examples": [
+      "1Co 6:17"
+    ],
+    "source_forms": {
+      "1Co 6:17": [
+        "κολλώμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁμάρτημα",
+    "transliteration": "hamartēma",
+    "default_english": "sinful act",
+    "alternatives": [],
+    "reason": "Paul contrasts the act with sinning against one's own body.",
+    "source_examples": [
+      "1Co 6:18"
+    ],
+    "source_forms": {
+      "1Co 6:18": [
+        "ἁμάρτημα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορνεύω",
+    "transliteration": "porneuō",
+    "default_english": "commit sexual immorality",
+    "alternatives": [],
+    "reason": "The verb echoes πορνεία in the opening command. The second clause describes sin against one’s own body.",
+    "source_examples": [
+      "1Co 6:18"
+    ],
+    "source_forms": {
+      "1Co 6:18": [
+        "πορνεύων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἅπτομαι",
+    "transliteration": "haptomai",
+    "default_english": "touch",
+    "alternatives": [],
+    "reason": "Touch is the stated action. The following verses concern sexual relations and marriage.",
+    "source_examples": [
+      "1Co 7:1"
+    ],
+    "source_forms": {
+      "1Co 7:1": [
+        "ἅπτεσθαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποτήριον",
+    "transliteration": "potērion",
+    "default_english": "cup",
+    "alternatives": [],
+    "reason": "The cup is drunk from and paired with the table.",
+    "source_examples": [
+      "1Co 10:21"
+    ],
+    "source_forms": {
+      "1Co 10:21": [
+        "ποτήριον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δαιμόνιον",
+    "transliteration": "daimonion",
+    "default_english": "demon",
+    "alternatives": [],
+    "reason": "The demons' cup and table are contrasted with the Lord's.",
+    "source_examples": [
+      "1Co 10:21"
+    ],
+    "source_forms": {
+      "1Co 10:21": [
+        "δαιμονίων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τράπεζα",
+    "transliteration": "trapeza",
+    "default_english": "table",
+    "alternatives": [],
+    "reason": "The table is paired with the cup in the contrast between the Lord and demons.",
+    "source_examples": [
+      "1Co 10:21"
+    ],
+    "source_forms": {
+      "1Co 10:21": [
+        "τραπέζης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραζηλόω",
+    "transliteration": "parazēloō",
+    "default_english": "provoke to jealousy",
+    "alternatives": [],
+    "reason": "The question follows a warning against taking part at both tables.",
+    "source_examples": [
+      "1Co 10:22"
+    ],
+    "source_forms": {
+      "1Co 10:22": [
+        "παραζηλοῦμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μιμητής",
+    "transliteration": "mimētēs",
+    "default_english": "imitator",
+    "alternatives": [],
+    "reason": "Paul asks his readers to imitate him as he imitates Christ.",
+    "source_examples": [
+      "1Co 11:1"
+    ],
+    "source_forms": {
+      "1Co 11:1": [
+        "μιμηταί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράδοσις",
+    "transliteration": "paradosis",
+    "default_english": "tradition",
+    "alternatives": [],
+    "reason": "The traditions are things Paul handed over and the readers hold to.",
+    "source_examples": [
+      "1Co 11:2"
+    ],
+    "source_forms": {
+      "1Co 11:2": [
+        "παραδόσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χάρισμα",
+    "transliteration": "charisma",
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "Healing is one of the gifts distributed among the community.",
+    "source_examples": [
+      "1Co 12:30"
+    ],
+    "source_forms": {
+      "1Co 12:30": [
+        "χαρίσματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἴαμα",
+    "transliteration": "iama",
+    "default_english": "healing",
+    "alternatives": [],
+    "reason": "The plural names what these gifts bring about.",
+    "source_examples": [
+      "1Co 12:30"
+    ],
+    "source_forms": {
+      "1Co 12:30": [
+        "ἰαμάτων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γλῶσσα",
+    "transliteration": "glōssa",
+    "default_english": "tongue",
+    "alternatives": [],
+    "reason": "The tongues are spoken in this verse and interpreted in the same series of questions.",
+    "source_examples": [
+      "1Co 12:30"
+    ],
+    "source_forms": {
+      "1Co 12:30": [
+        "γλώσσαις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διερμηνεύω",
+    "transliteration": "diermēneuō",
+    "default_english": "interpret",
+    "alternatives": [],
+    "reason": "Interpreting follows speaking in tongues in the series of questions.",
+    "source_examples": [
+      "1Co 12:30"
+    ],
+    "source_forms": {
+      "1Co 12:30": [
+        "διερμηνεύουσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζηλόω",
+    "transliteration": "zēloō",
+    "default_english": "desire",
+    "alternatives": [
+      {
+        "english": "envy",
+        "condition": "When the object is another person or the context describes jealousy."
+      }
+    ],
+    "reason": "The object here is the greater gifts.",
+    "source_examples": [
+      "1Co 12:31"
+    ],
+    "source_forms": {
+      "1Co 12:31": [
+        "ζηλοῦτε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁδός",
+    "transliteration": "hodos",
+    "default_english": "way",
+    "alternatives": [],
+    "reason": "Paul shows a way as he moves from the gifts to speaking about love.",
+    "source_examples": [
+      "1Co 12:31"
+    ],
+    "source_forms": {
+      "1Co 12:31": [
+        "ὁδὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαλκός",
+    "transliteration": "chalkos",
+    "default_english": "bronze",
+    "alternatives": [],
+    "reason": "Ringing metal is compared with a clanging cymbal.",
+    "source_examples": [
+      "1Co 13:1"
+    ],
+    "source_forms": {
+      "1Co 13:1": [
+        "χαλκὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κύμβαλον",
+    "transliteration": "kymbalon",
+    "default_english": "cymbal",
+    "alternatives": [],
+    "reason": "The instrument is named alongside ringing bronze.",
+    "source_examples": [
+      "1Co 13:1"
+    ],
+    "source_forms": {
+      "1Co 13:1": [
+        "κύμβαλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καίω",
+    "transliteration": "kaiō",
+    "default_english": "burn",
+    "alternatives": [],
+    "reason": "The future passive form describes what will happen to the body.",
+    "source_examples": [
+      "1Co 13:3"
+    ],
+    "source_forms": {
+      "1Co 13:3": [
+        "καυθήσομαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρηστεύομαι",
+    "transliteration": "chrēsteuomai",
+    "default_english": "act with kindness",
+    "alternatives": [],
+    "reason": "The verb describes what love does, alongside being patient.",
+    "source_examples": [
+      "1Co 13:4"
+    ],
+    "source_forms": {
+      "1Co 13:4": [
+        "χρηστεύεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περπερεύομαι",
+    "transliteration": "perpereuomai",
+    "default_english": "boast",
+    "alternatives": [],
+    "reason": "Boasting is one of the actions denied of love.",
+    "source_examples": [
+      "1Co 13:4"
+    ],
+    "source_forms": {
+      "1Co 13:4": [
+        "περπερεύεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φυσιόω",
+    "transliteration": "physioō",
+    "default_english": "puff up",
+    "alternatives": [],
+    "reason": "The image describes pride alongside boasting.",
+    "source_examples": [
+      "1Co 13:4"
+    ],
+    "source_forms": {
+      "1Co 13:4": [
+        "φυσιοῦται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐντρέφω",
+    "transliteration": "entrephō",
+    "default_english": "nourish",
+    "alternatives": [],
+    "reason": "The words of faith and teaching are pictured as nourishment.",
+    "source_examples": [
+      "1Tim 4:6"
+    ],
+    "source_forms": {
+      "1Tim 4:6": [
+        "ἐντρεφόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μῦθος",
+    "transliteration": "mythos",
+    "default_english": "myth",
+    "alternatives": [],
+    "reason": "These stories are contrasted with training for godliness.",
+    "source_examples": [
+      "1Tim 4:7"
+    ],
+    "source_forms": {
+      "1Tim 4:7": [
+        "μύθους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γραώδης",
+    "transliteration": "graōdēs",
+    "default_english": "characteristic of old women",
+    "alternatives": [],
+    "reason": "The adjective characterizes the myths as the kind associated with old women.",
+    "source_examples": [
+      "1Tim 4:7"
+    ],
+    "source_forms": {
+      "1Tim 4:7": [
+        "γραώδεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀνειδίζω",
+    "transliteration": "oneidizō",
+    "default_english": "reproach",
+    "alternatives": [],
+    "reason": "The passive form describes what the writers suffer while they labor.",
+    "source_examples": [
+      "1Tim 4:10"
+    ],
+    "source_forms": {
+      "1Tim 4:10": [
+        "ὀνειδιζόμεθα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιπλήσσω",
+    "transliteration": "epiplēssō",
+    "default_english": "rebuke harshly",
+    "alternatives": [],
+    "reason": "Timothy is directed to urge an older man as a father instead.",
+    "source_examples": [
+      "1Tim 5:1"
+    ],
+    "source_forms": {
+      "1Tim 5:1": [
+        "ἐπιπλήξῃς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁγνεία",
+    "transliteration": "hagneia",
+    "default_english": "purity",
+    "alternatives": [],
+    "reason": "Purity describes the way Timothy is to treat younger women as sisters.",
+    "source_examples": [
+      "1Tim 5:2"
+    ],
+    "source_forms": {
+      "1Tim 5:2": [
+        "ἁγνείᾳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραιτέομαι",
+    "transliteration": "paraiteomai",
+    "default_english": "refuse",
+    "alternatives": [],
+    "reason": "Timothy is to refuse younger widows in the context of enrollment.",
+    "source_examples": [
+      "1Tim 5:11"
+    ],
+    "source_forms": {
+      "1Tim 5:11": [
+        "παραιτοῦ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προΐστημι",
+    "transliteration": "proistēmi",
+    "default_english": "lead",
+    "alternatives": [],
+    "reason": "The elders who lead well are to be considered worthy of double honor.",
+    "source_examples": [
+      "1Tim 5:17"
+    ],
+    "source_forms": {
+      "1Tim 5:17": [
+        "προεστῶτες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοπιάω",
+    "transliteration": "kopiaō",
+    "default_english": "labor",
+    "alternatives": [],
+    "reason": "The elders are described as laboring in the word and teaching.",
+    "source_examples": [
+      "1Tim 5:17"
+    ],
+    "source_forms": {
+      "1Tim 5:17": [
+        "κοπιῶντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιμόω",
+    "transliteration": "phimoō",
+    "default_english": "muzzle",
+    "alternatives": [],
+    "reason": "The prohibition concerns an ox while it threshes.",
+    "source_examples": [
+      "1Tim 5:18"
+    ],
+    "source_forms": {
+      "1Tim 5:18": [
+        "φιμώσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλοάω",
+    "transliteration": "aloaō",
+    "default_english": "thresh",
+    "alternatives": [],
+    "reason": "The ox is threshing when the prohibition against muzzling applies.",
+    "source_examples": [
+      "1Tim 5:18"
+    ],
+    "source_forms": {
+      "1Tim 5:18": [
+        "ἀλοῶντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄρτος",
+    "transliteration": "artos",
+    "default_english": "bread",
+    "alternatives": [],
+    "reason": "Bread stands for food and support for which the writers paid.",
+    "source_examples": [
+      "2Th 3:8"
+    ],
+    "source_forms": {
+      "2Th 3:8": [
+        "ἄρτον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δωρεάν",
+    "transliteration": "dōrean",
+    "default_english": "without payment",
+    "alternatives": [],
+    "reason": "The writers deny eating others' bread without payment.",
+    "source_examples": [
+      "2Th 3:8"
+    ],
+    "source_forms": {
+      "2Th 3:8": [
+        "δωρεὰν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τύπος",
+    "transliteration": "typos",
+    "default_english": "example",
+    "alternatives": [],
+    "reason": "The writers offer themselves as something the readers can imitate.",
+    "source_examples": [
+      "2Th 3:9"
+    ],
+    "source_forms": {
+      "2Th 3:9": [
+        "τύπον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιστολή",
+    "transliteration": "epistolē",
+    "default_english": "letter",
+    "alternatives": [],
+    "reason": "The letter conveys the instruction to obey.",
+    "source_examples": [
+      "2Th 3:14"
+    ],
+    "source_forms": {
+      "2Th 3:14": [
+        "ἐπιστολῆς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναναμίγνυμι",
+    "transliteration": "synanamignymi",
+    "default_english": "associate with",
+    "alternatives": [],
+    "reason": "The readers are told to avoid associating with the one who does not obey the letter.",
+    "source_examples": [
+      "2Th 3:14"
+    ],
+    "source_forms": {
+      "2Th 3:14": [
+        "συναναμίγνυσθαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νουθετέω",
+    "transliteration": "noutheteō",
+    "default_english": "admonish",
+    "alternatives": [],
+    "reason": "Admonition is to be given as to a brother.",
+    "source_examples": [
+      "2Th 3:15"
+    ],
+    "source_forms": {
+      "2Th 3:15": [
+        "νουθετεῖτε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐσεβῶς",
+    "transliteration": "eusebōs",
+    "default_english": "with devotion to God",
+    "alternatives": [],
+    "reason": "The adverb describes how people want to live in Christ Jesus.",
+    "source_examples": [
+      "2Tim 3:12"
+    ],
+    "source_forms": {
+      "2Tim 3:12": [
+        "εὐσεβῶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γόης",
+    "transliteration": "goēs",
+    "default_english": "impostor",
+    "alternatives": [],
+    "reason": "These people are grouped with evildoers and described as leading others astray.",
+    "source_examples": [
+      "2Tim 3:13"
+    ],
+    "source_forms": {
+      "2Tim 3:13": [
+        "γόητες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαμαρτύρομαι",
+    "transliteration": "diamartyromai",
+    "default_english": "charge",
+    "alternatives": [],
+    "reason": "The solemn act is performed before God and Christ Jesus and introduces commands.",
+    "source_examples": [
+      "2Tim 4:1"
+    ],
+    "source_forms": {
+      "2Tim 4:1": [
+        "Διαμαρτύρομαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιφάνεια",
+    "transliteration": "epiphaneia",
+    "default_english": "appearing",
+    "alternatives": [],
+    "reason": "Christ's appearing and kingdom are invoked in the charge.",
+    "source_examples": [
+      "2Tim 4:1"
+    ],
+    "source_forms": {
+      "2Tim 4:1": [
+        "ἐπιφάνειαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κηρύσσω",
+    "transliteration": "kēryssō",
+    "default_english": "proclaim",
+    "alternatives": [],
+    "reason": "The command has the word as its object.",
+    "source_examples": [
+      "2Tim 4:2"
+    ],
+    "source_forms": {
+      "2Tim 4:2": [
+        "κήρυξον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐφίστημι",
+    "transliteration": "ephistēmi",
+    "default_english": "be ready",
+    "alternatives": [],
+    "reason": "The command applies at favorable and unfavorable times.",
+    "source_examples": [
+      "2Tim 4:2"
+    ],
+    "source_forms": {
+      "2Tim 4:2": [
+        "ἐπίστηθι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιτιμάω",
+    "transliteration": "epitimaō",
+    "default_english": "reprimand",
+    "alternatives": [],
+    "reason": "Reprimand is listed with rebuke and urging.",
+    "source_examples": [
+      "2Tim 4:2"
+    ],
+    "source_forms": {
+      "2Tim 4:2": [
+        "ἐπιτίμησον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποτίθημι",
+    "transliteration": "apotithēmi",
+    "default_english": "put away",
+    "alternatives": [],
+    "reason": "The listed kinds of anger and harmful speech are to be put away.",
+    "source_examples": [
+      "Col 3:8"
+    ],
+    "source_forms": {
+      "Col 3:8": [
+        "ἀπόθεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυμός",
+    "transliteration": "thymos",
+    "default_english": "rage",
+    "alternatives": [],
+    "reason": "It stands alongside anger in the list of things to put away.",
+    "source_examples": [
+      "Col 3:8"
+    ],
+    "source_forms": {
+      "Col 3:8": [
+        "θυμόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κακία",
+    "transliteration": "kakia",
+    "default_english": "malice",
+    "alternatives": [
+      {
+        "english": "evil",
+        "condition": "When the context concerns wrongdoing in general."
+      }
+    ],
+    "reason": "It is listed with rage and slander.",
+    "source_examples": [
+      "Col 3:8"
+    ],
+    "source_forms": {
+      "Col 3:8": [
+        "κακίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βλασφημία",
+    "transliteration": "blasphēmia",
+    "default_english": "slander",
+    "alternatives": [],
+    "reason": "It is listed with shameful speech and other conduct to be put away.",
+    "source_examples": [
+      "Col 3:8"
+    ],
+    "source_forms": {
+      "Col 3:8": [
+        "βλασφημίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰσχρολογία",
+    "transliteration": "aischrologia",
+    "default_english": "shameful speech",
+    "alternatives": [],
+    "reason": "The mouth identifies this as a kind of speech.",
+    "source_examples": [
+      "Col 3:8"
+    ],
+    "source_forms": {
+      "Col 3:8": [
+        "αἰσχρολογίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπεκδύομαι",
+    "transliteration": "apekdyomai",
+    "default_english": "take off",
+    "alternatives": [],
+    "reason": "Taking off the old man is paired with putting on the new man.",
+    "source_examples": [
+      "Col 3:9"
+    ],
+    "source_forms": {
+      "Col 3:9": [
+        "ἀπεκδυσάμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνδύω",
+    "transliteration": "endyō",
+    "default_english": "put on",
+    "alternatives": [],
+    "reason": "Putting on the new man continues the clothing image.",
+    "source_examples": [
+      "Col 3:10"
+    ],
+    "source_forms": {
+      "Col 3:10": [
+        "ἐνδυσάμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιτομή",
+    "transliteration": "peritomē",
+    "default_english": "circumcision",
+    "alternatives": [],
+    "reason": "Circumcision and uncircumcision mark contrasting groups.",
+    "source_examples": [
+      "Col 3:11"
+    ],
+    "source_forms": {
+      "Col 3:11": [
+        "περιτομὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκροβυστία",
+    "transliteration": "akrobystia",
+    "default_english": "uncircumcision",
+    "alternatives": [],
+    "reason": "Uncircumcision is contrasted with circumcision.",
+    "source_examples": [
+      "Col 3:11"
+    ],
+    "source_forms": {
+      "Col 3:11": [
+        "ἀκροβυστία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βάρβαρος",
+    "transliteration": "barbaros",
+    "default_english": "barbarian",
+    "alternatives": [],
+    "reason": "The term identifies one of several social or ethnic categories listed.",
+    "source_examples": [
+      "Col 3:11"
+    ],
+    "source_forms": {
+      "Col 3:11": [
+        "βάρβαρος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Σκύθης",
+    "transliteration": "Skythēs",
+    "default_english": "Scythian",
+    "alternatives": [],
+    "reason": "The name identifies one of the groups listed alongside Greek and Jew.",
+    "source_examples": [
+      "Col 3:11"
+    ],
+    "source_forms": {
+      "Col 3:11": [
+        "Σκύθης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλεύθερος",
+    "transliteration": "eleutheros",
+    "default_english": "free",
+    "alternatives": [],
+    "reason": "Free status is contrasted with slavery. This names the status of the slave when sent away.",
+    "source_examples": [
+      "Col 3:11",
+      "Swete 2 21:26"
+    ],
+    "source_forms": {
+      "Col 3:11": [
+        "ἐλεύθερος"
+      ],
+      "Swete 2 21:26": [
+        "ἐλευθέρους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκλεκτός",
+    "transliteration": "eklektos",
+    "default_english": "chosen",
+    "alternatives": [],
+    "reason": "God's chosen ones are addressed as holy and loved.",
+    "source_examples": [
+      "Col 3:12"
+    ],
+    "source_forms": {
+      "Col 3:12": [
+        "ἐκλεκτοὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπλάγχνον",
+    "transliteration": "splanchnon",
+    "default_english": "inner organs",
+    "alternatives": [],
+    "reason": "The inner organs are pictured as the place of compassion.",
+    "source_examples": [
+      "Col 3:12"
+    ],
+    "source_forms": {
+      "Col 3:12": [
+        "σπλάγχνα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκτιρμός",
+    "transliteration": "oiktirmos",
+    "default_english": "compassion",
+    "alternatives": [],
+    "reason": "Compassion is one of the qualities the readers are told to put on.",
+    "source_examples": [
+      "Col 3:12"
+    ],
+    "source_forms": {
+      "Col 3:12": [
+        "οἰκτιρμοῦ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταπεινοφροσύνη",
+    "transliteration": "tapeinophrosynē",
+    "default_english": "humility",
+    "alternatives": [],
+    "reason": "Humility is listed with kindness, gentleness, and patience.",
+    "source_examples": [
+      "Col 3:12"
+    ],
+    "source_forms": {
+      "Col 3:12": [
+        "ταπεινοφροσύνην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀφθαλμοδουλία",
+    "transliteration": "ophthalmodoulia",
+    "default_english": "service for the eye",
+    "alternatives": [],
+    "reason": "Doing service for someone to see is contrasted with sincerity of heart.",
+    "source_examples": [
+      "Col 3:22"
+    ],
+    "source_forms": {
+      "Col 3:22": [
+        "ὀφθαλμοδουλίαις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνθρωπάρεσκος",
+    "transliteration": "anthrōpareskos",
+    "default_english": "one who seeks to please men",
+    "alternatives": [],
+    "reason": "The description explains whose approval the service for the eye seeks.",
+    "source_examples": [
+      "Col 3:22"
+    ],
+    "source_forms": {
+      "Col 3:22": [
+        "ἀνθρωπάρεσκοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁπλότης",
+    "transliteration": "haplotēs",
+    "default_english": "sincerity",
+    "alternatives": [],
+    "reason": "Sincerity of heart is contrasted with service done for someone to see.",
+    "source_examples": [
+      "Col 3:22"
+    ],
+    "source_forms": {
+      "Col 3:22": [
+        "ἁπλότητι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φοβέομαι",
+    "transliteration": "phobeomai",
+    "default_english": "fear",
+    "alternatives": [
+      {
+        "english": "respect",
+        "condition": "When the context concerns the regard owed in marriage."
+      }
+    ],
+    "reason": "The Lord is the object of the fear that accompanies obedience.",
+    "source_examples": [
+      "Col 3:22"
+    ],
+    "source_forms": {
+      "Col 3:22": [
+        "φοβούμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδικέω",
+    "transliteration": "adikeō",
+    "default_english": "do wrong",
+    "alternatives": [],
+    "reason": "The verse describes someone receiving what corresponds to the wrong he did.",
+    "source_examples": [
+      "Col 3:25"
+    ],
+    "source_forms": {
+      "Col 3:25": [
+        "ἀδικῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κομίζω",
+    "transliteration": "komizō",
+    "default_english": "receive in return",
+    "alternatives": [],
+    "reason": "What is received corresponds to the wrong done.",
+    "source_examples": [
+      "Col 3:25"
+    ],
+    "source_forms": {
+      "Col 3:25": [
+        "κομίσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσωπολημψία",
+    "transliteration": "prosōpolēmpsia",
+    "default_english": "favoritism",
+    "alternatives": [],
+    "reason": "Favoritism is denied in the treatment of wrongdoers.",
+    "source_examples": [
+      "Col 3:25"
+    ],
+    "source_forms": {
+      "Col 3:25": [
+        "προσωπολημψία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσκαρτερέω",
+    "transliteration": "proskartereō",
+    "default_english": "persevere",
+    "alternatives": [],
+    "reason": "The continued activity is prayer.",
+    "source_examples": [
+      "Col 4:2"
+    ],
+    "source_forms": {
+      "Col 4:2": [
+        "προσκαρτερεῖτε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γρηγορέω",
+    "transliteration": "grēgoreō",
+    "default_english": "stay alert",
+    "alternatives": [],
+    "reason": "Alertness is to accompany prayer.",
+    "source_examples": [
+      "Col 4:2"
+    ],
+    "source_forms": {
+      "Col 4:2": [
+        "γρηγοροῦντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐχαριστία",
+    "transliteration": "eucharistia",
+    "default_english": "thanksgiving",
+    "alternatives": [],
+    "reason": "Thanksgiving accompanies alert prayer.",
+    "source_examples": [
+      "Col 4:2"
+    ],
+    "source_forms": {
+      "Col 4:2": [
+        "εὐχαριστίᾳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνανεόω",
+    "transliteration": "ananeoō",
+    "default_english": "make new",
+    "alternatives": [],
+    "reason": "The passive infinitive describes what is to happen in the spirit of the mind.",
+    "source_examples": [
+      "Eph 4:23"
+    ],
+    "source_forms": {
+      "Eph 4:23": [
+        "ἀνανεοῦσθαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁσιότης",
+    "transliteration": "hosiotēs",
+    "default_english": "holiness",
+    "alternatives": [],
+    "reason": "Holiness is paired with righteousness in describing the new man.",
+    "source_examples": [
+      "Eph 4:24"
+    ],
+    "source_forms": {
+      "Eph 4:24": [
+        "ὁσιότητι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέλος",
+    "transliteration": "melos",
+    "default_english": "member",
+    "alternatives": [],
+    "reason": "Members are the parts that belong to one another.",
+    "source_examples": [
+      "Eph 4:25"
+    ],
+    "source_forms": {
+      "Eph 4:25": [
+        "μέλη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παροργισμός",
+    "transliteration": "parorgismos",
+    "default_english": "anger",
+    "alternatives": [],
+    "reason": "The verse pictures the sun setting while anger continues.",
+    "source_examples": [
+      "Eph 4:26"
+    ],
+    "source_forms": {
+      "Eph 4:26": [
+        "παροργισμῷ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σαπρός",
+    "transliteration": "sapros",
+    "default_english": "rotten",
+    "alternatives": [],
+    "reason": "A rotten word is contrasted with a good word that builds up.",
+    "source_examples": [
+      "Eph 4:29"
+    ],
+    "source_forms": {
+      "Eph 4:29": [
+        "σαπρὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σφραγίζω",
+    "transliteration": "sphragizō",
+    "default_english": "seal",
+    "alternatives": [],
+    "reason": "The readers were sealed in the Holy Spirit for the day of redemption.",
+    "source_examples": [
+      "Eph 4:30"
+    ],
+    "source_forms": {
+      "Eph 4:30": [
+        "ἐσφραγίσθητε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπολύτρωσις",
+    "transliteration": "apolytrōsis",
+    "default_english": "redemption",
+    "alternatives": [],
+    "reason": "It names the day for which the readers were sealed.",
+    "source_examples": [
+      "Eph 4:30"
+    ],
+    "source_forms": {
+      "Eph 4:30": [
+        "ἀπολυτρώσεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρόμος",
+    "transliteration": "tromos",
+    "default_english": "trembling",
+    "alternatives": [],
+    "reason": "Trembling is paired with fear in the directions to slaves.",
+    "source_examples": [
+      "Eph 6:5"
+    ],
+    "source_forms": {
+      "Eph 6:5": [
+        "τρόμου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰδωλολατρία",
+    "transliteration": "eidōlolatria",
+    "default_english": "idolatry",
+    "alternatives": [],
+    "reason": "Idolatry is named among the works of the flesh.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "εἰδωλολατρία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φαρμακεία",
+    "transliteration": "pharmakeia",
+    "default_english": "sorcery",
+    "alternatives": [],
+    "reason": "The practice is listed next to idolatry among the works of the flesh.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "φαρμακεία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔχθρα",
+    "transliteration": "echthra",
+    "default_english": "hostility",
+    "alternatives": [],
+    "reason": "Hostilities are listed with strife and jealousy.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "ἔχθραι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔρις",
+    "transliteration": "eris",
+    "default_english": "strife",
+    "alternatives": [],
+    "reason": "Strife is listed with hostilities and jealousy.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "ἔρις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζῆλος",
+    "transliteration": "zēlos",
+    "default_english": "jealousy",
+    "alternatives": [],
+    "reason": "Jealousy is listed among the works of the flesh.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "ζῆλος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐριθεία",
+    "transliteration": "eritheia",
+    "default_english": "selfish ambition",
+    "alternatives": [],
+    "reason": "Selfish ambitions are listed with divisions and factions.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "ἐριθεῖαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διχοστασία",
+    "transliteration": "dichostasia",
+    "default_english": "division",
+    "alternatives": [],
+    "reason": "Divisions are listed next to factions.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "διχοστασίαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἵρεσις",
+    "transliteration": "hairesis",
+    "default_english": "faction",
+    "alternatives": [],
+    "reason": "The plural follows divisions in the list of works of the flesh.",
+    "source_examples": [
+      "Gal 5:20"
+    ],
+    "source_forms": {
+      "Gal 5:20": [
+        "αἱρέσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φθόνος",
+    "transliteration": "phthonos",
+    "default_english": "envy",
+    "alternatives": [],
+    "reason": "The plural names instances of envy among the works of the flesh.",
+    "source_examples": [
+      "Gal 5:21"
+    ],
+    "source_forms": {
+      "Gal 5:21": [
+        "φθόνοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέθη",
+    "transliteration": "methē",
+    "default_english": "drunkenness",
+    "alternatives": [],
+    "reason": "Drunkenness appears next to revelry.",
+    "source_examples": [
+      "Gal 5:21"
+    ],
+    "source_forms": {
+      "Gal 5:21": [
+        "μέθαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κῶμος",
+    "transliteration": "kōmos",
+    "default_english": "revelry",
+    "alternatives": [],
+    "reason": "Revelry is paired with drunkenness.",
+    "source_examples": [
+      "Gal 5:21"
+    ],
+    "source_forms": {
+      "Gal 5:21": [
+        "κῶμοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καρπός",
+    "transliteration": "karpos",
+    "default_english": "fruit",
+    "alternatives": [],
+    "reason": "Fruit pictures the qualities that the Spirit produces.",
+    "source_examples": [
+      "Gal 5:22"
+    ],
+    "source_forms": {
+      "Gal 5:22": [
+        "καρπὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στοιχέω",
+    "transliteration": "stoicheō",
+    "default_english": "keep in step",
+    "alternatives": [],
+    "reason": "The image describes conduct directed by the Spirit.",
+    "source_examples": [
+      "Gal 5:25"
+    ],
+    "source_forms": {
+      "Gal 5:25": [
+        "στοιχῶμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προλαμβάνω",
+    "transliteration": "prolambanō",
+    "default_english": "catch",
+    "alternatives": [],
+    "reason": "The passive describes someone found in an offense.",
+    "source_examples": [
+      "Gal 6:1"
+    ],
+    "source_forms": {
+      "Gal 6:1": [
+        "προλημφθῇ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταρτίζω",
+    "transliteration": "katartizō",
+    "default_english": "restore",
+    "alternatives": [],
+    "reason": "The action aims to restore someone caught in an offense.",
+    "source_examples": [
+      "Gal 6:1"
+    ],
+    "source_forms": {
+      "Gal 6:1": [
+        "καταρτίζετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πνευματικός",
+    "transliteration": "pneumatikos",
+    "default_english": "spiritual",
+    "alternatives": [],
+    "reason": "The readers who are spiritual are to restore the one caught in an offense.",
+    "source_examples": [
+      "Gal 6:1"
+    ],
+    "source_forms": {
+      "Gal 6:1": [
+        "πνευματικοὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βάρος",
+    "transliteration": "baros",
+    "default_english": "burden",
+    "alternatives": [],
+    "reason": "The burdens are to be carried for one another.",
+    "source_examples": [
+      "Gal 6:2"
+    ],
+    "source_forms": {
+      "Gal 6:2": [
+        "βάρη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναπληρόω",
+    "transliteration": "anaplēroō",
+    "default_english": "fulfill",
+    "alternatives": [],
+    "reason": "Carrying one another's burdens fulfills the law of Christ.",
+    "source_examples": [
+      "Gal 6:2"
+    ],
+    "source_forms": {
+      "Gal 6:2": [
+        "ἀναπληρώσετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥυπαρία",
+    "transliteration": "rhyparia",
+    "default_english": "filth",
+    "alternatives": [],
+    "reason": "Filth pictures what readers are to put away with evil.",
+    "source_examples": [
+      "Jam 1:21"
+    ],
+    "source_forms": {
+      "Jam 1:21": [
+        "ῥυπαρίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔμφυτος",
+    "transliteration": "emphytos",
+    "default_english": "planted",
+    "alternatives": [],
+    "reason": "The word is pictured as planted and able to save.",
+    "source_examples": [
+      "Jam 1:21"
+    ],
+    "source_forms": {
+      "Jam 1:21": [
+        "ἔμφυτον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔσοπτρον",
+    "transliteration": "esoptron",
+    "default_english": "mirror",
+    "alternatives": [],
+    "reason": "The man in the comparison looks at his face in a mirror.",
+    "source_examples": [
+      "Jam 1:23"
+    ],
+    "source_forms": {
+      "Jam 1:23": [
+        "ἐσόπτρῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρακύπτω",
+    "transliteration": "parakyptō",
+    "default_english": "bend down to look",
+    "alternatives": [],
+    "reason": "Bending down to look into the law contrasts with hearing and forgetting.",
+    "source_examples": [
+      "Jam 1:25"
+    ],
+    "source_forms": {
+      "Jam 1:25": [
+        "παρακύψας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θρησκεία",
+    "transliteration": "thrēskeia",
+    "default_english": "religion",
+    "alternatives": [],
+    "reason": "The verse tests religion by how a person speaks.",
+    "source_examples": [
+      "Jam 1:26"
+    ],
+    "source_forms": {
+      "Jam 1:26": [
+        "θρησκεία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θρησκός",
+    "transliteration": "thrēskos",
+    "default_english": "religious",
+    "alternatives": [],
+    "reason": "This is what the person thinks he is.",
+    "source_examples": [
+      "Jam 1:26"
+    ],
+    "source_forms": {
+      "Jam 1:26": [
+        "θρησκὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαλιναγωγέω",
+    "transliteration": "chalinagōgeō",
+    "default_english": "bridle",
+    "alternatives": [],
+    "reason": "Bridling the tongue pictures controlling speech.",
+    "source_examples": [
+      "Jam 1:26"
+    ],
+    "source_forms": {
+      "Jam 1:26": [
+        "χαλιναγωγῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμίαντος",
+    "transliteration": "amiantos",
+    "default_english": "undefiled",
+    "alternatives": [],
+    "reason": "The adjective describes religion alongside purity.",
+    "source_examples": [
+      "Jam 1:27"
+    ],
+    "source_forms": {
+      "Jam 1:27": [
+        "ἀμίαντος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄσπιλος",
+    "transliteration": "aspilos",
+    "default_english": "unstained",
+    "alternatives": [],
+    "reason": "Staining pictures the world's moral effect.",
+    "source_examples": [
+      "Jam 1:27"
+    ],
+    "source_forms": {
+      "Jam 1:27": [
+        "ἄσπιλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀρφανός",
+    "transliteration": "orphanos",
+    "default_english": "orphan",
+    "alternatives": [],
+    "reason": "Orphans are to be looked after with widows in their distress.",
+    "source_examples": [
+      "Jam 1:27"
+    ],
+    "source_forms": {
+      "Jam 1:27": [
+        "ὀρφανοὺς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θλῖψις",
+    "transliteration": "thlipsis",
+    "default_english": "distress",
+    "alternatives": [],
+    "reason": "Distress is the condition in which orphans and widows are to receive care.",
+    "source_examples": [
+      "Jam 1:27"
+    ],
+    "source_forms": {
+      "Jam 1:27": [
+        "θλίψει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταλαλέω",
+    "transliteration": "katalaleō",
+    "default_english": "speak against",
+    "alternatives": [],
+    "reason": "Speaking against a brother is compared with speaking against the law.",
+    "source_examples": [
+      "Jam 4:11"
+    ],
+    "source_forms": {
+      "Jam 4:11": [
+        "καταλαλεῖτε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κριτής",
+    "transliteration": "kritēs",
+    "default_english": "judge",
+    "alternatives": [],
+    "reason": "A judge of the law is contrasted with one who does what it says.",
+    "source_examples": [
+      "Jam 4:11"
+    ],
+    "source_forms": {
+      "Jam 4:11": [
+        "κριτής"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νομοθέτης",
+    "transliteration": "nomothetēs",
+    "default_english": "lawgiver",
+    "alternatives": [],
+    "reason": "The one lawgiver and judge can save and destroy.",
+    "source_examples": [
+      "Jam 4:12"
+    ],
+    "source_forms": {
+      "Jam 4:12": [
+        "νομοθέτης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλοῦτος",
+    "transliteration": "ploutos",
+    "default_english": "wealth",
+    "alternatives": [],
+    "reason": "The wealth of the rich is pictured as having rotted.",
+    "source_examples": [
+      "Jam 5:2"
+    ],
+    "source_forms": {
+      "Jam 5:2": [
+        "πλοῦτος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σητόβρωτος",
+    "transliteration": "sētobrōtos",
+    "default_english": "moth-eaten",
+    "alternatives": [],
+    "reason": "The rich people's garments have been eaten by moths.",
+    "source_examples": [
+      "Jam 5:2"
+    ],
+    "source_forms": {
+      "Jam 5:2": [
+        "σητόβρωτα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατιόομαι",
+    "transliteration": "katioomai",
+    "default_english": "corrode",
+    "alternatives": [],
+    "reason": "Gold and silver are described as having corroded.",
+    "source_examples": [
+      "Jam 5:3"
+    ],
+    "source_forms": {
+      "Jam 5:3": [
+        "κατίωται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰός",
+    "transliteration": "ios",
+    "default_english": "corrosion",
+    "alternatives": [],
+    "reason": "The condition of the metals becomes testimony against their owners.",
+    "source_examples": [
+      "Jam 5:3"
+    ],
+    "source_forms": {
+      "Jam 5:3": [
+        "ἰὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θησαυρίζω",
+    "transliteration": "thēsaurizō",
+    "default_english": "store up",
+    "alternatives": [],
+    "reason": "The rich are accused of storing up in the last days.",
+    "source_examples": [
+      "Jam 5:3"
+    ],
+    "source_forms": {
+      "Jam 5:3": [
+        "ἐθησαυρίσατε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σφαγή",
+    "transliteration": "sphagē",
+    "default_english": "slaughter",
+    "alternatives": [],
+    "reason": "The day of slaughter gives the image its setting.",
+    "source_examples": [
+      "Jam 5:5"
+    ],
+    "source_forms": {
+      "Jam 5:5": [
+        "σφαγῆς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρουσία",
+    "transliteration": "parousia",
+    "default_english": "coming",
+    "alternatives": [],
+    "reason": "The Lord's coming sets the limit for the period of waiting.",
+    "source_examples": [
+      "Jam 5:7"
+    ],
+    "source_forms": {
+      "Jam 5:7": [
+        "παρουσίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στηρίζω",
+    "transliteration": "stērizō",
+    "default_english": "strengthen",
+    "alternatives": [],
+    "reason": "Strengthening the heart is paired with patience.",
+    "source_examples": [
+      "Jam 5:8"
+    ],
+    "source_forms": {
+      "Jam 5:8": [
+        "στηρίξατε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεριμνάω",
+    "transliteration": "merimnaō",
+    "default_english": "be anxious",
+    "alternatives": [],
+    "reason": "Anxiety is contrasted with prayer in every circumstance.",
+    "source_examples": [
+      "Php 4:6"
+    ],
+    "source_forms": {
+      "Php 4:6": [
+        "μεριμνᾶτε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἴτημα",
+    "transliteration": "aitēma",
+    "default_english": "request",
+    "alternatives": [],
+    "reason": "Requests are made known to God in prayer.",
+    "source_examples": [
+      "Php 4:6"
+    ],
+    "source_forms": {
+      "Php 4:6": [
+        "αἰτήματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρουρέω",
+    "transliteration": "phroureō",
+    "default_english": "guard",
+    "alternatives": [],
+    "reason": "God's peace is pictured as a guard of hearts and thoughts.",
+    "source_examples": [
+      "Php 4:7"
+    ],
+    "source_forms": {
+      "Php 4:7": [
+        "φρουρήσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νόημα",
+    "transliteration": "noēma",
+    "default_english": "thought",
+    "alternatives": [],
+    "reason": "Thoughts are guarded along with hearts.",
+    "source_examples": [
+      "Php 4:7"
+    ],
+    "source_forms": {
+      "Php 4:7": [
+        "νοήματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναθάλλω",
+    "transliteration": "anathallō",
+    "default_english": "blossom again",
+    "alternatives": [],
+    "reason": "Renewed concern is pictured as renewed plant growth.",
+    "source_examples": [
+      "Php 4:10"
+    ],
+    "source_forms": {
+      "Php 4:10": [
+        "ἀνεθάλετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑστέρησις",
+    "transliteration": "hysterēsis",
+    "default_english": "need",
+    "alternatives": [],
+    "reason": "Paul denies that a lack of resources is the reason he speaks.",
+    "source_examples": [
+      "Php 4:11"
+    ],
+    "source_forms": {
+      "Php 4:11": [
+        "ὑστέρησιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐτάρκης",
+    "transliteration": "autarkēs",
+    "default_english": "content",
+    "alternatives": [],
+    "reason": "Paul describes what he learned to be in his circumstances.",
+    "source_examples": [
+      "Php 4:11"
+    ],
+    "source_forms": {
+      "Php 4:11": [
+        "αὐτάρκης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βέβηλος",
+    "transliteration": "bebēlos",
+    "default_english": "profane",
+    "alternatives": [],
+    "reason": "The rejected myths are contrasted with training for godliness.",
+    "source_examples": [
+      "1Tim 4:7"
+    ],
+    "source_forms": {
+      "1Tim 4:7": [
+        "βεβήλους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτρέπω",
+    "transliteration": "ektrepō",
+    "default_english": "turn aside",
+    "alternatives": [],
+    "reason": "The following phrase “behind Satan” depicts a departure from an earlier course.",
+    "source_examples": [
+      "1Tim 5:15"
+    ],
+    "source_forms": {
+      "1Tim 5:15": [
+        "ἐξετράπησαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱερός",
+    "transliteration": "hieros",
+    "default_english": "sacred",
+    "alternatives": [],
+    "reason": "It describes the writings that can make the reader wise for salvation.",
+    "source_examples": [
+      "2Tim 3:15"
+    ],
+    "source_forms": {
+      "2Tim 3:15": [
+        "ἱερὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γράμμα",
+    "transliteration": "gramma",
+    "default_english": "writing",
+    "alternatives": [],
+    "reason": "The plural names the written material known from infancy.",
+    "source_examples": [
+      "2Tim 3:15"
+    ],
+    "source_forms": {
+      "2Tim 3:15": [
+        "γράμματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γεωργός",
+    "transliteration": "geōrgos",
+    "default_english": "farmer",
+    "alternatives": [],
+    "reason": "The illustrative figure waits for the fruit of the earth.",
+    "source_examples": [
+      "Jam 5:7"
+    ],
+    "source_forms": {
+      "Jam 5:7": [
+        "γεωργὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σέμνος",
+    "transliteration": "semnos",
+    "default_english": "honorable",
+    "alternatives": [],
+    "reason": "It describes one of the qualities readers are told to consider.",
+    "source_examples": [
+      "Php 4:8"
+    ],
+    "source_forms": {
+      "Php 4:8": [
+        "σεμνά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκαιρέομαι",
+    "transliteration": "akaireomai",
+    "default_english": "lack opportunity",
+    "alternatives": [],
+    "reason": "It describes a lack of opportunity despite the addressees' ongoing concern.",
+    "source_examples": [
+      "Php 4:10"
+    ],
+    "source_forms": {
+      "Php 4:10": [
+        "ἠκαιρεῖσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָב",
+    "transliteration": "av",
+    "strong_numbers": [
+      "H0001"
+    ],
+    "default_english": "father",
+    "alternatives": [],
+    "reason": "The command names a father alongside a mother.",
+    "source_examples": [
+      "Exo 20:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵם",
+    "transliteration": "em",
+    "strong_numbers": [
+      "H0517"
+    ],
+    "default_english": "mother",
+    "alternatives": [],
+    "reason": "The command names a mother alongside a father.",
+    "source_examples": [
+      "Exo 20:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אִוֶּלֶת",
+    "transliteration": "ivvelet",
+    "strong_numbers": [
+      "H0200"
+    ],
+    "default_english": "folly",
+    "alternatives": [],
+    "reason": "The proverb contrasts folly with understanding.",
+    "source_examples": [
+      "Pro 15:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלְמָנָה",
+    "transliteration": "almanah",
+    "strong_numbers": [
+      "H0490"
+    ],
+    "default_english": "widow",
+    "alternatives": [],
+    "reason": "The verse lists the widow among those who may eat the tithe.",
+    "source_examples": [
+      "Deu 14:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹרַח",
+    "transliteration": "orach",
+    "strong_numbers": [
+      "H0734"
+    ],
+    "default_english": "path",
+    "alternatives": [],
+    "reason": "This is the path that goes upward toward life.",
+    "source_examples": [
+      "Pro 15:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בּוּז",
+    "transliteration": "buz",
+    "strong_numbers": [
+      "H0936"
+    ],
+    "default_english": "despise",
+    "alternatives": [],
+    "reason": "The proverb describes contempt toward a neighbor.",
+    "source_examples": [
+      "Pro 11:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּזָה",
+    "transliteration": "bazah",
+    "strong_numbers": [
+      "H0959"
+    ],
+    "default_english": "despise",
+    "alternatives": [],
+    "reason": "The proverb describes a foolish man's contempt toward his mother.",
+    "source_examples": [
+      "Pro 15:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּטַח",
+    "transliteration": "batach",
+    "strong_numbers": [
+      "H0982"
+    ],
+    "default_english": "be secure",
+    "alternatives": [],
+    "reason": "The proverb describes the security of avoiding debt guarantees.",
+    "source_examples": [
+      "Pro 11:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּין",
+    "transliteration": "bin",
+    "strong_numbers": [
+      "H0995"
+    ],
+    "default_english": "understand",
+    "alternatives": [],
+    "reason": "Lack of understanding is paired with lack of knowledge.",
+    "source_examples": [
+      "Psa 82:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּקֹּרֶת",
+    "transliteration": "biqqoret",
+    "strong_numbers": [
+      "H1244"
+    ],
+    "default_english": "penalty",
+    "alternatives": [],
+    "reason": "A legal consequence is stated before the exclusion of death. Its exact form is uncertain.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּרָכָה",
+    "transliteration": "berakhah",
+    "strong_numbers": [
+      "H1293"
+    ],
+    "default_english": "blessing",
+    "alternatives": [],
+    "reason": "The blessing of the upright is what lifts up a city.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּזַל",
+    "transliteration": "gazal",
+    "strong_numbers": [
+      "H1497"
+    ],
+    "default_english": "rob",
+    "alternatives": [],
+    "reason": "The prohibition names robbery after oppression.",
+    "source_examples": [
+      "Lev 19:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָרַס",
+    "transliteration": "haras",
+    "strong_numbers": [
+      "H2040"
+    ],
+    "default_english": "tear down",
+    "alternatives": [],
+    "reason": "A city's destruction is set against its being lifted up.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "זוּר",
+    "transliteration": "zur",
+    "strong_numbers": [
+      "H2114"
+    ],
+    "default_english": "stranger",
+    "alternatives": [],
+    "reason": "This is the outsider for whom the guarantee is made.",
+    "source_examples": [
+      "Pro 11:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַיִּים",
+    "transliteration": "chayyim",
+    "strong_numbers": [
+      "H2416"
+    ],
+    "default_english": "life",
+    "alternatives": [],
+    "reason": "The path of life is contrasted with Sheol below.",
+    "source_examples": [
+      "Pro 15:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָכָם",
+    "transliteration": "chakham",
+    "strong_numbers": [
+      "H2450"
+    ],
+    "default_english": "wise",
+    "alternatives": [],
+    "reason": "The wise son is contrasted with a foolish man.",
+    "source_examples": [
+      "Pro 15:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵלֶק",
+    "transliteration": "cheleq",
+    "strong_numbers": [
+      "H2506"
+    ],
+    "default_english": "share",
+    "alternatives": [],
+    "reason": "The Levite lacks both a share and an inheritance.",
+    "source_examples": [
+      "Deu 14:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמַד",
+    "transliteration": "chamad",
+    "strong_numbers": [
+      "H2530"
+    ],
+    "default_english": "covet",
+    "alternatives": [],
+    "reason": "The repeated command prohibits desiring possessions that belong to a neighbor.",
+    "source_examples": [
+      "Exo 20:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָפַשׁ",
+    "transliteration": "chafash",
+    "strong_numbers": [
+      "H2666"
+    ],
+    "default_english": "be freed",
+    "alternatives": [],
+    "reason": "The passive form describes the change in the woman's legal status.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֻפְֿשָׁה",
+    "transliteration": "chufshah",
+    "strong_numbers": [
+      "H2668"
+    ],
+    "default_english": "freedom",
+    "alternatives": [],
+    "reason": "Freedom is something that could have been granted to the woman.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חׇפְשִׁי",
+    "transliteration": "chofshi",
+    "strong_numbers": [
+      "H2670"
+    ],
+    "default_english": "free",
+    "alternatives": [],
+    "reason": "This describes the status of the slave after release.",
+    "source_examples": [
+      "Exo 21:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֻקָּה",
+    "transliteration": "chuqqah",
+    "strong_numbers": [
+      "H2708"
+    ],
+    "default_english": "statute",
+    "alternatives": [],
+    "reason": "The plural introduces requirements the hearers are to keep.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַף",
+    "transliteration": "charaf",
+    "strong_numbers": [
+      "H2778"
+    ],
+    "default_english": "be pledged",
+    "alternatives": [],
+    "reason": "The passive participle describes the woman's relationship to a man. The precise legal status is uncertain.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרֵשׁ",
+    "transliteration": "charesh",
+    "strong_numbers": [
+      "H2790"
+    ],
+    "default_english": "keep silent",
+    "alternatives": [],
+    "reason": "The man of understanding refrains from speaking.",
+    "source_examples": [
+      "Pro 11:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵרֵשׁ",
+    "transliteration": "cheresh",
+    "strong_numbers": [
+      "H2795"
+    ],
+    "default_english": "deaf",
+    "alternatives": [],
+    "reason": "The prohibition protects someone who cannot hear.",
+    "source_examples": [
+      "Lev 19:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲשֵׁכָה",
+    "transliteration": "chashekhah",
+    "strong_numbers": [
+      "H2825"
+    ],
+    "default_english": "darkness",
+    "alternatives": [],
+    "reason": "The darkness in which they walk follows a statement about lack of understanding.",
+    "source_examples": [
+      "Psa 82:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָמֵא",
+    "transliteration": "tame",
+    "strong_numbers": [
+      "H2930"
+    ],
+    "default_english": "make unclean",
+    "alternatives": [],
+    "reason": "The verb takes the camps as its object.",
+    "source_examples": [
+      "Num 5:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יֶלֶד",
+    "transliteration": "yeled",
+    "strong_numbers": [
+      "H3206"
+    ],
+    "default_english": "child",
+    "alternatives": [],
+    "reason": "The Hebrew uses a plural for the pregnant woman's offspring.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָרֵא",
+    "transliteration": "yare",
+    "strong_numbers": [
+      "H3372"
+    ],
+    "default_english": "fear",
+    "alternatives": [],
+    "reason": "God is the object of the command to fear.",
+    "source_examples": [
+      "Lev 19:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָשַׁר",
+    "transliteration": "yashar",
+    "strong_numbers": [
+      "H3474"
+    ],
+    "default_english": "make straight",
+    "alternatives": [],
+    "reason": "The verb describes the conduct pictured as a walk.",
+    "source_examples": [
+      "Pro 15:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָשָׁר",
+    "transliteration": "yashar",
+    "strong_numbers": [
+      "H3477"
+    ],
+    "default_english": "upright",
+    "alternatives": [],
+    "reason": "The plural adjective identifies those whose blessing lifts up a city.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּבֵד",
+    "transliteration": "kaved",
+    "strong_numbers": [
+      "H3513"
+    ],
+    "default_english": "honor",
+    "alternatives": [],
+    "reason": "The intensive imperative commands honor for father and mother.",
+    "source_examples": [
+      "Exo 20:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּלְאַיִם",
+    "transliteration": "kilayim",
+    "strong_numbers": [
+      "H3610"
+    ],
+    "default_english": "two kinds",
+    "alternatives": [],
+    "reason": "The word marks a forbidden mixture in breeding, sowing, and cloth.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּסִיל",
+    "transliteration": "kesil",
+    "strong_numbers": [
+      "H3684"
+    ],
+    "default_english": "foolish",
+    "alternatives": [],
+    "reason": "The term describes the man who despises his mother.",
+    "source_examples": [
+      "Pro 15:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֶּסֶף",
+    "transliteration": "kesef",
+    "strong_numbers": [
+      "H3701"
+    ],
+    "default_english": "silver",
+    "alternatives": [],
+    "reason": "The slave is called the owner's silver in the legal reason given.",
+    "source_examples": [
+      "Exo 21:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֵוִי",
+    "transliteration": "Levi",
+    "strong_numbers": [
+      "H3881"
+    ],
+    "default_english": "Levite",
+    "alternatives": [],
+    "reason": "The definite noun names the Levite among those entitled to eat.",
+    "source_examples": [
+      "Deu 14:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹט",
+    "transliteration": "mot",
+    "strong_numbers": [
+      "H4131"
+    ],
+    "default_english": "be shaken",
+    "alternatives": [],
+    "reason": "The foundations of the earth undergo the motion.",
+    "source_examples": [
+      "Psa 82:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹסָד",
+    "transliteration": "mosad",
+    "strong_numbers": [
+      "H4144"
+    ],
+    "default_english": "foundation",
+    "alternatives": [],
+    "reason": "The psalm speaks of all the foundations of the earth.",
+    "source_examples": [
+      "Psa 82:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחֲנֶה",
+    "transliteration": "machaneh",
+    "strong_numbers": [
+      "H4264"
+    ],
+    "default_english": "camp",
+    "alternatives": [],
+    "reason": "The people are to be sent outside the camp, and the camps are to remain clean.",
+    "source_examples": [
+      "Num 5:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָכַר",
+    "transliteration": "makhar",
+    "strong_numbers": [
+      "H4376"
+    ],
+    "default_english": "sell",
+    "alternatives": [],
+    "reason": "The passive form introduces the case of a Hebrew man or woman sold to another.",
+    "source_examples": [
+      "Deu 15:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְשׁוֹל",
+    "transliteration": "mikhshol",
+    "strong_numbers": [
+      "H4383"
+    ],
+    "default_english": "obstacle",
+    "alternatives": [],
+    "reason": "The object is placed in front of the blind.",
+    "source_examples": [
+      "Lev 19:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲשֵׂר",
+    "transliteration": "maaser",
+    "strong_numbers": [
+      "H4643"
+    ],
+    "default_english": "tithe",
+    "alternatives": [],
+    "reason": "The command refers to the whole tithe from the year's produce.",
+    "source_examples": [
+      "Deu 14:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָאַף",
+    "transliteration": "naaf",
+    "strong_numbers": [
+      "H5003"
+    ],
+    "default_english": "commit adultery",
+    "alternatives": [],
+    "reason": "This verb is the action prohibited by the short command.",
+    "source_examples": [
+      "Exo 20:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָקָה",
+    "transliteration": "naqah",
+    "strong_numbers": [
+      "H5352"
+    ],
+    "default_english": "leave unpunished",
+    "alternatives": [],
+    "reason": "The negated verb describes how the LORD will respond to misuse of his name.",
+    "source_examples": [
+      "Exo 20:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֶלָה",
+    "transliteration": "selah",
+    "strong_numbers": [
+      "H5542"
+    ],
+    "default_english": "Selah",
+    "alternatives": [],
+    "reason": "Preserve the source term after the question. Its function is uncertain.",
+    "source_examples": [
+      "Psa 82:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִבְרִי",
+    "transliteration": "ivri",
+    "strong_numbers": [
+      "H5680"
+    ],
+    "default_english": "Hebrew",
+    "alternatives": [],
+    "reason": "The verse uses masculine and feminine forms of the same designation.",
+    "source_examples": [
+      "Deu 15:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵד",
+    "transliteration": "ed",
+    "strong_numbers": [
+      "H5707"
+    ],
+    "default_english": "witness",
+    "alternatives": [],
+    "reason": "The noun describes the role of the one who testifies.",
+    "source_examples": [
+      "Exo 20:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵדָה",
+    "transliteration": "edah",
+    "strong_numbers": [
+      "H5712"
+    ],
+    "default_english": "assembly",
+    "alternatives": [],
+    "reason": "The psalm places God in the assembly.",
+    "source_examples": [
+      "Psa 82:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִוֵּר",
+    "transliteration": "ivver",
+    "strong_numbers": [
+      "H5787"
+    ],
+    "default_english": "blind",
+    "alternatives": [],
+    "reason": "The prohibition protects someone who cannot see.",
+    "source_examples": [
+      "Lev 19:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶלְיוֹן",
+    "transliteration": "elyon",
+    "strong_numbers": [
+      "H5945"
+    ],
+    "default_english": "Most High",
+    "alternatives": [],
+    "reason": "The adjective is used as a title in the phrase sons of the Most High.",
+    "source_examples": [
+      "Psa 82:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָנָה",
+    "transliteration": "anah",
+    "strong_numbers": [
+      "H6030"
+    ],
+    "default_english": "testify",
+    "alternatives": [],
+    "reason": "The context concerns a false witness against a neighbor.",
+    "source_examples": [
+      "Exo 20:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָנַשׁ",
+    "transliteration": "anash",
+    "strong_numbers": [
+      "H6064"
+    ],
+    "default_english": "fine",
+    "alternatives": [],
+    "reason": "The repeated verb demands a financial penalty.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָרַב",
+    "transliteration": "arav",
+    "strong_numbers": [
+      "H6148"
+    ],
+    "default_english": "guarantee a debt for",
+    "alternatives": [],
+    "reason": "The proverb warns about taking responsibility for a stranger's debt.",
+    "source_examples": [
+      "Pro 11:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשַׁק",
+    "transliteration": "ashaq",
+    "strong_numbers": [
+      "H6231"
+    ],
+    "default_english": "oppress",
+    "alternatives": [],
+    "reason": "The action against a neighbor is prohibited alongside robbery and withholding wages.",
+    "source_examples": [
+      "Lev 19:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּדָה",
+    "transliteration": "padah",
+    "strong_numbers": [
+      "H6299"
+    ],
+    "default_english": "redeem",
+    "alternatives": [],
+    "reason": "The verb describes a way in which the woman could have been freed.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּלִיל",
+    "transliteration": "palil",
+    "strong_numbers": [
+      "H6414"
+    ],
+    "default_english": "judge",
+    "alternatives": [
+      {
+        "english": "assessment",
+        "condition": "When the prepositional phrase specifies the basis of a payment and leaves the assessor unspecified."
+      }
+    ],
+    "reason": "The plural refers to the judicial measure for payment. An assessment is also a possible reading.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּעֻלָּה",
+    "transliteration": "peullah",
+    "strong_numbers": [
+      "H6468"
+    ],
+    "default_english": "wages",
+    "alternatives": [],
+    "reason": "The work payment belongs to the hired worker.",
+    "source_examples": [
+      "Lev 19:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֹדֶשׁ",
+    "transliteration": "qodesh",
+    "strong_numbers": [
+      "H6944"
+    ],
+    "default_english": "holy things",
+    "alternatives": [],
+    "reason": "The plural names things offered to the priest.",
+    "source_examples": [
+      "Num 5:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלַל",
+    "transliteration": "qalal",
+    "strong_numbers": [
+      "H7043"
+    ],
+    "default_english": "curse",
+    "alternatives": [],
+    "reason": "This is the action prohibited against the deaf.",
+    "source_examples": [
+      "Lev 19:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָבַע",
+    "transliteration": "rava",
+    "strong_numbers": [
+      "H7250"
+    ],
+    "default_english": "mate",
+    "alternatives": [],
+    "reason": "The causative form governs livestock in the ban on mixing kinds.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רוּם",
+    "transliteration": "rum",
+    "strong_numbers": [
+      "H7311"
+    ],
+    "default_english": "be lifted up",
+    "alternatives": [],
+    "reason": "A city's being lifted up is contrasted with being torn down.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֵיקָם",
+    "transliteration": "reqam",
+    "strong_numbers": [
+      "H7387"
+    ],
+    "default_english": "empty",
+    "alternatives": [],
+    "reason": "The freed worker is not to be sent away without provision.",
+    "source_examples": [
+      "Deu 15:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָצַח",
+    "transliteration": "ratsach",
+    "strong_numbers": [
+      "H7523"
+    ],
+    "default_english": "murder",
+    "alternatives": [],
+    "reason": "This verb is the action prohibited by the short command.",
+    "source_examples": [
+      "Exo 20:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאוֹל",
+    "transliteration": "Sheol",
+    "strong_numbers": [
+      "H7585"
+    ],
+    "default_english": "Sheol",
+    "alternatives": [],
+    "reason": "The proverb places Sheol below the upward path of life.",
+    "source_examples": [
+      "Pro 15:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁוְא",
+    "transliteration": "shav",
+    "strong_numbers": [
+      "H7723"
+    ],
+    "default_english": "falsehood",
+    "alternatives": [],
+    "reason": "The term qualifies lifting up the divine name and can also denote emptiness.",
+    "source_examples": [
+      "Exo 20:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחַת",
+    "transliteration": "shachat",
+    "strong_numbers": [
+      "H7843"
+    ],
+    "default_english": "destroy",
+    "alternatives": [],
+    "reason": "The object is the slave's injured eye.",
+    "source_examples": [
+      "Exo 21:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂכִיר",
+    "transliteration": "sakhir",
+    "strong_numbers": [
+      "H7916"
+    ],
+    "default_english": "hired worker",
+    "alternatives": [],
+    "reason": "The worker is named as the one owed wages.",
+    "source_examples": [
+      "Lev 19:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂכַל",
+    "transliteration": "sakhal",
+    "strong_numbers": [
+      "H7919"
+    ],
+    "default_english": "act prudently",
+    "alternatives": [],
+    "reason": "The participle describes the person for whom the path of life goes upward.",
+    "source_examples": [
+      "Pro 15:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁכַן",
+    "transliteration": "shakhan",
+    "strong_numbers": [
+      "H7931"
+    ],
+    "default_english": "dwell",
+    "alternatives": [],
+    "reason": "The LORD gives his presence among the camps as the reason for keeping them clean.",
+    "source_examples": [
+      "Num 5:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלַח",
+    "transliteration": "shalach",
+    "strong_numbers": [
+      "H7971"
+    ],
+    "default_english": "send away",
+    "alternatives": [],
+    "reason": "The verb describes sending a slave away free, or sending people outside the camp.",
+    "source_examples": [
+      "Exo 21:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׁם",
+    "transliteration": "shem",
+    "strong_numbers": [
+      "H8034"
+    ],
+    "default_english": "name",
+    "alternatives": [],
+    "reason": "The command identifies the name of the LORD as the object.",
+    "source_examples": [
+      "Exo 20:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁעַטְנֵז",
+    "transliteration": "shaatnez",
+    "strong_numbers": [
+      "H8162"
+    ],
+    "default_english": "mixed material",
+    "alternatives": [],
+    "reason": "The term qualifies clothing of two kinds. This verse does not name the fibers.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁפְחָה",
+    "transliteration": "shifchah",
+    "strong_numbers": [
+      "H8198"
+    ],
+    "default_english": "female slave",
+    "alternatives": [],
+    "reason": "The woman's lack of freedom explains the legal condition.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁקֶר",
+    "transliteration": "sheqer",
+    "strong_numbers": [
+      "H8267"
+    ],
+    "default_english": "false",
+    "alternatives": [],
+    "reason": "The noun of falsehood characterizes the witness.",
+    "source_examples": [
+      "Exo 20:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּבוּנָה",
+    "transliteration": "tevunah",
+    "strong_numbers": [
+      "H8394"
+    ],
+    "default_english": "understanding",
+    "alternatives": [],
+    "reason": "The proverb contrasts the man of understanding with the man who lacks heart.",
+    "source_examples": [
+      "Pro 11:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּחְבֻּלָה",
+    "transliteration": "tachbulah",
+    "strong_numbers": [
+      "H8458"
+    ],
+    "default_english": "guidance",
+    "alternatives": [],
+    "reason": "The absence of guidance is contrasted with many advisers.",
+    "source_examples": [
+      "Pro 11:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּקַע",
+    "transliteration": "taqa",
+    "strong_numbers": [
+      "H8628"
+    ],
+    "default_english": "strike",
+    "alternatives": [],
+    "reason": "The participle in this debt context refers to people who strike hands to give a guarantee.",
+    "source_examples": [
+      "Pro 11:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּרוּמָה",
+    "transliteration": "terumah",
+    "strong_numbers": [
+      "H8641"
+    ],
+    "default_english": "contribution",
+    "alternatives": [],
+    "reason": "The contribution is brought to the priest from the holy things.",
+    "source_examples": [
+      "Num 5:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּשׁוּעָה",
+    "transliteration": "teshuah",
+    "strong_numbers": [
+      "H8668"
+    ],
+    "default_english": "deliverance",
+    "alternatives": [],
+    "reason": "The proverb places deliverance with many advisers, opposite the fall of a people.",
+    "source_examples": [
+      "Pro 11:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָסֵר לֵב",
+    "transliteration": "chaser lev",
+    "strong_numbers": [
+      "H2638",
+      "H3820"
+    ],
+    "default_english": "lack heart",
+    "alternatives": [],
+    "reason": "The expression contrasts with understanding in Proverbs 11:12 and 15:21.",
+    "source_examples": [
+      "Pro 11:12",
+      "Pro 15:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁכָבָה זֶרַע",
+    "transliteration": "shikhvat zera",
+    "strong_numbers": [
+      "H7902",
+      "H2233"
+    ],
+    "default_english": "emission of seed",
+    "alternatives": [],
+    "reason": "The nouns qualify lying sexually and preserve the image of seed.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαβιόω",
+    "transliteration": "diabioo",
+    "default_english": "survive",
+    "alternatives": [],
+    "reason": "The verb describes remaining alive one day or two after the blow.",
+    "source_examples": [
+      "Swete 2 21:21"
+    ],
+    "source_forms": {
+      "Swete 2 21:21": [
+        "διαβιώσῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀργύριον",
+    "transliteration": "argyrion",
+    "default_english": "silver",
+    "alternatives": [],
+    "reason": "The legal reason calls the slave the owner's silver.",
+    "source_examples": [
+      "Swete 2 21:21"
+    ],
+    "source_forms": {
+      "Swete 2 21:21": [
+        "ἀργύριον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παιδίον",
+    "transliteration": "paidion",
+    "default_english": "child",
+    "alternatives": [],
+    "reason": "The child is the offspring that comes out after the woman is struck.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "παιδίον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζημιόω",
+    "transliteration": "zemioo",
+    "default_english": "pay a fine",
+    "alternatives": [
+      {
+        "english": "be fined",
+        "condition": "When the passive makes the person who owes the fine its subject."
+      }
+    ],
+    "reason": "The legal passive requires payment. The amount is set in the following clause.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "ζημιωθήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιζήμιος",
+    "transliteration": "epizemios",
+    "default_english": "liable to a fine",
+    "alternatives": [],
+    "reason": "The word reinforces the related verb that requires the fine.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "ἐπιζήμιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀξίωμα",
+    "transliteration": "axioma",
+    "default_english": "valuation",
+    "alternatives": [],
+    "reason": "The phrase describes how the payment is assessed. The person doing the assessment is unstated.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "ἀξιώματος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκέτης",
+    "transliteration": "oiketes",
+    "default_english": "male slave",
+    "alternatives": [],
+    "reason": "The man in this household role is sent away free after the injury.",
+    "source_examples": [
+      "Swete 2 21:26"
+    ],
+    "source_forms": {
+      "Swete 2 21:26": [
+        "οἰκέτου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεράπαινα",
+    "transliteration": "therapaina",
+    "default_english": "female slave",
+    "alternatives": [],
+    "reason": "The woman in this household role is sent away free after the injury.",
+    "source_examples": [
+      "Swete 2 21:26"
+    ],
+    "source_forms": {
+      "Swete 2 21:26": [
+        "θεραπαίνης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτυφλόω",
+    "transliteration": "ektyphloo",
+    "default_english": "blind",
+    "alternatives": [],
+    "reason": "The verb gives the result of striking the eye.",
+    "source_examples": [
+      "Swete 2 21:26"
+    ],
+    "source_forms": {
+      "Swete 2 21:26": [
+        "ἐκτυφλώσῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαποστέλλω",
+    "transliteration": "exapostello",
+    "default_english": "send away",
+    "alternatives": [],
+    "reason": "The owner is to send the injured slave away free.",
+    "source_examples": [
+      "Swete 2 21:26"
+    ],
+    "source_forms": {
+      "Swete 2 21:26": [
+        "ἐξαποστελεῖ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκκόπτω",
+    "transliteration": "ekkopto",
+    "default_english": "knock out",
+    "alternatives": [],
+    "reason": "The verb describes the loss of a tooth that triggers release.",
+    "source_examples": [
+      "Swete 2 21:27"
+    ],
+    "source_forms": {
+      "Swete 2 21:27": [
+        "ἐκκόψῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָרָה",
+    "transliteration": "harah",
+    "strong_numbers": [
+      "H2030"
+    ],
+    "default_english": "pregnant",
+    "alternatives": [],
+    "reason": "The condition concerns a woman with a child in the womb.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָגַף",
+    "transliteration": "nagaf",
+    "strong_numbers": [
+      "H5062"
+    ],
+    "default_english": "strike",
+    "alternatives": [],
+    "reason": "The action by the men causes the children to come out.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָכָה",
+    "transliteration": "nakhah",
+    "strong_numbers": [
+      "H5221"
+    ],
+    "default_english": "strike",
+    "alternatives": [],
+    "reason": "The action damages the slave's eye.",
+    "source_examples": [
+      "Exo 21:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָצָה",
+    "transliteration": "natsah",
+    "strong_numbers": [
+      "H5327"
+    ],
+    "default_english": "fight",
+    "alternatives": [],
+    "reason": "The men fight each other when the pregnant woman is struck.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָצַב",
+    "transliteration": "natsav",
+    "strong_numbers": [
+      "H5324"
+    ],
+    "default_english": "take a stand",
+    "alternatives": [],
+    "reason": "God takes his stand in the assembly and judges there.",
+    "source_examples": [
+      "Psa 82:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂמַח",
+    "transliteration": "samach",
+    "strong_numbers": [
+      "H8055"
+    ],
+    "default_english": "give joy",
+    "alternatives": [],
+    "reason": "The wise son is the cause of the father's joy.",
+    "source_examples": [
+      "Pro 15:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂמְחָה",
+    "transliteration": "simchah",
+    "strong_numbers": [
+      "H8057"
+    ],
+    "default_english": "joy",
+    "alternatives": [],
+    "reason": "The noun describes the delight someone takes in folly.",
+    "source_examples": [
+      "Pro 15:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάχομαι",
+    "transliteration": "machomai",
+    "default_english": "fight",
+    "alternatives": [],
+    "reason": "The reciprocal action is between the two men.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "μάχωνται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατάσσω",
+    "transliteration": "patasso",
+    "default_english": "strike",
+    "alternatives": [],
+    "reason": "The men strike the woman during their fight.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "πατάξωσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιβάλλω",
+    "transliteration": "epiballo",
+    "default_english": "impose",
+    "alternatives": [],
+    "reason": "The woman’s husband sets the amount to be paid.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "ἐπιβάλῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶלֶף",
+    "transliteration": "elef",
+    "strong_numbers": [
+      "H0505"
+    ],
+    "default_english": "thousand",
+    "alternatives": [],
+    "reason": "The verse has a plural numeral without a counted noun.",
+    "source_examples": [
+      "Exo 20:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרַךְ",
+    "transliteration": "arakh",
+    "strong_numbers": [
+      "H0748"
+    ],
+    "default_english": "be long",
+    "alternatives": [],
+    "reason": "The subject is days. The expression pictures living a long time.",
+    "source_examples": [
+      "Exo 20:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּגֶד",
+    "transliteration": "beged",
+    "strong_numbers": [
+      "H0899"
+    ],
+    "default_english": "garment",
+    "alternatives": [],
+    "reason": "The law describes clothing of two kinds of material.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָצָא",
+    "transliteration": "yatsa",
+    "strong_numbers": [
+      "H3318"
+    ],
+    "default_english": "come out",
+    "alternatives": [
+      {
+        "english": "bring out",
+        "condition": "When a causative form has an object that someone brings out, as with the tithe."
+      }
+    ],
+    "reason": "The verb describes the children coming out after the strike.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָפַל",
+    "transliteration": "nafal",
+    "strong_numbers": [
+      "H5307"
+    ],
+    "default_english": "fall",
+    "alternatives": [
+      {
+        "english": "knock out",
+        "condition": "When the causative describes causing a tooth to fall out by force."
+      }
+    ],
+    "reason": "The proverb pictures a people falling when guidance is absent.",
+    "source_examples": [
+      "Pro 11:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "סוּר",
+    "transliteration": "sur",
+    "strong_numbers": [
+      "H5493"
+    ],
+    "default_english": "turn away",
+    "alternatives": [],
+    "reason": "The purpose clause describes turning away from Sheol.",
+    "source_examples": [
+      "Pro 15:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָלָה",
+    "transliteration": "alah",
+    "strong_numbers": [
+      "H5927"
+    ],
+    "default_english": "go up",
+    "alternatives": [
+      {
+        "english": "come upon",
+        "condition": "When the verb and its preposition describe a garment going on the wearer."
+      }
+    ],
+    "reason": "The clause pictures a garment coming upon the wearer.",
+    "source_examples": [
+      "Lev 19:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵת",
+    "transliteration": "et",
+    "strong_numbers": [
+      "H6256"
+    ],
+    "default_english": "time",
+    "alternatives": [],
+    "reason": "The verse describes a word spoken at its time.",
+    "source_examples": [
+      "Pro 15:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּה",
+    "transliteration": "peh",
+    "strong_numbers": [
+      "H6310"
+    ],
+    "default_english": "mouth",
+    "alternatives": [],
+    "reason": "Keep the body part that pictures the speaker's words.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶרֶת",
+    "transliteration": "qeret",
+    "strong_numbers": [
+      "H7176"
+    ],
+    "default_english": "city",
+    "alternatives": [],
+    "reason": "The proverb pictures a settlement being lifted up or torn down.",
+    "source_examples": [
+      "Pro 11:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַע",
+    "transliteration": "ra",
+    "strong_numbers": [
+      "H7451"
+    ],
+    "default_english": "harm",
+    "alternatives": [],
+    "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
+    "source_examples": [
+      "Pro 11:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂבֵעַ",
+    "transliteration": "savea",
+    "strong_numbers": [
+      "H7646"
+    ],
+    "default_english": "be satisfied",
+    "alternatives": [],
+    "reason": "Eating precedes being satisfied.",
+    "source_examples": [
+      "Deu 14:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁית",
+    "transliteration": "shit",
+    "strong_numbers": [
+      "H7896"
+    ],
+    "default_english": "impose",
+    "alternatives": [],
+    "reason": "The husband imposes the payment on the unnamed payer.",
+    "source_examples": [
+      "Exo 21:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁכַב",
+    "transliteration": "shakhav",
+    "strong_numbers": [
+      "H7901"
+    ],
+    "default_english": "lie",
+    "alternatives": [],
+    "reason": "The condition describes a man lying with a woman and specifies an emission of seed.",
+    "source_examples": [
+      "Lev 19:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּבוּאָה",
+    "transliteration": "tevuah",
+    "strong_numbers": [
+      "H8393"
+    ],
+    "default_english": "produce",
+    "alternatives": [],
+    "reason": "The tithe comes from what was produced that year.",
+    "source_examples": [
+      "Deu 14:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γαστήρ",
+    "transliteration": "gaster",
+    "default_english": "womb",
+    "alternatives": [],
+    "reason": "The expression describes a pregnancy. The next clause names the woman's child.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "γαστρὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξέρχομαι",
+    "transliteration": "exerchomai",
+    "default_english": "come out",
+    "alternatives": [],
+    "reason": "The woman's child is the subject of coming out.",
+    "source_examples": [
+      "Swete 2 21:22"
+    ],
+    "source_forms": {
+      "Swete 2 21:22": [
+        "ἐξέλθῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δίδωμι",
+    "transliteration": "didomi",
+    "default_english": "give",
+    "alternatives": [
+      {
+        "english": "pay",
+        "condition": "When an assessed fine is the payment in view."
+      }
+    ],
+    "reason": "The law gives life in exchange for life.",
+    "source_examples": [
+      "Swete 2 21:23"
+    ],
+    "source_forms": {
+      "Swete 2 21:23": [
+        "δώσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀφθαλμός",
+    "transliteration": "ophthalmos",
+    "default_english": "eye",
+    "alternatives": [],
+    "reason": "The paired injuries include an eye in exchange for an eye.",
+    "source_examples": [
+      "Swete 2 21:24"
+    ],
+    "source_forms": {
+      "Swete 2 21:24": [
+        "ὀφθαλμὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀδούς",
+    "transliteration": "odous",
+    "default_english": "tooth",
+    "alternatives": [],
+    "reason": "The paired injuries include a tooth in exchange for a tooth.",
+    "source_examples": [
+      "Swete 2 21:24"
+    ],
+    "source_forms": {
+      "Swete 2 21:24": [
+        "ὀδόντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πούς",
+    "transliteration": "pous",
+    "default_english": "foot",
+    "alternatives": [],
+    "reason": "The paired injuries include a foot in exchange for a foot.",
+    "source_examples": [
+      "Swete 2 21:24"
+    ],
+    "source_forms": {
+      "Swete 2 21:24": [
+        "πόδα"
       ]
     },
     "status": "draft"

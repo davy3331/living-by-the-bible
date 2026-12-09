@@ -46,7 +46,11 @@ def test_record(citation, occurrence=1, status="draft"):
 def make_project(project):
     shutil.copytree(ROOT / "data/curated", project / "data/curated")
     shutil.copytree(ROOT / "data/canon", project / "data/canon")
-    return project / "data/curated/translation/records/test.json"
+    # Start without the committed pilot records so that each test controls the records.
+    records = project / "data/curated/translation/records"
+    for path in records.glob("*.json"):
+        path.write_text("[]\n", encoding="utf-8")
+    return records / "test.json"
 
 
 def ask(project, database, case, *flags):

@@ -1,0 +1,977 @@
+[
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "aad31e6abffbd7534154df145980af469681efebde2acb9c6cb397f2ef6e5c81",
+    "english": "But if he survives one day or two, he shall not be avenged, for he is his silver.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "His silver means the slave represents the owner’s property."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine he continues the case in 21:20, which names either a male or a female slave."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The singular passive leaves the agent of vengeance unstated. Brenton interprets the affected party as the master. The Greek repeats the passive verb from 21:20 and gives no noun for its subject here."
+      },
+      {
+        "kind": "term exception",
+        "text": "Be avenged expresses the passive of ἐκδικέω. The subject receives the vengeance."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "fff905e0e0c44b68e0558adbab52ad79304c1de8b2d21836bd20cff078c8d7a3",
+    "english": "But if two men fight and strike a woman who has [a child] in [her] womb, and her child comes out unformed, he shall surely be fined. As much as the woman’s husband imposes, he shall pay according to a valuation.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "WEB Catholic has the parallel Hebrew law at this label. Its harm condition has no matching clause in the Greek formation condition. Brenton provides the aligned comparison."
+      },
+      {
+        "kind": "hard reading",
+        "reference_edition": "eng-Brenton",
+        "text": "Brenton supports valuation. The phrase μετὰ ἀξιώματος modifies the payment verb δώσει after the husband sets the amount. The related adjective ἐπιζήμιον and the passive verb ζημιωθήσεται together emphasize the fine."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The verbs for fighting and striking are plural. The fine and payment use singular verbs with no named payer. The Greek leaves the basis and the assessor of the valuation unstated, and it gives no criterion for deciding when the child is formed."
+      },
+      {
+        "kind": "original image",
+        "text": "Having [a child] in [her] womb is the expression for being pregnant."
+      },
+      {
+        "kind": "term exception",
+        "text": "Husband renders ἀνήρ because the text specifies his relation to the woman. Be fined preserves the passive of ζημιόω. Pay renders δίδωμι because an assessed fine is due."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "aaef26d9e1ee3184aa7d25e4bb908dd42cbea556a18f3556001f0063cc10111e",
+    "english": "But if [the child] was formed, he shall give a life in exchange for a life,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "WEB Catholic has the parallel Hebrew law at this label. Its harm condition has no matching clause in the Greek formation condition. Brenton provides the aligned comparison."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "30ce0f9158ed183769aa712dea93896481ec13df444d0ba6d45b7384646a6631",
+    "english": "an eye in exchange for an eye, a tooth in exchange for a tooth, a hand in exchange for a hand, a foot in exchange for a foot,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "71627f4cd62868b4beb203644e2766ccb5d91ce370d2c5356714eb79e7ae9804",
+    "english": "a burn in exchange for a burn, a wound in exchange for a wound, a bruise in exchange for a bruise.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "c4cc3336e6ff8ce26d537931d5bd1c1a86ab54052fe96d9ddc7924bbbed702c1",
+    "english": "And if someone strikes the eye of his male slave or the eye of his female slave and blinds [it], he shall send them away free in exchange for their eye.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The indefinite someone applies to an owner of either sex. The Greek plural them and their covers either slave named in the condition."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/02.Exodus.txt",
+    "source_book": "2",
+    "source_chapter": "21",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "144b88dc022aa28fb63fb6abf4cf85ce0be2fa375c9115bcb655d7e91ea12dc2",
+    "english": "But if he knocks out the tooth of the male slave or the tooth of his female slave, he shall send them away free in exchange for their tooth.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine he continues the hypothetical owner of either sex. The Greek plural them and their covers either slave named in the condition, and the possessive in the condition appears only with the female slave."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "66b620ed1c9b02e6668a2759f47724a955f5824dfa74adfec121e67cd05b8f79",
+    "english": "but showing faithful kindness to thousands, to [those] who love me and to [those] who keep my commandments.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "The Hebrew gives no counted noun for thousands. Each phrase begins with to, and the relation of thousands to the following descriptions is implicit."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine plural descriptions include all who love the LORD and keep his commandments, regardless of sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "Showing renders עָשָׂה with faithful kindness as its object. The participle describes how the LORD acts toward these groups."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "55a13420b68606281539d047bdb42ae398ae32e69f05ddfb331bb15b448b18d8",
+    "english": "You shall not lift up the name of the LORD your God for falsehood, for the LORD will not leave unpunished [the one] who lifts up his name for falsehood.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "Lifting the name of the LORD is using or invoking his name."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The word שָׁוְא can refer to falsehood or to something empty or worthless."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address and the masculine relative clause apply regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "8249057bd776f3370e6d68f496aff6b71e738981c37c871809d0f6a394bf7d0c",
+    "english": "Remember the Sabbath day, to make it holy.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f2f12e69500e63dabb230acb58487bbe79cdcfc9088480a506260a6772c3d456",
+    "english": "Six days you shall work, and you shall do all your work.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "23d822de5b7380ab68070bb944f29d94c0d2d660786002b935e76bc2a25cddef",
+    "english": "But the seventh day [is] a Sabbath to the LORD your God. You shall do no work, you and your son and your daughter, your male slave and your female slave, and your livestock and your resident foreigner who [is] within your gates.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The gates mark the boundary of the community where the resident foreigner lives."
+      },
+      {
+        "kind": "term exception",
+        "text": "The context presents the male and female servants as dependents under household authority. The translation uses the slavery alternatives for עֶבֶד and אָמָה."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command. The masculine form for a resident foreigner applies to resident foreigners of either sex. Son, daughter, male slave and female slave name distinct roles."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "b933510b32318dc9a5843a8ef28122ce8a297b3aa7bce4485316e5d0525b5b69",
+    "english": "For [in] six days the LORD made the heavens and the earth, the sea and all that [is] in them, and he rested on the seventh day. Therefore the LORD blessed the Sabbath day and made it holy.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "Made is the alternative of עָשָׂה for producing something."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "624aec6103b0e329b4cb6fde172a3de1cecdd4bd368ba886c9e6260467ab631b",
+    "english": "Honor your father and your mother so that your days may be long on the land that the LORD your God gives you.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "Long days on the land means a long life there."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "133856b9b20b1b99093d40b02cc622fd1b5cf9897d72d051a2f22aab34dfc228",
+    "english": "You shall not murder.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "4761536884563aa9178d62d080f6feb866674e8201d41f7c9f772ed7ee5a999a",
+    "english": "You shall not commit adultery.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "b67076c95259b73d2f687ecf19c1d196d8d0a7ba862ac7e248e080739ad0df62",
+    "english": "You shall not steal.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "48a1565228de72de452feb045e41429e5917d7644590579960a93ca454df050b",
+    "english": "Do not testify against your neighbor [as] a false witness.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine address, neighbor and false witness all apply regardless of sex."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The expression can describe a false witness or false testimony. The English follows the glossary’s witness default."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "20",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "01d57dde826be4d90dd1d2f33f5bec96e69e28b69ea1482e7fafe6c6333f9438",
+    "english": "Do not covet your neighbor’s house. Do not covet your neighbor’s wife or his male slave or his female slave or his ox or his donkey or anything that [belongs] to your neighbor.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "Wife renders אִשָּׁה with an explicit marital relation. Slave renders עֶבֶד and אָמָה in the list of household dependents under the owner’s authority."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine address and the term neighbor are generic. Wife, male slave and female slave name particular roles."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "59819daa6a4a0d89386a81b3af64ced7155e8644a399b71f455b37b654ed178c",
+    "english": "But if he survives a day or two days, he shall not be avenged, for he [is] his silver.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The slave is called the owner’s silver, which expresses ownership."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine he continues the case in 21:20, which names either a male or a female slave."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The passive leaves the agent of vengeance unstated. Its subject refers back to the slave in the preceding condition. His silver refers to the owner's silver."
+      },
+      {
+        "kind": "term exception",
+        "text": "Be avenged expresses the passive of נָקַם. Survive renders stand in the case of a slave who remains alive after the blow in 21:20."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c",
+    "english": "And if men fight and strike a pregnant woman and her children come out, but there is no harm, he shall surely be fined as the woman’s husband imposes on him, and he shall pay according to an assessment.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "The strike and fight use plural verbs. The fine and payment use singular verbs with no named payer. In בִּפְלִלִים, the plural noun permits judges or judicial assessments. The preposition can express oversight by the judges or the standard used for payment. This phrase follows the payment verb and comes after the husband sets the amount. The English follows the corpus gloss, which expresses the assessment as a whole, and leaves the assessor unnamed. The Hebrew says children and leaves the scope of harm unstated."
+      },
+      {
+        "kind": "term exception",
+        "text": "Husband renders בַּעַל because of the relationship to the woman. Assessment renders פָּלִיל because the final phrase specifies the basis on which the payment is made."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435",
+    "english": "But if there is harm, you shall give a life in place of a life,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "As in the preceding group, the Hebrew does not say explicitly who suffers the harm."
+      },
+      {
+        "kind": "generic person",
+        "text": "The masculine singular address applies to anyone subject to the command."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "2b364e8b0f8966054f273184758c90945f8a6bd4c3faeb92eabd49b7f5fb5a00",
+    "english": "an eye in place of an eye, a tooth in place of a tooth, a hand in place of a hand, a foot in place of a foot,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "95b5264ae85a7b0cafa972149a867a6caaa9c4bf3deb0261d549609230cf9393",
+    "english": "a burn in place of a burn, a wound in place of a wound, a bruise in place of a bruise.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "eeebc7579c6c2244a24e53c8c0c2d0e181b80999714f891e4ea2b00c03b970ba",
+    "english": "And if a man strikes the eye of his male slave or the eye of his female slave and destroys it, he shall send him away free in place of his eye.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "Slave renders עֶבֶד and אָמָה because the law provides for release from slavery."
+      },
+      {
+        "kind": "generic person",
+        "text": "Man and the masculine subject refer to a slave owner of either sex. The masculine pronouns for the freed slave cover either slave named in the condition."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Exo",
+    "source_chapter": "21",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "9b8b2fb7e91c25a470a450cf416db7d0df6fdf4d4d97289f36ef0b78d8d4a894",
+    "english": "And if he knocks out the tooth of his male slave or the tooth of his female slave, he shall send him away free in place of his tooth.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine subject continues the hypothetical owner of either sex. The masculine pronouns for the freed slave cover either slave named in the condition."
+      },
+      {
+        "kind": "term exception",
+        "text": "Slave renders עֶבֶד and אָמָה because the law provides release from slavery. Knock out renders the causative of נָפַל with a tooth as its object."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Codex (gpt-6.2-sol), S14 B4",
+      "date": "2026-12-09"
+    },
+    "review_status": "in review",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  }
+]

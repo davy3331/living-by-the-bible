@@ -81,7 +81,7 @@ Code is MIT. Project documentation and curated data are CC BY 4.0. The project t
 
 ## Project translation (in progress)
 
-P0 defines the [style guide](docs/translation-style.md), [term glossary](data/curated/translation/glossary.json), and [record checks](docs/schema.md#project-translation-records). The [pilot list](data/curated/translation/pilot.json) identifies the source groups to translate. The default reading shows the project translation when all displayed verses in a passage or surrounding-verses block have matching records. It labels the translation and notes `AI INFERENCE` and shows the review status and CC BY-SA 4.0 license. Contributors can download the three [pinned comparison editions](docs/sources.md#english-translation-references) with `livingbible fetch --translation-references`.
+P0 defines the [style guide](docs/translation-style.md), [term glossary](data/curated/translation/glossary.json), and [record checks](docs/schema.md#project-translation-records). The [pilot list](data/curated/translation/pilot.json) identifies the source groups to translate. All 409 pilot groups now have a project translation with the review status `in review`; the final independent review is still open (see the [pilot report](docs/translation-pilot-report.md)). The default reading shows the project translation when all displayed verses in a passage or surrounding-verses block have matching records. It labels the translation and notes `AI INFERENCE` and shows the review status and CC BY-SA 4.0 license. Contributors can download the three [pinned comparison editions](docs/sources.md#english-translation-references) with `livingbible fetch --translation-references`.
 
 ## Development
 
