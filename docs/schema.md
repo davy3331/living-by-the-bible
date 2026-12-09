@@ -65,3 +65,27 @@ The matrix reports local text availability for each of the 73 books. Each file l
 ## Fixtures and verification
 
 The [fixture manifest](../data/fixtures/manifest.json) identifies byte ranges from the pinned files. The [fixture attribution](../data/fixtures/README.md) gives source credits and processing details. Offline fixture tests require only the repository. When the raw cache is present, tests compare fixture bytes with their original ranges, run the documented import and coverage commands in a temporary project root, and compare the results with the S1 audit and checked-in matrix.
+
+## Project translation records
+
+`data/curated/translation/records/` contains one UTF-8 JSON array per source book or group of records. Each object describes one original text group. P0 provides an empty array. `livingbible.translation.load_records(root)` reads local files in filename order and yields each record with its file location. The loader and checks run offline and open the corpus database in read-only mode.
+
+| Required field | Value |
+| --- | --- |
+| `source_id`, `source_path`, `source_book`, `source_chapter`, `source_verse` | Source ID, locked file path, and exact string book, chapter, and verse labels from `verses`. Use strings even when labels contain only digits. |
+| `source_occurrence` | Positive integer starting at 1. Count only groups with the same five source labels, in the order they occur in the original file. A group with unique labels has occurrence 1. |
+| `source_revision`, `content_hash` | Original repository commit and stored SHA-256 from the `revision` and `content_hash` columns of the same `verses` row. The hash is computed from the UTF-8 bytes of the stored original text. |
+| `english` | Nonempty English translation of the same source group. |
+| `notes` | Array of objects with `kind` and nonempty `text`. A hard reading also requires `reference_edition`, an ID in this record's verified comparisons. All translation notes carry the AI INFERENCE authority label. |
+| `references_compared` | Array of objects with `edition_id` and `sha256`. These values identify the exact gated USFM archive in `sources.lock.json`. Record the editions actually compared. Use a coverage note to explain an unavailable or unaligned second reference. |
+| `translator` | Object with a nonempty `agent` and a valid `date` in `YYYY-MM-DD` format. |
+| `review_status` | `draft`, `in review`, or `reviewed`. |
+| `label`, `kind`, `license` | `AI INFERENCE`, `project translation`, `CC BY-SA 4.0`. |
+
+The record key is the five source labels plus `source_occurrence`. The original hash confirms the exact group for that key. The check uses database order only to sort groups with identical labels in the full import. A fixture may omit earlier groups. The [occurrence index](../data/curated/translation/source-occurrences.json) lists the original hashes in order for each repeated label in the pinned full corpus, so a fixture can resolve a record by the original occurrence and hash. A fixture can verify repeated identical text only when it contains all copies of that hash for the label. The full-corpus test checks the index against the pinned database. Rebuild the index from the new full import if the corpus pins change.
+
+Allowed note kinds are `hard reading`, `original image`, `generic person`, `term exception`, `reference coverage`, `textual uncertainty`, and `unit or name`. See the [style guide](translation-style.md) for their use.
+
+`check-data` checks required fields, duplicate source groups, edition IDs and archive hashes, and the project name rule. It checks the row labels, original hash, and divine name when the database is present. TAHOT stores word references and text types in SQLite but leaves Strong numbers in the source file. The check uses those keys to join to the Strong column of the checksum-verified TAHOT file or the verified TAHOT fixture extracts. The `H3068` family requires the whole word `LORD`. When `H3069` is next to Adonai in either order, the check requires `Lord GOD`. A standalone `H3069` requires `GOD` outside that compound title.
+
+For each present and verified reference archive, the copy check compares English verse text after removing USFM markup and notes, folding case and normalizing punctuation and whitespace. A match anywhere in an edition is reported for a text longer than eight words. This includes editions the record did not list. When an archive is missing, `check-data` reports the edition on standard error and continues with record metadata, pinned comparison hashes, and any available archives. The copy check measures exact normalized verse matches and cannot establish that a rendering is independent.

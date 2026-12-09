@@ -1,5 +1,7 @@
 # Plan and workload estimate: a project English translation (round 5)
 
+**P0 status (2026-12-09).** Style, glossary, record format, reference-edition gate and offline checks are implemented. The glossary has 457 entries for the fixed core and curated passages, including the round-two corpus-word audit. The production record set is empty. P1 is pending.
+
 **Status:** P0 and P1 approved by the owner (round 6, 2026-12-09). P2 and P3 are decided after the measured P1 cost.
 **Anchor:** `bible-north-star.md` version 1.6, section 5 ("English reading layer"), NS-1, NS-2, NS-3, NS-8, section 8 (language standard).
 

@@ -1,0 +1,80 @@
+[
+  {
+    "edition_id": "eng-web-c",
+    "fixture": "eng-web-c.usfm",
+    "source_url": "https://harmony.cx/Scriptures/eng-web-c_usfm.zip",
+    "archive_sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b",
+    "archive_member": "70-MATeng-web-c.usfm",
+    "member_sha256": "be8a4a0f73e6081175bca58f1bcb8c63b6917fe6ab399137db443df1a505f925",
+    "ranges": [
+      {
+        "offset": 0,
+        "length": 50
+      },
+      {
+        "offset": 190,
+        "length": 1007
+      }
+    ],
+    "length": 1057,
+    "sha256": "f3e45af6fffc5daa52268982d7dd3a3235146f7893767d5530fd646392ddd699",
+    "book": "MAT",
+    "chapter": "1",
+    "verses": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "edition_id": "bsb",
+    "fixture": "bsb.usfm",
+    "source_url": "https://bereanbible.com/bsb_usfm.zip",
+    "archive_sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d",
+    "archive_member": "ZEC.usfm",
+    "member_sha256": "9dba1e1aa1445e84f209abc2f8beeafccaff016d26da994fec41874ac5844d55",
+    "ranges": [
+      {
+        "offset": 0,
+        "length": 38
+      },
+      {
+        "offset": 30158,
+        "length": 411
+      }
+    ],
+    "length": 449,
+    "sha256": "0dea0006b6f6077366bff0667dff32fc18dd7bc715a45ae0106c1e7571eb726b",
+    "book": "ZEC",
+    "chapter": "12",
+    "verses": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "edition_id": "eng-Brenton",
+    "fixture": "eng-Brenton.usfm",
+    "source_url": "https://harmony.cx/Scriptures/eng-Brenton_usfm.zip",
+    "archive_sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0",
+    "archive_member": "02-GENeng-Brenton.usfm",
+    "member_sha256": "e2a893272a94fafd20a0efdc7fda0e0c72a2d623ac9d40ca5fd8d29f7d06035a",
+    "ranges": [
+      {
+        "offset": 0,
+        "length": 38
+      },
+      {
+        "offset": 107,
+        "length": 205
+      }
+    ],
+    "length": 243,
+    "sha256": "c7c9fcfa43d0f833b8d7d3a71be6c45928b19a3ce82a721f6786bc70dbf974ec",
+    "book": "GEN",
+    "chapter": "1",
+    "verses": [
+      "1",
+      "2"
+    ]
+  }
+]

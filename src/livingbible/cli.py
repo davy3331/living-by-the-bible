@@ -173,12 +173,16 @@ def _check_data(args):
     from .checkdata import check_data
 
     database = args.db or args.project_root / "data" / "corpus.sqlite"
+    notices = []
     with no_network():
-        problems, corpus_available = check_data(args.project_root, database)
+        problems, corpus_available = check_data(args.project_root, database, notices=notices)
+    for notice in notices:
+        print(notice, file=sys.stderr)
     for problem in problems:
         print(problem)
     if not corpus_available:
-        print("Corpus not available: passage resolution was not checked.")
+        print("Corpus not available: passage resolution was not checked. "
+              "Translation rows, original hashes, and divine names were not checked.")
     return int(bool(problems))
 
 
@@ -213,8 +217,11 @@ def main(argv=None):
                                      "original-language Scripture and Catholic teaching.")
     commands = parser.add_subparsers(dest="command", required=True)
     fetch_parser = commands.add_parser("fetch", help="Download and verify the pinned source files (uses network).")
-    fetch_parser.add_argument("--audit-doctrine", action="store_true",
-                              help="Audit the official doctrine pages instead of downloading corpus files.")
+    fetch_mode = fetch_parser.add_mutually_exclusive_group()
+    fetch_mode.add_argument("--translation-references", action="store_true",
+                            help="Download the pinned English translation references only.")
+    fetch_mode.add_argument("--audit-doctrine", action="store_true",
+                            help="Audit the official doctrine pages instead of downloading corpus files.")
     import_parser = commands.add_parser("import", help="Import the pinned text files into SQLite.")
     check_parser = commands.add_parser("check-data", help="Check curated data and resolve passages if a corpus exists.")
     ask = commands.add_parser("ask", help="Print a Scripture reading for a question.")
@@ -270,7 +277,7 @@ def main(argv=None):
     try:
         if args.audit_doctrine:
             return audit_doctrine(args.project_root)
-        paths = fetch(args.project_root)
+        paths = fetch(args.project_root, translation_references=args.translation_references)
     except (OSError, ValueError) as exc:
         print(f"Fetch failed. {exc}", file=sys.stderr)
         return 1

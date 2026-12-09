@@ -206,3 +206,63 @@ The official pages below were inspected directly. The lock records them as refer
 | Nova Vulgata | The official Latin index identifies the second typical edition and links to both testaments. [Official index](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_index_lt.html) |
 
 BHS, BHQ, the Dead Sea Scrolls, UBS6, Nestle–Aland, and the Göttingen Septuagint have the status `not consulted / unavailable` for this audit. The three local sources contain original-language text and some lexical glosses. The MVP has no full English Bible dataset.
+
+## English translation references
+
+On 2026-12-09, `livingbible fetch --translation-references` downloaded and verified all three USFM archives in `data/raw/translation-references/`. The [source lock](../sources.lock.json) records each exact URL, archive SHA-256, license evidence and attribution under `translation_references`. The primary eBible.org archive host returned HTTP 403 during verification. Both eBible downloads use `harmony.cx`, a site operated by the same distributor, and retain the requested edition IDs. These files are local translation references. The corpus import and CLI reading do not use them. [Distributor site information](https://harmony.cx/about.php)
+
+- **WEB Catholic (`eng-web-c`).** The archive's `copr.htm` dedicates the text to the public domain and identifies “World English Bible” as an eBible.org trademark. The edition page gives the same terms. The archive preface and Genesis 2:4 distinguish this edition's use of `LORD` from the Classic edition, and note the use of `GOD` where applicable. [Edition and license](https://harmony.cx/details.php?id=eng-web-c)
+- **Berean Standard Bible (`bsb`).** The publisher's download page identifies the USFM archive, which has 66 book files with BSB headers and no separate license file. The publisher's terms link to the CC0 1.0 dedication, effective April 30, 2023, and explicitly cover downloads from BereanBible.com. The Genesis 2:4 footnote identifies capital `LORD` and `GOD` as the forms for the divine name. Genesis 2:4 and Exodus 3:15 use `LORD`. Ezekiel 2:4 uses `Lord GOD`. [Download page](https://berean.bible/downloads.htm) · [Publisher terms](https://berean.bible/terms.htm)
+- **Brenton (`eng-Brenton`).** The archive's `copr.htm` identifies Sir Lancelot Charles Lee Brenton, publication in 1851, and public domain status. The distributor's edition page confirms these facts. [Edition and license](https://harmony.cx/details.php?id=eng-Brenton)
+
+### Book lists in the downloaded archives
+
+These are USFM book IDs from `\id` headers in files containing verses, in archive order. Introductory and other non-book material is excluded. `ESG` is Greek Esther and `DAG` is Greek Daniel in the eBible files.
+
+**WEB Catholic (73 books)**
+
+```text
+GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH JOB PSA
+PRO ECC SNG ISA JER LAM EZK HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC
+MAL TOB JDT ESG WIS SIR BAR 1MA 2MA DAG MAT MRK LUK JHN ACT ROM 1CO 2CO
+GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV
+```
+
+Baruch has chapter 6. Greek Esther includes embedded additions and Greek Daniel includes the prayer and song in chapter 3, and the narratives in chapters 13 and 14.
+
+**Berean Standard Bible (66 books)**
+
+```text
+1CH 1CO 1JN 1KI 1PE 1SA 1TH 1TI 2CH 2CO 2JN 2KI 2PE 2SA 2TH 2TI 3JN ACT
+AMO COL DAN DEU ECC EPH EST EXO EZK EZR GAL GEN HAB HAG HEB HOS ISA JAS JDG
+JER JHN JOB JOL JON JOS JUD LAM LEV LUK MAL MAT MIC MRK NAM NEH NUM OBA PHM
+PHP PRO PSA REV ROM RUT SNG TIT ZEC ZEP
+```
+
+The archive has the 39-book Protestant Old Testament and the 27-book New Testament. Its Esther ends at chapter 10 and its Daniel ends at chapter 12. It has no separate book or embedded verse text for the Catholic deuterocanonical books and Greek additions.
+
+**Brenton (52 book IDs)**
+
+```text
+GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR JOB PSA PRO
+ECC SNG ISA JER LAM EZK HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL
+TOB JDT ESG WIS SIR BAR LJE SUS BEL 1MA 2MA 1ES MAN 3MA 4MA DAG
+```
+
+Brenton's `EZR` includes Nehemiah beginning at chapter 11. The archive has the seven Catholic deuterocanonical books, the Letter of Jeremiah (`LJE`), and the Greek additions to Esther and Daniel. It also has Greek 1 Esdras, Psalm 151, 3 and 4 Maccabees, and the Prayer of Manasseh. The archive has no Psalms of Solomon or whole collection corresponding to Swete's Odes. Some Odes have parallels in other books.
+
+### Brenton and Swete alignment
+
+The audit compared USFM chapter and verse markers with the stored Swete labels, and checked sample boundaries against the Greek text. A matching chapter and verse label alone cannot establish that the texts align.
+
+| Material | Observed alignment |
+| --- | --- |
+| Tobit and Judith | Brenton and Swete both have Tobit 1–14 and Judith 1–16. Brenton Tobit 4:7a and 4:7b correspond in content to Swete 4:8 and 4:9. Judith has local differences, including the labels in chapters 9 and 15. |
+| 1 and 2 Maccabees | All 921 distinct numbered Swete labels in 1 Maccabees and all 553 in 2 Maccabees are present in Brenton. Brenton also includes labels absent from the stored Swete groups, including 1 Maccabees 1:26 and 2 Maccabees 7:37. Full boundary alignment is unverified. |
+| Wisdom and Sirach | Brenton Wisdom 16:1, 17:1, 18:1 and 19:1 begin the same material as Swete 17:1, 18:1, 19:1 and 20:1 respectively. Brenton Sirach 1:1 begins the preface, and 1:1h begins the material of Swete 1:1. A book-wide one-to-one match is unverified. |
+| Baruch and Letter of Jeremiah | Brenton has Baruch 1–5 and a separate `LJE` chapter 1. Brenton LJE 1:1 is the opening heading that precedes Swete's numbered text in file 52. Brenton 1:2 corresponds to Swete 0:1, and Brenton 1:73 corresponds to Swete 0:72. |
+| Greek Esther | Brenton includes the opening dream, the first decree, the prayers, Esther's audience, the second decree, and the closing explanation and colophon. They use labels within chapters 1, 3, 4, 5, 8 and 10, with letter suffixes. Brenton 1:1 and 1:1b begin material that Swete stores in the prologue as verses 1 and 2. Brenton 4:17a and following and 5:1 and following use different boundaries from Swete's lettered groups in chapter 4. |
+| Greek Daniel 3 | Brenton `DAG` has the prayer and song in chapter 3. Brenton 3:24–26 and 3:91–97 correspond at the sampled boundaries to Swete's Theodotion (file 57). The middle of the song includes differences. For example, the nights and days line is Brenton 3:71 and Swete Theodotion 3:67. The Old Greek (file 56) is a separate witness, and alignment to it is unverified. |
+| Susanna and Bel and the Dragon | Brenton has separate `SUS` and `BEL` files, each with chapter 1. Brenton Susanna 1:1–64 has the same labels as the Swete Theodotion file 55, with matching opening and closing material. Brenton Bel begins with Astyages, as does Swete Theodotion file 59. It has 42 verses, while the stored file 59 ends at 36. The Old Greek file 58 starts with different material at 1:1. Similar labels between these witnesses do not establish boundary alignment. |
+
+For the pilot, use Brenton as a second comparison only after checking the wording and boundaries at the specific source group. Record an unavailable comparison when the boundary or witness cannot be verified. This audit does not extend the Catholic crosswalk or establish complete verse coverage of the Swete digitization.

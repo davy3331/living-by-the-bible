@@ -655,5 +655,41 @@
       "use": "reference_only",
       "bulk_reuse_rights": "unverified"
     }
+  },
+  "translation_references": {
+    "eng-web-c": {
+      "publisher": "eBible.org via harmony.cx",
+      "url": "https://harmony.cx/Scriptures/eng-web-c_usfm.zip",
+      "download_date": "2026-12-09",
+      "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b",
+      "license": "The Bible text is dedicated to the public domain.",
+      "license_url": "https://harmony.cx/details.php?id=eng-web-c",
+      "attribution": "World English Bible, Catholic Book Order, eBible.org (eng-web-c).",
+      "status": "verified",
+      "role": "translation reference (not Scripture, not shown to users)",
+      "trademark": "World English Bible is a trademark of eBible.org. Reserve that name for the unmodified edition."
+    },
+    "bsb": {
+      "publisher": "Berean Bible Translation Committee, distributed by BereanBible.com",
+      "url": "https://bereanbible.com/bsb_usfm.zip",
+      "download_date": "2026-12-09",
+      "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d",
+      "license": "CC0 1.0 public domain dedication as of 2023-04-30. The publisher's clarification covers all files offered on BereanBible.com and supersedes notices in those files.",
+      "license_url": "https://berean.bible/terms.htm",
+      "attribution": "Berean Standard Bible, produced by Bible Hub, Discovery Bible, OpenBible.com, and the Berean Bible Translation Committee.",
+      "status": "verified",
+      "role": "translation reference (not Scripture, not shown to users)"
+    },
+    "eng-Brenton": {
+      "publisher": "eBible.org via harmony.cx",
+      "url": "https://harmony.cx/Scriptures/eng-Brenton_usfm.zip",
+      "download_date": "2026-12-09",
+      "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0",
+      "license": "Public domain. The translation by Sir Lancelot Charles Lee Brenton was published in 1851.",
+      "license_url": "https://harmony.cx/details.php?id=eng-Brenton",
+      "attribution": "Sir Lancelot Charles Lee Brenton, English Septuagint (1851), digital edition distributed by eBible.org (eng-Brenton).",
+      "status": "verified",
+      "role": "translation reference (not Scripture, not shown to users)"
+    }
   }
 }

@@ -11,6 +11,7 @@ from .canon import load_canon
 from .refs import parse_reference, reference_spans
 from .retrieval import lookup
 from .topics import ORIENTATIONS
+from .translation import check_translations
 
 
 _REQUIRED_FILES = {
@@ -203,7 +204,7 @@ def _resolution_checks(database, canon, references, problems):
                                     f"{row['source_chapter']}:{row['source_verse']}.")
 
 
-def check_data(root, database=None):
+def check_data(root, database=None, *, notices=None):
     """Return a list of problems and whether the supplied corpus exists."""
     folder = root / "data" / "curated"
     files = _REQUIRED_FILES | {path.name for path in folder.glob("*.json")}
@@ -224,6 +225,7 @@ def check_data(root, database=None):
     references = list(_topic_references(topics, catalog, problems))
 
     corpus_available = database is not None and database.exists()
+    problems.extend(check_translations(root, database if corpus_available else None, notices=notices))
     try:
         canon = load_canon(root)
     except (OSError, ValueError) as exc:

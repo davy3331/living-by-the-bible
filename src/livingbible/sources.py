@@ -1,12 +1,13 @@
 """Source lock validation and checksum-verified downloads."""
 
+from datetime import date
 import hashlib
 import json
 from pathlib import Path
 import re
 import shutil
 from tempfile import NamedTemporaryFile
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 from urllib.request import urlopen
 
 
@@ -55,21 +56,63 @@ def source_url(source: dict, entry: dict) -> str:
     return f"https://raw.githubusercontent.com/{repository}/{source['revision']}/{quote(entry['path'])}"
 
 
-def fetch(root: Path) -> list[Path]:
+REFERENCE_ROLE = "translation reference (not Scripture, not shown to users)"
+
+
+def gated_translation_references(lock: dict) -> dict:
+    """Return editions with verified license evidence and a complete file pin."""
+    editions = lock.get("translation_references", {})
+    if not isinstance(editions, dict):
+        raise ValueError("Expected a translation_references object in the source lock.")
+    gated = {}
+    for edition_id, entry in editions.items():
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", edition_id) or not isinstance(entry, dict):
+            raise ValueError(f"Invalid translation reference entry {edition_id!r}.")
+        if entry.get("status") == "unverified":
+            continue
+        fields = ("publisher", "url", "download_date", "sha256", "license", "license_url", "attribution")
+        if (entry.get("status") != "verified" or entry.get("role") != REFERENCE_ROLE
+                or any(not isinstance(entry.get(field), str) or not entry[field].strip() for field in fields)
+                or not re.fullmatch(r"[0-9a-f]{64}", entry["sha256"])
+                or any(urlsplit(entry[field]).scheme != "https" or not urlsplit(entry[field]).hostname
+                       for field in ("url", "license_url"))
+                or not urlsplit(entry["url"]).path.endswith(".zip")
+                or (edition_id == "eng-web-c" and not entry.get("trademark"))):
+            raise ValueError(f"Incomplete license or file pin for translation reference {edition_id}.")
+        if date.fromisoformat(entry["download_date"]).isoformat() != entry["download_date"]:
+            raise ValueError(f"Invalid download date for translation reference {edition_id}.")
+        gated[edition_id] = entry
+    return gated
+
+
+def translation_reference_path(root: Path, edition_id: str) -> Path:
+    return root / "data" / "raw" / "translation-references" / f"{edition_id}.zip"
+
+
+def _fetch_file(target, url, expected, description):
+    if not target.is_file() or sha256_file(target) != expected:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with NamedTemporaryFile(dir=target.parent, delete_on_close=False) as temp:
+            with urlopen(url, timeout=60) as response:
+                shutil.copyfileobj(response, temp)
+            temp.close()
+            if sha256_file(Path(temp.name)) != expected:
+                raise ValueError(f"SHA-256 mismatch for {description}.")
+            Path(temp.name).replace(target)
+    return target
+
+
+def fetch(root: Path, *, translation_references=False) -> list[Path]:
     lock = load_lock(root)
-    verified = []
-    for source_id, source in lock["sources"].items():
-        for entry in source["files"]:
-            target = root / "data" / "raw" / source_id / entry["path"]
-            expected = entry["sha256"]
-            if not target.is_file() or sha256_file(target) != expected:
-                target.parent.mkdir(parents=True, exist_ok=True)
-                with NamedTemporaryFile(dir=target.parent, delete_on_close=False) as temp:
-                    with urlopen(source_url(source, entry), timeout=60) as response:
-                        shutil.copyfileobj(response, temp)
-                    temp.close()
-                    if sha256_file(Path(temp.name)) != expected:
-                        raise ValueError(f"SHA-256 mismatch for {source_id} {entry['path']}.")
-                    Path(temp.name).replace(target)
-            verified.append(target)
-    return verified
+    if translation_references:
+        return [
+            _fetch_file(translation_reference_path(root, edition_id), entry["url"],
+                        entry["sha256"], edition_id)
+            for edition_id, entry in gated_translation_references(lock).items()
+        ]
+    return [
+        _fetch_file(root / "data" / "raw" / source_id / entry["path"], source_url(source, entry),
+                    entry["sha256"], f"{source_id} {entry['path']}")
+        for source_id, source in lock["sources"].items()
+        for entry in source["files"]
+    ]

@@ -77,7 +77,11 @@ Each example also has a `-full.txt` file from `ask --full`.
 - Greek Old Testament including the deuterocanonical books: Swete's Septuagint (lxx-swete), CC BY-SA 4.0.
 - Catholic documents are referenced by paragraph number and link; their text is not copied.
 
-Code is MIT. Project documentation and curated data are CC BY 4.0. Details: [`NOTICE.md`](NOTICE.md), [`docs/sources.md`](docs/sources.md), [`docs/coverage-matrix.json`](docs/coverage-matrix.json).
+Code is MIT. Project documentation and curated data are CC BY 4.0. The project translation is CC BY-SA 4.0. Details: [`NOTICE.md`](NOTICE.md), [`docs/sources.md`](docs/sources.md), [`docs/coverage-matrix.json`](docs/coverage-matrix.json).
+
+## Project translation (in progress)
+
+P0 defines the [style guide](docs/translation-style.md), [term glossary](data/curated/translation/glossary.json), and [record checks](docs/schema.md#project-translation-records). The pilot will translate the curated passages from the pinned originals and label the English `AI INFERENCE` with the kind `project translation`. The project translation is CC BY-SA 4.0. Contributors can download the three [pinned comparison editions](docs/sources.md#english-translation-references) with `livingbible fetch --translation-references`.
 
 ## Development
 
