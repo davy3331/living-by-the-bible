@@ -154,6 +154,8 @@ class CheckDataTests(unittest.TestCase):
     def copy_curated_data(self):
         shutil.copytree(ROOT / "data" / "curated", self.root / "data" / "curated")
         shutil.copytree(ROOT / "data" / "canon", self.root / "data" / "canon")
+        # Translation records name reference archives by the hashes in the lock file.
+        shutil.copy2(ROOT / "sources.lock.json", self.root / "sources.lock.json")
         return self.root / "data" / "curated"
 
     def test_real_data_passes_without_corpus(self):

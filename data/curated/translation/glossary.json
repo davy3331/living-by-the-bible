@@ -2211,13 +2211,18 @@
       {
         "english": "reward",
         "condition": "When the result follows a person's action."
+      },
+      {
+        "english": "fulfill",
+        "condition": "When the object is an oath and the action is doing what was sworn."
       }
     ],
     "reason": "Explain the relation to what was owed or done.",
     "source_examples": [
       "Lu 19:8",
       "Mt 6:4",
-      "Ro 13:7"
+      "Ro 13:7",
+      "Mt 5:33"
     ],
     "source_forms": {
       "Lu 19:8": [
@@ -2228,6 +2233,9 @@
       ],
       "Ro 13:7": [
         "αποδοτε"
+      ],
+      "Mt 5:33": [
+        "ἀποδώσεις"
       ]
     }
   },
@@ -2742,13 +2750,14 @@
     "alternatives": [
       {
         "english": "wife",
-        "condition": "When the marital relationship is explicit."
+        "condition": "When the text states a marital relationship or the context identifies the woman as a spouse."
       }
     ],
     "reason": "Preserve the relationship without supplying one.",
     "source_examples": [
       "Jn 8:3",
-      "Mt 18:25"
+      "Mt 18:25",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jn 8:3": [
@@ -2756,6 +2765,9 @@
       ],
       "Mt 18:25": [
         "γυναικα"
+      ],
+      "Mt 5:32": [
+        "γυναῖκα"
       ]
     }
   },
@@ -3836,14 +3848,23 @@
     "lemma": "μοιχεύω",
     "transliteration": "moicheuo",
     "default_english": "commit adultery",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be involved in adultery",
+        "condition": "When the verb is passive and the agent is unstated."
+      }
+    ],
     "reason": "Use the same term as the related noun.",
     "source_examples": [
-      "Jn 8:4"
+      "Jn 8:4",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jn 8:4": [
         "μοιχευομενη"
+      ],
+      "Mt 5:32": [
+        "μοιχευθῆναι"
       ]
     }
   },
@@ -6094,13 +6115,18 @@
       {
         "english": "statement",
         "condition": "When the subject is what a person says."
+      },
+      {
+        "english": "grounds",
+        "condition": "When the phrase gives the reason for an exception or decision."
       }
     ],
     "reason": "Distinguish the message heard from the financial sense.",
     "source_examples": [
       "Jam 1:22",
       "Mt 18:23",
-      "Mt 5:37"
+      "Mt 5:37",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jam 1:22": [
@@ -6111,6 +6137,9 @@
       ],
       "Mt 5:37": [
         "λογοσ"
+      ],
+      "Mt 5:32": [
+        "λόγου"
       ]
     }
   },
@@ -6747,7 +6776,8 @@
     ],
     "source_forms": {
       "Mt 25:36": [
-        "επεσκεψασθε"
+        "επεσκεψασθε",
+        "ἐπεσκέψασθέ"
       ]
     }
   },
@@ -8013,14 +8043,32 @@
     "lemma": "ἀπολύω",
     "transliteration": "apolyo",
     "default_english": "release",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "divorce",
+        "condition": "When the object is a wife and the context concerns ending a marriage."
+      },
+      {
+        "english": "send away",
+        "condition": "When the context concerns dismissing a crowd so they can leave."
+      }
+    ],
     "reason": "Keep the person's release distinct from cancellation of the loan.",
     "source_examples": [
-      "Mt 18:27"
+      "Mt 18:27",
+      "Mt 5:32",
+      "Mk 6:36"
     ],
     "source_forms": {
       "Mt 18:27": [
         "απελυσεν"
+      ],
+      "Mt 5:32": [
+        "ἀπολύων",
+        "ἀπολελυμένην"
+      ],
+      "Mk 6:36": [
+        "ἀπόλυσον"
       ]
     }
   },
@@ -8483,15 +8531,23 @@
       {
         "english": "pay",
         "condition": "When what is completed is a tax obligation."
+      },
+      {
+        "english": "finish",
+        "condition": "When someone reaches the end of a speech."
       }
     ],
     "reason": "Preserve the obligation to pay in the civil context.",
     "source_examples": [
-      "Ro 13:6"
+      "Ro 13:6",
+      "Mt 19:1"
     ],
     "source_forms": {
       "Ro 13:6": [
         "τελειτε"
+      ],
+      "Mt 19:1": [
+        "ἐτέλεσεν"
       ]
     }
   },
@@ -8704,5 +8760,1494 @@
         "βαρεισθω"
       ]
     }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαθητής",
+    "transliteration": "mathētēs",
+    "default_english": "disciple",
+    "alternatives": [],
+    "reason": "Jesus withdraws with his own disciples.",
+    "source_examples": [
+      "Mk 3:7"
+    ],
+    "source_forms": {
+      "Mk 3:7": [
+        "μαθητῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ἡρῳδιανός",
+    "transliteration": "Hērōdianos",
+    "default_english": "Herodian",
+    "alternatives": [],
+    "reason": "The Herodians are named as a group distinct from the Pharisees.",
+    "source_examples": [
+      "Mk 3:6"
+    ],
+    "source_forms": {
+      "Mk 3:6": [
+        "Ἡρῳδιανῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκαθίστημι",
+    "transliteration": "apokathistēmi",
+    "default_english": "restore",
+    "alternatives": [],
+    "reason": "The passive verb describes the restoration of the hand.",
+    "source_examples": [
+      "Mk 3:5"
+    ],
+    "source_forms": {
+      "Mk 3:5": [
+        "ἀπεκατεστάθη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρατηρέω",
+    "transliteration": "paratēreō",
+    "default_english": "watch closely",
+    "alternatives": [],
+    "reason": "The watchers look for an occasion to accuse Jesus.",
+    "source_examples": [
+      "Mk 3:2"
+    ],
+    "source_forms": {
+      "Mk 3:2": [
+        "παρετήρουν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ξηραίνω",
+    "transliteration": "xērainō",
+    "default_english": "wither",
+    "alternatives": [],
+    "reason": "The participle describes the condition of the man's hand.",
+    "source_examples": [
+      "Mk 3:1"
+    ],
+    "source_forms": {
+      "Mk 3:1": [
+        "ἐξηραμμένην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χείρ",
+    "transliteration": "cheir",
+    "default_english": "hand",
+    "alternatives": [],
+    "reason": "The hand is the part of the body restored in this scene.",
+    "source_examples": [
+      "Mk 3:1"
+    ],
+    "source_forms": {
+      "Mk 3:1": [
+        "χεῖρα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμβούλιον",
+    "transliteration": "symboulion",
+    "default_english": "plan",
+    "alternatives": [],
+    "reason": "The Pharisees form a plan with the Herodians against Jesus.",
+    "source_examples": [
+      "Mk 3:6"
+    ],
+    "source_forms": {
+      "Mk 3:6": [
+        "συμβούλιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοράσιον",
+    "transliteration": "korasion",
+    "default_english": "girl",
+    "alternatives": [],
+    "reason": "The same girl receives the head and passes it to her mother.",
+    "source_examples": [
+      "Mk 6:28"
+    ],
+    "source_forms": {
+      "Mk 6:28": [
+        "κορασίῳ",
+        "κοράσιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πίναξ",
+    "transliteration": "pinax",
+    "default_english": "platter",
+    "alternatives": [],
+    "reason": "It is the object on which the head is carried.",
+    "source_examples": [
+      "Mk 6:28"
+    ],
+    "source_forms": {
+      "Mk 6:28": [
+        "πίνακι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτῶμα",
+    "transliteration": "ptōma",
+    "default_english": "corpse",
+    "alternatives": [],
+    "reason": "The disciples take up John's remains and bury them.",
+    "source_examples": [
+      "Mk 6:29"
+    ],
+    "source_forms": {
+      "Mk 6:29": [
+        "πτῶμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μνημεῖον",
+    "transliteration": "mnēmeion",
+    "default_english": "tomb",
+    "alternatives": [],
+    "reason": "The disciples place the corpse inside it.",
+    "source_examples": [
+      "Mk 6:29"
+    ],
+    "source_forms": {
+      "Mk 6:29": [
+        "μνημείῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλοῖον",
+    "transliteration": "ploion",
+    "default_english": "boat",
+    "alternatives": [],
+    "reason": "The boat is the means of travel to the deserted place.",
+    "source_examples": [
+      "Mk 6:32"
+    ],
+    "source_forms": {
+      "Mk 6:32": [
+        "πλοίῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄχλος",
+    "transliteration": "ochlos",
+    "default_english": "crowd",
+    "alternatives": [],
+    "reason": "The crowd is the group Jesus sees and teaches.",
+    "source_examples": [
+      "Mk 6:34"
+    ],
+    "source_forms": {
+      "Mk 6:34": [
+        "ὄχλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόβατον",
+    "transliteration": "probaton",
+    "default_english": "sheep",
+    "alternatives": [],
+    "reason": "The crowd is compared to sheep without a shepherd.",
+    "source_examples": [
+      "Mk 6:34"
+    ],
+    "source_forms": {
+      "Mk 6:34": [
+        "πρόβατα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λύχνος",
+    "transliteration": "lychnos",
+    "default_english": "lamp",
+    "alternatives": [],
+    "reason": "The saying describes a lamp lit and placed where it can shine.",
+    "source_examples": [
+      "Mt 5:15"
+    ],
+    "source_forms": {
+      "Mt 5:15": [
+        "λύχνον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μόδιος",
+    "transliteration": "modios",
+    "default_english": "measuring basket",
+    "alternatives": [],
+    "reason": "The container in the saying can cover the lamp.",
+    "source_examples": [
+      "Mt 5:15"
+    ],
+    "source_forms": {
+      "Mt 5:15": [
+        "μόδιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λυχνία",
+    "transliteration": "lychnia",
+    "default_english": "lampstand",
+    "alternatives": [],
+    "reason": "The lamp is placed on this stand to shine in the house.",
+    "source_examples": [
+      "Mt 5:15"
+    ],
+    "source_forms": {
+      "Mt 5:15": [
+        "λυχνίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰῶτα",
+    "transliteration": "iōta",
+    "default_english": "iota",
+    "alternatives": [],
+    "reason": "The letter is paired with a small written stroke in the saying about the law.",
+    "source_examples": [
+      "Mt 5:18"
+    ],
+    "source_forms": {
+      "Mt 5:18": [
+        "ἰῶτα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεραία",
+    "transliteration": "keraia",
+    "default_english": "small stroke",
+    "alternatives": [],
+    "reason": "It is the small written feature paired with the iota.",
+    "source_examples": [
+      "Mt 5:18"
+    ],
+    "source_forms": {
+      "Mt 5:18": [
+        "κεραία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρίσις",
+    "transliteration": "krisis",
+    "default_english": "judgment",
+    "alternatives": [],
+    "reason": "The murderer is said to be liable to judgment.",
+    "source_examples": [
+      "Mt 5:21"
+    ],
+    "source_forms": {
+      "Mt 5:21": [
+        "κρίσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔνοχος",
+    "transliteration": "enochos",
+    "default_english": "liable",
+    "alternatives": [],
+    "reason": "It describes the person's relation to the judgment that follows murder.",
+    "source_examples": [
+      "Mt 5:21"
+    ],
+    "source_forms": {
+      "Mt 5:21": [
+        "ἔνοχος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥακά",
+    "transliteration": "rhaka",
+    "default_english": "Raca",
+    "alternatives": [],
+    "reason": "The term is spoken directly to a brother as an insult.",
+    "source_examples": [
+      "Mt 5:22"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "Ῥακά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μωρός",
+    "transliteration": "mōros",
+    "default_english": "fool",
+    "alternatives": [],
+    "reason": "The vocative occurs as a direct insult in the warning.",
+    "source_examples": [
+      "Mt 5:22"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "Μωρέ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γέεννα",
+    "transliteration": "geenna",
+    "default_english": "Gehenna",
+    "alternatives": [],
+    "reason": "The warning names Gehenna in connection with fire.",
+    "source_examples": [
+      "Mt 5:22"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "γέενναν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορνεία",
+    "transliteration": "porneia",
+    "default_english": "sexual immorality",
+    "alternatives": [],
+    "reason": "The text makes it grounds for an exception without specifying which acts it includes.",
+    "source_examples": [
+      "Mt 5:32"
+    ],
+    "source_forms": {
+      "Mt 5:32": [
+        "πορνείας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μοιχάομαι",
+    "transliteration": "moichaomai",
+    "default_english": "commit adultery",
+    "alternatives": [],
+    "reason": "The verb describes the act of marrying the divorced woman.",
+    "source_examples": [
+      "Mt 5:32"
+    ],
+    "source_forms": {
+      "Mt 5:32": [
+        "μοιχᾶται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιορκέω",
+    "transliteration": "epiorkeō",
+    "default_english": "swear falsely",
+    "alternatives": [],
+    "reason": "The prohibition is followed by the obligation to fulfill oaths to the Lord.",
+    "source_examples": [
+      "Mt 5:33"
+    ],
+    "source_forms": {
+      "Mt 5:33": [
+        "ἐπιορκήσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὅρκος",
+    "transliteration": "horkos",
+    "default_english": "oath",
+    "alternatives": [],
+    "reason": "The oaths create the obligation in the second half of the saying.",
+    "source_examples": [
+      "Mt 5:33"
+    ],
+    "source_forms": {
+      "Mt 5:33": [
+        "ὅρκους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σιαγών",
+    "transliteration": "siagōn",
+    "default_english": "cheek",
+    "alternatives": [],
+    "reason": "The saying names the right cheek as the place slapped.",
+    "source_examples": [
+      "Mt 5:39"
+    ],
+    "source_forms": {
+      "Mt 5:39": [
+        "σιαγόνα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σαλπίζω",
+    "transliteration": "salpizō",
+    "default_english": "sound a trumpet",
+    "alternatives": [],
+    "reason": "The action pictures drawing attention to an act of giving.",
+    "source_examples": [
+      "Mt 6:2"
+    ],
+    "source_forms": {
+      "Mt 6:2": [
+        "σαλπίσῃς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπέχω",
+    "transliteration": "apechō",
+    "default_english": "receive",
+    "alternatives": [],
+    "reason": "The people who seek public praise are described as already having their reward.",
+    "source_examples": [
+      "Mt 6:2"
+    ],
+    "source_forms": {
+      "Mt 6:2": [
+        "ἀπέχουσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταμεῖον",
+    "transliteration": "tameion",
+    "default_english": "private room",
+    "alternatives": [],
+    "reason": "The setting allows the person to shut the door and pray in secret.",
+    "source_examples": [
+      "Mt 6:6"
+    ],
+    "source_forms": {
+      "Mt 6:6": [
+        "ταμεῖόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀφείλημα",
+    "transliteration": "opheilēma",
+    "default_english": "debt",
+    "alternatives": [],
+    "reason": "The prayer asks for these debts to be forgiven and pairs them with debtors.",
+    "source_examples": [
+      "Mt 6:12"
+    ],
+    "source_forms": {
+      "Mt 6:12": [
+        "ὀφειλήματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πειρασμός",
+    "transliteration": "peirasmos",
+    "default_english": "testing",
+    "alternatives": [
+      {
+        "english": "temptation",
+        "condition": "When the surrounding passage specifies an enticement to do wrong."
+      }
+    ],
+    "reason": "The prayer asks God to keep the speakers from entering this experience.",
+    "source_examples": [
+      "Mt 6:13"
+    ],
+    "source_forms": {
+      "Mt 6:13": [
+        "πειρασμόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥύομαι",
+    "transliteration": "rhyomai",
+    "default_english": "rescue",
+    "alternatives": [],
+    "reason": "The speakers ask to be rescued from what follows the preposition from.",
+    "source_examples": [
+      "Mt 6:13"
+    ],
+    "source_forms": {
+      "Mt 6:13": [
+        "ῥῦσαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νηστεύω",
+    "transliteration": "nēsteuō",
+    "default_english": "fast",
+    "alternatives": [],
+    "reason": "The passage contrasts visible and private conduct while fasting.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "νηστεύητε",
+        "νηστεύοντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλείφω",
+    "transliteration": "aleiphō",
+    "default_english": "anoint",
+    "alternatives": [],
+    "reason": "The instruction places the action on the head and pairs it with washing the face.",
+    "source_examples": [
+      "Mt 6:17"
+    ],
+    "source_forms": {
+      "Mt 6:17": [
+        "ἄλειψαί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμολογέω",
+    "transliteration": "homologeō",
+    "default_english": "acknowledge",
+    "alternatives": [],
+    "reason": "Public acknowledgment of Jesus is matched by his acknowledgment before the Father.",
+    "source_examples": [
+      "Mt 10:32"
+    ],
+    "source_forms": {
+      "Mt 10:32": [
+        "ὁμολογήσει",
+        "ὁμολογήσω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάχαιρα",
+    "transliteration": "machaira",
+    "default_english": "sword",
+    "alternatives": [],
+    "reason": "The sword is set against peace in a saying followed by examples of family division.",
+    "source_examples": [
+      "Mt 10:34"
+    ],
+    "source_forms": {
+      "Mt 10:34": [
+        "μάχαιραν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διχάζω",
+    "transliteration": "dichazō",
+    "default_english": "set against",
+    "alternatives": [],
+    "reason": "The action divides family members, each of whom is set against another.",
+    "source_examples": [
+      "Mt 10:35"
+    ],
+    "source_forms": {
+      "Mt 10:35": [
+        "διχάσαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δέχομαι",
+    "transliteration": "dechomai",
+    "default_english": "welcome",
+    "alternatives": [],
+    "reason": "Welcoming the messengers of Jesus is equated with welcoming Jesus and the one who sent him.",
+    "source_examples": [
+      "Mt 10:40"
+    ],
+    "source_forms": {
+      "Mt 10:40": [
+        "δεχόμενος",
+        "δέχεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλανάω",
+    "transliteration": "planaō",
+    "default_english": "stray",
+    "alternatives": [],
+    "reason": "The form describes the sheep that did not stray.",
+    "source_examples": [
+      "Mt 18:13"
+    ],
+    "source_forms": {
+      "Mt 18:13": [
+        "πεπλανημένοις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θέλημα",
+    "transliteration": "thelēma",
+    "default_english": "will",
+    "alternatives": [],
+    "reason": "The statement concerns what the Father wills for the little ones.",
+    "source_examples": [
+      "Mt 18:14"
+    ],
+    "source_forms": {
+      "Mt 18:14": [
+        "θέλημα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δέω",
+    "transliteration": "deō",
+    "default_english": "bind",
+    "alternatives": [],
+    "reason": "Binding on earth is paired with a corresponding state in heaven.",
+    "source_examples": [
+      "Mt 18:18"
+    ],
+    "source_forms": {
+      "Mt 18:18": [
+        "δήσητε",
+        "δεδεμένα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμφωνέω",
+    "transliteration": "symphōneō",
+    "default_english": "agree",
+    "alternatives": [],
+    "reason": "The verb describes two agreeing about what they ask for.",
+    "source_examples": [
+      "Mt 18:19"
+    ],
+    "source_forms": {
+      "Mt 18:19": [
+        "συμφωνήσωσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑβδομηκοντάκις ἑπτά",
+    "transliteration": "hebdomēkontakis hepta",
+    "default_english": "77 times",
+    "alternatives": [],
+    "reason": "The phrase answers a question about seven acts of forgiveness. The same contrast appears in Swete Genesis 4:24.",
+    "source_examples": [
+      "Mt 18:22"
+    ],
+    "source_forms": {
+      "Mt 18:22": [
+        "ἑβδομηκοντάκις ἑπτά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μύριοι",
+    "transliteration": "myrioi",
+    "default_english": "10,000",
+    "alternatives": [],
+    "reason": "The number measures the debt stated in talents.",
+    "source_examples": [
+      "Mt 18:24"
+    ],
+    "source_forms": {
+      "Mt 18:24": [
+        "μυρίων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔθνος",
+    "transliteration": "ethnos",
+    "default_english": "nation",
+    "alternatives": [],
+    "reason": "All nations are gathered before the Son of Man.",
+    "source_examples": [
+      "Mt 25:32"
+    ],
+    "source_forms": {
+      "Mt 25:32": [
+        "ἔθνη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφορίζω",
+    "transliteration": "aphorizō",
+    "default_english": "separate",
+    "alternatives": [],
+    "reason": "The same verb describes what the Son of Man and the shepherd do.",
+    "source_examples": [
+      "Mt 25:32"
+    ],
+    "source_forms": {
+      "Mt 25:32": [
+        "ἀφορίσει",
+        "ἀφορίζει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔριφος",
+    "transliteration": "eriphos",
+    "default_english": "young goat",
+    "alternatives": [],
+    "reason": "The young goats are the animals separated from the sheep in the comparison.",
+    "source_examples": [
+      "Mt 25:32"
+    ],
+    "source_forms": {
+      "Mt 25:32": [
+        "ἐρίφων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐρίφιον",
+    "transliteration": "eriphion",
+    "default_english": "young goat",
+    "alternatives": [],
+    "reason": "The word refers to the goats in the preceding comparison.",
+    "source_examples": [
+      "Mt 25:33"
+    ],
+    "source_forms": {
+      "Mt 25:33": [
+        "ἐρίφια"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑτοιμάζω",
+    "transliteration": "hetoimazō",
+    "default_english": "prepare",
+    "alternatives": [],
+    "reason": "It describes the kingdom already prepared for those who are blessed.",
+    "source_examples": [
+      "Mt 25:34"
+    ],
+    "source_forms": {
+      "Mt 25:34": [
+        "ἡτοιμασμένην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποτίζω",
+    "transliteration": "potizō",
+    "default_english": "give to drink",
+    "alternatives": [],
+    "reason": "The verb states the action taken when the king was thirsty.",
+    "source_examples": [
+      "Mt 25:35",
+      "Mt 25:37",
+      "Mt 25:42"
+    ],
+    "source_forms": {
+      "Mt 25:35": [
+        "ἐποτίσατέ"
+      ],
+      "Mt 25:37": [
+        "ἐποτίσαμεν"
+      ],
+      "Mt 25:42": [
+        "ἐποτίσατέ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιβάλλω",
+    "transliteration": "periballō",
+    "default_english": "clothe",
+    "alternatives": [],
+    "reason": "The action supplies clothing for the man who was naked.",
+    "source_examples": [
+      "Mt 25:36"
+    ],
+    "source_forms": {
+      "Mt 25:36": [
+        "περιεβάλετέ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰώνιος",
+    "transliteration": "aiōnios",
+    "default_english": "eternal",
+    "alternatives": [],
+    "reason": "It describes the fire and later in the same speech describes life.",
+    "source_examples": [
+      "Mt 25:41"
+    ],
+    "source_forms": {
+      "Mt 25:41": [
+        "αἰώνιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διάβολος",
+    "transliteration": "diabolos",
+    "default_english": "devil",
+    "alternatives": [],
+    "reason": "The fire is prepared for the devil and his angels.",
+    "source_examples": [
+      "Mt 25:41"
+    ],
+    "source_forms": {
+      "Mt 25:41": [
+        "διαβόλῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταράομαι",
+    "transliteration": "kataraomai",
+    "default_english": "curse",
+    "alternatives": [],
+    "reason": "It describes those sent away by the king and contrasts with those blessed in the same scene.",
+    "source_examples": [
+      "Mt 25:41"
+    ],
+    "source_forms": {
+      "Mt 25:41": [
+        "κατηραμένοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκτείνω",
+    "transliteration": "apokteinō",
+    "default_english": "kill",
+    "alternatives": [],
+    "reason": "The question contrasts killing with saving a life.",
+    "source_examples": [
+      "Mk 3:4"
+    ],
+    "source_forms": {
+      "Mk 3:4": [
+        "ἀποκτεῖναι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλῆθος",
+    "transliteration": "plēthos",
+    "default_english": "crowd",
+    "alternatives": [],
+    "reason": "The crowd follows Jesus from Galilee.",
+    "source_examples": [
+      "Mk 3:7"
+    ],
+    "source_forms": {
+      "Mk 3:7": [
+        "πλῆθος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀργίζομαι",
+    "transliteration": "orgizomai",
+    "default_english": "be angry",
+    "alternatives": [],
+    "reason": "The warning concerns anger toward a brother. The master also becomes angry in Matthew 18:34.",
+    "source_examples": [
+      "Mt 5:22"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "ὀργιζόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καλός",
+    "transliteration": "kalos",
+    "default_english": "good",
+    "alternatives": [],
+    "reason": "The adjective describes works that others can see.",
+    "source_examples": [
+      "Mt 5:16"
+    ],
+    "source_forms": {
+      "Mt 5:16": [
+        "καλὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόσωπον",
+    "transliteration": "prosōpon",
+    "default_english": "face",
+    "alternatives": [],
+    "reason": "The hypocrites alter the appearance of their faces while fasting.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "πρόσωπα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θύρα",
+    "transliteration": "thyra",
+    "default_english": "door",
+    "alternatives": [],
+    "reason": "The door is shut so the prayer can be private.",
+    "source_examples": [
+      "Mt 6:6"
+    ],
+    "source_forms": {
+      "Mt 6:6": [
+        "θύραν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐν τῷ κρυπτῷ",
+    "transliteration": "en tō kryptō",
+    "default_english": "in secret",
+    "alternatives": [],
+    "reason": "The phrase describes where the Father is and where he sees.",
+    "source_examples": [
+      "Mt 6:6"
+    ],
+    "source_forms": {
+      "Mt 6:6": [
+        "ἐν τῷ κρυπτῷ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰς ὄνομα",
+    "transliteration": "eis onoma",
+    "default_english": "in the name of",
+    "alternatives": [],
+    "reason": "Keep the wording about the name, including where the expression describes welcoming a guest.",
+    "source_examples": [
+      "Mt 10:41",
+      "Mt 18:20"
+    ],
+    "source_forms": {
+      "Mt 10:41": [
+        "εἰς ὄνομα"
+      ],
+      "Mt 18:20": [
+        "εἰς τὸ ἐμὸν ὄνομα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνάγω",
+    "transliteration": "synagō",
+    "default_english": "gather",
+    "alternatives": [
+      {
+        "english": "welcome in",
+        "condition": "When the subject receives a stranger into shelter."
+      }
+    ],
+    "reason": "The nations will be gathered before the Son of Man.",
+    "source_examples": [
+      "Mt 25:32",
+      "Mt 25:35",
+      "Mk 6:30",
+      "Mt 18:20",
+      "Mt 25:38"
+    ],
+    "source_forms": {
+      "Mt 25:32": [
+        "συναχθήσονται"
+      ],
+      "Mt 25:35": [
+        "συνηγάγετέ"
+      ],
+      "Mk 6:30": [
+        "συνάγονται"
+      ],
+      "Mt 18:20": [
+        "συνηγμένοι"
+      ],
+      "Mt 25:38": [
+        "συνηγάγομεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραδίδωμι",
+    "transliteration": "paradidōmi",
+    "default_english": "hand over",
+    "alternatives": [],
+    "reason": "The master delivers the slave into the custody of the torturers.",
+    "source_examples": [
+      "Mt 18:34"
+    ],
+    "source_forms": {
+      "Mt 18:34": [
+        "παρέδωκεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεξιός",
+    "transliteration": "dexios",
+    "default_english": "right",
+    "alternatives": [],
+    "reason": "The right is the position assigned to the sheep.",
+    "source_examples": [
+      "Mt 25:33"
+    ],
+    "source_forms": {
+      "Mt 25:33": [
+        "δεξιῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐώνυμος",
+    "transliteration": "euōnymos",
+    "default_english": "left",
+    "alternatives": [],
+    "reason": "The left is the position assigned to the young goats.",
+    "source_examples": [
+      "Mt 25:33"
+    ],
+    "source_forms": {
+      "Mt 25:33": [
+        "εὐωνύμων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λάμπω",
+    "transliteration": "lampō",
+    "default_english": "shine",
+    "alternatives": [],
+    "reason": "The lamp shines for those in the house, and the teaching tells the listeners to let their light shine.",
+    "source_examples": [
+      "Mt 5:15",
+      "Mt 5:16"
+    ],
+    "source_forms": {
+      "Mt 5:15": [
+        "λάμπει"
+      ],
+      "Mt 5:16": [
+        "λαμψάτω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πῦρ",
+    "transliteration": "pyr",
+    "default_english": "fire",
+    "alternatives": [
+      {
+        "english": "fiery",
+        "condition": "When a descriptive genitive of fire modifies a place name."
+      }
+    ],
+    "reason": "Fire describes Gehenna in one warning and is the destination in the other.",
+    "source_examples": [
+      "Mt 5:22",
+      "Mt 25:41"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "πυρός"
+      ],
+      "Mt 25:41": [
+        "πῦρ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρχαῖος",
+    "transliteration": "archaios",
+    "default_english": "of old",
+    "alternatives": [],
+    "reason": "The expression identifies the earlier generations addressed in the quoted teaching.",
+    "source_examples": [
+      "Mt 5:21",
+      "Mt 5:33"
+    ],
+    "source_forms": {
+      "Mt 5:21": [
+        "ἀρχαίοις"
+      ],
+      "Mt 5:33": [
+        "ἀρχαίοις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστρέφω",
+    "transliteration": "apostrephō",
+    "default_english": "turn away",
+    "alternatives": [],
+    "reason": "The command forbids turning away from someone who wants to borrow.",
+    "source_examples": [
+      "Mt 5:42"
+    ],
+    "source_forms": {
+      "Mt 5:42": [
+        "ἀποστραφῇς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνατέλλω",
+    "transliteration": "anatellō",
+    "default_english": "make rise",
+    "alternatives": [],
+    "reason": "God causes his sun to rise over both groups.",
+    "source_examples": [
+      "Mt 5:45"
+    ],
+    "source_forms": {
+      "Mt 5:45": [
+        "ἀνατέλλει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βρέχω",
+    "transliteration": "brechō",
+    "default_english": "send rain",
+    "alternatives": [],
+    "reason": "The verb describes the rain God gives to both groups.",
+    "source_examples": [
+      "Mt 5:45"
+    ],
+    "source_forms": {
+      "Mt 5:45": [
+        "βρέχει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφανίζω",
+    "transliteration": "aphanizō",
+    "default_english": "disfigure",
+    "alternatives": [],
+    "reason": "The fasters change the appearance of their faces so others will see them fasting.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "ἀφανίζουσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρέφω",
+    "transliteration": "trephō",
+    "default_english": "feed",
+    "alternatives": [],
+    "reason": "The righteous ask when they fed the one they saw hungry.",
+    "source_examples": [
+      "Mt 25:37"
+    ],
+    "source_forms": {
+      "Mt 25:37": [
+        "ἐθρέψαμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκρίνομαι",
+    "transliteration": "apokrinomai",
+    "default_english": "answer",
+    "alternatives": [],
+    "reason": "The righteous answer the king, who goes on to answer them.",
+    "source_examples": [
+      "Mt 25:37",
+      "Mt 25:40"
+    ],
+    "source_forms": {
+      "Mt 25:37": [
+        "ἀποκριθήσονται"
+      ],
+      "Mt 25:40": [
+        "ἀποκριθεὶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιγινώσκω",
+    "transliteration": "epiginōskō",
+    "default_english": "recognize",
+    "alternatives": [],
+    "reason": "The crowd recognizes those they see leaving. The verb leaves its object unstated.",
+    "source_examples": [
+      "Mk 6:33"
+    ],
+    "source_forms": {
+      "Mk 6:33": [
+        "ἐπέγνωσαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰσφέρω",
+    "transliteration": "eispherō",
+    "default_english": "bring into",
+    "alternatives": [],
+    "reason": "The prayer asks God not to bring the speakers into testing.",
+    "source_examples": [
+      "Mt 6:13"
+    ],
+    "source_forms": {
+      "Mt 6:13": [
+        "εἰσενέγκῃς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκυθρωπός",
+    "transliteration": "skythrōpos",
+    "default_english": "gloomy",
+    "alternatives": [],
+    "reason": "The adjective describes the appearance that people who fast create by disfiguring their faces.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "σκυθρωποί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐσθίω",
+    "transliteration": "esthiō",
+    "default_english": "eat",
+    "alternatives": [],
+    "reason": "The verb describes eating. The cited verses use aorist forms built on φαγ-.",
+    "source_examples": [
+      "Mt 25:35",
+      "Mt 25:42",
+      "Mk 6:31",
+      "Mk 6:36"
+    ],
+    "source_forms": {
+      "Mt 25:35": [
+        "φαγεῖν"
+      ],
+      "Mt 25:42": [
+        "φαγεῖν"
+      ],
+      "Mk 6:31": [
+        "φαγεῖν"
+      ],
+      "Mk 6:36": [
+        "φάγωσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτείνω",
+    "transliteration": "ekteinō",
+    "default_english": "stretch out",
+    "alternatives": [],
+    "reason": "The command and the following action both concern stretching out the hand.",
+    "source_examples": [
+      "Mk 3:5"
+    ],
+    "source_forms": {
+      "Mk 3:5": [
+        "Ἔκτεινον",
+        "ἐξέτεινεν"
+      ]
+    },
+    "status": "draft"
   }
 ]
