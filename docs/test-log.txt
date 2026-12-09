@@ -1,4 +1,4 @@
-Git commit: c9c3e4ec3cbe955951ede466d0ece963dbb88bbc
+Git commit: 4d3f713e243b236487a54ec699f9bc77a0af2ba8
 sources.lock.json SHA-256: 94ffb7ddcaeb8a8bb91a48d6baaee6cc859e4672fd6b1a24891d9675f87f73a4
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -232,13 +232,21 @@ test_reports_each_invalid_field (test_translation.TranslationTests.test_reports_
 test_valid_record_and_missing_database (test_translation.TranslationTests.test_valid_record_and_missing_database) ... ok
 test_yhwh_rendering_follows_the_strong_number (test_translation.TranslationTests.test_yhwh_rendering_follows_the_strong_number) ... ok
 test_yhwh_with_adonai_uses_the_compound_title_in_either_source_order (test_translation.TranslationTests.test_yhwh_with_adonai_uses_the_compound_title_in_either_source_order) ... ok
+test_pilot_matches_current_topic_retrieval (test_translation_display.PilotListTests.test_pilot_matches_current_topic_retrieval) ... ok
+test_context_needs_records_only_for_verses_it_displays (test_translation_display.TranslationDisplayTests.test_context_needs_records_only_for_verses_it_displays) ... ok
+test_fixture_lookup_preserves_occurrence_when_an_earlier_group_is_missing (test_translation_display.TranslationDisplayTests.test_fixture_lookup_preserves_occurrence_when_an_earlier_group_is_missing) ... ok
+test_fixture_reading (test_translation_display.TranslationDisplayTests.test_fixture_reading) ... ok
+test_full_reading (test_translation_display.TranslationDisplayTests.test_full_reading) ... ok
+test_missing_or_stale_record_hides_counter_and_context_blocks (test_translation_display.TranslationDisplayTests.test_missing_or_stale_record_hides_counter_and_context_blocks) ... ok
+test_reading_without_records_matches_pre_translation_output (test_translation_display.TranslationDisplayTests.test_reading_without_records_matches_pre_translation_output) ... ok
 test_divine_name_entries_distinguish_the_two_strong_numbers (test_translation_glossary.GlossaryEvidenceTests.test_divine_name_entries_distinguish_the_two_strong_numbers) ... ok
 test_exact_greek_forms_and_contiguous_phrases (test_translation_glossary.GlossaryEvidenceTests.test_exact_greek_forms_and_contiguous_phrases) ... ok
 test_glossary_evidence_against_full_corpus (test_translation_glossary.GlossaryEvidenceTests.test_glossary_evidence_against_full_corpus) ... ok
 test_hebrew_lemma_matches_expanded_tag_for_the_exact_strong (test_translation_glossary.GlossaryEvidenceTests.test_hebrew_lemma_matches_expanded_tag_for_the_exact_strong) ... ok
 test_occurrence_index_matches_repeated_labels_in_the_full_import (test_translation_glossary.GlossaryEvidenceTests.test_occurrence_index_matches_repeated_labels_in_the_full_import) ... ok
+test_each_pilot_group_has_one_record_with_the_pilot_hash (test_translation_pilot.PilotCompletenessTests.test_each_pilot_group_has_one_record_with_the_pilot_hash) ... ok
 
 ----------------------------------------------------------------------
-Ran 234 tests in 158.453s
+Ran 242 tests in 179.073s
 
 OK
