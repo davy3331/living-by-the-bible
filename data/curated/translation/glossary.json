@@ -2756,7 +2756,8 @@
     "reason": "Preserve the relationship without supplying one.",
     "source_examples": [
       "Jn 8:3",
-      "Mt 18:25"
+      "Mt 18:25",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jn 8:3": [
@@ -2764,6 +2765,9 @@
       ],
       "Mt 18:25": [
         "γυναικα"
+      ],
+      "Mt 5:32": [
+        "γυναῖκα"
       ]
     }
   },
@@ -3844,14 +3848,23 @@
     "lemma": "μοιχεύω",
     "transliteration": "moicheuo",
     "default_english": "commit adultery",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be involved in adultery",
+        "condition": "When the verb is passive and the agent is unstated."
+      }
+    ],
     "reason": "Use the same term as the related noun.",
     "source_examples": [
-      "Jn 8:4"
+      "Jn 8:4",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jn 8:4": [
         "μοιχευομενη"
+      ],
+      "Mt 5:32": [
+        "μοιχευθῆναι"
       ]
     }
   },
@@ -6102,13 +6115,18 @@
       {
         "english": "statement",
         "condition": "When the subject is what a person says."
+      },
+      {
+        "english": "grounds",
+        "condition": "When the phrase gives the reason for an exception or decision."
       }
     ],
     "reason": "Distinguish the message heard from the financial sense.",
     "source_examples": [
       "Jam 1:22",
       "Mt 18:23",
-      "Mt 5:37"
+      "Mt 5:37",
+      "Mt 5:32"
     ],
     "source_forms": {
       "Jam 1:22": [
@@ -6119,6 +6137,9 @@
       ],
       "Mt 5:37": [
         "λογοσ"
+      ],
+      "Mt 5:32": [
+        "λόγου"
       ]
     }
   },
@@ -6755,7 +6776,8 @@
     ],
     "source_forms": {
       "Mt 25:36": [
-        "επεσκεψασθε"
+        "επεσκεψασθε",
+        "ἐπεσκέψασθέ"
       ]
     }
   },
@@ -8025,19 +8047,28 @@
       {
         "english": "divorce",
         "condition": "When the object is a wife and the context concerns ending a marriage."
+      },
+      {
+        "english": "send away",
+        "condition": "When the context concerns dismissing a crowd so they can leave."
       }
     ],
     "reason": "Keep the person's release distinct from cancellation of the loan.",
     "source_examples": [
       "Mt 18:27",
-      "Mt 5:32"
+      "Mt 5:32",
+      "Mk 6:36"
     ],
     "source_forms": {
       "Mt 18:27": [
         "απελυσεν"
       ],
       "Mt 5:32": [
-        "ἀπολύων"
+        "ἀπολύων",
+        "ἀπολελυμένην"
+      ],
+      "Mk 6:36": [
+        "ἀπόλυσον"
       ]
     }
   },
@@ -8500,15 +8531,23 @@
       {
         "english": "pay",
         "condition": "When what is completed is a tax obligation."
+      },
+      {
+        "english": "finish",
+        "condition": "When someone reaches the end of a speech."
       }
     ],
     "reason": "Preserve the obligation to pay in the civil context.",
     "source_examples": [
-      "Ro 13:6"
+      "Ro 13:6",
+      "Mt 19:1"
     ],
     "source_forms": {
       "Ro 13:6": [
         "τελειτε"
+      ],
+      "Mt 19:1": [
+        "ἐτέλεσεν"
       ]
     }
   },
@@ -9625,10 +9664,18 @@
     "alternatives": [],
     "reason": "The verb states the action taken when the king was thirsty.",
     "source_examples": [
-      "Mt 25:35"
+      "Mt 25:35",
+      "Mt 25:37",
+      "Mt 25:42"
     ],
     "source_forms": {
       "Mt 25:35": [
+        "ἐποτίσατέ"
+      ],
+      "Mt 25:37": [
+        "ἐποτίσαμεν"
+      ],
+      "Mt 25:42": [
         "ἐποτίσατέ"
       ]
     },
@@ -9825,15 +9872,19 @@
     "source_language": "grc",
     "lemma": "εἰς ὄνομα",
     "transliteration": "eis onoma",
-    "default_english": "because he is",
+    "default_english": "in the name of",
     "alternatives": [],
-    "reason": "In the saying about hospitality, the rank or role of the guest is the reason for welcoming him.",
+    "reason": "Keep the wording about the name, including where the expression describes welcoming a guest.",
     "source_examples": [
-      "Mt 10:41"
+      "Mt 10:41",
+      "Mt 18:20"
     ],
     "source_forms": {
       "Mt 10:41": [
         "εἰς ὄνομα"
+      ],
+      "Mt 18:20": [
+        "εἰς τὸ ἐμὸν ὄνομα"
       ]
     },
     "status": "draft"
@@ -9852,7 +9903,10 @@
     "reason": "The nations will be gathered before the Son of Man.",
     "source_examples": [
       "Mt 25:32",
-      "Mt 25:35"
+      "Mt 25:35",
+      "Mk 6:30",
+      "Mt 18:20",
+      "Mt 25:38"
     ],
     "source_forms": {
       "Mt 25:32": [
@@ -9860,6 +9914,15 @@
       ],
       "Mt 25:35": [
         "συνηγάγετέ"
+      ],
+      "Mk 6:30": [
+        "συνάγονται"
+      ],
+      "Mt 18:20": [
+        "συνηγμένοι"
+      ],
+      "Mt 25:38": [
+        "συνηγάγομεν"
       ]
     },
     "status": "draft"
@@ -9911,6 +9974,197 @@
     "source_forms": {
       "Mt 25:33": [
         "εὐωνύμων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λάμπω",
+    "transliteration": "lampō",
+    "default_english": "shine",
+    "alternatives": [],
+    "reason": "The lamp shines for those in the house, and the teaching tells the listeners to let their light shine.",
+    "source_examples": [
+      "Mt 5:15",
+      "Mt 5:16"
+    ],
+    "source_forms": {
+      "Mt 5:15": [
+        "λάμπει"
+      ],
+      "Mt 5:16": [
+        "λαμψάτω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πῦρ",
+    "transliteration": "pyr",
+    "default_english": "fire",
+    "alternatives": [
+      {
+        "english": "fiery",
+        "condition": "When a descriptive genitive of fire modifies a place name."
+      }
+    ],
+    "reason": "Fire describes Gehenna in one warning and is the destination in the other.",
+    "source_examples": [
+      "Mt 5:22",
+      "Mt 25:41"
+    ],
+    "source_forms": {
+      "Mt 5:22": [
+        "πυρός"
+      ],
+      "Mt 25:41": [
+        "πῦρ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρχαῖος",
+    "transliteration": "archaios",
+    "default_english": "of old",
+    "alternatives": [],
+    "reason": "The expression identifies the earlier generations addressed in the quoted teaching.",
+    "source_examples": [
+      "Mt 5:21",
+      "Mt 5:33"
+    ],
+    "source_forms": {
+      "Mt 5:21": [
+        "ἀρχαίοις"
+      ],
+      "Mt 5:33": [
+        "ἀρχαίοις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστρέφω",
+    "transliteration": "apostrephō",
+    "default_english": "turn away",
+    "alternatives": [],
+    "reason": "The command forbids turning away from someone who wants to borrow.",
+    "source_examples": [
+      "Mt 5:42"
+    ],
+    "source_forms": {
+      "Mt 5:42": [
+        "ἀποστραφῇς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνατέλλω",
+    "transliteration": "anatellō",
+    "default_english": "make rise",
+    "alternatives": [],
+    "reason": "God causes his sun to rise over both groups.",
+    "source_examples": [
+      "Mt 5:45"
+    ],
+    "source_forms": {
+      "Mt 5:45": [
+        "ἀνατέλλει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βρέχω",
+    "transliteration": "brechō",
+    "default_english": "send rain",
+    "alternatives": [],
+    "reason": "The verb describes the rain God gives to both groups.",
+    "source_examples": [
+      "Mt 5:45"
+    ],
+    "source_forms": {
+      "Mt 5:45": [
+        "βρέχει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφανίζω",
+    "transliteration": "aphanizō",
+    "default_english": "disfigure",
+    "alternatives": [],
+    "reason": "The fasters change the appearance of their faces so others will see them fasting.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "ἀφανίζουσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρέφω",
+    "transliteration": "trephō",
+    "default_english": "feed",
+    "alternatives": [],
+    "reason": "The righteous ask when they fed the one they saw hungry.",
+    "source_examples": [
+      "Mt 25:37"
+    ],
+    "source_forms": {
+      "Mt 25:37": [
+        "ἐθρέψαμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκρίνομαι",
+    "transliteration": "apokrinomai",
+    "default_english": "answer",
+    "alternatives": [],
+    "reason": "The righteous answer the king, who goes on to answer them.",
+    "source_examples": [
+      "Mt 25:37",
+      "Mt 25:40"
+    ],
+    "source_forms": {
+      "Mt 25:37": [
+        "ἀποκριθήσονται"
+      ],
+      "Mt 25:40": [
+        "ἀποκριθεὶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιγινώσκω",
+    "transliteration": "epiginōskō",
+    "default_english": "recognize",
+    "alternatives": [],
+    "reason": "The crowd recognizes those they see leaving. The verb leaves its object unstated.",
+    "source_examples": [
+      "Mk 6:33"
+    ],
+    "source_forms": {
+      "Mk 6:33": [
+        "ἐπέγνωσαν"
       ]
     },
     "status": "draft"
