@@ -1,6 +1,6 @@
 # Living by the Bible — North Star
 
-**Status:** Anchor document. Version 1.4 (2026-12-08). Created in round 1.
+**Status:** Anchor document. Version 1.5 (2026-12-09). Created in round 1.
 **Purpose:** Keep every development round aligned with the same goals, principles, and scope.
 **Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
 
@@ -70,7 +70,7 @@ Known discrepancies found in round 1 (to be verified in Phase 1):
 - The SBLGNT repository has no git tags. "v1.2" must be confirmed from repository content and pinned by commit SHA.
 - GitHub metadata for lxx-swete reports MIT (code). The README assigns CC BY-SA 4.0 to the Greek text. Share-alike duties apply to derived text data.
 
-**English reading layer.** The fixed corpus has no English Bible. English retrieval uses a curated topic index, licensed word glosses that the sources contain, and project-written English summaries that are labeled as summaries. Adding a full open-license English Bible is an open owner decision.
+**English reading layer.** The fixed corpus has no English Bible. English retrieval uses a curated topic index, licensed word glosses that the sources contain, and project-written English summaries that are labeled as summaries. Owner decision (version 1.5): no existing English Bible is imported. The project may write its own English translation from the fixed original-language corpus. English editions are references only. The original-language text takes precedence in every conflict. The English follows section 8 (no idioms, metaphors, or slang added by the translator; metaphors of the original text are kept). The translation is labeled `AI INFERENCE` (project translation); `SCRIPTURE` stays on the original text. Purpose: support questions in other languages. Plan and workload estimate: `docs/english-translation-plan.md`. Work starts only after the owner approves its phases.
 
 ## 6. Scope
 
@@ -124,4 +124,5 @@ English is the default for code, documentation, research notes, and answers. Use
 | 2026-12-08 | Version 1.1: safety triage (NS-6), label definitions, English reading layer, known discrepancies, bounded crosswalk scope, stage list. | Independent feedback from Codex, agy, and Claude Code (`docs/agent-feedback-round1.md`). The project owner authorized agents to propose optimizations. The core mission is unchanged. | Claude Code under the project owner's instruction |
 | 2026-12-08 | Version 1.2: round-2 stages S6 and S7 in section 9; two process rules (re-review after a substitute reviewer; do not edit accepted test inputs). The contract Constraints now name the opt-in provider call in `ask` as the only network use outside `fetch`, which matches NS-7. Mission and principles are unchanged. | Codex catch-up review of S4 and S5 (`docs/agent-feedback-round2.md`). | Claude Code under the project owner's instruction |
 | 2026-12-08 | Version 1.4: interaction model "Scripture reading" (section 2); external model fallback allowed with disclosure (section 2); safety triage rules frozen and the professional safety evaluation set moved out of the near-term plan (section 6); round-4 stages (section 9). Mission and principles are unchanged. NS-6 is unchanged: the triage still runs first. | Rounds 2-3 spent most work on safety heuristics while the core path returned unrelated passages for common questions. The owner judged this off-track and set the reading direction. | Project owner; drafted by Claude Code |
+| 2026-12-09 | Version 1.5: English reading layer (section 5) is a project translation from the original languages, not an imported English Bible. Reading design confirmed. Mission and principles are unchanged. | The owner chose the Hebrew and Greek texts as the earliest texts and wants English wording that translates well into other languages. | Project owner; drafted by Claude Code |
 | 2026-12-08 | Version 1.3: round-3 stages S8 and S9 in section 9. Mission and principles are unchanged. | Independent Codex reviews closed the round-2 verification gaps and found defects (`docs/agent-feedback-round2.md` section 6). | Claude Code under the project owner's instruction |

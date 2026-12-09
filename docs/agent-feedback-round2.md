@@ -83,7 +83,7 @@ agy's decisions for the owner: whether the provider may use server-side model fa
 
 ## 5. Open decisions for the project owner (combined)
 
-1. Add an English Bible reading layer? If yes, which license-compatible translation? (from round 1)
+1. Add an English Bible reading layer? If yes, which license-compatible translation? (from round 1) **Decided 2026-12-09:** no imported English Bible; a project translation from the original languages, plan in `docs/english-translation-plan.md`. Open: approval of phases P0-P3, license of the translation, divine-name form, reference editions.
 2. Rename `AI INFERENCE` to `APPLICATION INFERENCE`? (from round 1)
 3. Confirm the licenses: MIT for code, CC BY 4.0 for project documents and curated data. (from round 1)
 4. Which numbering edition do unqualified Psalm references use (Hebrew, Septuagint/Vulgate, or Nova Vulgata)?

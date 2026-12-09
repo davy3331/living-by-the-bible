@@ -98,7 +98,7 @@ To run the full suite locally, build the corpus using the setup commands above, 
 ## Known limitations
 
 - Topic, reference, and care-subject detection use deterministic English rules that can miss unusual wording.
-- **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. A full English translation layer is an open decision.
+- **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. The owner decided against importing an existing English Bible. A project translation from the original languages is planned ([`docs/english-translation-plan.md`](docs/english-translation-plan.md)); it has not started.
 - **Unverified verse numbering.** When a Catholic verse lacks a mapped row, `lookup` and `ask` can show text with the same chapter and verse label from the preferred source. The output identifies the source and states that its numbering and verse boundaries are unverified. Chapters with known differences are excluded. See [the fallback rules](docs/retrieval.md#same-label-fallback).
 - **Psalm numbering.** Most Psalm verses lack verified verse alignment. For Catholic-numbered references with only chapter alignment, the tool reports the gap and suggests available source references. For example, `Psalms 82:3` suggests `tahot:Psa 82:3` and `swete:27 81:3`. The equivalence of those verse labels is unverified.
 - **Curated rules and topics.** Topic recognition uses English keywords and phrases. Unusual wording can miss a topic or match a wrong one. A direct rule can exist even when the curated list has no match.
@@ -115,7 +115,7 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 1. A larger curated question index, so that common questions get relevant passages ([`docs/reading-design.md`](docs/reading-design.md)).
 2. An independent evaluation set for answer meaning and passage relevance (new dilemmas, pairs that differ in one decisive fact, relevance of counter-evidence), written by a reviewer who did not write the rules.
 3. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
-4. An English reading layer from a license-compatible translation (owner decision).
+4. A project English translation from the original languages, with English editions as references only (plan and workload estimate: [`docs/english-translation-plan.md`](docs/english-translation-plan.md); phases need owner approval).
 5. A larger, audited doctrine catalog. The theft topic uses Scripture alone. CCC 2401, 2408, and 2409 are missing from the local catalog. Verify those paragraphs before adding them with the existing CCC 2412.
 6. Better topic recognition (lemma-based matching; optional model assistance with the same verification rules).
 7. Textual-variant data beyond the SBLGNT apparatus.

@@ -1,6 +1,6 @@
 # Design: the Scripture reading (round 4)
 
-**Status:** Draft design. The project owner gave the direction on 2026-12-08. Implementation starts in stage S10.
+**Status:** Confirmed by the project owner on 2026-12-09 (round 5). Stage S10 implemented section 3 (commit cddd20f, accepted 2026-12-09).
 **Anchor:** `bible-north-star.md` version 1.4, section 2 ("Interaction model").
 
 ## 1. Owner direction
@@ -50,10 +50,10 @@ Today, passages come from 19 curated topics that are matched by English keywords
 | Option | What it is | Offline | Effort | Owner decision needed |
 |---|---|---|---|---|
 | A. Larger curated question index | Extend the topic index into an index of common life questions (for example 60-100 entries: truth and lies, credit and envy, debt, forgiveness, family duty, anger, money, work conflicts). Each entry has a primary passage, a counter-passage, a key point, and at most three CCC paragraphs. | Yes | L (curation and checking) | No |
-| B. English Bible search layer | Add an open-license English translation (candidate: World English Bible, reported as public domain; the license gate must verify it, NS-8). Use it for keyword search and for reading aids. The original language stays the cited evidence. | Yes | M | Yes (open decision 1) |
+| B. English Bible search layer | A project English translation, made from the original-language text by an AI agent, with authoritative English editions as references only (owner decision, 2026-12-09: no existing English Bible is imported). Use it for keyword search and for reading aids. The original language stays the cited evidence. Plan and workload: `docs/english-translation-plan.md`. | Yes | L (pilot: S) | Yes (phases P0-P3) |
 | C. Model-proposed passages (opt-in) | With `--allow-external`, a model proposes references for the question. The local verifier keeps only references that resolve in the corpus, and the reading shows the original text from the corpus. | No (opt-in) | M | Yes (open decision 5, data flow) |
 
-Recommendation: **A now**, because it keeps the offline path complete and every passage curated and checked. **B next**, after the owner approves a translation, because it lets the offline path reach questions that no curated entry covers. **C later**, as an opt-in improvement with the existing verification rules.
+Recommendation: **A now**, because it keeps the offline path complete and every passage curated and checked. **B next**, after the owner approves the translation phases, because it lets the offline path reach questions that no curated entry covers. **C later**, as an opt-in improvement with the existing verification rules.
 
 ## 5. How quality is measured
 
@@ -63,4 +63,4 @@ The main quality measure becomes a **reading evaluation set** (README future wor
 
 - **S10: Reading output.** New default output of `ask` in the structure of section 3, built from the existing deliberation result (no new data). Acceptance scenarios A-E keep their required citations and labels. `ask --full` keeps the old output.
 - **S11: Question index, first part.** Extend the curated index (option A) with about 30 common questions, each checked by `livingbible check-data`. Add a small reading evaluation set of new questions written separately from the index.
-- **Later:** English Bible layer (option B) after the owner decision; opt-in model-proposed passages (option C).
+- **Later:** project English translation (option B, `docs/english-translation-plan.md`) after the owner approves its phases; opt-in model-proposed passages (option C).
