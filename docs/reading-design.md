@@ -43,6 +43,10 @@ The safety triage (NS-6) still runs first. If it finds immediate danger, emergen
 
 The current long analysis (seven deliberation steps) stays available, for example as `ask --full`. The reading becomes the default output of `ask`.
 
+The primary passage, counter-passage, and displayed surrounding verses can each show a project translation. Each block needs a record with a matching original hash for every displayed source group. The translation follows the original text and shows its review statuses and notes. The reading aid remains available as a project summary. The evidence audit includes the translation's original-language citations. The footer adds the translation license and source attribution when a translation appears.
+
+In JSON, a selected passage can have a `translation` claim and a `context_translation` claim. Each has the label `AI INFERENCE`, kind `project translation`, a license, and a `review_status` array. The `verses`, `citations`, and `record_keys` arrays follow the same order. The `context` list retains all verified context rows for the selected witness. Each citation in `context_translation` matches a row's `citation` in that list and identifies a verse shown in the text context block. Each entry in `notes` identifies its verse, note kind, status, and record key. The reading includes `translation_attribution` when any of these claims is present.
+
 ## 4. The main gap: relevance for any question
 
 Today, passages come from 19 curated topics that are matched by English keywords. A question outside these topics gets unrelated passages. Example (run on 2026-12-08): "My coworker takes credit for my work. Should I confront him or stay quiet?" matched only the topic `work` and returned passages and options about overwork and rest. The reading model depends on relevance, so this gap comes first.
@@ -63,4 +67,5 @@ The main quality measure becomes a **reading evaluation set** (README future wor
 
 - **S10: Reading output.** New default output of `ask` in the structure of section 3, built from the existing deliberation result (no new data). Acceptance scenarios A-E keep their required citations and labels. `ask --full` keeps the old output.
 - **S11: Question index, first part.** Extend the curated index (option A) with about 30 common questions, each checked by `livingbible check-data`. Add a small reading evaluation set of new questions written separately from the index.
-- **Later:** project English translation (option B, `docs/english-translation-plan.md`) after the owner approves its phases; opt-in model-proposed passages (option C).
+- **S13 and S14: Project translation pilot.** S13 prepares the pilot list and adds reading display. S14 adds the pilot records and measures translation cost.
+- **Later.** Further translation phases depend on the pilot results and owner approval. Opt-in model-proposed passages remain an option.

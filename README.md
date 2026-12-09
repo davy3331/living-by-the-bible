@@ -81,7 +81,7 @@ Code is MIT. Project documentation and curated data are CC BY 4.0. The project t
 
 ## Project translation (in progress)
 
-P0 defines the [style guide](docs/translation-style.md), [term glossary](data/curated/translation/glossary.json), and [record checks](docs/schema.md#project-translation-records). The pilot will translate the curated passages from the pinned originals and label the English `AI INFERENCE` with the kind `project translation`. The project translation is CC BY-SA 4.0. Contributors can download the three [pinned comparison editions](docs/sources.md#english-translation-references) with `livingbible fetch --translation-references`.
+P0 defines the [style guide](docs/translation-style.md), [term glossary](data/curated/translation/glossary.json), and [record checks](docs/schema.md#project-translation-records). The [pilot list](data/curated/translation/pilot.json) identifies the source groups to translate. The default reading shows the project translation when all displayed verses in a passage or surrounding-verses block have matching records. It labels the translation and notes `AI INFERENCE` and shows the review status and CC BY-SA 4.0 license. Contributors can download the three [pinned comparison editions](docs/sources.md#english-translation-references) with `livingbible fetch --translation-references`.
 
 ## Development
 
@@ -102,7 +102,7 @@ To run the full suite locally, build the corpus using the setup commands above, 
 ## Known limitations
 
 - Topic, reference, and care-subject detection use deterministic English rules that can miss unusual wording.
-- **No English Bible text.** The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. The owner decided against importing an existing English Bible. A project translation from the original languages is planned ([`docs/english-translation-plan.md`](docs/english-translation-plan.md)); it has not started.
+- **English translation coverage.** The project translation records are empty until the pilot is written. The tool shows original-language text, word-level English glosses (TAHOT), and short project-written reading aids labeled `AI INFERENCE`. See the [translation plan](docs/english-translation-plan.md) for the pilot and later phases.
 - **Unverified verse numbering.** When a Catholic verse lacks a mapped row, `lookup` and `ask` can show text with the same chapter and verse label from the preferred source. The output identifies the source and states that its numbering and verse boundaries are unverified. Chapters with known differences are excluded. See [the fallback rules](docs/retrieval.md#same-label-fallback).
 - **Psalm numbering.** Most Psalm verses lack verified verse alignment. For Catholic-numbered references with only chapter alignment, the tool reports the gap and suggests available source references. For example, `Psalms 82:3` suggests `tahot:Psa 82:3` and `swete:27 81:3`. The equivalence of those verse labels is unverified.
 - **Curated rules and topics.** Topic recognition uses English keywords and phrases. Unusual wording can miss a topic or match a wrong one. A direct rule can exist even when the curated list has no match.

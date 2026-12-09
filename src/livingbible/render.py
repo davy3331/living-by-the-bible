@@ -2,6 +2,8 @@
 
 import textwrap
 
+from .reading import displayed_context
+
 SECTIONS = [
     ("facts", "1. Question and relevant facts"),
     ("scripture", "2. Scriptural evidence"),
@@ -117,12 +119,23 @@ def render_text(result):
     return "\n".join(lines) + "\n"
 
 
-def _verse_location(citation):
-    return tuple(citation[field] for field in ("source_id", "source_path", "source_order"))
+def _reading_translation(lines, passage, item, emit_claim):
+    if item not in passage:
+        return
+    claim = passage[item]
+    label = f"[{claim['label']}]"
+    title = (f"Surrounding verses, project translation {label}" if item == "context_translation"
+             else f"{label} Project translation of {passage['reference']}")
+    statuses = ", ".join(claim["review_status"])
+    emit_claim(claim, rendered=_wrap(f"{title} ({claim['license']}; review status: {statuses}): {claim['text']}"))
+    for note in claim["notes"]:
+        lines.append(_wrap(f"[{note['label']}] Translation note [{note['verse_label']}] "
+                           f"({note['note_kind']}): {note['text']}"))
 
 
 def _reading_passage(lines, passage, emit_claim, *, context=()):
     emit_claim(passage["scripture"])
+    _reading_translation(lines, passage, "translation", emit_claim)
     for witness in passage.get("other_witnesses", ()):
         name = witness["source"].replace(" (", " ").removesuffix(")")
         status = ", ".join(witness["alignment_status"]) or "unverified"
@@ -143,6 +156,7 @@ def _reading_passage(lines, passage, emit_claim, *, context=()):
         claim = {"citations": [row["citation"] for row in context]}
         text = " ".join(f"[{row['label']}] {row['text']}" for row in context)
         emit_claim(claim, rendered=_wrap("Surrounding verses [SCRIPTURE]: " + text))
+        _reading_translation(lines, passage, "context_translation", emit_claim)
 
 
 def render_reading(result):
@@ -186,17 +200,12 @@ def render_reading(result):
     lines.extend(_wrap("[UNCERTAINTY] " + detail) for detail in facts["missing_details"][:3])
 
     heading("2. The passage")
-    context = []
     if primary:
         if primary["reference"] in facts["explicit_references"]:
             lines.append(_wrap("Selected because you named this passage."))
         elif topic:
             lines.append(f"  Selected because your question matched the topic {topic['id']} (keywords: {keywords}).")
-        primary_locations = {_verse_location(c) for c in primary["scripture"]["citations"]}
-        counter_locations = {_verse_location(c) for c in counter["scripture"]["citations"]} if counter else set()
-        context = [row for row in primary["context"]
-                   if _verse_location(row["citation"]) not in primary_locations | counter_locations]
-        _reading_passage(lines, primary, emit_claim, context=context)
+        _reading_passage(lines, primary, emit_claim, context=displayed_context(primary, counter))
     else:
         lines.append(_wrap("[UNCERTAINTY] " + reading["passage_notice"]))
 
@@ -269,6 +278,8 @@ def render_reading(result):
                   for (document, paragraph), url in doctrine_links.items()]
     if summary:
         lines.append(_wrap("The claim IDs in the model summary refer to the complete analysis."))
+    if attribution := reading.get("translation_attribution"):
+        lines.append(_wrap(attribution))
     lines.append("  Run `ask --full` for the complete analysis with all passages, options, and doctrine.")
     lines.extend(["", *_model_summary_lines(summary)])
     return "\n".join(lines) + "\n"

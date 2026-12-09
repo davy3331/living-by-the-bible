@@ -41,3 +41,7 @@ Generic people (owner decision, round 7): use the literal wording. Keep the gram
 6. Run `livingbible check-data`. The copy check flags text identical to a reference verse after normalization when the verse has more than eight words. Review each match with the original. Keep the independent translation and retain the reasons for decisions in the notes.
 
 The English record carries the label **AI INFERENCE** and the kind **project translation**. Notes are also **AI INFERENCE**. **SCRIPTURE** identifies the original-language text. Reserve the name “World English Bible” for the eBible.org edition. The project translation is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with attribution to TAHOT, SBLGNT and Swete as listed in [NOTICE.md](../NOTICE.md).
+
+## Display
+
+The reading labels the project translation and its notes `AI INFERENCE`. It shows the license and each review status present in the block. Each verse label follows the source numbering used in the reading. The primary passage, counter-passage, and surrounding verses each require a matching record for every displayed source group. A missing record or a different original content hash hides the translation for that block.

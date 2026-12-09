@@ -1,12 +1,15 @@
 """Build a Scripture reading from the verified deliberation result."""
 
 from .refs import location_key
+from .translation import RECORD_KEY_FIELDS, SourceGroups, find_display_record, load_display_records
 from .verify import verify_claim
 
 _WITNESS_ORDER = ("sblgnt", "tahot", "swete")
 _NO_TOPIC = ("No curated entry matched this question. "
              "The reading cannot select a passage that is known to be relevant.")
 _NO_COUNTER = "No counter-passage was found in the curated index for this question."
+_TRANSLATION_ATTRIBUTION = ("The project translation is licensed CC BY-SA 4.0 and is based on "
+                            "the TAHOT, SBLGNT, and Swete texts credited in NOTICE.md.")
 
 
 def _canonical_locations(citation):
@@ -113,6 +116,42 @@ def _passage(passage, claims, notices, swete_locations, *, with_context):
     }
 
 
+def displayed_context(primary, counter):
+    """Return the rows shown in the text context block."""
+    def location(citation):
+        return tuple(citation[field] for field in ("source_id", "source_path", "source_order"))
+
+    selected = {location(citation) for passage in (primary, counter) if passage
+                for citation in passage["scripture"]["citations"]}
+    return [row for row in primary["context"] if location(row["citation"]) not in selected]
+
+
+def _translation_block(groups, records, citations):
+    if not citations:
+        return None
+    verses, statuses, keys, notes = [], {}, [], []
+    for citation in citations:
+        record = find_display_record(groups, records, citation)
+        if record is None:
+            return None
+        label = f"{citation['source_chapter']}:{citation['source_verse']}"
+        key = {field: record[field] for field in RECORD_KEY_FIELDS}
+        authority = {field: record[field] for field in ("label", "kind", "license", "review_status")}
+        statuses[record["review_status"]] = None
+        keys.append(key)
+        verses.append({"label": label, "text": record["english"]})
+        notes.extend({**authority, "verse_label": label, "record_key": key,
+                      "note_kind": note["kind"], "text": note["text"],
+                      **({"reference_edition": note["reference_edition"]} if "reference_edition" in note else {})}
+                     for note in record["notes"])
+    return {
+        "text": " ".join(f"[{verse['label']}] {verse['text']}" for verse in verses),
+        "verses": verses, "citations": citations,
+        "kind": record["kind"], "license": record["license"],
+        "review_status": list(statuses), "record_keys": keys, "notes": notes,
+    }
+
+
 def build_reading(result, ctx, question, *, next_step, passage_notices, variant_claims):
     """Select from the finished result and verify the additional inference claims."""
     facts = result["facts"]
@@ -143,7 +182,6 @@ def build_reading(result, ctx, question, *, next_step, passage_notices, variant_
     for passage in sorted(counters, key=lambda p: p["topic"] != topic_id):
         if not _overlaps(primary_ranges, ranges[passage["reference"]]) and (counter := select(passage)):
             break
-
     for selected in (primary, counter):
         if selected:
             selected["other_witnesses"] = _other_witnesses(
@@ -177,15 +215,17 @@ def build_reading(result, ctx, question, *, next_step, passage_notices, variant_
         else:
             reading["passage_notice"] = "No selected passage was available in the local corpus."
 
-    def add_claim(item, text):
+    def add_claim(item, text, **details):
         claim = {"id": f"R{len(reading['claims']) + len(reading['claims_removed']) + 1}",
                  "item": item, "section": "reading", "label": "AI INFERENCE",
-                 "text": text, "citations": []}
+                 "text": text, "citations": [], **details}
         errors = verify_claim(ctx.db, ctx.catalog, claim, variants=ctx.variants, canon=ctx.canon)
         if errors:
             reading["claims_removed"].append({"id": claim["id"], "errors": errors})
         else:
             reading["claims"].append(claim)
+            return claim
+        return None
 
     if curated:
         basis = topic["primary_passages"][0]
@@ -206,4 +246,19 @@ def build_reading(result, ctx, question, *, next_step, passage_notices, variant_
     add_claim("orientation", f"Orientation: {orientation}. {reason}")
     if curated:
         add_claim("changes_if", "This would change if: " + " ".join(curated["changes_if"]))
+
+    if records := load_display_records(ctx.root):
+        groups = SourceGroups(ctx.db, ctx.root)
+
+        def add_translation(passage, item, citations):
+            if (block := _translation_block(groups, records, citations)) and (claim := add_claim(item, **block)):
+                passage[item] = claim
+                reading["translation_attribution"] = _TRANSLATION_ATTRIBUTION
+
+        if primary:
+            add_translation(primary, "translation", primary["scripture"]["citations"])
+            add_translation(primary, "context_translation",
+                            [row["citation"] for row in displayed_context(primary, counter)])
+        if counter:
+            add_translation(counter, "translation", counter["scripture"]["citations"])
     return reading

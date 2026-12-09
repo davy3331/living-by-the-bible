@@ -1,5 +1,6 @@
 """Read and check project translation records without network access."""
 
+from collections import defaultdict
 from contextlib import closing
 from datetime import date
 from hashlib import sha256
@@ -17,7 +18,7 @@ from .sources import gated_translation_references, load_lock, sha256_file, trans
 
 _FIXED = {"label": "AI INFERENCE", "kind": "project translation", "license": "CC BY-SA 4.0"}
 _SOURCE_LABELS = ("source_id", "source_path", "source_book", "source_chapter", "source_verse")
-_KEY = (*_SOURCE_LABELS, "source_occurrence")
+RECORD_KEY_FIELDS = (*_SOURCE_LABELS, "source_occurrence")
 _NOTE_KINDS = ("hard reading", "original image", "generic person", "term exception",
                "reference coverage", "textual uncertainty", "unit or name")
 _REVIEW_STATUSES = ("draft", "in review", "reviewed")
@@ -41,6 +42,42 @@ def load_records(root):
             raise ValueError(f"{path.name}: expected a list of translation records.")
         for index, record in enumerate(records, 1):
             yield f"translation/records/{path.name} record {index}", record
+
+
+def _record_key(record):
+    key = tuple(record.get(field) for field in RECORD_KEY_FIELDS)
+    if all(_text(label) for label in key[:-1]) and type(key[-1]) is int and key[-1] > 0:
+        return key
+    return None
+
+
+def load_display_records(root):
+    """Index records once for a reading. Ignore ambiguous or unusable records."""
+    records, seen = {}, set()
+    try:
+        for _, record in load_records(root):
+            key = _record_key(record) if isinstance(record, dict) else None
+            if key is None:
+                continue
+            if key in seen:
+                records.pop(key, None)
+            elif _display_fields_valid(record):
+                records[key] = record
+            seen.add(key)
+    except ValueError:
+        # check-data reports the file error. A reading can still show the original text.
+        return {}
+    return records
+
+
+def _display_fields_valid(record):
+    notes = record.get("notes")
+    return (all(record.get(field) == value for field, value in _FIXED.items())
+            and _digest(record.get("content_hash"), 64)
+            and _text(record.get("english")) and record.get("review_status") in _REVIEW_STATUSES
+            and isinstance(notes, list)
+            and all(isinstance(note, dict) and note.get("kind") in _NOTE_KINDS
+                    and _text(note.get("text")) for note in notes))
 
 
 def _text(value):
@@ -230,27 +267,60 @@ def _source_occurrences(root):
     return {tuple(labels): hashes for labels, hashes in json.loads(path.read_text(encoding="utf-8"))}
 
 
-def _find_source_group(db, labels, occurrence, digest, repeated):
-    rows = db.execute("""
+def _occurrence_rows(db, labels, repeated):
+    cursor = db.cursor()
+    cursor.row_factory = sqlite3.Row
+    rows = cursor.execute("""
         SELECT * FROM verses WHERE source_id = ? AND source_path = ? AND source_book = ?
                                AND source_chapter = ? AND source_verse = ?
         ORDER BY source_order
     """, labels).fetchall()
     if repeated is None:
-        return rows[occurrence - 1] if occurrence <= len(rows) else None, False
+        return dict(enumerate(rows, 1))
 
     full_hashes = repeated.get(labels)
     if full_hashes is None:
-        return (rows[0] if occurrence == 1 and len(rows) == 1 else None), False
-    if occurrence > len(full_hashes):
-        return None, False
-    expected_hash = full_hashes[occurrence - 1]
-    if digest != expected_hash:
+        return {1: rows[0]} if len(rows) == 1 else {}
+    occurrences, matches = defaultdict(list), defaultdict(list)
+    for occurrence, digest in enumerate(full_hashes, 1):
+        occurrences[digest].append(occurrence)
+    for row in rows:
+        matches[row["content_hash"]].append(row)
+    return {occurrence: row for digest, positions in occurrences.items()
+            if len(positions) == len(matches[digest])
+            for occurrence, row in zip(positions, matches[digest])}
+
+
+def _find_source_group(db, labels, occurrence, digest, repeated):
+    full_hashes = repeated.get(labels) if repeated is not None else None
+    if full_hashes and occurrence <= len(full_hashes) and digest != full_hashes[occurrence - 1]:
         return None, True
-    matches = [row for row in rows if row["content_hash"] == digest]
-    if len(matches) != full_hashes.count(digest):
-        return None, False
-    return matches[full_hashes[:occurrence].count(digest) - 1], False
+    return _occurrence_rows(db, labels, repeated).get(occurrence), False
+
+
+class SourceGroups:
+    """Resolve stable source group keys from corpus rows or their citations."""
+
+    def __init__(self, db, root):
+        self.db = db
+        mode = db.execute("SELECT mode FROM corpus").fetchone()[0]
+        self.repeated = _source_occurrences(root) if mode == "fixtures" else None
+
+    def key(self, row):
+        labels = tuple(row[field] for field in _SOURCE_LABELS)
+        for occurrence, candidate in _occurrence_rows(self.db, labels, self.repeated).items():
+            if (candidate["source_order"] == row["source_order"]
+                    and candidate["content_hash"] == row["content_hash"]):
+                return (*labels, occurrence)
+        return None
+
+
+def find_display_record(groups, records, row):
+    """Return the translation for the exact group and content hash, if present."""
+    record = records.get(groups.key(row))
+    if record and record["content_hash"] == row["content_hash"]:
+        return record
+    return None
 
 
 def _check_rows(root, database, records, lock, problems):
@@ -408,8 +478,8 @@ def check_translations(root, database=None, *, notices=None):
             problems.append(f"{origin}: {message}.")
 
         _record_fields(record, editions, report)
-        key = tuple(record.get(field) for field in _KEY)
-        if all(_text(label) for label in key[:-1]) and type(key[-1]) is int and key[-1] > 0:
+        key = _record_key(record)
+        if key is not None:
             if key in seen:
                 report(f"duplicate corpus row {key!r}")
             seen.add(key)
