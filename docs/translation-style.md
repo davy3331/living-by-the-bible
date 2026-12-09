@@ -22,7 +22,7 @@ The pinned TAHOT has 301 instances of H3069 immediately after Adonai and five im
 
 Use ordinary lower-case words for human masters or other gods when the context indicates them. Capitalize the first word of a sentence as usual. Keep the Hebrew divine-name convention and the Greek title distinct, including when Greek quotes a Hebrew passage. A reference edition cannot override these rules.
 
-The owner has two options for generic people. The literal option keeps the form of the original, such as “brothers” or “man”. The inclusive option uses wording such as “brothers and sisters” or “person” where the original refers to people regardless of sex. Until the owner decides, the pilot uses the literal form and adds a `generic person` note wherever the original refers to all people. Keep the original distinction when the text identifies a particular sex or relationship.
+Generic people (owner decision, round 7): use the literal wording. Keep the grammatical form of the original, such as “brothers” or “man”, also where the original refers to people regardless of sex. Do not replace it with inclusive wording such as “brothers and sisters” or “person”. Add a `generic person` note wherever the original refers to all people, so that a reader or a later translation into another language knows the scope. Keep the original distinction when the text identifies a particular sex or relationship. When the original itself uses a word for a human being without sex, such as Greek ἄνθρωπος in a contrast between humanity and God, the glossary conditions for that word apply.
 
 ## Grammar, punctuation and quantities
 

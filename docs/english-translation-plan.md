@@ -67,6 +67,6 @@ All numbers in this table except the verse counts are estimates, not measurement
    - Reference files stay in `data/raw/` (not committed), are pinned in `sources.lock.json` with role `reference`, URL, download date, and SHA-256, and are never shown to the user as Scripture.
 5. **Workflow rules.** (a) Draft each verse from the original text (TAHOT word glosses allowed) without the references. (b) Then compare with the references. (c) Change the draft only when the original supports the change. (d) When a reference decided a hard reading, write a translation note that names the reference and the reason. (e) An automated check flags a project verse that is identical to a reference verse and is longer than 8 words.
 
-## 6. Open owner decision
+## 6. Owner decision on generic persons (round 7)
 
-- Wording for generic persons: keep the grammatical form of the original (for example "brothers", "man") or use inclusive wording where the original refers to all people (for example "brothers and sisters", "person"). Until the owner decides, P0 records both options in the style guide and P1 uses the literal form with a translation note where the original refers to all people.
+- Wording for generic persons: **literal** (owner, 2026-12-09). The translation keeps the grammatical form of the original (for example "brothers", "man") and does not use inclusive wording (for example "brothers and sisters", "person") as a replacement. A `generic person` translation note marks each place where the original refers to all people. Rules: `docs/translation-style.md`.
