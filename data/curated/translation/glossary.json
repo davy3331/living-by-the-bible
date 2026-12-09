@@ -2750,7 +2750,7 @@
     "alternatives": [
       {
         "english": "wife",
-        "condition": "When the marital relationship is explicit."
+        "condition": "When the text states a marital relationship or the context identifies the woman as a spouse."
       }
     ],
     "reason": "Preserve the relationship without supplying one.",
@@ -10165,6 +10165,87 @@
     "source_forms": {
       "Mk 6:33": [
         "ἐπέγνωσαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰσφέρω",
+    "transliteration": "eispherō",
+    "default_english": "bring into",
+    "alternatives": [],
+    "reason": "The prayer asks God not to bring the speakers into testing.",
+    "source_examples": [
+      "Mt 6:13"
+    ],
+    "source_forms": {
+      "Mt 6:13": [
+        "εἰσενέγκῃς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκυθρωπός",
+    "transliteration": "skythrōpos",
+    "default_english": "gloomy",
+    "alternatives": [],
+    "reason": "The adjective describes the appearance that people who fast create by disfiguring their faces.",
+    "source_examples": [
+      "Mt 6:16"
+    ],
+    "source_forms": {
+      "Mt 6:16": [
+        "σκυθρωποί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐσθίω",
+    "transliteration": "esthiō",
+    "default_english": "eat",
+    "alternatives": [],
+    "reason": "The verb describes eating. The cited verses use aorist forms built on φαγ-.",
+    "source_examples": [
+      "Mt 25:35",
+      "Mt 25:42",
+      "Mk 6:31",
+      "Mk 6:36"
+    ],
+    "source_forms": {
+      "Mt 25:35": [
+        "φαγεῖν"
+      ],
+      "Mt 25:42": [
+        "φαγεῖν"
+      ],
+      "Mk 6:31": [
+        "φαγεῖν"
+      ],
+      "Mk 6:36": [
+        "φάγωσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτείνω",
+    "transliteration": "ekteinō",
+    "default_english": "stretch out",
+    "alternatives": [],
+    "reason": "The command and the following action both concern stretching out the hand.",
+    "source_examples": [
+      "Mk 3:5"
+    ],
+    "source_forms": {
+      "Mk 3:5": [
+        "Ἔκτεινον",
+        "ἐξέτεινεν"
       ]
     },
     "status": "draft"
