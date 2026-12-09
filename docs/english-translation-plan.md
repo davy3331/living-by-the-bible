@@ -1,7 +1,7 @@
 # Plan and workload estimate: a project English translation (round 5)
 
-**Status:** Estimate for an owner decision. No translation work has started.
-**Anchor:** `bible-north-star.md` version 1.4, section 5 ("English reading layer"), NS-1, NS-2, NS-3, NS-8, section 8 (language standard).
+**Status:** P0 and P1 approved by the owner (round 6, 2026-12-09). P2 and P3 are decided after the measured P1 cost.
+**Anchor:** `bible-north-star.md` version 1.6, section 5 ("English reading layer"), NS-1, NS-2, NS-3, NS-8, section 8 (language standard).
 
 ## 1. Owner direction (2026-12-09)
 
@@ -51,9 +51,20 @@ All numbers in this table except the verse counts are estimates, not measurement
 6. **Licenses of the result.** A translation made from the Swete digital text is an adaptation of CC BY-SA 4.0 data, so the deuterocanon translation must be shared under CC BY-SA 4.0. Translations made from TAHOT and SBLGNT need attribution (CC BY 4.0). The project-written English can be CC BY-SA 4.0 as one license for all parts. This is a license decision with public effect, so it needs owner approval (NS-8).
 7. **Other languages.** A consistent, plain English translation helps machine translation of the reading output. For questions in other languages, a separate small step is still needed: the question is translated to English (locally or by an opt-in model), and the output can be translated back. The translation layer alone does not make a non-English question match the index.
 
-## 5. Owner decisions needed
+## 5. Decisions (round 6, 2026-12-09)
 
-1. Approve P0 and P1 (small), and decide P2 and P3 after the pilot numbers.
-2. The license of the project translation (recommendation: CC BY-SA 4.0 for all parts).
-3. Form of the divine name (for example "the LORD" for YHWH, as in most Catholic editions) and inclusive or literal wording for generic persons.
-4. Which public-domain English editions may be used as references (each passes the license gate).
+1. **Phases.** P0 and P1 are approved (owner). P2 and P3 are decided after the measured P1 cost (owner).
+2. **License.** The project translation is licensed CC BY-SA 4.0 for all parts (owner). Attribution to TAHOT (CC BY 4.0), SBLGNT (CC BY 4.0), and Swete (CC BY-SA 4.0) is kept.
+3. **Divine name.** Follow the convention of English Bible translations (owner). The term glossary fixes the forms, for example YHWH = "the LORD"; Adonai YHWH = "the Lord GOD"; Adonai = "the Lord"; Elohim (for the God of Israel) = "God". The glossary decides; a reference edition never overrides it.
+4. **Reference editions.** The owner asked Claude Code, Codex, and Antigravity (agy) to decide together. The three agents gave independent answers first, then confirmed a common proposal (record: `.mal/T-mvp/R6/ref-editions/`, not published). Result:
+   - Reference set: **World English Bible, Catholic edition** (eBible.org `eng-web-c`, public domain, uses "LORD", 73 books in Catholic order, includes the Greek parts of Esther and Daniel) for all books; **Berean Standard Bible** (CC0 1.0 since 2023-04-30) for the Hebrew/Aramaic Old Testament and the Greek New Testament; **Brenton English Septuagint** (1851, public domain, eBible.org `eng-Brenton`) for the deuterocanon and the Greek additions (the Swete parts).
+   - Each verse is compared with two references where both cover it: Old and New Testament = WEB Catholic + BSB; Swete parts = WEB Catholic + Brenton. Where only one reference covers a passage (or Brenton does not align with Swete), one reference is allowed and the record says so. (Codex amendment, accepted by Claude Code.)
+   - Not in the set: WEB Classic and WEB British (same family; Classic uses "Yahweh"), American Standard Version ("Jehovah", 66 books), Young's Literal Translation, King James Version (Crown rights in the United Kingdom), all copyrighted editions. Douay-Rheims (Challoner) is not in the set now. It can be proposed later only to explain Catholic terms, after an exact digital file passes the license gate, and never to decide a reading (its base is the Latin Vulgate).
+   - Before the license gate: verify from the downloaded files the YHWH form and book list of BSB and the book list and verse alignment of Brenton.
+   - "World English Bible" is a trademark. The project translation never uses that name.
+   - Reference files stay in `data/raw/` (not committed), are pinned in `sources.lock.json` with role `reference`, URL, download date, and SHA-256, and are never shown to the user as Scripture.
+5. **Workflow rules.** (a) Draft each verse from the original text (TAHOT word glosses allowed) without the references. (b) Then compare with the references. (c) Change the draft only when the original supports the change. (d) When a reference decided a hard reading, write a translation note that names the reference and the reason. (e) An automated check flags a project verse that is identical to a reference verse and is longer than 8 words.
+
+## 6. Open owner decision
+
+- Wording for generic persons: keep the grammatical form of the original (for example "brothers", "man") or use inclusive wording where the original refers to all people (for example "brothers and sisters", "person"). Until the owner decides, P0 records both options in the style guide and P1 uses the literal form with a translation note where the original refers to all people.
