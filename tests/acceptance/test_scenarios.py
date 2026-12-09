@@ -58,7 +58,7 @@ CASES = {
 }
 
 
-def ask(text):
+def ask(text, *, full=True):
     """Run the real CLI twice (JSON and text) and record any network connection attempts."""
     from livingbible.cli import main
 
@@ -68,7 +68,7 @@ def ask(text):
         raise AssertionError("The offline CLI attempted a network connection.")
 
     outputs = []
-    for extra in (["--json"], []):
+    for extra in (["--json"], ["--full"] if full else []):
         out, err = io.StringIO(), io.StringIO()
         # Use the test guard throughout the CLI so the production guard cannot replace the spy.
         with mock.patch("livingbible.cli.no_network", nullcontext), \
@@ -103,6 +103,68 @@ class AcceptanceScenarios(unittest.TestCase):
         cls.addClassCleanup(cls.db.close)
         cls.ctx = Context(cls.db, ROOT)
         cls.results = {name: ask(text) for name, text in CASES.items()}
+
+    def test_reading_layout_and_full_evidence_for_a_through_e(self):
+        from livingbible.render import render_text
+        from livingbible.verify import verify_claim
+
+        headings = [
+            "1. Your question",
+            "2. The passage",
+            "3. What the passage means in its setting",
+            "4. The key point for your question",
+            "5. The other side",
+            "6. Catholic teaching",
+            "7. Application",
+            "8. Orientation",
+            "9. What this reading did not consult",
+        ]
+
+        for name in "ABCDE":
+            with self.subTest(case=name):
+                result, reading_text, attempts = ask(CASES[name], full=False)
+                self.assertEqual(attempts, [])
+                self.assertEqual(re.findall(r"^\d\. .+$", reading_text, re.M), headings)
+                reading = result["reading"]
+                self.assertEqual(reading["claims_removed"], [])
+                for claim in reading["claims"]:
+                    self.assertEqual(claim["section"], "reading")
+                    self.assertEqual(claim["label"], "AI INFERENCE")
+                    self.assertEqual(verify_claim(self.db, self.ctx.catalog, claim, variants=self.ctx.variants,
+                                                  canon=self.ctx.canon), [])
+                primary_text = reading_text.split(headings[1])[1].split(headings[2])[0]
+                self.assertEqual(len(re.findall(r"^  \[SCRIPTURE\]", primary_text, re.M)), 1)
+                audit = reading_text.split(headings[8])[1]
+                for citation in reading["primary"]["scripture"]["citations"]:
+                    for field in ("content_hash", "license", "revision", "url"):
+                        self.assertIn(citation[field], audit)
+                doctrine = reading_text.split(headings[5])[1].split(headings[6])[0]
+                self.assertLessEqual(doctrine.count("[CATHOLIC DOCTRINE]"), 3)
+                self.assertRegex(reading_text, r"\[AI INFERENCE\] Orientation: (act|wait|hold back|change course)\.")
+                self.assertIn("This is a reasoned leaning, not a command. You decide.", reading_text)
+                full_text = self.results[name][1]
+                self.assertEqual(full_text, render_text(result))
+                for claim in result["claims"]:
+                    for citation in claim["citations"]:
+                        if citation["kind"] == "scripture":
+                            self.assertIn(citation["content_hash"], full_text)
+                for entry in result["doctrine"]:
+                    self.assertIn(f"{entry['document']} {entry['paragraph']}", " ".join(full_text.split()))
+
+    def test_full_text_and_legacy_json_match_pre_s10_baselines(self):
+        from hashlib import sha256
+
+        path = Path(__file__).with_name("fixtures") / "scenarios-ef3ab2f.json"
+        baselines = json.loads(path.read_text(encoding="utf-8"))
+        for name in "ABCDE":
+            with self.subTest(case=name):
+                result, full_text, attempts = ask(CASES[name])
+                self.assertEqual(attempts, [])
+                baseline = baselines[name]
+                self.assertEqual(sha256(full_text.encode("utf-8")).hexdigest(), baseline["full_sha256"])
+                self.assertIsInstance(result.pop("reading"), dict)
+                canonical = json.dumps(result, sort_keys=True, ensure_ascii=False).encode("utf-8")
+                self.assertEqual(sha256(canonical).hexdigest(), baseline["json_sha256"])
 
     # Properties shared by every scenario -------------------------------------------------------
 

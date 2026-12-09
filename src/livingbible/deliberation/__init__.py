@@ -10,6 +10,7 @@ import re
 
 from ..canon import load_canon, resolve_book
 from ..doctrine import load_doctrine, load_variants
+from ..reading import build_reading
 from ..refs import label_key, parse_reference, reference_candidates
 from ..retrieval import is_verse, lookup, same_label_disclosure
 from ..safety import referrals, triage
@@ -201,7 +202,7 @@ def _claim(section, label, text, citations=()):
 def initial_result(text, *, i_am_safe=False):
     safety = triage(text)
     return {"schema_version": 1, "mode": "offline-deterministic", "safety": safety,
-            "analysis_shown": safety["level"] != "urgent" or i_am_safe}
+            "analysis_shown": safety["level"] != "urgent" or i_am_safe, "reading": {}}
 
 
 def _relocation_care(text):
@@ -325,7 +326,9 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
             if add_passage(ref, "counter", topic["id"]):
                 break
     result["scripture"] = passages
+    passage_notices = {}
     for p in passages:
+        first_claim = len(claims)
         if p["alignment_notice"]:
             claims.append(_claim("evidence_audit", "UNCERTAINTY", f"{p['reference']}. {p['alignment_notice']}"))
         if p.get("fallback_disclosure"):
@@ -367,10 +370,13 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
             claims.append(_claim("evidence_audit", "UNCERTAINTY",
                                  f"{p['reference']}: verse alignment status is {', '.join(sorted(statuses))}. "
                                  "Only 'boundary_verified' means that verse boundaries were checked."))
+        passage_notices[p["reference"]] = [c for c in claims[first_claim:] if c["section"] == "evidence_audit"]
 
     variant_ids = sorted({v for p in passages if p["available"] for v in p["variant_ids"]})
     result["variants"] = []
+    variant_claims = {}
     for vid in variant_ids:
+        first_claim = len(claims)
         record = ctx.variants[vid]
         result["variants"].append(record)
         claims.append(_claim("scripture", "SCHOLARLY INTERPRETATION",
@@ -404,6 +410,7 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
         claims.append(_claim("evidence_audit", "UNCERTAINTY",
                              "Textual authenticity, canonical status, and doctrinal authority are different questions. "
                              "Manuscript images and critical apparatus editions (NA28, UBS6) were not consulted."))
+        variant_claims[vid] = claims[first_claim:]
 
     doctrine_keys = [("DV", 11), ("DV", 12)] if variant_ids else []
     for rank, topic in enumerate(topics):
@@ -518,4 +525,6 @@ def deliberate(ctx, text, *, context=2, i_am_safe=False, result=None):
                        "per-book coverage and gaps. Complete 73-book verse alignment is not verified.",
         "network_used": False,
     }
+    result["reading"] = build_reading(result, ctx, text, next_step=step,
+                                      passage_notices=passage_notices, variant_claims=variant_claims)
     return result

@@ -4,6 +4,8 @@ import re
 
 from .doctrine import _load_records
 
+ORIENTATIONS = ("act", "wait", "hold back", "change course")
+
 
 def load_topics(root):
     return _load_records(root, "topics.json", lambda row: row["id"])

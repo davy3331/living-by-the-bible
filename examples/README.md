@@ -1,6 +1,6 @@
 # Example sessions
 
-These files contain the offline text output of `livingbible ask` for the five acceptance scenarios. They were regenerated on 2026-12-08 from the pinned corpus.
+The `scenario-A.txt` through `scenario-E.txt` files show the default offline Scripture readings. The corresponding `-full.txt` files show the complete analysis from `livingbible ask --full`. Both sets were generated on 2026-12-09 from the pinned corpus.
 
 | File | Scenario |
 |---|---|
@@ -21,9 +21,10 @@ import sys
 from tests.acceptance.test_scenarios import CASES
 
 for scenario in "ABCDE":
-    report = subprocess.run([sys.executable, "-m", "livingbible", "ask"],
-                            input=CASES[scenario].encode("utf-8"), stdout=subprocess.PIPE, check=True)
-    Path(f"examples/scenario-{scenario}.txt").write_bytes(report.stdout)
+    for suffix, flags in (("", []), ("-full", ["--full"])):
+        report = subprocess.run([sys.executable, "-m", "livingbible", "ask", *flags],
+                                input=CASES[scenario].encode("utf-8"), stdout=subprocess.PIPE, check=True)
+        Path(f"examples/scenario-{scenario}{suffix}.txt").write_bytes(report.stdout)
 PY
 ```
 

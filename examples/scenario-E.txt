@@ -1,26 +1,21 @@
-LIVING BY THE BIBLE — study and decision support
+LIVING BY THE BIBLE — Scripture reading
 This tool does not speak for God, does not act as a priest, and does not give binding moral verdicts. It organizes evidence to help you form your own conscience. You make the decision.
 
-1. Question and relevant facts
-------------------------------
-  Topics recognized: family-duty (mother, brother), prudence (accept the offer, job offer),
-    care-for-the-vulnerable (elderly), work (job)
-  Stakeholders: parents
-  Constraints: financial need; time
-  Vulnerable people: elderly
-  Proposed actions: Should I accept the offer?
-  [UNCERTAINTY] Details that could change the analysis:
-    - What do your spouse and children need from you most at this time (presence, income, safety)?
-    - What are the realistic options, and what is the cost of each for each person affected?
-    - Who else can share the care (other relatives, community services, the parish)?
-    - Is there an immediate risk to human life or safety if the work stays unfinished (for example,
-      emergency services that depend on it)?
-    - Is another qualified person or team able to take over, and does the employer have an
-      escalation or on-call procedure?
-    - How many hours do you work in a typical week, and for how long has this continued?
+1. Your question
+----------------
+  I have a job offer in another country that pays twice my current salary. My elderly mother lives
+    near me and needs help a few days each week, and my brother could help but lives two hours away.
+    Should I accept the offer?
+  Recognized topic: family-duty (keywords: mother, brother).
+  [UNCERTAINTY] What do your spouse and children need from you most at this time (presence, income,
+    safety)?
+  [UNCERTAINTY] What are the realistic options, and what is the cost of each for each person
+    affected?
+  [UNCERTAINTY] Who else can share the care (other relatives, community services, the parish)?
 
-2. Scriptural evidence
-----------------------
+2. The passage
+--------------
+  Selected because your question matched the topic family-duty (keywords: mother, brother).
   [SCRIPTURE] 1 Timothy 5:3-8 — SBLGNT (Greek New Testament): [5:3] Χήρας τίμα τὰς ὄντως χήρας.
     [5:4] εἰ δέ τις χήρα τέκνα ἢ ἔκγονα ἔχει, μανθανέτωσαν πρῶτον τὸν ἴδιον οἶκον εὐσεβεῖν καὶ
     ἀμοιβὰς ἀποδιδόναι τοῖς προγόνοις, τοῦτο γάρ ἐστιν ἀπόδεκτον ἐνώπιον τοῦ θεοῦ. [5:5] ἡ δὲ ὄντως
@@ -28,176 +23,27 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     ἡμέρας· [5:6] ἡ δὲ σπαταλῶσα ζῶσα τέθνηκεν. [5:7] καὶ ταῦτα παράγγελλε, ἵνα ἀνεπίλημπτοι ὦσιν·
     [5:8] εἰ δέ τις τῶν ἰδίων καὶ ⸀μάλιστα οἰκείων οὐ ⸀προνοεῖ, τὴν πίστιν ἤρνηται καὶ ἔστιν ἀπίστου
     χείρων.
-  [SCRIPTURE] Surrounding verses of 1 Timothy 5:3-8 (context, not the cited passage itself): [sblgnt
-    5:1] Πρεσβυτέρῳ μὴ ἐπιπλήξῃς, ἀλλὰ παρακάλει ὡς πατέρα, νεωτέρους ὡς ἀδελφούς, [sblgnt 5:2]
-    πρεσβυτέρας ὡς μητέρας, νεωτέρας ὡς ἀδελφὰς ἐν πάσῃ ἁγνείᾳ. [sblgnt 5:9] Χήρα καταλεγέσθω μὴ
-    ἔλαττον ἐτῶν ἑξήκοντα γεγονυῖα, ἑνὸς ἀνδρὸς γυνή, [sblgnt 5:10] ἐν ἔργοις καλοῖς μαρτυρουμένη,
-    εἰ ἐτεκνοτρόφησεν, εἰ ἐξενοδόχησεν, εἰ ἁγίων πόδας ἔνιψεν, εἰ θλιβομένοις ἐπήρκεσεν, εἰ παντὶ
-    ἔργῳ ἀγαθῷ ἐπηκολούθησεν.
+  [UNCERTAINTY] 1 Timothy 5:3-8: verse alignment status is boundary_verified, numbering_mapped. Only
+    'boundary_verified' means that verse boundaries were checked.
   [AI INFERENCE] Reading aid for 1 Timothy 5:3-8 (project summary, not a translation): Honor widows
     who are truly in need. If a widow has children or grandchildren, they should first care for her.
     A person who does not provide for relatives, and especially for members of the household, has
     denied the faith.
+  Surrounding verses [SCRIPTURE]: [5:1] Πρεσβυτέρῳ μὴ ἐπιπλήξῃς, ἀλλὰ παρακάλει ὡς πατέρα, νεωτέρους
+    ὡς ἀδελφούς, [5:2] πρεσβυτέρας ὡς μητέρας, νεωτέρας ὡς ἀδελφὰς ἐν πάσῃ ἁγνείᾳ.
+
+3. What the passage means in its setting
+----------------------------------------
   [AI INFERENCE] Context of 1 Timothy 5:3-8: The passage is about the care of widows. Verse 8 is
     addressed to family members who neglect needy relatives.
-  [SCRIPTURE] sblgnt:Eph 6:1-4 — SBLGNT (Greek New Testament): [6:1] Τὰ τέκνα, ὑπακούετε τοῖς
-    γονεῦσιν ὑμῶν ἐν κυρίῳ, τοῦτο γάρ ἐστιν δίκαιον· [6:2] τίμα τὸν πατέρα σου καὶ τὴν μητέρα, ἥτις
-    ἐστὶν ἐντολὴ πρώτη ἐν ἐπαγγελίᾳ, [6:3] ἵνα εὖ σοι γένηται καὶ ἔσῃ μακροχρόνιος ἐπὶ τῆς γῆς.
-    [6:4] Καὶ οἱ πατέρες, μὴ παροργίζετε τὰ τέκνα ὑμῶν, ἀλλὰ ἐκτρέφετε αὐτὰ ἐν παιδείᾳ καὶ νουθεσίᾳ
-    κυρίου.
-  [SCRIPTURE] Surrounding verses of sblgnt:Eph 6:1-4 (context, not the cited passage itself):
-    [sblgnt 5:32] τὸ μυστήριον τοῦτο μέγα ἐστίν, ἐγὼ δὲ λέγω εἰς Χριστὸν καὶ εἰς τὴν ἐκκλησίαν.
-    [sblgnt 5:33] πλὴν καὶ ὑμεῖς οἱ καθʼ ἕνα ἕκαστος τὴν ἑαυτοῦ γυναῖκα οὕτως ἀγαπάτω ὡς ἑαυτόν, ἡ
-    δὲ γυνὴ ἵνα φοβῆται τὸν ἄνδρα. [sblgnt 6:5] Οἱ δοῦλοι, ὑπακούετε τοῖς ⸂κατὰ σάρκα κυρίοις⸃ μετὰ
-    φόβου καὶ τρόμου ἐν ἁπλότητι τῆς καρδίας ὑμῶν ὡς τῷ Χριστῷ, [sblgnt 6:6] μὴ κατʼ ὀφθαλμοδουλίαν
-    ὡς ἀνθρωπάρεσκοι ἀλλʼ ὡς ⸀δοῦλοι Χριστοῦ ποιοῦντες τὸ θέλημα τοῦ θεοῦ, ἐκ ψυχῆς
-  [AI INFERENCE] Reading aid for sblgnt:Eph 6:1-4 (project summary, not a translation): Children,
-    obey your parents in the Lord. Honor your father and mother. Fathers, do not provoke your
-    children to anger, but bring them up in the discipline and instruction of the Lord.
-  [AI INFERENCE] Context of sblgnt:Eph 6:1-4: Parents have duties of presence and formation toward
-    their children.
-  [SCRIPTURE] sblgnt:Lu 14:28-32 — SBLGNT (Greek New Testament): [14:28] τίς γὰρ ἐξ ⸀ὑμῶν θέλων
-    πύργον οἰκοδομῆσαι οὐχὶ πρῶτον καθίσας ψηφίζει τὴν δαπάνην, εἰ ⸀ἔχει εἰς ἀπαρτισμόν; [14:29] ἵνα
-    μήποτε θέντος αὐτοῦ θεμέλιον καὶ μὴ ἰσχύοντος ἐκτελέσαι πάντες οἱ θεωροῦντες ἄρξωνται ⸂αὐτῷ
-    ἐμπαίζειν⸃ [14:30] λέγοντες ὅτι Οὗτος ὁ ἄνθρωπος ἤρξατο οἰκοδομεῖν καὶ οὐκ ἴσχυσεν ἐκτελέσαι.
-    [14:31] ἢ τίς βασιλεὺς πορευόμενος ⸂ἑτέρῳ βασιλεῖ συμβαλεῖν⸃ εἰς πόλεμον οὐχὶ καθίσας πρῶτον
-    ⸀βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ⸀ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπʼ
-    αὐτόν; [14:32] εἰ δὲ μήγε, ἔτι ⸂αὐτοῦ πόρρω⸃ ὄντος πρεσβείαν ἀποστείλας ἐρωτᾷ ⸀τὰ πρὸς εἰρήνην.
-  [SCRIPTURE] Surrounding verses of sblgnt:Lu 14:28-32 (context, not the cited passage itself):
-    [sblgnt 14:26] Εἴ τις ἔρχεται πρός με καὶ οὐ μισεῖ τὸν πατέρα ⸀ἑαυτοῦ καὶ τὴν μητέρα καὶ τὴν
-    γυναῖκα καὶ τὰ τέκνα καὶ τοὺς ἀδελφοὺς καὶ τὰς ἀδελφάς, ἔτι ⸀τε καὶ τὴν ⸂ψυχὴν ἑαυτοῦ⸃, οὐ
-    δύναται ⸂εἶναί μου μαθητής⸃. [sblgnt 14:27] ⸀ὅστις οὐ βαστάζει τὸν σταυρὸν ⸀ἑαυτοῦ καὶ ἔρχεται
-    ὀπίσω μου, οὐ δύναται εἶναί μου μαθητής. [sblgnt 14:33] οὕτως οὖν πᾶς ἐξ ὑμῶν ὃς οὐκ ἀποτάσσεται
-    πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν οὐ δύναται ⸂εἶναί μου⸃ μαθητής. [sblgnt 14:34] Καλὸν ⸀οὖν τὸ ἅλας·
-    ἐὰν δὲ ⸀καὶ τὸ ἅλας μωρανθῇ, ἐν τίνι ἀρτυθήσεται;
-  [AI INFERENCE] Reading aid for sblgnt:Lu 14:28-32 (project summary, not a translation): Who builds
-    a tower without first sitting down to count the cost? A king considers whether he can win before
-    he goes to war.
-  [AI INFERENCE] Context of sblgnt:Lu 14:28-32: Jesus uses ordinary planning as an example. Careful
-    planning is part of a responsible decision.
-  [SCRIPTURE] 1 Corinthians 10:23-24 — SBLGNT (Greek New Testament): [10:23] ⸀Πάντα ἔξεστιν· ἀλλʼ οὐ
-    πάντα συμφέρει. ⸁πάντα ἔξεστιν· ἀλλʼ οὐ πάντα οἰκοδομεῖ. [10:24] μηδεὶς τὸ ἑαυτοῦ ζητείτω ἀλλὰ
-    τὸ τοῦ ⸀ἑτέρου.
-  [SCRIPTURE] Surrounding verses of 1 Corinthians 10:23-24 (context, not the cited passage itself):
-    [sblgnt 10:21] οὐ δύνασθε ποτήριον κυρίου πίνειν καὶ ποτήριον δαιμονίων· οὐ δύνασθε τραπέζης
-    κυρίου μετέχειν καὶ τραπέζης δαιμονίων. [sblgnt 10:22] ἢ παραζηλοῦμεν τὸν κύριον; μὴ ἰσχυρότεροι
-    αὐτοῦ ἐσμεν; [sblgnt 10:25] πᾶν τὸ ἐν μακέλλῳ πωλούμενον ἐσθίετε μηδὲν ἀνακρίνοντες διὰ τὴν
-    συνείδησιν, [sblgnt 10:26] τοῦ ⸂κυρίου γὰρ⸃ ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς.
-  [AI INFERENCE] Reading aid for 1 Corinthians 10:23-24 (project summary, not a translation): All
-    things are lawful, but not all things are helpful or build up others. Do not seek only your own
-    good, but the good of the other person.
-  [SCRIPTURE] sblgnt:Mt 25:34-40 — SBLGNT (Greek New Testament): [25:34] τότε ἐρεῖ ὁ βασιλεὺς τοῖς
-    ἐκ δεξιῶν αὐτοῦ· Δεῦτε, οἱ εὐλογημένοι τοῦ πατρός μου, κληρονομήσατε τὴν ἡτοιμασμένην ὑμῖν
-    βασιλείαν ἀπὸ καταβολῆς κόσμου. [25:35] ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν, ἐδίψησα καὶ
-    ἐποτίσατέ με, ξένος ἤμην καὶ συνηγάγετέ με, [25:36] γυμνὸς καὶ περιεβάλετέ με, ἠσθένησα καὶ
-    ἐπεσκέψασθέ με, ἐν φυλακῇ ἤμην καὶ ἤλθατε πρός με. [25:37] τότε ἀποκριθήσονται αὐτῷ οἱ δίκαιοι
-    λέγοντες· Κύριε, πότε σε εἴδομεν πεινῶντα καὶ ἐθρέψαμεν, ἢ διψῶντα καὶ ἐποτίσαμεν; [25:38] πότε
-    δέ σε εἴδομεν ξένον καὶ συνηγάγομεν, ἢ γυμνὸν καὶ περιεβάλομεν; [25:39] πότε δέ σε εἴδομεν
-    ⸀ἀσθενοῦντα ἢ ἐν φυλακῇ καὶ ἤλθομεν πρός σε; [25:40] καὶ ἀποκριθεὶς ὁ βασιλεὺς ἐρεῖ αὐτοῖς· Ἀμὴν
-    λέγω ὑμῖν, ἐφʼ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε.
-  [SCRIPTURE] Surrounding verses of sblgnt:Mt 25:34-40 (context, not the cited passage itself):
-    [sblgnt 25:32] καὶ ⸀συναχθήσονται ἔμπροσθεν αὐτοῦ πάντα τὰ ἔθνη, καὶ ἀφορίσει αὐτοὺς ἀπʼ
-    ἀλλήλων, ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων, [sblgnt 25:33] καὶ στήσει τὰ μὲν
-    πρόβατα ἐκ δεξιῶν αὐτοῦ τὰ δὲ ἐρίφια ἐξ εὐωνύμων. [sblgnt 25:41] τότε ἐρεῖ καὶ τοῖς ἐξ εὐωνύμων·
-    Πορεύεσθε ἀπʼ ἐμοῦ ⸀οἱ κατηραμένοι εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς
-    ἀγγέλοις αὐτοῦ. [sblgnt 25:42] ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν, ⸀ἐδίψησα καὶ οὐκ
-    ἐποτίσατέ με,
-  [AI INFERENCE] Reading aid for sblgnt:Mt 25:34-40 (project summary, not a translation): The king
-    welcomes those who fed the hungry, gave drink to the thirsty, welcomed the stranger, clothed the
-    naked, and visited the sick and prisoners. He says: whatever you did for one of the least of
-    these my brothers, you did for me.
-  [SCRIPTURE] sblgnt:2Th 3:10-13 — SBLGNT (Greek New Testament): [3:10] καὶ γὰρ ὅτε ἦμεν πρὸς ὑμᾶς,
-    τοῦτο παρηγγέλλομεν ὑμῖν, ὅτι εἴ τις οὐ θέλει ἐργάζεσθαι μηδὲ ἐσθιέτω. [3:11] ἀκούομεν γάρ τινας
-    περιπατοῦντας ἐν ὑμῖν ἀτάκτως, μηδὲν ἐργαζομένους ἀλλὰ περιεργαζομένους· [3:12] τοῖς δὲ
-    τοιούτοις παραγγέλλομεν καὶ παρακαλοῦμεν ⸂ἐν κυρίῳ Ἰησοῦ Χριστῷ⸃ ἵνα μετὰ ἡσυχίας ἐργαζόμενοι
-    τὸν ἑαυτῶν ἄρτον ἐσθίωσιν. [3:13] ὑμεῖς δέ, ἀδελφοί, μὴ ⸀ἐγκακήσητε καλοποιοῦντες.
-  [SCRIPTURE] Surrounding verses of sblgnt:2Th 3:10-13 (context, not the cited passage itself):
-    [sblgnt 3:8] οὐδὲ δωρεὰν ἄρτον ἐφάγομεν παρά τινος, ἀλλʼ ἐν κόπῳ καὶ μόχθῳ ⸂νυκτὸς καὶ ἡμέρας⸃
-    ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν· [sblgnt 3:9] οὐχ ὅτι οὐκ ἔχομεν ἐξουσίαν, ἀλλʼ ἵνα
-    ἑαυτοὺς τύπον δῶμεν ὑμῖν εἰς τὸ μιμεῖσθαι ἡμᾶς. [sblgnt 3:14] Εἰ δέ τις οὐχ ὑπακούει τῷ λόγῳ
-    ἡμῶν διὰ τῆς ἐπιστολῆς, τοῦτον σημειοῦσθε, ⸀μὴ ⸀συναναμίγνυσθαι αὐτῷ, ἵνα ἐντραπῇ· [sblgnt 3:15]
-    καὶ μὴ ὡς ἐχθρὸν ἡγεῖσθε, ἀλλὰ νουθετεῖτε ὡς ἀδελφόν.
-  [AI INFERENCE] Reading aid for sblgnt:2Th 3:10-13 (project summary, not a translation): Paul says
-    that a person who is unwilling to work should not eat. He tells idle members of the community to
-    work quietly and earn their own living, and he tells all members not to become tired of doing
-    good.
-  [AI INFERENCE] Context of sblgnt:2Th 3:10-13: The setting is a community where some members
-    stopped working. The text addresses refusal to work, not inability to work.
 
-3. Catholic teaching
---------------------
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2203: Family members have equal dignity.
-    Their responsibilities, rights, and duties serve the family and society.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2206: Spouses should deliberate together,
-    respect each other, and cooperate in raising their children.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2208: Families should learn to care for
-    members who need help. Other households and society should assist when a family cannot meet
-    those needs.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2218: Adult children should give their
-    parents material and moral support as far as they can, especially in age, illness, loneliness,
-    or distress.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2228: Parents should meet young children's
-    bodily and spiritual needs and teach them to use reason and freedom as they mature.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2230: Adults have the right and duty to
-    choose their profession and state of life. Parents may give advice and should avoid pressure.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2232: Family ties are important and have
-    limits. Parents should respect a child's vocation and the Christian's first duty to follow
-    Jesus.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1750: The morality of an action depends on
-    what is chosen, why it is chosen, and the circumstances.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1754: Circumstances and consequences affect
-    the seriousness of an act and the person's responsibility. They cannot make an intrinsically
-    wrong act good.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1755: A good act requires a good object, a
-    good intention, and suitable circumstances. The choice of an intrinsically wrong act makes the
-    whole action wrong.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1756: Moral judgment must consider the act
-    itself. Neither good intentions nor difficult circumstances justify an act that is always
-    gravely wrong.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1786: A judgment of conscience can be correct
-    or mistaken.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1787: When judgment is difficult, a person
-    still has a duty to seek what is right and discern God's will.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1806: Prudence helps a person identify the
-    good in a concrete situation and choose suitable means. It guides the judgment of conscience.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1825: Jesus calls people to love as he loves,
-    including enemies, people who are distant from them, children, and people who are poor.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2186: Sunday provides time to care for family
-    and people in need. Christians should remember those whose circumstances prevent them from
-    resting.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2184: The Lord's Day supports regular rest
-    and leisure for family, social, cultural, and religious life.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2288: People should take reasonable care of
-    life and physical health while considering others and the common good. Society should support
-    conditions that allow people to develop and stay healthy.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2427: Work is a human duty and a way to serve
-    others, use one's abilities, and grow in holiness.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1753: A good purpose cannot justify a
-    wrongful means. A bad purpose can make an otherwise good act wrong.
-  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 1778: Conscience is a judgment of reason
-    about the moral quality of a particular act. A person must follow what they know to be right.
+4. The key point for your question
+----------------------------------
+  [AI INFERENCE] The instruction to care for widows shows that relatives' actual needs matter when
+    you consider a new responsibility or a change in work.
 
-4. Ethical analysis
--------------------
-  [AI INFERENCE] Competing duties: Earn income and keep employment / Be present for spouse and
-    children. Income is part of providing for the family. Presence, health, and formation of
-    children are also part of it.
-  [AI INFERENCE] Competing duties: Meet the needs of the people the work serves / Limit personal
-    responsibility to what one person can carry. One individual is not responsible without limit for
-    a problem that the system or the employer must solve.
-  [AI INFERENCE] Competing duties: Care for a vulnerable family member / Keep other duties (work,
-    spouse, children, own health). Families should care for members in need, and society should help
-    when a family cannot carry the load alone (CCC 2208).
-  [AI INFERENCE] Object (what is chosen): Should I accept the offer?
-  [AI INFERENCE] Intention and feelings stated: none stated in the case text.
-  [AI INFERENCE] Circumstances: people affected: parents; constraints: financial need, time;
-    vulnerable people mentioned: elderly
-  [AI INFERENCE] Good results do not justify a wrong means, and good intentions do not change a
-    wrong act (see CCC 1753 and CCC 1756 in the Catholic teaching section). The circumstances can
-    increase or decrease responsibility.
-
-4b. Counter-evidence and other interpretations
-----------------------------------------------
+5. The other side
+-----------------
   [SCRIPTURE] 1 Timothy 5:9-16 — SBLGNT (Greek New Testament): [5:9] Χήρα καταλεγέσθω μὴ ἔλαττον
     ἐτῶν ἑξήκοντα γεγονυῖα, ἑνὸς ἀνδρὸς γυνή, [5:10] ἐν ἔργοις καλοῖς μαρτυρουμένη, εἰ
     ἐτεκνοτρόφησεν, εἰ ἐξενοδόχησεν, εἰ ἁγίων πόδας ἔνιψεν, εἰ θλιβομένοις ἐπήρκεσεν, εἰ παντὶ ἔργῳ
@@ -208,103 +54,61 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     ἀφορμὴν διδόναι τῷ ἀντικειμένῳ λοιδορίας χάριν· [5:15] ἤδη γάρ τινες ἐξετράπησαν ὀπίσω τοῦ
     Σατανᾶ. [5:16] εἴ ⸀τις πιστὴ ἔχει χήρας, ⸀ἐπαρκείτω αὐταῖς, καὶ μὴ βαρείσθω ἡ ἐκκλησία, ἵνα ταῖς
     ὄντως χήραις ἐπαρκέσῃ.
-  [SCRIPTURE] Surrounding verses of 1 Timothy 5:9-16 (context, not the cited passage itself):
-    [sblgnt 5:7] καὶ ταῦτα παράγγελλε, ἵνα ἀνεπίλημπτοι ὦσιν· [sblgnt 5:8] εἰ δέ τις τῶν ἰδίων καὶ
-    ⸀μάλιστα οἰκείων οὐ ⸀προνοεῖ, τὴν πίστιν ἤρνηται καὶ ἔστιν ἀπίστου χείρων. [sblgnt 5:17] Οἱ
-    καλῶς προεστῶτες πρεσβύτεροι διπλῆς τιμῆς ἀξιούσθωσαν, μάλιστα οἱ κοπιῶντες ἐν λόγῳ καὶ
-    διδασκαλίᾳ· [sblgnt 5:18] λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ
-    μισθοῦ αὐτοῦ.
+  [UNCERTAINTY] 1 Timothy 5:9-16: verse alignment status is numbering_mapped. Only
+    'boundary_verified' means that verse boundaries were checked.
   [AI INFERENCE] Reading aid for 1 Timothy 5:9-16 (project summary, not a translation): Paul gives
     rules for the list of widows supported by the church: age, good works, and conduct. Younger
     widows should marry. A believing woman who has widows in her family should help them, so that
     the church can help widows who have no one.
   [AI INFERENCE] Context of 1 Timothy 5:9-16: This context shows that 5:8 concerns the family's
     first duty to support needy relatives.
-  [SCRIPTURE] 1 Corinthians 10:25-33 — SBLGNT (Greek New Testament): [10:25] πᾶν τὸ ἐν μακέλλῳ
-    πωλούμενον ἐσθίετε μηδὲν ἀνακρίνοντες διὰ τὴν συνείδησιν, [10:26] τοῦ ⸂κυρίου γὰρ⸃ ἡ γῆ καὶ τὸ
-    πλήρωμα αὐτῆς. [10:27] ⸀εἴ τις καλεῖ ὑμᾶς τῶν ἀπίστων καὶ θέλετε πορεύεσθαι, πᾶν τὸ
-    παρατιθέμενον ὑμῖν ἐσθίετε μηδὲν ἀνακρίνοντες διὰ τὴν συνείδησιν· [10:28] ἐὰν δέ τις ὑμῖν εἴπῃ·
-    Τοῦτο ⸀ἱερόθυτόν ἐστιν, μὴ ἐσθίετε διʼ ἐκεῖνον τὸν μηνύσαντα καὶ τὴν ⸀συνείδησιν· [10:29]
-    συνείδησιν δὲ λέγω οὐχὶ τὴν ἑαυτοῦ ἀλλὰ τὴν τοῦ ἑτέρου· ἱνατί γὰρ ἡ ἐλευθερία μου κρίνεται ὑπὸ
-    ἄλλης συνειδήσεως; [10:30] εἰ ἐγὼ χάριτι μετέχω, τί βλασφημοῦμαι ὑπὲρ οὗ ἐγὼ εὐχαριστῶ; [10:31]
-    Εἴτε οὖν ἐσθίετε εἴτε πίνετε εἴτε τι ποιεῖτε, πάντα εἰς δόξαν θεοῦ ποιεῖτε. [10:32] ἀπρόσκοποι
-    ⸂καὶ Ἰουδαίοις γίνεσθε⸃ καὶ Ἕλλησιν καὶ τῇ ἐκκλησίᾳ τοῦ θεοῦ, [10:33] καθὼς κἀγὼ πάντα πᾶσιν
-    ἀρέσκω, μὴ ζητῶν τὸ ἐμαυτοῦ ⸀σύμφορον ἀλλὰ τὸ τῶν πολλῶν, ἵνα σωθῶσιν.
-  [SCRIPTURE] Surrounding verses of 1 Corinthians 10:25-33 (context, not the cited passage itself):
-    [sblgnt 10:23] ⸀Πάντα ἔξεστιν· ἀλλʼ οὐ πάντα συμφέρει. ⸁πάντα ἔξεστιν· ἀλλʼ οὐ πάντα οἰκοδομεῖ.
-    [sblgnt 10:24] μηδεὶς τὸ ἑαυτοῦ ζητείτω ἀλλὰ τὸ τοῦ ⸀ἑτέρου. [sblgnt 11:1] μιμηταί μου γίνεσθε,
-    καθὼς κἀγὼ Χριστοῦ. [sblgnt 11:2] Ἐπαινῶ δὲ ⸀ὑμᾶς ὅτι πάντα μου μέμνησθε καὶ καθὼς παρέδωκα ὑμῖν
-    τὰς παραδόσεις κατέχετε.
-  [AI INFERENCE] Reading aid for 1 Corinthians 10:25-33 (project summary, not a translation): Eat
-    what is sold in the market without raising questions of conscience, but do not eat if this would
-    harm another person's conscience. Whatever you do, do everything for the glory of God, and give
-    no offense.
-  [AI INFERENCE] Context of 1 Corinthians 10:25-33: Paul applies a principle to a concrete local
-    question. The application depends on the circumstances.
-  [AI INFERENCE] Matthew 10:34-39 shows that family ties are not the highest value. This does not
-    cancel the duty to provide for and be present to one's family.
-  [AI INFERENCE] Prudent judgment can reach different conclusions in similar cases because
-    circumstances differ.
-  [AI INFERENCE] Care for others is a strong duty, but no single person must meet every need alone.
-  [AI INFERENCE] Some people read the call to serve others as a reason to accept extreme workloads.
-    The passages on rest and the teaching on health show that this reading is incomplete. One person
-    is not responsible without limit for problems that the employer or the system must solve, such
-    as staffing or on-call rotation.
-  [UNCERTAINTY] This analysis uses the Catholic interpretive framework. Other Christian traditions
-    and historical-critical scholarship can read some of these passages differently.
 
-5. Practical options and a reasoned recommendation
---------------------------------------------------
-  Option 1 [AI INFERENCE]: Accept the job offer and move with a care plan. Benefits: You can take
-    the job while arranging regular help. Costs: Distance can make it harder to coordinate your
-    mother's care and respond in an emergency. Fits when: You have confirmed who can provide your
-    mother's care on the days help is needed and as a backup.
-  Option 2 [AI INFERENCE]: Decline the job offer and stay nearby. Benefits: You can assist with your
-    mother's care in person. Costs: You may lose the income or career benefits of the new job. Fits
-    when: Moving would put your mother's care at risk and you can manage on the income available
-    locally.
-  Option 3 [AI INFERENCE]: Ask for a delayed move or remote work. Benefits: You have time to confirm
-    an arrangement for your mother's care before deciding whether to move. Costs: The employer may
-    refuse or offer different terms. Fits when: The job terms may be flexible and the extra time
-    would help secure your mother's care.
-  [UNCERTAINTY] The curated direct-rule list of this tool did not match a direct rule for this
-    choice. The local corpus was not fully searched for a direct rule. A direct rule can still
-    exist.
-  [AI INFERENCE] Recommendation (a suggestion for your own judgment, not a command): choose an
-    option that respects every duty listed above in proportion to its weight, avoids any act that is
-    wrong in itself, and does not depend on neglecting your health or your family. A practical first
-    step: Compare the job terms and income with the cost and availability of regular care. Ask the
-    people who might help what they can commit to before you decide.
+6. Catholic teaching
+--------------------
+  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2208: Families should learn to care for
+    members who need help. Other households and society should assist when a family cannot meet
+    those needs.
+    https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html
+  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2218: Adult children should give their
+    parents material and moral support as far as they can, especially in age, illness, loneliness,
+    or distress.
+    https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html
+  [CATHOLIC DOCTRINE] Catechism of the Catholic Church 2230: Adults have the right and duty to
+    choose their profession and state of life. Parents may give advice and should avoid pressure.
+    https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html
+
+7. Application
+--------------
+  [AI INFERENCE] Object (what is chosen): Should I accept the offer?
+  [AI INFERENCE] Intention and feelings stated: none stated in the case text.
+  [AI INFERENCE] Circumstances: people affected: parents; constraints: financial need, time;
+    vulnerable people mentioned: elderly
+  [AI INFERENCE] A practical first step: Compare the job terms and income with the cost and
+    availability of regular care. Ask the people who might help what they can commit to before you
+    decide.
+
+8. Orientation
+--------------
+  [AI INFERENCE] Orientation: wait. Confirm that the relative will receive reliable care before making a decision that could interrupt it.
+  [AI INFERENCE] This would change if: Other people can reliably provide the required care. The
+    relative no longer needs the care the decision would interrupt. The new arrangement allows you
+    to continue providing reliable care.
+  This is a reasoned leaning, not a command. You decide.
   [CATHOLIC DOCTRINE] The final decision belongs to your conscience: Conscience is a judgment of
     reason about the moral quality of a particular act. A person must follow what they know to be
     right.
 
-6. Evidence audit and limitations
----------------------------------
-  [UNCERTAINTY] 1 Timothy 5:3-8: verse alignment status is boundary_verified, numbering_mapped. Only
-    'boundary_verified' means that verse boundaries were checked.
-  [UNCERTAINTY] sblgnt:Eph 6:1-4: verse alignment status is unverified. Only 'boundary_verified'
-    means that verse boundaries were checked.
-  [UNCERTAINTY] sblgnt:Lu 14:28-32: verse alignment status is unverified. Only 'boundary_verified'
-    means that verse boundaries were checked.
-  [UNCERTAINTY] 1 Corinthians 10:23-24: verse alignment status is numbering_mapped. Only
-    'boundary_verified' means that verse boundaries were checked.
-  [UNCERTAINTY] sblgnt:Mt 25:34-40: verse alignment status is unverified. Only 'boundary_verified'
-    means that verse boundaries were checked.
-  [UNCERTAINTY] sblgnt:2Th 3:10-13: verse alignment status is unverified. Only 'boundary_verified'
-    means that verse boundaries were checked.
-  [UNCERTAINTY] 1 Timothy 5:9-16: verse alignment status is numbering_mapped. Only
-    'boundary_verified' means that verse boundaries were checked.
-  [UNCERTAINTY] 1 Corinthians 10:25-33: verse alignment status is numbering_mapped. Only
-    'boundary_verified' means that verse boundaries were checked.
-  Claims verified against the local database and catalog: 74. Claims removed because verification
-    failed: 0.
+9. What this reading did not consult
+------------------------------------
   [UNCERTAINTY] Not consulted: BHS and BHQ (Hebrew critical editions); Dead Sea Scrolls;
     Nestle-Aland (NA28) and UBS6; Göttingen Septuagint; Nova Vulgata full text (reference link
     only).
   [UNCERTAINTY] Local corpus: TAHOT, SBLGNT, and Swete at pinned commits. See
     docs/coverage-matrix.json for per-book coverage and gaps. Complete 73-book verse alignment is
     not verified.
+  Claims verified against the local database and catalog: 74. Claims removed because verification
+    failed: 0.
+  Additional reading claims verified: 4. Reading claims removed: 0.
   Cited verses with full SHA-256 content hashes, licenses, and source file URLs:
     - sblgnt:1Tim 5:3  18a6743b063548fcee3720e8c4ecd4b2d905b88a01e0982a85c614ff163de860  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:4  759f0e5a966d98998437fd92dd3ea8e0335e144a829ee451f6dfc550a3334e16  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
@@ -316,109 +120,16 @@ This tool does not speak for God, does not act as a priest, and does not give bi
     - sblgnt:1Tim 5:2  766825a586c67694da6c2b9deccd69635a338a28ac9b5d43a0b2f248ba807412  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:9  6d22d28045cba975c6c6bf51ddc22c0d42c558c34f02a34bae67ffc6bfaabdf1  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:10  dda229ecf7a120679a67771014152fe4284a647e15eafd08662f855abd8250d2  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
-    - sblgnt:Eph 6:1  e4c100717e666b6f3a05796db13e1f3052829a7f372b2a41fb6a5e170be0490c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 6:2  9339b5d58e2d5ee4037c08c4317939d471ac1079c13c79ea7e0188132714892b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 6:3  0029617124cf42033bd8b1fa4a65a5d8774c0dde78def047bcb507d312a3fd5b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 6:4  7ef572debc2d4a2b0671bad9d93b23bdc689163398548d4a97bba939f0732a45  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 5:32  4cab36df4b60c950f59d64a516c390ed276977e54181c6ceb906143909ad300c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 5:33  62adaa40a6f5a8e03ec6a9a67ea043866f8fb1394616d32dd1c66e16b7e8b6c0  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 6:5  a6817b5e1ab63c61eaddfc2c32b277cbbeed254e9f6b838d443f7cea4a2f652f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Eph 6:6  2da9501f4ab0589c78707eff54380691c027e23ddaf3bd9b76f5d26ee409b698  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Eph.xml
-    - sblgnt:Lu 14:28  b4e6d5196848c9c92bc394bfac2480204e2d933da6412714738c5bd90750f7f8  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:29  b72c27a551a77cd97def828b997683a5adf1e3474cba8cd6a1686453d3a7554d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:30  6006f9f2e9f609da3ad19335ade8f9153fe43ac70aaff3999564f5a15c9495cb  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:31  64dec3e2dde5b62d7ec369344a797d32b70fb3cf42ac6ebfda2b34c525c8689c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:32  4496f4c959f49a87e35f2b51bcfd3448b94394905343fbc359f7ee55f6e53888  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:26  abe3ef3a825beb3b158d2dec13e539ad3b4afbc584df0ea4507427f3235fa89e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:27  4ce6f45f86147bbcda811655c5288a245efa147d6552a9d416a1ad83e40bb1ec  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:33  0cf03cea735b0eb693969777ecdfccc538a06a956a0a80e4e9a118f5de213393  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:Lu 14:34  75b0e9e4487264e6e2b7d15a339776e2c69c499503d6246da5ec856ef67e9062  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Luke.xml
-    - sblgnt:1Co 10:23  69aafd06b205216c3f06ba3aec5025ae49e37495c6caf27e798943d11cc2a6c7  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:24  02115df5961ed7fe142bf61931436131d2be017af9ff0c06e7caf0a5778b7019  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:21  337cacbfcf1003d29bc3e10adc4ebf498034667020d5fb65b108c40743c2e68f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:22  d9693f93d92d74af6b7485efd91d16ab24983f0141a8e6afac3739b0d1140028  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:25  b817ec5649265520afa7af0f45afd0ac3cd166cb4f2387b6d4e4bde739947d60  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:26  b0f876dc3a63c95e58914ad0cd96f8365a3ea1cebd126052f50878b1fdc974b3  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:Mt 25:34  2a457f58a6315df9cc0f121d4896ff21c6bb141af3ad66202da31b9014f87edb  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:35  8be91adaa733cc4f69877a5ad488839401290aae7f2940893f44f2993b5c61eb  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:36  83d751c8d341af20e0627244609d096354671a40bc425ae76184958780460777  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:37  6ee8973c03bb61752c0fbf1b5b780e400ef041d953fad906ed6215308fff4131  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:38  517d410099e8ab3664de4dbf09ca97620ae994ce5a5e5268955116dce9e72029  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:39  9ea55cbaa9c522b7de84e901b7a47e9135f132fd7480c7f9b1d33b8eafb3a979  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:40  3000cb51da689fddd13a7a90c75cb3cac1ad0f1b86b86a35358f3d46f50cc2ff  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:32  49677187d4e835a5cd525318cff041e7053023e17691fffcb8551a46491f168e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:33  74c414e5dfd522b4127e2211644bbb1ec6142511856a9b37bb31dfb9bfcb2237  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:41  7dabd6f3ab9307bfe77ab7305c3f22853c463809fd34af1708d60c3d1977c9e6  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:Mt 25:42  dc1e7db915e68dd490361cc4fa19a09352d1289d9535059c14017627b7ad536e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/Matt.xml
-    - sblgnt:2Th 3:10  4c26ab4adff470ecdd6cb7d4251873fcc5b0d315e8bb2ed66d3e037af8afd8e3  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:11  78fc1116a30dc709cd2aef224479317ad38422b6321eb486a10c98f5c76d624e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:12  1b9ae8126f45b1448771fc0e067b94383794f00433ca5e9e4bc0c267f35c512d  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:13  5b1b2ebb082baefe0b2544c7602cbe8cddbc946688ed4ae83e75a5e7ab1e40bf  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:8  8858697742bd403eb1ffd49fa71cd4377bd0c298fa598be7fca1d0b17bfbbfef  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:9  8cbdbe777baa8793f46749f59a6c340267eb7ed89a32635181c94e068ff2f44b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:14  a4a5635cb783b4a3982fb15d2f968303283117e9e94d6392aaba90b155da719a  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
-    - sblgnt:2Th 3:15  cb31f55f98aa62c5be2dc0a774b2212973a2ce96da936db9eda9bc2e56a7fa78  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/2Thess.xml
     - sblgnt:1Tim 5:11  d9e3b0915b979193e88b18257ebd52bd715d5dfc19f7c972106fb29c5ca41462  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:12  9d4b81566c403f4fac893ae34b20324acb5bbceba92725212f623bea15256e2b  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:13  45ca5b8307672138793fef1056b01315c7b48c9c56508db8f18b10ba2c495288  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:14  04e66ae731f7f507b4310a6dfb7a48b412796ee0cd0f950fb349af813418524f  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:15  f1411ba33eff3a716f7983f94c16417fac584a68a795b1999039022dbb89e632  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
     - sblgnt:1Tim 5:16  22acc75a53a77d05e3ba3f17fd62a5b927360dd580ed29a2cec73be9df8a4817  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
-    - sblgnt:1Tim 5:17  5869c99a8deace2965d6fb20fd2a9ce22a68ac9844b352e38ddd0fc090a7ab4e  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
-    - sblgnt:1Tim 5:18  c68030f693656423082d8535ecef27b3bf7fc55ac1ec3758b6695e4c5d7df285  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Tim.xml
-    - sblgnt:1Co 10:27  b21cfcd624a3c887092141bf004dd668fc436f77d8045d42ddd540610e9b5e70  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:28  e2de107710197fd7fbfc8196e2958bfa12c73eba9f4d5559fac1b2cc7a3913a6  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:29  bf3143b0d29e9757984156afa5d1526f4e0661151b7ef3550d5d88582b46a634  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:30  125d87f8d88b619a9522d8f47751ae01ccaa25b49012726f0ad88d7a3288481c  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:31  82c2d4651f158e7891d2fef004b124e745da72ad5ffc814f617ceea94860a1e8  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:32  b4486b2d60e3b15ebcd363330bcc43da81fb774f305dfb36a2c1ceb35050b514  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 10:33  d41387869e2d32d5a2e7e7b72e3f280f2ccb7ae7dce0b0d6f134ab9737287cff  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 11:1  d71cead15fd402ac096f8d9ca0d290472b353a2ae76f15f4b42e18a730192567  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
-    - sblgnt:1Co 11:2  9d087bdcab80ef447ebd26c8721dce06c8a4ee5962b5ba5e043c661a97bd0c18  CC-BY-4.0  https://raw.githubusercontent.com/Faithlife/SBLGNT/1c804c41b98a92f4d3be04260d2e03e4cf7654fc/data/sblgnt/xml/1Cor.xml
   Scripture source revisions:
     - sblgnt: SBL Greek New Testament v1.2, revision 1c804c41b98a92f4d3be04260d2e03e4cf7654fc
-  Doctrine links:
-    - Catechism of the Catholic Church 2203:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.html
-    - Catechism of the Catholic Church 2206:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.html
-    - Catechism of the Catholic Church 2208:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html
-    - Catechism of the Catholic Church 2218:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html
-    - Catechism of the Catholic Church 2228:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html
-    - Catechism of the Catholic Church 2230:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html
-    - Catechism of the Catholic Church 2232:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iv_the_family_and_the_kingdom.html
-    - Catechism of the Catholic Church 1750:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html
-    - Catechism of the Catholic Church 1754:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html
-    - Catechism of the Catholic Church 1755:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html
-    - Catechism of the Catholic Church 1756:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html
-    - Catechism of the Catholic Church 1786:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html
-    - Catechism of the Catholic Church 1787:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html
-    - Catechism of the Catholic Church 1806:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html
-    - Catechism of the Catholic Church 1825:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html
-    - Catechism of the Catholic Church 2186:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.html
-    - Catechism of the Catholic Church 2184:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.html
-    - Catechism of the Catholic Church 2288:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/ii_respect_for_the_dignity_of_persons.html
-    - Catechism of the Catholic Church 2427:
-      https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.html
-    - Catechism of the Catholic Church 1753:
-      https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html
+  Doctrine links for the doctrine claims printed outside section 6:
     - Catechism of the Catholic Church 1778:
       https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html
-  Network used during analysis: no. Mode: offline-deterministic.
+  Run `ask --full` for the complete analysis with all passages, options, and doctrine.
 

@@ -36,8 +36,9 @@ Optionally install it as a command: `pip install -e .` (then use `livingbible ..
 
 ```sh
 python3 -m livingbible ask "My employer asks me to work overtime. Should I agree?"
-python3 -m livingbible ask --file case.txt          # text report
-python3 -m livingbible ask --json < case.txt         # structured result
+python3 -m livingbible ask --file case.txt         # Scripture reading
+python3 -m livingbible ask --full --file case.txt  # complete analysis
+python3 -m livingbible ask --json < case.txt       # complete analysis and reading as JSON
 python3 -m livingbible lookup "Mark 6:31"
 python3 -m livingbible lookup "Matthew 5:9"          # SBLGNT with a numbering notice
 python3 -m livingbible lookup "1 John 1:1" --json    # includes the same-label fallback flag
@@ -48,6 +49,8 @@ python3 -m livingbible history list                 # only if you used --save
 
 Use one quoted argument, `--file`, or standard input to provide the case. Combining a positional case with `--file` exits with code 2.
 
+The default Scripture reading shows one primary passage, a counter-passage when available, and up to three Catholic teaching references. It explains how the passage was selected and ends with an orientation and the facts that could change it.
+
 Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 
 | File | Case |
@@ -57,6 +60,8 @@ Real outputs for the five acceptance scenarios are in [`examples/`](examples/):
 | `scenario-C.txt` | Textual authenticity of John 7:53–8:11 |
 | `scenario-D.txt` | A friend's deception, forgiveness, and restitution |
 | `scenario-E.txt` | A job abroad and care for an elderly mother |
+
+Each example also has a `-full.txt` file from `ask --full`.
 
 ## Privacy
 
@@ -107,7 +112,7 @@ See [`docs/citation-audit.md`](docs/citation-audit.md) for the manual citation c
 
 ## Future work (priority order)
 
-1. The Scripture reading as the default `ask` output, and a larger curated question index, so that common questions get relevant passages ([`docs/reading-design.md`](docs/reading-design.md)).
+1. A larger curated question index, so that common questions get relevant passages ([`docs/reading-design.md`](docs/reading-design.md)).
 2. An independent evaluation set for answer meaning and passage relevance (new dilemmas, pairs that differ in one decisive fact, relevance of counter-evidence), written by a reviewer who did not write the rules.
 3. Verse-level Psalm alignment between Hebrew, Septuagint, and Nova Vulgata numbering.
 4. An English reading layer from a license-compatible translation (owner decision).

@@ -4,132 +4,303 @@
     "keywords": ["work", "job", "employment", "employee", "employer", "wages", "overtime", "overwork", "workload", "extra shift", "night shift", "work shift", "staffing", "unpaid labor", "long hours", "hours a week", "on call", "unpaid overtime", "paid position"],
     "primary_passages": ["sblgnt:2Th 3:10-13", "sblgnt:Col 3:23-24", "sblgnt:Jam 5:4-6"],
     "counter_passages": ["Mark 6:30-34", "1 Timothy 5:4-8", "sblgnt:Col 4:1"],
-    "doctrine": [["CCC", 2184], ["CCC", 2288], ["CCC", 2427], ["CCC", 2428], ["CCC", 2430], ["CCC", 2432], ["CCC", 2433], ["CCC", 2434], ["CCC", 2435], ["CCC", 2436]]
+    "doctrine": [["CCC", 2184], ["CCC", 2288], ["CCC", 2427], ["CCC", 2428], ["CCC", 2430], ["CCC", 2432], ["CCC", 2433], ["CCC", 2434], ["CCC", 2435], ["CCC", 2436]],
+    "reading": {
+      "key_point": "Paul addresses refusal to work. The duty to work and support others also allows reasonable care for health and family.",
+      "orientation": "change course",
+      "orientation_reason": "Seek work arrangements that let you serve others and meet your health and family duties.",
+      "changes_if": ["The current schedule already lets you serve others and meet your health and family duties."],
+      "doctrine": [["CCC", 2428], ["CCC", 2288], ["CCC", 2430]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "rest",
     "keywords": ["need rest", "need to rest", "time to rest", "get some rest", "enough rest", "resting", "exhaustion", "fatigue", "sabbath", "sleep", "take a break", "rest break", "lunch break", "overworked", "time to recover", "burnout", "go home", "time off", "day off", "vacation", "holiday"],
     "primary_passages": ["Mark 6:30-32", "tahot:Exo 20:8-11"],
     "counter_passages": ["Mark 6:33-34", "sblgnt:Mk 3:1-5"],
-    "doctrine": [["CCC", 2184], ["CCC", 2185], ["CCC", 2186], ["CCC", 2288]]
+    "doctrine": [["CCC", 2184], ["CCC", 2185], ["CCC", 2186], ["CCC", 2288]],
+    "reading": {
+      "key_point": "Jesus calls the apostles to rest when they have no time even to eat, and he also responds to the crowd's needs.",
+      "orientation": "act",
+      "orientation_reason": "Set aside time for rest while arranging coverage for important duties to others.",
+      "changes_if": ["An urgent family need requires your immediate help."],
+      "doctrine": [["CCC", 2184], ["CCC", 2185], ["CCC", 2288]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "health",
     "keywords": ["health", "sick", "illness", "injury", "fatigue", "exhausted", "exhaustion", "medicine", "disability", "physical safety", "wellbeing", "well being", "unsafe", "dangerous", "overload", "stress"],
     "primary_passages": ["Mark 6:30-32", "sblgnt:1Co 6:19-20"],
     "counter_passages": ["sblgnt:Lu 10:30-37", "sblgnt:1Tim 4:8"],
-    "doctrine": [["CCC", 1809], ["CCC", 2288], ["CCC", 2289], ["CCC", 2290], ["CCC", 2291]]
+    "doctrine": [["CCC", 1809], ["CCC", 2288], ["CCC", 2289], ["CCC", 2290], ["CCC", 2291]],
+    "reading": {
+      "key_point": "Jesus recognizes the apostles' need for food and rest during their service, so care for health matters alongside duties to others.",
+      "orientation": "change course",
+      "orientation_reason": "Adjust the way you serve if it prevents reasonable care for your health.",
+      "changes_if": ["The current arrangement permits enough rest and care."],
+      "doctrine": [["CCC", 2288], ["CCC", 2289], ["CCC", 2290]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "family-duty",
     "keywords": ["family", "spouse", "husband", "wife", "parent", "parents", "children", "child", "dependent", "caregiving", "household", "mother", "father", "brother", "sister", "son", "daughter", "grandmother", "grandfather", "grandparent", "grandparents", "aunt", "uncle"],
     "primary_passages": ["1 Timothy 5:3-8", "sblgnt:Eph 6:1-4"],
     "counter_passages": ["1 Timothy 5:9-16", "sblgnt:Mt 10:34-39"],
-    "doctrine": [["CCC", 2203], ["CCC", 2206], ["CCC", 2208], ["CCC", 2218], ["CCC", 2228], ["CCC", 2230], ["CCC", 2232]]
+    "doctrine": [["CCC", 2203], ["CCC", 2206], ["CCC", 2208], ["CCC", 2218], ["CCC", 2228], ["CCC", 2230], ["CCC", 2232]],
+    "reading": {
+      "key_point": "The instruction to care for widows shows that relatives' actual needs matter when you consider a new responsibility or a change in work.",
+      "orientation": "wait",
+      "orientation_reason": "Confirm that the relative will receive reliable care before making a decision that could interrupt it.",
+      "changes_if": ["Other people can reliably provide the required care.", "The relative no longer needs the care the decision would interrupt.", "The new arrangement allows you to continue providing reliable care."],
+      "doctrine": [["CCC", 2208], ["CCC", 2218], ["CCC", 2230]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "justice",
     "keywords": ["justice", "unfair", "fairness", "equal treatment", "human rights", "workers rights", "proportionate", "harm to others", "repair the harm", "penalty", "punish"],
     "primary_passages": ["Exodus 21:23-25", "tahot:Lev 19:15-18", "sblgnt:Jam 5:4-6"],
     "counter_passages": ["Matthew 5:38-42", "Matthew 18:21-35"],
-    "doctrine": [["CCC", 1807], ["CCC", 2264], ["CCC", 2302], ["CCC", 2304], ["CCC", 2411], ["CCC", 2412], ["CCC", 2446], ["DV", 12], ["DV", 15], ["DV", 16]]
+    "doctrine": [["CCC", 1807], ["CCC", 2264], ["CCC", 2302], ["CCC", 2304], ["CCC", 2411], ["CCC", 2412], ["CCC", 2446], ["DV", 12], ["DV", 15], ["DV", 16]],
+    "reading": {
+      "key_point": "The case law links the response to the injury, which supports seeking proportionate justice while refusing personal revenge.",
+      "orientation": "act",
+      "orientation_reason": "Seek a fair and proportionate remedy for harm through an appropriate process.",
+      "changes_if": ["The evidence does not establish the alleged harm.", "The responsible person has already made proportionate repair."],
+      "doctrine": [["CCC", 1807], ["CCC", 2302], ["CCC", 2412]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "retaliation",
     "keywords": ["retaliation", "retaliate", "revenge", "vengeance", "anger", "hatred", "eye for an eye", "get even", "eye for eye", "tooth for tooth", "turn the other cheek", "strike back", "hit back"],
     "primary_passages": ["Matthew 5:38-48", "sblgnt:Ro 12:17-21"],
     "counter_passages": ["Exodus 21:23-25", "Matthew 18:15-17"],
-    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2303], ["CCC", 2306], ["DV", 12], ["DV", 15], ["DV", 16]]
+    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2303], ["CCC", 2306], ["DV", 12], ["DV", 15], ["DV", 16]],
+    "reading": {
+      "key_point": "Jesus rejects personal retaliation and calls for love of enemies, while the duty to protect others can still require a response.",
+      "orientation": "hold back",
+      "orientation_reason": "Refrain from a planned response aimed at revenge.",
+      "changes_if": ["The planned response is lawful protection of another person and has no purpose of revenge.", "The planned response uses a fair process solely to correct the wrong or repair the harm."],
+      "doctrine": [["CCC", 2302], ["CCC", 2264], ["CCC", 2265]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "forgiveness",
     "keywords": ["forgiveness", "forgive", "forgiven", "mercy", "reconciliation", "reconcile", "apology", "resentment", "pardon"],
     "primary_passages": ["Matthew 18:21-35", "John 7:53–8:11", "sblgnt:Mt 6:14-15"],
     "counter_passages": ["Matthew 18:15-17", "Luke 19:7-10"],
-    "doctrine": [["CCC", 1459], ["CCC", 1829], ["CCC", 2302], ["CCC", 2487], ["CCC", 2840], ["CCC", 2841], ["CCC", 2842], ["CCC", 2843], ["CCC", 2844], ["CCC", 2845]]
+    "doctrine": [["CCC", 1459], ["CCC", 1829], ["CCC", 2302], ["CCC", 2487], ["CCC", 2840], ["CCC", 2841], ["CCC", 2842], ["CCC", 2843], ["CCC", 2844], ["CCC", 2845]],
+    "reading": {
+      "key_point": "The parable links receiving forgiveness with forgiving others, and the duty to repair harm can remain after forgiveness.",
+      "orientation": "act",
+      "orientation_reason": "Discuss any remaining harm with the person when it is safe to do so.",
+      "changes_if": ["Contact with the person would expose someone to continuing harm.", "The person has already made fair repair and nothing remains to discuss."],
+      "doctrine": [["CCC", 2843], ["CCC", 1459], ["CCC", 2302]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "restitution",
     "keywords": ["restitution", "repay", "repayment", "repair", "compensation", "financial loss", "stolen", "defrauded", "refund", "recover losses", "make amends", "recover my money", "get my money back", "money back", "lost money", "recover the money", "court"],
     "primary_passages": ["Luke 19:1-10", "tahot:Num 5:5-8"],
     "counter_passages": ["Matthew 18:21-35", "Matthew 5:38-42"],
-    "doctrine": [["CCC", 1459], ["CCC", 2302], ["CCC", 2412], ["CCC", 2487]]
+    "doctrine": [["CCC", 1459], ["CCC", 2302], ["CCC", 2412], ["CCC", 2487]],
+    "reading": {
+      "key_point": "Zacchaeus includes repayment in his response to wrongdoing, so seeking fair repair can serve justice even when you forgive.",
+      "orientation": "act",
+      "orientation_reason": "Seek proportionate repair through a fair process if the evidence supports the claim.",
+      "changes_if": ["The loss came from an ordinary risk instead of a wrong.", "The damage has already been repaired.", "The evidence does not show that the other person caused the loss."],
+      "doctrine": [["CCC", 2412], ["CCC", 2487], ["CCC", 2302]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "truthfulness",
     "keywords": ["truth", "truthful", "truthfulness", "lying about", "tell a lie", "should i lie", "lied", "deception", "deceived", "dishonest", "fraud", "slander", "perjury", "privacy", "hide a product defect", "hide a defect", "conceal a defect", "cover up a defect", "mislead a customer", "mislead customers"],
     "primary_passages": ["sblgnt:Eph 4:25", "sblgnt:Col 3:9-10", "Matthew 5:34-37"],
     "counter_passages": ["Matthew 18:15-17", "tahot:Pro 11:13"],
-    "doctrine": [["CCC", 1753], ["CCC", 2410], ["CCC", 2464], ["CCC", 2468], ["CCC", 2476], ["CCC", 2477], ["CCC", 2484], ["CCC", 2487], ["CCC", 2488], ["CCC", 2489]]
+    "doctrine": [["CCC", 1753], ["CCC", 2410], ["CCC", 2464], ["CCC", 2468], ["CCC", 2476], ["CCC", 2477], ["CCC", 2484], ["CCC", 2487], ["CCC", 2488], ["CCC", 2489]],
+    "reading": {
+      "key_point": "Paul calls neighbors to speak truthfully, and respect for others also requires care about what to disclose and to whom.",
+      "orientation": "act",
+      "orientation_reason": "State the facts honestly when the person needs and is entitled to know them.",
+      "changes_if": ["The information is unconfirmed.", "The person asking has no right to private information.", "Disclosure would expose someone to serious danger and the information is not needed for their safety."],
+      "doctrine": [["CCC", 2468], ["CCC", 2488], ["CCC", 2489]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "debt",
     "keywords": ["debt", "debtors", "debts", "loan", "borrow", "borrowed", "lend", "repay", "creditor", "interest rate", "charge interest"],
     "primary_passages": ["sblgnt:Ro 13:7-8", "Luke 19:7-10"],
     "counter_passages": ["Matthew 18:21-35", "tahot:Deu 15:1-11", "Matthew 5:42"],
-    "doctrine": [["CCC", 2410], ["CCC", 2411], ["CCC", 2412], ["CCC", 2449], ["CCC", 2845]]
+    "doctrine": [["CCC", 2410], ["CCC", 2411], ["CCC", 2412], ["CCC", 2449], ["CCC", 2845]],
+    "reading": {
+      "key_point": "Paul urges people to pay what they owe and to love one another, so honoring a just agreement and considering hardship both matter.",
+      "orientation": "act",
+      "orientation_reason": "Take steps to pay a confirmed debt under the agreed terms.",
+      "changes_if": ["The agreement or amount is disputed.", "The parties agreed to suspend or release the debt.", "Payment as scheduled would leave basic needs unmet."],
+      "doctrine": [["CCC", 2410], ["CCC", 2411], ["CCC", 2449]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "care-for-the-vulnerable",
     "keywords": ["poor", "poverty", "vulnerable", "hungry", "homeless", "widow", "widows", "orphan", "elderly", "disability", "caregiving", "food insecurity", "prisoner", "aging parent", "old age", "care home", "nursing home"],
     "primary_passages": ["sblgnt:Mt 25:34-40", "sblgnt:Lu 10:30-37", "1 Timothy 5:3-8"],
     "counter_passages": ["1 Timothy 5:9-16", "1 Corinthians 10:23-24"],
-    "doctrine": [["CCC", 1825], ["CCC", 2186], ["CCC", 2208], ["CCC", 2288], ["CCC", 2443], ["CCC", 2444], ["CCC", 2445], ["CCC", 2446], ["CCC", 2447], ["CCC", 2448], ["CCC", 2449]]
+    "doctrine": [["CCC", 1825], ["CCC", 2186], ["CCC", 2208], ["CCC", 2288], ["CCC", 2443], ["CCC", 2444], ["CCC", 2445], ["CCC", 2446], ["CCC", 2447], ["CCC", 2448], ["CCC", 2449]],
+    "reading": {
+      "key_point": "Jesus identifies with people in need, so their actual needs deserve attention alongside your responsibilities and health.",
+      "orientation": "act",
+      "orientation_reason": "Arrange concrete help that meets the person's needs within your ability.",
+      "changes_if": ["The person already has help for the need in question.", "The person declines the proposed help and can meet their needs safely."],
+      "doctrine": [["CCC", 2447], ["CCC", 2208], ["CCC", 2288]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "conscience",
     "keywords": ["conscience", "guilt", "feel guilty", "moral doubt", "moral conviction", "scruple", "discern", "discernment"],
     "primary_passages": ["sblgnt:Ro 14:22-23", "1 Corinthians 10:25-30"],
     "counter_passages": ["1 Corinthians 10:23-24", "1 Corinthians 10:31-33", "sblgnt:Ro 14:13-19"],
-    "doctrine": [["CCC", 1776], ["CCC", 1778], ["CCC", 1782], ["CCC", 1783], ["CCC", 1784], ["CCC", 1785], ["CCC", 1786], ["CCC", 1787], ["CCC", 1789], ["CCC", 1790], ["CCC", 1791], ["CCC", 1793], ["CCC", 1794]]
+    "doctrine": [["CCC", 1776], ["CCC", 1778], ["CCC", 1782], ["CCC", 1783], ["CCC", 1784], ["CCC", 1785], ["CCC", 1786], ["CCC", 1787], ["CCC", 1789], ["CCC", 1790], ["CCC", 1791], ["CCC", 1793], ["CCC", 1794]],
+    "reading": {
+      "key_point": "Paul cautions against acting against conscience in disputed matters, and conscience also requires formation and correction.",
+      "orientation": "wait",
+      "orientation_reason": "Seek reliable guidance and clarify the relevant facts before acting if the judgment is still uncertain.",
+      "changes_if": ["Reliable guidance and facts resolve the doubt."],
+      "doctrine": [["CCC", 1778], ["CCC", 1783], ["CCC", 1787]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "authority",
     "keywords": ["authority", "authorities", "command", "obedience", "obey", "policy", "supervisor", "government", "rules", "orders", "ordered to", "was ordered"],
     "primary_passages": ["sblgnt:Ro 13:1-7", "sblgnt:Eph 6:1-4"],
     "counter_passages": ["sblgnt:Ac 5:27-29", "1 Corinthians 10:23-24"],
-    "doctrine": [["CCC", 1782], ["CCC", 2217], ["CCC", 2242], ["CCC", 2313], ["CCC", 2429], ["DV", 10]]
+    "doctrine": [["CCC", 1782], ["CCC", 2217], ["CCC", 2242], ["CCC", 2313], ["CCC", 2429], ["DV", 10]],
+    "reading": {
+      "key_point": "Paul recognizes governing authorities as responsible for the good, and obedience has limits when a directive requires wrongdoing.",
+      "orientation": "wait",
+      "orientation_reason": "Clarify the directive and its moral implications before following it if its legitimacy is uncertain.",
+      "changes_if": ["The directive is lawful and morally sound.", "The directive clearly violates a fundamental right."],
+      "doctrine": [["CCC", 1782], ["CCC", 2242]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "prudence",
     "keywords": ["prudence", "prudent", "moral judgment", "discernment", "risk to others", "risk to my family", "uncertainty", "weigh the consequences", "difficult decision", "tradeoff", "weigh my options", "accept the offer", "job offer"],
     "primary_passages": ["sblgnt:Lu 14:28-32", "1 Corinthians 10:23-24", "tahot:Pro 15:22"],
     "counter_passages": ["1 Corinthians 10:25-33", "sblgnt:Jam 4:13-17"],
-    "doctrine": [["CCC", 1750], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1786], ["CCC", 1787], ["CCC", 1806]]
+    "doctrine": [["CCC", 1750], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1786], ["CCC", 1787], ["CCC", 1806]],
+    "reading": {
+      "key_point": "Jesus uses planning examples that show the value of assessing costs before choosing how to fulfill a responsibility.",
+      "orientation": "wait",
+      "orientation_reason": "Check the relevant facts and compare the effects of the available choices before making a commitment.",
+      "changes_if": ["The available facts already show that one option meets the relevant duties.", "Immediate action is necessary to provide essential help that cannot wait."],
+      "doctrine": [["CCC", 1806], ["CCC", 1750], ["CCC", 1754]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "legitimate-defense",
     "keywords": ["self defense", "defend myself", "defend my family", "defend them", "aggressor", "threat of violence", "attacks my family", "physical attack", "protect my family", "protect my children", "protect myself", "personal safety"],
     "primary_passages": ["tahot:Psa 82:3-4", "Exodus 21:23-25"],
     "counter_passages": ["Matthew 5:38-48", "sblgnt:Ro 12:17-21"],
-    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2306], ["CCC", 2308], ["CCC", 2309], ["CCC", 2312], ["CCC", 2313], ["DV", 12]]
+    "doctrine": [["CCC", 2263], ["CCC", 2264], ["CCC", 2265], ["CCC", 2302], ["CCC", 2306], ["CCC", 2308], ["CCC", 2309], ["CCC", 2312], ["CCC", 2313], ["DV", 12]],
+    "reading": {
+      "key_point": "The psalm calls for justice and help for people at risk, and the duty to protect them must respect the limits of legitimate defense.",
+      "orientation": "act",
+      "orientation_reason": "Seek safe assistance when someone needs protection.",
+      "changes_if": ["The danger has ended.", "Emergency responders are providing all the help the person needs."],
+      "doctrine": [["CCC", 2264], ["CCC", 2265], ["CCC", 2306]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "theft",
     "keywords": ["steal", "stealing", "theft", "shoplift", "shoplifting", "take what is not mine"],
     "primary_passages": ["tahot:Exo 20:15", "sblgnt:Eph 4:28"],
     "counter_passages": ["Luke 19:1-10"],
-    "doctrine": []
+    "doctrine": [],
+    "reading": {
+      "key_point": "The command against theft applies when you consider taking another person's property to meet a need.",
+      "orientation": "hold back",
+      "orientation_reason": "Refrain from taking property when you have no right to take it.",
+      "changes_if": ["The owner has given permission.", "Reliable evidence shows that the property is yours."],
+      "doctrine": [],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "moral-action",
     "keywords": ["intention", "motive", "moral choice", "moral act", "consequences", "circumstances", "pressure", "coercion", "means to an end", "wrong means"],
     "primary_passages": ["sblgnt:Ro 3:5-8", "sblgnt:Mt 6:1-4"],
     "counter_passages": ["1 Corinthians 10:23-24", "sblgnt:Jam 4:17"],
-    "doctrine": [["CCC", 1750], ["CCC", 1751], ["CCC", 1752], ["CCC", 1753], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1789]]
+    "doctrine": [["CCC", 1750], ["CCC", 1751], ["CCC", 1752], ["CCC", 1753], ["CCC", 1754], ["CCC", 1755], ["CCC", 1756], ["CCC", 1789]],
+    "reading": {
+      "key_point": "Paul rejects doing wrong to bring about good, so consider both the good you seek and whether the action you choose is morally sound.",
+      "orientation": "change course",
+      "orientation_reason": "Choose a morally sound means when the proposed means is wrong.",
+      "changes_if": ["The facts show that the proposed means is morally sound."],
+      "doctrine": [["CCC", 1750], ["CCC", 1753], ["CCC", 1756]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "virtue",
     "keywords": ["virtue", "virtues", "character", "integrity", "temperance", "fortitude", "moderation", "courage", "patience", "charity"],
     "primary_passages": ["sblgnt:Gal 5:22-26", "sblgnt:Php 4:8-9"],
     "counter_passages": ["sblgnt:Jam 1:22-25", "sblgnt:1Co 13:1-3"],
-    "doctrine": [["CCC", 1803], ["CCC", 1804], ["CCC", 1805], ["CCC", 1806], ["CCC", 1807], ["CCC", 1808], ["CCC", 1809], ["CCC", 1810], ["CCC", 1813], ["CCC", 1822], ["CCC", 1825], ["CCC", 1829]]
+    "doctrine": [["CCC", 1803], ["CCC", 1804], ["CCC", 1805], ["CCC", 1806], ["CCC", 1807], ["CCC", 1808], ["CCC", 1809], ["CCC", 1810], ["CCC", 1813], ["CCC", 1822], ["CCC", 1825], ["CCC", 1829]],
+    "reading": {
+      "key_point": "Paul includes patience, gentleness, and self-control among the qualities of life in the Spirit, and these qualities matter when justice requires a difficult response.",
+      "orientation": "act",
+      "orientation_reason": "Choose a measured response that respects what others are due.",
+      "changes_if": ["You do not have enough information to judge what is due."],
+      "doctrine": [["CCC", 1804], ["CCC", 1807], ["CCC", 1808]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   },
   {
     "id": "scripture-interpretation",
     "keywords": ["textual variant", "textual criticism", "variant reading", "textual authenticity", "manuscript", "manuscripts", "canon", "canonical", "interpretation", "old testament", "new testament", "bible translation"],
     "primary_passages": ["John 7:53–8:11", "sblgnt:2Tim 3:14-17"],
     "counter_passages": ["John 8:12-13", "sblgnt:Mt 5:17-20"],
-    "doctrine": [["DV", 9], ["DV", 10], ["DV", 11], ["DV", 12], ["DV", 15], ["DV", 16]]
+    "doctrine": [["DV", 9], ["DV", 10], ["DV", 11], ["DV", 12], ["DV", 15], ["DV", 16]],
+    "reading": {
+      "key_point": "Jesus declines to condemn the woman and calls her to stop sinning, so mercy and the need to name wrongdoing both matter.",
+      "orientation": "hold back",
+      "orientation_reason": "Avoid applying one passage as a general rule until you have considered its setting and Catholic interpretation.",
+      "changes_if": ["The proposed rule fits the passage in context and verified Catholic teaching confirms it."],
+      "doctrine": [["DV", 11], ["DV", 12]],
+      "author": "Codex (AI), round 5, 2026-12-09",
+      "label": "AI INFERENCE"
+    }
   }
 ]

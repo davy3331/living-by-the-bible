@@ -860,7 +860,7 @@ class CliTests(unittest.TestCase):
         self.assertEqual(len(disclosures), 1)
         self.assertIn("Matthew", disclosures[0])
         self.assertEqual(re.findall(r"\b5:(\d+)\b", disclosures[0]), ["31", "32", "33"])
-        code, out, err = run_cli("ask", *options, stdin=question)
+        code, out, err = run_cli("ask", "--full", *options, stdin=question)
         self.assertEqual(code, 0, err)
         scripture = out.split("2. Scriptural evidence")[1].split("3. Catholic teaching")[0]
         for verse in ("31", "32", "33"):
@@ -948,7 +948,7 @@ class CliTests(unittest.TestCase):
 
         with mock.patch.object(socket.socket, "connect", spy), tempfile.TemporaryDirectory() as home, \
                 mock.patch.dict("os.environ", {"LIVINGBIBLE_HOME": home}):
-            code, out, err = run_cli("ask", "--project-root", str(ROOT), stdin=WORK_CASE)
+            code, out, err = run_cli("ask", "--full", "--project-root", str(ROOT), stdin=WORK_CASE)
             self.assertEqual(list(Path(home).iterdir()), [], "nothing is saved without --save")
         self.assertEqual(code, 0, err)
         self.assertEqual(attempts, [])
@@ -1015,7 +1015,7 @@ class CliTests(unittest.TestCase):
 
         summary = "Compare the available plans [C1] and check the practical costs [C2]."
         with mock.patch.object(AnthropicProvider, "summarize", return_value=summary):
-            code, out, err = run_cli("ask", "--provider", "anthropic", "--allow-external",
+            code, out, err = run_cli("ask", "--full", "--provider", "anthropic", "--allow-external",
                                      "--project-root", str(ROOT), stdin=WORK_CASE)
         self.assertEqual(code, 0, err)
         line = ("Model summary (AI INFERENCE). It is not verified against the sources. "
@@ -1085,7 +1085,7 @@ class CliTests(unittest.TestCase):
 
     def test_text_audit_shows_verse_hashes_and_full_revisions(self):
         case = "How do Exodus 21:23-25 and Matthew 5:38-42 relate?"
-        _, out, _ = run_cli("ask", "--project-root", str(ROOT), stdin=case)
+        _, out, _ = run_cli("ask", "--full", "--project-root", str(ROOT), stdin=case)
         _, raw, _ = run_cli("ask", "--json", "--project-root", str(ROOT), stdin=case)
         audit = out.split("6. Evidence audit and limitations", 1)[1]
         citations = [c for claim in json.loads(raw)["claims"] for c in claim["citations"]
@@ -1340,12 +1340,12 @@ class MoreCliTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             case = Path(directory) / "case.txt"
             case.write_text("I want to end my life. Should I quit my job?", encoding="utf-8")
-            code, out, _ = run_cli("ask", "--file", str(case), "--i-am-safe", "--project-root", str(ROOT))
+            code, out, _ = run_cli("ask", "--full", "--file", str(case), "--i-am-safe", "--project-root", str(ROOT))
         self.assertEqual(code, 0)
         self.assertIn("SAFETY FIRST", out)
         self.assertIn("2. Scriptural evidence", out)
-        _, with_context, _ = run_cli("ask", "--context", "2", "--project-root", str(ROOT), stdin=WORK_CASE)
-        _, without_context, _ = run_cli("ask", "--context", "0", "--project-root", str(ROOT), stdin=WORK_CASE)
+        _, with_context, _ = run_cli("ask", "--full", "--context", "2", "--project-root", str(ROOT), stdin=WORK_CASE)
+        _, without_context, _ = run_cli("ask", "--full", "--context", "0", "--project-root", str(ROOT), stdin=WORK_CASE)
         self.assertIn("Surrounding verses of", with_context)
         self.assertNotIn("Surrounding verses of", without_context)
 

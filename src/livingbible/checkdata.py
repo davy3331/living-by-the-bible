@@ -10,6 +10,7 @@ import sqlite3
 from .canon import load_canon
 from .refs import parse_reference, reference_spans
 from .retrieval import lookup
+from .topics import ORIENTATIONS
 
 
 _REQUIRED_FILES = {
@@ -138,6 +139,52 @@ def _note_references(notes, canon, problems):
         yield from _prose_references(prose, origin, canon, problems, book=book)
 
 
+def _reading_references(topics, canon, problems):
+    text_fields = ("key_point", "orientation_reason", "author")
+    fields = {*text_fields, "orientation", "changes_if", "doctrine", "label"}
+    for (topic_id,), topic in topics.items():
+        if "reading" not in topic:
+            continue
+        origin = f"topics.json ({topic_id!r}).reading"
+        block = topic["reading"]
+        if not isinstance(block, dict):
+            problems.append(f"{origin}: expected an object.")
+            continue
+        if block.keys() != fields:
+            problems.append(f"{origin}: expected exactly these fields: {', '.join(sorted(fields))}.")
+        for field in text_fields:
+            if not isinstance(block.get(field), str) or not block[field].strip():
+                problems.append(f"{origin}: {field} must be nonempty text.")
+        reason = block.get("orientation_reason")
+        if isinstance(reason, str) and re.search(r"[.!?]\s+\S", reason.strip()):
+            problems.append(f"{origin}: orientation_reason must be one sentence.")
+        if block.get("label") != "AI INFERENCE":
+            problems.append(f"{origin}: label must be AI INFERENCE.")
+        if block.get("orientation") not in ORIENTATIONS:
+            problems.append(f"{origin}: invalid orientation {block.get('orientation')!r}.")
+        changes = block.get("changes_if")
+        if (not isinstance(changes, list) or not 1 <= len(changes) <= 3
+                or not all(isinstance(change, str) and change.strip() for change in changes)):
+            problems.append(f"{origin}: changes_if must contain one to three nonempty strings.")
+        doctrine = block.get("doctrine")
+        topic_doctrine = topic.get("doctrine")
+        # The existing theft topic has no doctrine links.
+        minimum = 0 if topic_id == "theft" and topic_doctrine == [] else 1
+        if not isinstance(doctrine, list):
+            problems.append(f"{origin}: doctrine must be a list.")
+        else:
+            if not minimum <= len(doctrine) <= 3:
+                problems.append(f"{origin}: doctrine must contain {minimum} to three links.")
+            for link in doctrine:
+                if (not isinstance(link, list) or len(link) != 2 or not isinstance(link[0], str)
+                        or type(link[1]) is not int):
+                    problems.append(f"{origin}: invalid doctrine link {link!r}.")
+                elif not isinstance(topic_doctrine, list) or link not in topic_doctrine:
+                    problems.append(f"{origin}: doctrine link {link!r} is not in the topic.")
+        for field in ("key_point", "orientation_reason", "changes_if"):
+            yield from _prose_references(block.get(field), f"{origin}.{field}", canon, problems)
+
+
 def _resolution_checks(database, canon, references, problems):
     with closing(sqlite3.connect(database.absolute().as_uri() + "?mode=ro", uri=True)) as db:
         for origin, reference in references:
@@ -185,6 +232,7 @@ def check_data(root, database=None):
     references.extend(_prose_references(data.get("deliberation-rules.json"),
                                         "deliberation-rules.json", canon, problems))
     references.extend(_note_references(data.get("passage-notes.json", []), canon, problems))
+    references.extend(_reading_references(topics, canon, problems))
     parsed = []
     for origin, reference in references:
         if not isinstance(reference, str):

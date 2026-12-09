@@ -52,6 +52,15 @@ def _scripture_audit(claims):
     return lines
 
 
+def _model_summary_lines(summary):
+    if not summary:
+        return []
+    source = f"Written by the model {summary.get('model')}."
+    if summary.get("fallback_used"):
+        source += f" The selected model {summary.get('requested_model')} was not used (server-side fallback)."
+    return [SUMMARY_NOTICE, source, _claim_line(summary), ""]
+
+
 def render_text(result):
     lines = ["LIVING BY THE BIBLE — study and decision support", DISCLAIMER, ""]
     safety = result["safety"]
@@ -104,9 +113,162 @@ def render_text(result):
             lines.append(_wrap(f"Network used during analysis: {'yes' if audit['network_used'] else 'no'}. "
                                f"Mode: {result['mode']}."))
         lines.append("")
+    lines.extend(_model_summary_lines(summary))
+    return "\n".join(lines) + "\n"
+
+
+def _verse_location(citation):
+    return tuple(citation[field] for field in ("source_id", "source_path", "source_order"))
+
+
+def _reading_passage(lines, passage, emit_claim, *, context=()):
+    emit_claim(passage["scripture"])
+    for witness in passage.get("other_witnesses", ()):
+        name = witness["source"].replace(" (", " ").removesuffix(")")
+        status = ", ".join(witness["alignment_status"]) or "unverified"
+        lines.append(_wrap(f"The {name} witness is also available in the full analysis (alignment {status})."))
+    lines.extend(_wrap("[UNCERTAINTY] " + notice) for notice in passage["notices"])
+    if passage["note_reference"] and passage["note_reference"] != passage["reference"]:
+        note_scope = "reading aid and setting note cover" if passage["setting"] else "reading aid covers"
+        lines.append(_wrap(f"The curated {note_scope} {passage['note_reference']}."))
+    if passage["aid"]:
+        emit_claim(passage["aid"])
+    else:
+        lines.append(_wrap("[UNCERTAINTY] No curated reading aid is available for this passage."))
+    if passage["gloss_aid"]:
+        lines.append(_wrap(f"[SCHOLARLY INTERPRETATION] Word-by-word English glosses for {passage['reference']} "
+                           f"from STEPBible TAHOT (CC BY 4.0), taken from the same retrieved rows: "
+                           f"{passage['gloss_aid']}"))
+    if context:
+        claim = {"citations": [row["citation"] for row in context]}
+        text = " ".join(f"[{row['label']}] {row['text']}" for row in context)
+        emit_claim(claim, rendered=_wrap("Surrounding verses [SCRIPTURE]: " + text))
+
+
+def render_reading(result):
+    if not result["analysis_shown"]:
+        return render_text(result)
+    lines = ["LIVING BY THE BIBLE — Scripture reading", DISCLAIMER, ""]
+    if result["safety"]["level"] == "urgent":
+        lines += ["SAFETY FIRST", _wrap(result["safety"]["message"]), ""]
+    reading = result["reading"]
+    claims = result["claims"]
+    summary = result.get("model_summary")
+    facts = result["facts"]
+    primary, counter = reading["primary"], reading["counter"]
+    items = {c["item"]: c for c in reading["claims"]}
+    printed_claims = []
+
+    def emit_claim(claim, *, rendered=None):
+        printed_claims.append(claim)
+        lines.append(_claim_line(claim, show_id=bool(summary)) if rendered is None else rendered)
+
+    def heading(title):
+        if lines[-1]:
+            lines.append("")
+        lines.extend((title, "-" * len(title)))
+
+    def inference(item, *, wrap=True):
+        if item in items:
+            claim = items[item]
+            emit_claim(claim, rendered=_claim_line(claim) if wrap else f"  [AI INFERENCE] {claim['text']}")
+
+    heading("1. Your question")
+    lines.append(_wrap(reading["question"]))
+    topic = reading["topic"]
+    if topic:
+        keywords = ", ".join(topic["matched_keywords"])
+        lines.append(_wrap(f"Recognized topic: {topic['id']} (keywords: {keywords})."))
+    else:
+        lines.append(_wrap("Recognized topic: none."))
+    if facts["explicit_references"]:
+        lines.append(_wrap("Passages you named: " + ", ".join(facts["explicit_references"])))
+    lines.extend(_wrap("[UNCERTAINTY] " + detail) for detail in facts["missing_details"][:3])
+
+    heading("2. The passage")
+    context = []
+    if primary:
+        if primary["reference"] in facts["explicit_references"]:
+            lines.append(_wrap("Selected because you named this passage."))
+        elif topic:
+            lines.append(f"  Selected because your question matched the topic {topic['id']} (keywords: {keywords}).")
+        primary_locations = {_verse_location(c) for c in primary["scripture"]["citations"]}
+        counter_locations = {_verse_location(c) for c in counter["scripture"]["citations"]} if counter else set()
+        context = [row for row in primary["context"]
+                   if _verse_location(row["citation"]) not in primary_locations | counter_locations]
+        _reading_passage(lines, primary, emit_claim, context=context)
+    else:
+        lines.append(_wrap("[UNCERTAINTY] " + reading["passage_notice"]))
+
+    heading("3. What the passage means in its setting")
+    if primary and primary["setting"]:
+        emit_claim(primary["setting"])
+    else:
+        lines.append(_wrap("[UNCERTAINTY] No curated context note is available for this reading."))
+    for claim in reading["variant_claims"]:
+        emit_claim(claim)
+
+    heading("4. The key point for your question")
+    if "key_point" in items:
+        inference("key_point")
+    else:
+        lines.append(_wrap("[UNCERTAINTY] No curated key point is available for this reading."))
+
+    heading("5. The other side")
+    if counter:
+        _reading_passage(lines, counter, emit_claim)
+        if counter["setting"]:
+            emit_claim(counter["setting"])
+    else:
+        lines.append(_wrap("[UNCERTAINTY] " + reading["counter_notice"]))
+
+    heading("6. Catholic teaching")
+    if not reading["doctrine"]:
+        lines.append(_wrap("[UNCERTAINTY] No topic-specific doctrine was selected for this reading."))
+    for entry in reading["doctrine"]:
+        lines.append(_wrap(f"[CATHOLIC DOCTRINE] {entry['document']} {entry['paragraph']}: {entry['summary']}"))
+        lines.append(_wrap(entry["url"], "    "))
+
+    heading("7. Application")
+    prefixes = ("Object (what is chosen): ", "Intention and feelings stated: ", "Circumstances: ")
+    for claim in claims:
+        if claim["section"] == "ethical_analysis" and claim["text"].startswith(prefixes):
+            emit_claim(claim)
+    inference("application")
+    referrals = {referral["text"] for referral in result["referrals"]}
+    for claim in claims:
+        if claim["section"] == "options" and claim["text"] in referrals:
+            emit_claim(claim)
+
+    heading("8. Orientation")
+    inference("orientation", wrap=False)
+    inference("changes_if")
+    lines.append(_wrap("This is a reasoned leaning, not a command. You decide."))
+    for claim in claims:
+        if claim["section"] == "options" and claim["text"].startswith("The final decision belongs to your conscience: "):
+            emit_claim(claim)
+
+    heading("9. What this reading did not consult")
+    audit = result["audit"]
+    lines.append(_wrap("[UNCERTAINTY] Not consulted: " + "; ".join(audit["not_consulted"]) + "."))
+    lines.append(_wrap("[UNCERTAINTY] " + audit["corpus_note"]))
+    unavailable = [p for p in result["scripture"] if p["role"] == "explicit" and not p["available"]]
+    for passage in unavailable:
+        notice = passage["alignment_notice"] or f"The local corpus could not resolve {passage['reference']}."
+        lines.append(_wrap("[UNCERTAINTY] " + notice))
+    lines.append(_wrap(f"Claims verified against the local database and catalog: {audit['claims_verified']}. "
+                       f"Claims removed because verification failed: {len(audit['claims_removed'])}."))
+    lines.append(_wrap(f"Additional reading claims verified: {len(reading['claims'])}. "
+                       f"Reading claims removed: {len(reading['claims_removed'])}."))
+    lines.extend(_scripture_audit(printed_claims))
+    doctrine_links = {(c["document"], c["paragraph"]): c["url"] for claim in printed_claims
+                      for c in claim.get("citations", ()) if c["kind"] == "doctrine"}
+    if doctrine_links:
+        lines.append(_wrap("Doctrine links for the doctrine claims printed outside section 6:"))
+        lines += [_wrap(f"- {document} {paragraph}: {url}", "    ")
+                  for (document, paragraph), url in doctrine_links.items()]
     if summary:
-        source = f"Written by the model {summary.get('model')}."
-        if summary.get("fallback_used"):
-            source += f" The selected model {summary.get('requested_model')} was not used (server-side fallback)."
-        lines += [SUMMARY_NOTICE, source, _claim_line(summary), ""]
+        lines.append(_wrap("The claim IDs in the model summary refer to the complete analysis."))
+    lines.append("  Run `ask --full` for the complete analysis with all passages, options, and doctrine.")
+    lines.extend(["", *_model_summary_lines(summary)])
     return "\n".join(lines) + "\n"

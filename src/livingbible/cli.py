@@ -70,7 +70,7 @@ def _ask(args):
         return 2
     result = initial_result(case_text, i_am_safe=args.i_am_safe and not args.show_external_payload)
     if not result["analysis_shown"]:
-        return _print_result(result, args.json)
+        return _print_result(result, args.json, args.full)
     try:
         provider = get_provider(args.provider, allow_external=args.allow_external, model=args.model,
                                 preview=args.show_external_payload)
@@ -119,13 +119,16 @@ def _ask(args):
         print(f"Saved to local history as session {session_id}.", file=sys.stderr)
     if args.show_external_payload and provider.external:
         return 0
-    return _print_result(result, args.json)
+    return _print_result(result, args.json, args.full)
 
 
-def _print_result(result, as_json):
-    from .render import render_text
+def _print_result(result, as_json, full):
+    from .render import render_reading, render_text
 
-    output = json.dumps(result, ensure_ascii=False, indent=2) if as_json else render_text(result)
+    if as_json:
+        output = json.dumps(result, ensure_ascii=False, indent=2)
+    else:
+        output = render_text(result) if full else render_reading(result)
     sys.stdout.write(output if output.endswith("\n") else output + "\n")
     return 0
 
@@ -214,10 +217,11 @@ def main(argv=None):
                               help="Audit the official doctrine pages instead of downloading corpus files.")
     import_parser = commands.add_parser("import", help="Import the pinned text files into SQLite.")
     check_parser = commands.add_parser("check-data", help="Check curated data and resolve passages if a corpus exists.")
-    ask = commands.add_parser("ask", help="Analyze case text from an argument, a file, or standard input.")
+    ask = commands.add_parser("ask", help="Print a Scripture reading for a question.")
     ask.add_argument("case_text", nargs="?", help="Case text as one quoted argument.")
     ask.add_argument("--file", help="Read the case text from a file. Omit both inputs to read standard input.")
-    ask.add_argument("--json", action="store_true", help="Print the structured result as JSON.")
+    ask.add_argument("--full", action="store_true", help="Print the complete six-section analysis.")
+    ask.add_argument("--json", action="store_true", help="Print the complete result including the reading as JSON.")
     ask.add_argument("--save", action="store_true", help="Save the case and result in the local history file.")
     ask.add_argument("--history", type=Path, help="Path of the history file (default: ~/.local/share/livingbible).")
     ask.add_argument("--provider", default="offline", help="offline (default) or anthropic.")
