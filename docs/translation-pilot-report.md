@@ -1,6 +1,6 @@
 # Translation pilot (P1) report
 
-**Status (2026-12-09, round 7):** all 409 pilot source groups have a project translation record. Every record has `review_status` `in review`. The final independent review of each batch and the round-trip test are **not done yet**. They are open because the planned reviewer (a fresh Codex session) ran out of credits and the substitute reviewer (agy) could not sign in. This report contains only measured numbers. Section 5 marks the projections.
+**Status (2026-12-10, round 8):** all 409 pilot source groups have a project translation record with `review_status` `reviewed`. Each batch passed a final independent review by fresh agy sessions (B4 directly; B1, B2 and B3 after one fix round and a focused fix review). The round-trip test is done (section 6). From round 8 the owner decided that Codex is not used: Claude Code leads development and agy reviews. This report contains only measured numbers. Section 5 marks the projections.
 
 ## 1. Scope
 
@@ -21,10 +21,12 @@ The pilot list (`data/curated/translation/pilot.json`) has the source groups tha
 
 | Batch | Review rounds completed | MAJOR findings per round | Final review |
 |---|---|---|---|
-| B1 | 2 | 29, then 19 | round 3 not run |
-| B2 | 1 | 28 | round 2 not run |
-| B3 | 1 | 38 | round 2 not run |
-| B4 | 1 | 24 | round 2 not run |
+| B1 | 2 | 29, then 19 | round 3 (agy): FAIL, 1 MAJOR; fixed; fix review PASS |
+| B2 | 1 | 28 | round 2 (agy): FAIL, 6 MAJOR; fixed; fix review PASS |
+| B3 | 1 | 38 | round 2 (agy): FAIL, 10 MAJOR; fixed; fix review PASS |
+| B4 | 1 | 24 | round 2 (agy): PASS, 0 MAJOR |
+
+Final review (round 8): 11 fresh agy sessions (gemini-4-neon-medium, text review without tools) checked the batches in parts of 35-48 records. Each part held the original text, the first draft, the final English, the notes, the glossary entries for the verses of the part, and the previous review and fix report. Claude Code checked each MAJOR finding against the stored original before the fix. The 17 MAJOR findings were: 9 supplied words without square brackets, 2 wording changes that the original does not support (John 8:9 "standing"; 1 Timothy 4:10 dropped γάρ), 3 glossary departures without a listed alternative, 3 `hard reading` notes without a named edition, and 4 glossary entries (προσποιέομαι and ἀδύνατος defaults, the λόγος "account" condition, a misaccented duplicate σέμνος). Claude Code applied the fixes and four note corrections. A fresh agy session checked the fix diff: PASS (`.mal/T-mvp/S14/final/`).
 
 The B1 reviews added general rules to `docs/translation-style.md`: discourse connectors, square brackets for supplied words, no supplied tense, notes for masculine generic forms, notes for glossary alternatives, explicit numerals and appositions, and fixed expressions with the interpretation in a note. B2 to B4 were fixed after these rules were added.
 
@@ -32,15 +34,15 @@ Independence: the drafts were saved before the comparison. The copy check (an id
 
 ## 3. Result
 
-- Records: 409, all `in review`. `check-data` passes, including original hashes, divine-name forms, and the copy check against the three reference editions.
-- Notes: 235 `generic person`, 155 `term exception`, 109 `original image`, 79 `textual uncertainty`, 12 `hard reading`, 12 `unit or name`, 7 `reference coverage`.
-- Glossary: 883 entries; 450 are `draft`. A draft entry loses its draft status only after the batch review passes.
+- Records: 409, all `reviewed`. `check-data` passes, including original hashes, divine-name forms, and the copy check against the three reference editions.
+- Notes: 235 `generic person`, 155 `term exception`, 109 `original image`, 79 `textual uncertainty`, 9 `hard reading`, 12 `unit or name`, 7 `reference coverage`.
+- Glossary: 882 entries (one duplicate removed); 25 are `draft`. The final reviews checked the 424 draft entries whose examples name a pilot verse; these lost the draft status. The other 25 draft entries name only verse ranges or verses outside the pilot, so no review checked them.
 - Name list: 27 names, one English spelling each (`data/curated/translation/names.json`).
 - The reading shows the translation with the label `AI INFERENCE`, the license, and the review status.
 
 ## 4. Measured cost
 
-Source: the Codex session logs (`turn.completed` usage) of the 14 sessions that finished: 4 translation, 5 review, 5 fix. Session time is the wall time of each session. Sessions ran in parallel, so the elapsed time was shorter. The four final reviews stopped without usage data and are not included.
+Source (round 7): the Codex session logs (`turn.completed` usage) of the 14 sessions that finished: 4 translation, 5 review, 5 fix. Session time is the wall time of each session. Sessions ran in parallel, so the elapsed time was shorter. The four final reviews stopped without usage data and are not included.
 
 | Work | Sessions | Session minutes | Input tokens | Of which cached | Output tokens | Reasoning tokens (as reported) |
 |---|---|---|---|---|---|---|
@@ -50,11 +52,20 @@ Source: the Codex session logs (`turn.completed` usage) of the 14 sessions that 
 | **Total** | 14 | 127.8 | 42,292,405 | 40,961,536 | 334,062 | 101,922 |
 | **Per verse (409)** | | 0.31 | 103,404 | 100,150 | 817 | 249 |
 
+Round 8 (agy, text review without tools; usage as reported by agy, not comparable one to one with the Codex numbers because agy received compact evidence instead of reading files):
+
+| Work | Calls | Session minutes | Input tokens | Output tokens (as reported) | Of which thinking tokens |
+|---|---|---|---|---|---|
+| Final review and fix review | 12 | 19.7 | 359,623 | 194,097 | 187,864 |
+| Round-trip test (2 languages) | 24 | 32.6 | 336,512 | 336,838 | 204,944 |
+
+The fixes after the final review were made by Claude Code; their token use is not recorded.
+
 About 97 % of the input tokens are cached input: each tool call sends the session context again. Codex reports reasoning tokens in a separate field. This report does not verify whether they are part of the output count.
 
 ## 5. What the numbers mean for P2 and P3 (projection, not a measurement)
 
-Linear projection with the measured per-verse numbers. The projection includes one review and one fix cycle per verse, as in this pilot. It does not include the missing final review, the human sample check, or the round-trip test.
+Linear projection with the measured per-verse numbers. The projection includes one review and one fix cycle per verse, as in this pilot. It does not include the final review and the round-trip test of round 8 (section 4, second table) or a human sample check.
 
 | Phase | Verses | Input tokens | Output tokens | Session hours |
 |---|---|---|---|---|
@@ -65,8 +76,20 @@ The plan (section 3) estimated 10-15 million tokens for P2. That estimate did no
 
 Quality signal: the first review of each batch found 24 to 38 MAJOR problems per 100 verses. Most were rule problems (supplied words without brackets, missing notes, dropped connectors). Some were meaning problems (for example a lost preposition or a changed subject). A single translation pass is not enough. The review and fix cycle is necessary and costs more than the translation itself.
 
-## 6. Open items
+## 6. Round-trip test
 
-1. Final independent review of B1 (round 3) and of B2, B3, B4 (round 2) by a fresh Codex session. After a PASS: set the records to `reviewed` and remove the draft status of the glossary entries that the review checked.
-2. Round-trip test: English to Chinese and to Spanish and back, in separate sessions that do not see the original English, then a meaning comparison per verse. The prompts are ready (`.mal/T-mvp/S14/RT/`). It needs sessions that are independent of the translator.
-3. The owner decides P2 and P3 with sections 4 and 5.
+Method: the final English of all 409 records went to Chinese and to Spanish in fresh agy sessions (4 parts per language). Other fresh sessions translated the Chinese and the Spanish back to English without seeing the original English. A third set of sessions compared each back-translation with the original English per verse: `same` (only wording differs), `minor` (a lost nuance, connector, or image), or `changed` (a different actor, object, negation, tense, number, or added or lost content). Evidence: `.mal/T-mvp/S14/RT/run8-zh/`, `run8-es/` (all 24 calls SUCCESS; all 409 IDs present in each comparison).
+
+| Language | same | minor | changed |
+|---|---|---|---|
+| Chinese | 218 (53 %) | 175 (43 %) | 16 (3.9 %) |
+| Spanish | 345 (84 %) | 54 (13 %) | 10 (2.4 %) |
+
+Causes of `minor` and `changed` (Chinese / Spanish): term 59 / 29, connector 64 / 1, addition 22 / 3, image or metaphor 20 / 8, grammar or tense 17 / 16, omission 6 / 4, pronoun or referent 2 / 3, other 1 / 0.
+
+Claude Code checked samples of the `changed` items against the original (Swete Exodus 21:26-27, 1 Corinthians 13:5, 10:22, 2 Thessalonians 3:10, Matthew 5:22, 18:28). In each sample the English agrees with the original; the change came from the step through the other language. The test shows English terms that lose meaning in translation: "liable to" (Matthew 5:21-22, read as "guilty"), "fellow slave" (Matthew 18:28-33, read as "companion" in Chinese), "testing" (Matthew 6:13, read as "temptation"), "bruise" (Exodus 21:25), "revelries" (Galatians 5:21). Connectors are the main loss through Chinese. These are candidates for glossary notes in a later round; no record was changed because of the round-trip test.
+
+## 7. Open items
+
+1. The owner decides P2 and P3 with sections 4 and 5.
+2. Optional: review the term candidates from section 6 and add glossary notes where a plainer English term keeps the meaning of the original.

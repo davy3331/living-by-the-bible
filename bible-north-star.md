@@ -1,6 +1,6 @@
 # Living by the Bible — North Star
 
-**Status:** Anchor document. Version 1.7 (2026-12-09). Created in round 1.
+**Status:** Anchor document. Version 1.8 (2026-12-10). Created in round 1.
 **Purpose:** Keep every development round aligned with the same goals, principles, and scope.
 **Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
 
@@ -107,7 +107,8 @@ English is the default for code, documentation, research notes, and answers. Use
 
 ## 9. Development process
 
-- Multi-round, staged work with the `multi-agent-lean` workflow: Codex plans, implements, and integrates; fresh Codex sessions review routine stages; Claude Code reviews selected milestone stages; Antigravity (`agy`) may give independent design feedback.
+- Rounds 1-7: multi-round, staged work with the `multi-agent-lean` workflow: Codex plans, implements, and integrates; fresh Codex sessions review routine stages; Claude Code reviews selected milestone stages; Antigravity (`agy`) may give independent design feedback.
+- From round 8 (owner decision, version 1.8): Codex is not used. Claude Code is responsible for architecture and leads development (planning, implementation, integration, verification). Antigravity (`agy`) does exploration and independent review. Each stage keeps an independent review by a fresh `agy` session; Claude Code does not accept its own work without that review.
 - Round 1 stages: S1 source and canon audit; S2 schema, import, crosswalk, coverage matrix; S3 retrieval, citation verifier, doctrine catalog, topic index; S4 deliberation pipeline, offline mode, safety triage, privacy, CLI; S5 acceptance A–E, citation audit, documentation, release.
 - Round 2 stages: S6 hardening from the Codex catch-up review of S4 and S5 (safety triage order and rules, model-summary filter, history isolation, honest wording, reference grammar, per-verse provenance in text output); S7 labeled fallback for Catholic references whose numbering is not verified.
 - Round 3 stages: S8 fixes from the independent reviews of S6 round 10 and S7 round 3 (safety triage rule classes, withheld versus absent labels, external-summary filter); S9 contributor and privacy tooling (`ask` positional text, `check-data`, external payload preview, strict test runner, continuous-integration workflow).
@@ -115,6 +116,7 @@ English is the default for code, documentation, research notes, and answers. Use
 - Round 4 stages: S10 reading output (the default `ask` output becomes the Scripture reading); S11 question index, first part, with a reading evaluation set of new questions.
 - Round 6 stages: S12 translation rules and schema (P0); S13 translation pilot (P1); S11 stays next for the question index.
 - Round 7 stages: the translation pilot (P1) runs as S13 (pilot list and display of the project translation in the reading) and S14 (pilot translation in batches by book, round-trip test, measured cost). The measured pilot is 409 source groups.
+- Round 8 stages: S14 continues (final batch reviews by `agy`, round-trip test by separate `agy` sessions, pilot report); S11 stays next.
 - Each round ends with a handoff file that names the current stage, open decisions, test status, and next steps.
 - Outward actions (publishing, license decisions with legal impact) need the project owner's approval.
 
@@ -130,3 +132,4 @@ English is the default for code, documentation, research notes, and answers. Use
 | 2026-12-09 | Version 1.6: English reading layer (section 5): P0 and P1 approved, CC BY-SA 4.0 license for the translation, divine-name convention, reference editions; round-6 stages (section 9). Mission and principles are unchanged. | Owner replies to the round-5 decision items; the owner delegated the choice of reference editions to Claude Code, Codex, and agy, who agreed after independent answers. | Project owner (P0/P1, license, divine name); Claude Code, Codex, agy (reference editions) |
 | 2026-12-08 | Version 1.3: round-3 stages S8 and S9 in section 9. Mission and principles are unchanged. | Independent Codex reviews closed the round-2 verification gaps and found defects (`docs/agent-feedback-round2.md` section 6). | Claude Code under the project owner's instruction |
 | 2026-12-09 | Version 1.7: English reading layer (section 5): generic persons use the literal wording, with a `generic person` note where the original refers to all people; round-7 stages (section 9). Mission and principles are unchanged. | Owner reply to the open round-6 decision item. | Project owner; drafted by Claude Code |
+| 2026-12-10 | Version 1.8: development process (section 9): Codex is no longer used; Claude Code leads architecture and development; `agy` does exploration and review; round-8 stages. Mission and principles are unchanged. | Codex quota is nearly exhausted. | Project owner; drafted by Claude Code |

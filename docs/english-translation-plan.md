@@ -2,7 +2,7 @@
 
 **P0 status (2026-12-09).** Style, glossary, record format, reference-edition gate and offline checks are implemented. The glossary has 457 entries for the fixed core and curated passages, including the round-two corpus-word audit. The production record set is empty. P1 is pending.
 
-**P1 status (2026-12-09, round 7).** All 409 pilot source groups have a record (`in review`). The reading shows the project translation. The final batch reviews and the round-trip test are open. Measured cost: about 103,000 input tokens (97 % cached), 817 output tokens, and 0.31 session-minutes per verse. See the [pilot report](translation-pilot-report.md). The estimates in section 3 were made before this measurement.
+**P1 status (2026-12-10, round 8).** All 409 pilot source groups have a `reviewed` record; each batch passed a final independent review. The round-trip test is done: meaning changed in 3.9 % of verses through Chinese and 2.4 % through Spanish. The reading shows the project translation. Measured cost: about 103,000 input tokens (97 % cached), 817 output tokens, and 0.31 session-minutes per verse for translation, review, and fix. See the [pilot report](translation-pilot-report.md). The estimates in section 3 were made before this measurement.
 
 **Status:** P0 and P1 approved by the owner (round 6, 2026-12-09). P2 and P3 are decided after the measured P1 cost.
 **Anchor:** `bible-north-star.md` version 1.6, section 5 ("English reading layer"), NS-1, NS-2, NS-3, NS-8, section 8 (language standard).
