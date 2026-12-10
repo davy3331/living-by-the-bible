@@ -11565,6 +11565,10 @@
       {
         "english": "bear",
         "condition": "When the object is people or hardship that a person endures or tolerates (Revelation 2:2-3)."
+      },
+      {
+        "english": "support",
+        "condition": "When a root or a foundation holds up what rests on it (Romans 11:18)."
       }
     ],
     "reason": "The object is a cross in Luke and weaknesses in Romans. The verb preserves the image of carrying another's load.",
@@ -11572,7 +11576,8 @@
       "Lu 14:27",
       "Gal 6:2",
       "Re 2:2",
-      "Re 2:3"
+      "Re 2:3",
+      "Ro 11:18"
     ],
     "source_forms": {
       "Lu 14:27": [
@@ -11586,6 +11591,9 @@
       ],
       "Re 2:3": [
         "ἐβάστασας"
+      ],
+      "Ro 11:18": [
+        "βαστάζεις"
       ]
     }
   },
@@ -11972,11 +11980,17 @@
     "lemma": "συνίστημι",
     "transliteration": "synistēmi",
     "default_english": "show",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "commend",
+        "condition": "When the object is a person who is introduced or recommended to others (Romans 16:1)."
+      }
+    ],
     "reason": "The hypothetical argument asks whether unrighteousness shows God's righteousness.",
     "source_examples": [
       "Ro 3:5",
-      "Gal 2:18"
+      "Gal 2:18",
+      "Ro 16:1"
     ],
     "source_forms": {
       "Ro 3:5": [
@@ -11984,6 +11998,9 @@
       ],
       "Gal 2:18": [
         "συνιστάνω"
+      ],
+      "Ro 16:1": [
+        "Συνίστημι"
       ]
     }
   },
@@ -12028,12 +12045,17 @@
       {
         "english": "set [one's] mind on",
         "condition": "When the object is a direction of thought and desire (τὰ ἄνω, things above)."
+      },
+      {
+        "english": "regard",
+        "condition": "When the object is a day that a person observes (Romans 14:6)."
       }
     ],
     "reason": "The sentence addresses how members of the community think toward one another.",
     "source_examples": [
       "Ro 12:16",
-      "Col 3:2"
+      "Col 3:2",
+      "Ro 14:6"
     ],
     "source_forms": {
       "Ro 12:16": [
@@ -12041,6 +12063,10 @@
       ],
       "Col 3:2": [
         "φρονεῖτε"
+      ],
+      "Ro 14:6": [
+        "φρονῶν",
+        "φρονεῖ"
       ]
     }
   },
@@ -14757,13 +14783,14 @@
     "alternatives": [
       {
         "english": "riches",
-        "condition": "For a figurative abundance of a quality of God, such as kindness, glory, or grace (Romans 2:4)."
+        "condition": "For a figurative abundance: of a quality of God, such as kindness, glory, or grace (Romans 2:4), or of what the world and the Gentiles receive (Romans 11:12)."
       }
     ],
     "reason": "The wealth of the rich is pictured as having rotted.",
     "source_examples": [
       "Jam 5:2",
-      "Ro 2:4"
+      "Ro 2:4",
+      "Ro 11:12"
     ],
     "source_forms": {
       "Jam 5:2": [
@@ -14771,6 +14798,9 @@
       ],
       "Ro 2:4": [
         "πλούτου"
+      ],
+      "Ro 11:12": [
+        "πλοῦτος"
       ]
     }
   },
@@ -16411,17 +16441,18 @@
     "source_language": "grc",
     "lemma": "οἰκέτης",
     "transliteration": "oiketes",
-    "default_english": "male slave",
+    "default_english": "household slave",
     "alternatives": [
       {
-        "english": "household slave",
-        "condition": "When the plural addresses the slaves of a household in instructions to believers."
+        "english": "male slave",
+        "condition": "When it is paired with a female slave (θεράπαινα), as in Exodus 21:26-27."
       }
     ],
-    "reason": "The man in this household role is sent away free after the injury.",
+    "reason": "The word names a slave of a household (from οἶκος). In Exodus 21:26 the pair with θεράπαινα makes the sex explicit.",
     "source_examples": [
       "Swete 2 21:26",
-      "1Pe 2:18"
+      "1Pe 2:18",
+      "Ro 14:4"
     ],
     "source_forms": {
       "Swete 2 21:26": [
@@ -16429,6 +16460,9 @@
       ],
       "1Pe 2:18": [
         "οἰκέται"
+      ],
+      "Ro 14:4": [
+        "οἰκέτην"
       ]
     },
     "status": "draft"
@@ -16501,14 +16535,14 @@
     "source_language": "grc",
     "lemma": "ἐκκόπτω",
     "transliteration": "ekkopto",
-    "default_english": "knock out",
+    "default_english": "cut off",
     "alternatives": [
       {
-        "english": "cut off",
-        "condition": "For branches that are cut off a tree (Romans 11:22, 11:24)."
+        "english": "knock out",
+        "condition": "When the object is a tooth or an eye (Exodus 21:27)."
       }
     ],
-    "reason": "The verb describes the loss of a tooth that triggers release.",
+    "reason": "The verb means to cut off or cut down; with a tooth as object it means to knock out.",
     "source_examples": [
       "Swete 2 21:27",
       "Ro 11:22",
@@ -18022,11 +18056,17 @@
     "lemma": "ἐκλογή",
     "transliteration": "eklogē",
     "default_english": "choosing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "the chosen",
+        "condition": "When the abstract noun stands for the people who were chosen (Romans 11:7)."
+      }
+    ],
     "reason": "God's choice of persons.",
     "source_examples": [
       "2Pe 1:10",
-      "1Th 1:4"
+      "1Th 1:4",
+      "Ro 11:7"
     ],
     "source_forms": {
       "2Pe 1:10": [
@@ -18034,6 +18074,9 @@
       ],
       "1Th 1:4": [
         "ἐκλογὴν"
+      ],
+      "Ro 11:7": [
+        "ἐκλογὴ"
       ]
     }
   },
@@ -20815,15 +20858,23 @@
       {
         "english": "dispute",
         "condition": "When the context is arguing between people (for example next to ὀργή, anger)."
+      },
+      {
+        "english": "opinion",
+        "condition": "When it means a person's own view in a disputed matter (Romans 14:1)."
       }
     ],
     "reason": "An inner reasoning; it can also mean arguing.",
     "source_examples": [
-      "1Tim 2:8"
+      "1Tim 2:8",
+      "Ro 14:1"
     ],
     "source_forms": {
       "1Tim 2:8": [
         "διαλογισμοῦ"
+      ],
+      "Ro 14:1": [
+        "διαλογισμῶν"
       ]
     }
   },
@@ -24833,14 +24884,23 @@
     "lemma": "εὐλογία",
     "transliteration": "eulogia",
     "default_english": "blessing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "flattery",
+        "condition": "When it means fine-sounding words that deceive (Romans 16:18)."
+      }
+    ],
     "reason": "Related to εὐλογέω (bless).",
     "source_examples": [
-      "1Pe 3:9"
+      "1Pe 3:9",
+      "Ro 16:18"
     ],
     "source_forms": {
       "1Pe 3:9": [
         "εὐλογίαν"
+      ],
+      "Ro 16:18": [
+        "εὐλογίας"
       ]
     }
   },
@@ -28743,13 +28803,22 @@
     "lemma": "ἀξίως",
     "transliteration": "axiōs",
     "default_english": "worthily",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "in a way worthy of",
+        "condition": "With a genitive that names the standard (Romans 16:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Eph 4:1"
+      "Eph 4:1",
+      "Ro 16:2"
     ],
     "source_forms": {
       "Eph 4:1": [
+        "ἀξίως"
+      ],
+      "Ro 16:2": [
         "ἀξίως"
       ]
     }
@@ -42519,9 +42588,13 @@
       {
         "english": "sexual immorality",
         "condition": "For the plural in a list of vices: illicit sexual relations (Romans 13:13)."
+      },
+      {
+        "english": "conceive",
+        "condition": "In κοίτην ἔχω, to conceive a child (Romans 9:10)."
       }
     ],
-    "reason": "alt=conceive: In κοίτην ἔχω, to conceive a child (Romans 9:10).",
+    "reason": "",
     "source_examples": [
       "Ro 9:10",
       "Ro 13:13"
@@ -42533,8 +42606,7 @@
       "Ro 13:13": [
         "κοίταις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42775,8 +42847,7 @@
       "Ro 10:6": [
         "ἀναβήσεται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42792,8 +42863,7 @@
       "Ro 10:7": [
         "καταβήσεται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42809,8 +42879,7 @@
       "Ro 10:15": [
         "ὡραῖοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42826,8 +42895,7 @@
       "Ro 10:18": [
         "φθόγγος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42843,8 +42911,7 @@
       "Ro 10:20": [
         "ἀποτολμᾷ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42860,8 +42927,7 @@
       "Ro 10:20": [
         "ἐμφανὴς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42877,8 +42943,7 @@
       "Ro 10:21": [
         "ἐξεπέτασα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42894,8 +42959,7 @@
       "Ro 10:21": [
         "ἀντιλέγοντα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42915,8 +42979,7 @@
       "Ro 11:2": [
         "ἀπώσατο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42932,8 +42995,7 @@
       "Ro 11:3": [
         "κατέσκαψαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42949,8 +43011,7 @@
       "Ro 11:3": [
         "ὑπελείφθην"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42966,8 +43027,7 @@
       "Ro 11:4": [
         "χρηματισμός"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -42983,8 +43043,7 @@
       "Ro 11:4": [
         "ἑπτακισχιλίους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43000,8 +43059,7 @@
       "Ro 11:5": [
         "λεῖμμα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43017,8 +43075,7 @@
       "Ro 11:7": [
         "ἐπωρώθησαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43034,8 +43091,7 @@
       "Ro 11:8": [
         "κατανύξεως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43051,8 +43107,7 @@
       "Ro 11:9": [
         "θήραν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43068,8 +43123,7 @@
       "Ro 11:9": [
         "ἀνταπόδομα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43085,8 +43139,7 @@
       "Ro 11:10": [
         "νῶτον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43102,8 +43155,7 @@
       "Ro 11:10": [
         "σύγκαμψον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43119,8 +43171,7 @@
       "Ro 11:12": [
         "ἥττημα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43136,8 +43187,7 @@
       "Ro 11:15": [
         "ἀποβολὴ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43153,8 +43203,7 @@
       "Ro 11:15": [
         "πρόσλημψις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43186,8 +43235,7 @@
       "Ro 11:21": [
         "κλάδων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43211,16 +43259,15 @@
       "Ro 11:20": [
         "ἐξεκλάσθησαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "ἀγριέλαιος",
     "transliteration": "agrielaios",
-    "default_english": "wild olive tree",
+    "default_english": "wild olive",
     "alternatives": [],
-    "reason": "alt=wild olive [shoot]: When it describes a person grafted in like a shoot (Romans 11:17).",
+    "reason": "A wild olive tree; in Romans 11:17 the Gentile believer is compared to a wild olive grafted in.",
     "source_examples": [
       "Ro 11:17",
       "Ro 11:24"
@@ -43232,8 +43279,7 @@
       "Ro 11:24": [
         "ἀγριελαίου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43263,8 +43309,7 @@
         "ἐνεκεντρίσθης",
         "ἐγκεντρισθήσονται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43280,8 +43325,7 @@
       "Ro 11:17": [
         "πιότητος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43298,8 +43342,7 @@
         "ἀποτομίαν",
         "ἀποτομία"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43315,8 +43358,7 @@
       "Ro 11:24": [
         "καλλιέλαιον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43332,8 +43374,7 @@
       "Ro 11:29": [
         "ἀμεταμέλητα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43349,8 +43390,7 @@
       "Ro 11:33": [
         "ἀνεξεραύνητα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43366,8 +43406,7 @@
       "Ro 11:34": [
         "σύμβουλος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43383,8 +43422,7 @@
       "Ro 11:35": [
         "προέδωκεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43400,8 +43438,7 @@
       "Ro 12:2": [
         "μεταμορφοῦσθε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43417,8 +43454,7 @@
       "Ro 12:3": [
         "ὑπερφρονεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43434,8 +43470,7 @@
       "Ro 12:6": [
         "ἀναλογίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43451,8 +43486,7 @@
       "Ro 12:8": [
         "ἱλαρότητι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43468,8 +43502,7 @@
       "Ro 12:9": [
         "ἀποστυγοῦντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43485,8 +43518,7 @@
       "Ro 12:10": [
         "φιλόστοργοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43502,8 +43534,7 @@
       "Ro 12:10": [
         "προηγούμενοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43519,8 +43550,7 @@
       "Ro 12:11": [
         "ὀκνηροί"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43536,8 +43566,7 @@
       "Ro 12:11": [
         "ζέοντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43553,8 +43582,7 @@
       "Ro 13:11": [
         "ἐγγύτερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43570,8 +43598,7 @@
       "Ro 13:13": [
         "εὐσχημόνως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43587,8 +43614,7 @@
       "Ro 13:14": [
         "πρόνοιαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43604,8 +43630,7 @@
       "Ro 14:2": [
         "λάχανα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43621,8 +43646,7 @@
       "Ro 14:10": [
         "βήματι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43638,8 +43662,7 @@
       "Ro 15:6": [
         "ὁμοθυμαδὸν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43655,8 +43678,7 @@
       "Ro 15:11": [
         "ἐπαινεσάτωσαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43672,8 +43694,7 @@
       "Ro 15:14": [
         "μεστοί"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43689,8 +43710,7 @@
       "Ro 15:15": [
         "τολμηρότερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43706,8 +43726,7 @@
       "Ro 15:15": [
         "ἐπαναμιμνῄσκων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43723,8 +43742,7 @@
       "Ro 15:16": [
         "ἱερουργοῦντα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43740,8 +43758,7 @@
       "Ro 15:20": [
         "φιλοτιμούμενον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43757,8 +43774,7 @@
       "Ro 15:20": [
         "ὠνομάσθη"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43774,8 +43790,7 @@
       "Ro 15:23": [
         "ἐπιποθίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43791,8 +43806,7 @@
       "Ro 15:24": [
         "διαπορευόμενος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43808,8 +43822,7 @@
       "Ro 15:24": [
         "προπεμφθῆναι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43817,7 +43830,7 @@
     "transliteration": "empiplēmi",
     "default_english": "fill",
     "alternatives": [],
-    "reason": "alt=enjoy: In ὑμῶν … ἐμπλησθῶ, to enjoy someone’s company (Romans 15:24).",
+    "reason": "To fill. In Romans 15:24 “been filled with you” is an original image for enjoying someone’s company.",
     "source_examples": [
       "Ro 15:24"
     ],
@@ -43825,8 +43838,7 @@
       "Ro 15:24": [
         "ἐμπλησθῶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43842,8 +43854,7 @@
       "Ro 15:30": [
         "συναγωνίσασθαί"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43859,8 +43870,7 @@
       "Ro 15:32": [
         "συναναπαύσωμαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43876,8 +43886,7 @@
       "Ro 16:2": [
         "προστάτις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43893,8 +43902,7 @@
       "Ro 16:4": [
         "τράχηλον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43910,8 +43918,7 @@
       "Ro 16:4": [
         "ὑπέθηκαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43927,8 +43934,7 @@
       "Ro 16:7": [
         "ἐπίσημοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43944,8 +43950,7 @@
       "Ro 16:17": [
         "σκοπεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43961,8 +43966,7 @@
       "Ro 16:18": [
         "χρηστολογίας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43978,8 +43982,7 @@
       "Ro 16:19": [
         "ἀφίκετο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -43995,8 +43998,7 @@
       "Ro 16:20": [
         "συντρίψει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
