@@ -3089,12 +3089,17 @@
       {
         "english": "strange",
         "condition": "When it describes an unexpected thing, not a person."
+      },
+      {
+        "english": "host",
+        "condition": "For a person who gives lodging to guests (Romans 16:23)."
       }
     ],
     "reason": "Do not assign an origin when a person is simply unknown.",
     "source_examples": [
       "Mt 25:35",
-      "1Pe 4:12"
+      "1Pe 4:12",
+      "Ro 16:23"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -3102,6 +3107,9 @@
       ],
       "1Pe 4:12": [
         "ξένου"
+      ],
+      "Ro 16:23": [
+        "ξένος"
       ]
     }
   },
@@ -3601,15 +3609,23 @@
       {
         "english": "cause of stumbling",
         "condition": "When the context keeps the physical image or uses it for moral harm."
+      },
+      {
+        "english": "offense",
+        "condition": "In the phrase πέτρα σκανδάλου, “rock of offense” (Isaiah 8:14 quoted; Romans 9:33)."
       }
     ],
     "reason": "Keep the stumbling image when the passage uses it.",
     "source_examples": [
-      "Ro 14:13"
+      "Ro 14:13",
+      "Ro 9:33"
     ],
     "source_forms": {
       "Ro 14:13": [
         "σκανδαλον"
+      ],
+      "Ro 9:33": [
+        "σκανδάλου"
       ]
     }
   },
@@ -3618,14 +3634,27 @@
     "lemma": "πρόσκομμα",
     "transliteration": "proskomma",
     "default_english": "stumbling block",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stumbling",
+        "condition": "In the phrase λίθος προσκόμματος, “stone of stumbling” (Isaiah 8:14 quoted; Romans 9:32-33)."
+      }
+    ],
     "reason": "Retain the original image and explain it in a note if needed.",
     "source_examples": [
-      "Ro 14:13"
+      "Ro 14:13",
+      "Ro 9:32",
+      "Ro 9:33"
     ],
     "source_forms": {
       "Ro 14:13": [
         "προσκομμα"
+      ],
+      "Ro 9:32": [
+        "προσκόμματος"
+      ],
+      "Ro 9:33": [
+        "προσκόμματος"
       ]
     }
   },
@@ -6165,11 +6194,17 @@
     "lemma": "ἁμαρτωλός",
     "transliteration": "hamartolos",
     "default_english": "sinner",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sinful",
+        "condition": "When it is used as an adjective that describes a thing, not a person (Romans 7:13)."
+      }
+    ],
     "reason": "Keep the relation to the word for sin.",
     "source_examples": [
       "Ro 3:7",
-      "Lu 19:7"
+      "Lu 19:7",
+      "Ro 7:13"
     ],
     "source_forms": {
       "Ro 3:7": [
@@ -6177,6 +6212,9 @@
       ],
       "Lu 19:7": [
         "αμαρτωλωι"
+      ],
+      "Ro 7:13": [
+        "ἁμαρτωλὸς"
       ]
     }
   },
@@ -8396,14 +8434,23 @@
     "lemma": "πράξις",
     "transliteration": "praxis",
     "default_english": "action",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "function",
+        "condition": "For the task of a member of a body (Romans 12:4)."
+      }
+    ],
     "reason": "Keep the reference to the conduct of the old person.",
     "source_examples": [
-      "Col 3:9"
+      "Col 3:9",
+      "Ro 12:4"
     ],
     "source_forms": {
       "Col 3:9": [
         "πραξεσιν"
+      ],
+      "Ro 12:4": [
+        "πρᾶξιν"
       ]
     }
   },
@@ -10395,13 +10442,22 @@
     "lemma": "ἐν τῷ κρυπτῷ",
     "transliteration": "en tō kryptō",
     "default_english": "in secret",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "inwardly",
+        "condition": "In contrast to ἐν τῷ φανερῷ, for what a person is inwardly (Romans 2:29)."
+      }
+    ],
     "reason": "The phrase describes where the Father is and where he sees.",
     "source_examples": [
-      "Mt 6:6"
+      "Mt 6:6",
+      "Ro 2:29"
     ],
     "source_forms": {
       "Mt 6:6": [
+        "ἐν τῷ κρυπτῷ"
+      ],
+      "Ro 2:29": [
         "ἐν τῷ κρυπτῷ"
       ]
     }
@@ -10923,14 +10979,23 @@
     "lemma": "ἐπερωτάω",
     "transliteration": "eperōtaō",
     "default_english": "question",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ask for",
+        "condition": "When the object is God whom people do not seek (Isaiah 65:1 quoted, Romans 10:20)."
+      }
+    ],
     "reason": "The high priest questions the men before the council.",
     "source_examples": [
-      "Ac 5:27"
+      "Ac 5:27",
+      "Ro 10:20"
     ],
     "source_forms": {
       "Ac 5:27": [
         "ἐπηρώτησεν"
+      ],
+      "Ro 10:20": [
+        "ἐπερωτῶσιν"
       ]
     }
   },
@@ -12107,6 +12172,10 @@
       {
         "english": "fullness",
         "condition": "In “the fullness of the time”, the completion of a period."
+      },
+      {
+        "english": "fullness",
+        "condition": "For the full number or the complete measure of people or of blessing (Romans 11:12, 11:25, 15:29)."
       }
     ],
     "reason": "Paul names love as fulfillment of the law. The expression encompasses what fills the earth along with the earth itself.",
@@ -12115,7 +12184,10 @@
       "1Co 10:26",
       "Col 1:19",
       "Col 2:9",
-      "Gal 4:4"
+      "Gal 4:4",
+      "Ro 11:12",
+      "Ro 11:25",
+      "Ro 15:29"
     ],
     "source_forms": {
       "Ro 13:10": [
@@ -12132,6 +12204,15 @@
       ],
       "Gal 4:4": [
         "πλήρωμα"
+      ],
+      "Ro 11:12": [
+        "πλήρωμα"
+      ],
+      "Ro 11:25": [
+        "πλήρωμα"
+      ],
+      "Ro 15:29": [
+        "πληρώματι"
       ]
     }
   },
@@ -12184,7 +12265,7 @@
       },
       {
         "english": "count",
-        "condition": "When faith is counted as righteousness (Genesis 15:6 quoted)."
+        "condition": "When something is credited or reckoned to someone, for example faith counted as righteousness (Genesis 15:6 quoted), a wage counted as a debt, or uncircumcision counted as circumcision (Romans 2:26, 4:3-11)."
       }
     ],
     "reason": "The person considers something unclean. The object is evil. The expression can describe holding a wrong against someone.",
@@ -12192,7 +12273,9 @@
       "Ro 14:14",
       "1Co 13:5",
       "Php 4:8",
-      "Jam 2:23"
+      "Jam 2:23",
+      "Ro 2:26",
+      "Ro 4:4"
     ],
     "source_forms": {
       "Ro 14:14": [
@@ -12206,6 +12289,12 @@
       ],
       "Jam 2:23": [
         "ἐλογίσθη"
+      ],
+      "Ro 2:26": [
+        "λογισθήσεται"
+      ],
+      "Ro 4:4": [
+        "λογίζεται"
       ]
     }
   },
@@ -12563,14 +12652,23 @@
     "lemma": "κολλάω",
     "transliteration": "kollaō",
     "default_english": "be joined",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hold fast",
+        "condition": "When the object is a good thing that a person clings to (Romans 12:9)."
+      }
+    ],
     "reason": "The participle describes union with the Lord.",
     "source_examples": [
-      "1Co 6:17"
+      "1Co 6:17",
+      "Ro 12:9"
     ],
     "source_forms": {
       "1Co 6:17": [
         "κολλώμενος"
+      ],
+      "Ro 12:9": [
+        "κολλώμενοι"
       ]
     }
   },
@@ -13197,12 +13295,17 @@
       {
         "english": "pattern",
         "condition": "When it is a model that something must be made after (Hebrews 8:5)."
+      },
+      {
+        "english": "type",
+        "condition": "For a person or an event that prefigures a later one (Romans 5:14)."
       }
     ],
     "reason": "The writers offer themselves as something the readers can imitate.",
     "source_examples": [
       "2Th 3:9",
-      "Heb 8:5"
+      "Heb 8:5",
+      "Ro 5:14"
     ],
     "source_forms": {
       "2Th 3:9": [
@@ -13210,6 +13313,9 @@
       ],
       "Heb 8:5": [
         "τύπον"
+      ],
+      "Ro 5:14": [
+        "τύπος"
       ]
     }
   },
@@ -13696,13 +13802,22 @@
     "lemma": "ἁπλότης",
     "transliteration": "haplotēs",
     "default_english": "sincerity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "generosity",
+        "condition": "When it describes the way a person gives to others (Romans 12:8)."
+      }
+    ],
     "reason": "Sincerity of heart is contrasted with service done for someone to see.",
     "source_examples": [
-      "Col 3:22"
+      "Col 3:22",
+      "Ro 12:8"
     ],
     "source_forms": {
       "Col 3:22": [
+        "ἁπλότητι"
+      ],
+      "Ro 12:8": [
         "ἁπλότητι"
       ]
     }
@@ -14580,14 +14695,23 @@
     "lemma": "πλοῦτος",
     "transliteration": "ploutos",
     "default_english": "wealth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "riches",
+        "condition": "For a figurative abundance of a quality of God, such as kindness, glory, or grace (Romans 2:4)."
+      }
+    ],
     "reason": "The wealth of the rich is pictured as having rotted.",
     "source_examples": [
-      "Jam 5:2"
+      "Jam 5:2",
+      "Ro 2:4"
     ],
     "source_forms": {
       "Jam 5:2": [
         "πλοῦτος"
+      ],
+      "Ro 2:4": [
+        "πλούτου"
       ]
     }
   },
@@ -14628,13 +14752,22 @@
     "lemma": "ἰός",
     "transliteration": "ios",
     "default_english": "corrosion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "poison",
+        "condition": "For the venom of snakes (Romans 3:13)."
+      }
+    ],
     "reason": "The condition of the metals becomes testimony against their owners.",
     "source_examples": [
-      "Jam 5:3"
+      "Jam 5:3",
+      "Ro 3:13"
     ],
     "source_forms": {
       "Jam 5:3": [
+        "ἰὸς"
+      ],
+      "Ro 3:13": [
         "ἰὸς"
       ]
     }
@@ -14898,12 +15031,18 @@
       {
         "english": "letter",
         "condition": "When it means letters of the alphabet (the size of handwriting)."
+      },
+      {
+        "english": "letter",
+        "condition": "For the written law, in contrast to the Spirit or to inward obedience (Romans 2:27, 2:29)."
       }
     ],
     "reason": "The plural names the written material known from infancy.",
     "source_examples": [
       "2Tim 3:15",
-      "Gal 6:11"
+      "Gal 6:11",
+      "Ro 2:27",
+      "Ro 2:29"
     ],
     "source_forms": {
       "2Tim 3:15": [
@@ -14911,6 +15050,12 @@
       ],
       "Gal 6:11": [
         "γράμμασιν"
+      ],
+      "Ro 2:27": [
+        "γράμματος"
+      ],
+      "Ro 2:29": [
+        "γράμματι"
       ]
     }
   },
@@ -16298,14 +16443,27 @@
     "lemma": "ἐκκόπτω",
     "transliteration": "ekkopto",
     "default_english": "knock out",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cut off",
+        "condition": "For branches that are cut off a tree (Romans 11:22, 11:24)."
+      }
+    ],
     "reason": "The verb describes the loss of a tooth that triggers release.",
     "source_examples": [
-      "Swete 2 21:27"
+      "Swete 2 21:27",
+      "Ro 11:22",
+      "Ro 11:24"
     ],
     "source_forms": {
       "Swete 2 21:27": [
         "ἐκκόψῃ"
+      ],
+      "Ro 11:22": [
+        "ἐκκοπήσῃ"
+      ],
+      "Ro 11:24": [
+        "ἐξεκόπης"
       ]
     },
     "status": "draft"
@@ -16877,12 +17035,17 @@
       {
         "english": "sharing",
         "condition": "When it is material generosity to others (Hebrews 13:16)."
+      },
+      {
+        "english": "contribution",
+        "condition": "In κοινωνίαν ποιέομαι: to collect money for others (Romans 15:26)."
       }
     ],
     "reason": "Shared participation between persons.",
     "source_examples": [
       "Phm 1:6",
-      "Heb 13:16"
+      "Heb 13:16",
+      "Ro 15:26"
     ],
     "source_forms": {
       "Phm 1:6": [
@@ -16890,6 +17053,9 @@
       ],
       "Heb 13:16": [
         "κοινωνίας"
+      ],
+      "Ro 15:26": [
+        "κοινωνίαν"
       ]
     }
   },
@@ -17206,14 +17372,23 @@
     "lemma": "εὐοδόω",
     "transliteration": "euodoō",
     "default_english": "prosper",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "succeed",
+        "condition": "For a journey or a plan that goes well (Romans 1:10)."
+      }
+    ],
     "reason": "To go well or to succeed.",
     "source_examples": [
-      "3Jn 1:2"
+      "3Jn 1:2",
+      "Ro 1:10"
     ],
     "source_forms": {
       "3Jn 1:2": [
         "εὐοδοῦσθαι"
+      ],
+      "Ro 1:10": [
+        "εὐοδωθήσομαι"
       ]
     }
   },
@@ -17450,14 +17625,23 @@
     "lemma": "οἰκονόμος",
     "transliteration": "oikonomos",
     "default_english": "steward",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "treasurer",
+        "condition": "For the financial officer of a city (Romans 16:23)."
+      }
+    ],
     "reason": "A person who manages a household for its owner.",
     "source_examples": [
-      "Tit 1:7"
+      "Tit 1:7",
+      "Ro 16:23"
     ],
     "source_forms": {
       "Tit 1:7": [
         "οἰκονόμον"
+      ],
+      "Ro 16:23": [
+        "οἰκονόμος"
       ]
     }
   },
@@ -19279,11 +19463,17 @@
     "lemma": "ἐγκαταλείπω",
     "transliteration": "enkataleipō",
     "default_english": "abandon",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "leave",
+        "condition": "When God leaves survivors or descendants behind (Romans 9:29)."
+      }
+    ],
     "reason": "To leave someone without help.",
     "source_examples": [
       "2Tim 4:10",
-      "2Tim 4:16"
+      "2Tim 4:16",
+      "Ro 9:29"
     ],
     "source_forms": {
       "2Tim 4:10": [
@@ -19291,6 +19481,9 @@
       ],
       "2Tim 4:16": [
         "ἐγκατέλιπον"
+      ],
+      "Ro 9:29": [
+        "ἐγκατέλιπεν"
       ]
     }
   },
@@ -20001,14 +20194,23 @@
     "lemma": "φανερός",
     "transliteration": "phaneros",
     "default_english": "evident",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "outward",
+        "condition": "In ἐν τῷ φανερῷ: what is outward and visible, in contrast to ἐν τῷ κρυπτῷ (Romans 2:28)."
+      }
+    ],
     "reason": "Related to φανερόω (make visible).",
     "source_examples": [
-      "1Jn 3:10"
+      "1Jn 3:10",
+      "Ro 2:28"
     ],
     "source_forms": {
       "1Jn 3:10": [
         "φανερά"
+      ],
+      "Ro 2:28": [
+        "φανερῷ"
       ]
     }
   },
@@ -20807,14 +21009,23 @@
     "lemma": "ὀνειδισμός",
     "transliteration": "oneidismos",
     "default_english": "disgrace",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "reproach",
+        "condition": "When it is paired with ὀνειδίζω: the insults of people who reproach (Psalm 69:9 quoted, Romans 15:3)."
+      }
+    ],
     "reason": "Reproach from others.",
     "source_examples": [
-      "1Tim 3:7"
+      "1Tim 3:7",
+      "Ro 15:3"
     ],
     "source_forms": {
       "1Tim 3:7": [
         "ὀνειδισμὸν"
+      ],
+      "Ro 15:3": [
+        "ὀνειδισμοὶ"
       ]
     }
   },
@@ -21904,14 +22115,23 @@
     "lemma": "μνεία",
     "transliteration": "mneia",
     "default_english": "remembrance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mention",
+        "condition": "In the idiom μνείαν ποιοῦμαι, to mention someone in prayer (Romans 1:9)."
+      }
+    ],
     "reason": "Calling someone to mind, often in prayer.",
     "source_examples": [
-      "Php 1:3"
+      "Php 1:3",
+      "Ro 1:9"
     ],
     "source_forms": {
       "Php 1:3": [
         "μνείᾳ"
+      ],
+      "Ro 1:9": [
+        "μνείαν"
       ]
     }
   },
@@ -24136,14 +24356,23 @@
     "lemma": "σαρκικός",
     "transliteration": "sarkikos",
     "default_english": "of the flesh",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "material",
+        "condition": "For material goods, in contrast to τὰ πνευματικά (Romans 15:27)."
+      }
+    ],
     "reason": "Related to σάρξ (flesh).",
     "source_examples": [
-      "1Pe 2:11"
+      "1Pe 2:11",
+      "Ro 15:27"
     ],
     "source_forms": {
       "1Pe 2:11": [
         "σαρκικῶν"
+      ],
+      "Ro 15:27": [
+        "σαρκικοῖς"
       ]
     }
   },
@@ -25299,15 +25528,23 @@
       {
         "english": "be unknown",
         "condition": "For the passive."
+      },
+      {
+        "english": "be unaware",
+        "condition": "In the formula οὐ θέλω ὑμᾶς ἀγνοεῖν, “I do not want you to be unaware” (Romans 1:13)."
       }
     ],
     "reason": "To lack knowledge of something or someone.",
     "source_examples": [
-      "Gal 1:22"
+      "Gal 1:22",
+      "Ro 1:13"
     ],
     "source_forms": {
       "Gal 1:22": [
         "ἀγνοούμενος"
+      ],
+      "Ro 1:13": [
+        "ἀγνοεῖν"
       ]
     }
   },
@@ -25706,13 +25943,22 @@
     "lemma": "προγράφω",
     "transliteration": "prographō",
     "default_english": "publicly portray",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "write beforehand",
+        "condition": "When it refers to the Scriptures written in the past (Romans 15:4)."
+      }
+    ],
     "reason": "A note keeps the image of a public notice.",
     "source_examples": [
-      "Gal 3:1"
+      "Gal 3:1",
+      "Ro 15:4"
     ],
     "source_forms": {
       "Gal 3:1": [
+        "προεγράφη"
+      ],
+      "Ro 15:4": [
         "προεγράφη"
       ]
     }
@@ -25722,11 +25968,17 @@
     "lemma": "ἀκοή",
     "transliteration": "akoē",
     "default_english": "hearing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "message",
+        "condition": "For what was heard and proclaimed (Isaiah 53:1 quoted, Romans 10:16)."
+      }
+    ],
     "reason": "A note gives the other meaning “message”.",
     "source_examples": [
       "Gal 3:2",
-      "Gal 3:5"
+      "Gal 3:5",
+      "Ro 10:16"
     ],
     "source_forms": {
       "Gal 3:2": [
@@ -25734,6 +25986,9 @@
       ],
       "Gal 3:5": [
         "ἀκοῆς"
+      ],
+      "Ro 10:16": [
+        "ἀκοῇ"
       ]
     }
   },
@@ -29446,15 +29701,23 @@
       {
         "english": "hold",
         "condition": "When an adjective that describes the object follows (hold ... firm)."
+      },
+      {
+        "english": "suppress",
+        "condition": "When the object is the truth that is held down (Romans 1:18)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Heb 3:6"
+      "Heb 3:6",
+      "Ro 1:18"
     ],
     "source_forms": {
       "Heb 3:6": [
         "κατάσχωμεν"
+      ],
+      "Ro 1:18": [
+        "κατεχόντων"
       ]
     }
   },
@@ -30265,14 +30528,23 @@
     "lemma": "διάκρισις",
     "transliteration": "diakrisis",
     "default_english": "distinguishing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dispute",
+        "condition": "When it is quarrels over opinions (Romans 14:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 5:14"
+      "Heb 5:14",
+      "Ro 14:1"
     ],
     "source_forms": {
       "Heb 5:14": [
         "διάκρισιν"
+      ],
+      "Ro 14:1": [
+        "διακρίσεις"
       ]
     }
   },
@@ -31117,14 +31389,23 @@
     "lemma": "ἐλάσσων",
     "transliteration": "elassōn",
     "default_english": "lesser",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "younger",
+        "condition": "When it compares the age of two children (Romans 9:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 7:7"
+      "Heb 7:7",
+      "Ro 9:12"
     ],
     "source_forms": {
       "Heb 7:7": [
         "ἔλαττον"
+      ],
+      "Ro 9:12": [
+        "ἐλάσσονι"
       ]
     }
   },
@@ -31503,14 +31784,23 @@
     "lemma": "ἐντυγχάνω",
     "transliteration": "entynchanō",
     "default_english": "intercede",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "plead",
+        "condition": "With κατά and a person: appeal to God against someone (Romans 11:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 7:25"
+      "Heb 7:25",
+      "Ro 11:2"
     ],
     "source_forms": {
       "Heb 7:25": [
         "ἐντυγχάνειν"
+      ],
+      "Ro 11:2": [
+        "ἐντυγχάνει"
       ]
     }
   },
@@ -31948,7 +32238,19 @@
     "alternatives": [
       {
         "english": "righteous act",
-        "condition": "For acts of justice done by God or by the holy people (Revelation 15:4, 19:8)."
+        "condition": "For acts of justice done by God, by Christ, or by the holy people (Revelation 15:4, 19:8; Romans 5:18)."
+      },
+      {
+        "english": "decree",
+        "condition": "For the righteous decree of God that people know (Romans 1:32)."
+      },
+      {
+        "english": "justification",
+        "condition": "When it is the opposite of κατάκριμα (condemnation): a verdict that declares righteous (Romans 5:16)."
+      },
+      {
+        "english": "righteous requirement",
+        "condition": "For what the law requires, which is fulfilled in those who walk according to the Spirit (Romans 8:4)."
       }
     ],
     "reason": "",
@@ -31956,7 +32258,11 @@
       "Heb 9:1",
       "Heb 9:10",
       "Re 15:4",
-      "Re 19:8"
+      "Re 19:8",
+      "Ro 1:32",
+      "Ro 5:16",
+      "Ro 5:18",
+      "Ro 8:4"
     ],
     "source_forms": {
       "Heb 9:1": [
@@ -31970,6 +32276,18 @@
       ],
       "Re 19:8": [
         "δικαιώματα"
+      ],
+      "Ro 1:32": [
+        "δικαίωμα"
+      ],
+      "Ro 5:16": [
+        "δικαίωμα"
+      ],
+      "Ro 5:18": [
+        "δικαιώματος"
+      ],
+      "Ro 8:4": [
+        "δικαίωμα"
       ]
     }
   },
@@ -37990,13 +38308,22 @@
     "lemma": "ἀσχημοσύνη",
     "transliteration": "aschēmosynē",
     "default_english": "shame",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "what is shameful",
+        "condition": "When it is the object of a verb of doing: a shameful act (Romans 1:27)."
+      }
+    ],
     "reason": "The shame of being uncovered.",
     "source_examples": [
-      "Re 16:15"
+      "Re 16:15",
+      "Ro 1:27"
     ],
     "source_forms": {
       "Re 16:15": [
+        "ἀσχημοσύνην"
+      ],
+      "Ro 1:27": [
         "ἀσχημοσύνην"
       ]
     }
@@ -38375,12 +38702,18 @@
     "lemma": "πλουτέω",
     "transliteration": "plouteō",
     "default_english": "become rich",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be rich",
+        "condition": "For the present participle that describes God’s generosity toward people (Romans 10:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 18:3",
       "Re 18:15",
-      "Re 18:19"
+      "Re 18:19",
+      "Ro 10:12"
     ],
     "source_forms": {
       "Re 18:3": [
@@ -38391,6 +38724,9 @@
       ],
       "Re 18:19": [
         "ἐπλούτησαν"
+      ],
+      "Ro 10:12": [
+        "πλουτῶν"
       ]
     }
   },
@@ -40014,5 +40350,3602 @@
         "ἐπιθήσει"
       ]
     }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δικαίωσις",
+    "transliteration": "dikaiōsis",
+    "default_english": "justification",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:25",
+      "Ro 5:18"
+    ],
+    "source_forms": {
+      "Ro 4:25": [
+        "δικαίωσιν"
+      ],
+      "Ro 5:18": [
+        "δικαίωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καύχησις",
+    "transliteration": "kauchēsis",
+    "default_english": "boasting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:27"
+    ],
+    "source_forms": {
+      "Ro 3:27": [
+        "καύχησις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταλλάσσω",
+    "transliteration": "katallassō",
+    "default_english": "reconcile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:10"
+    ],
+    "source_forms": {
+      "Ro 5:10": [
+        "κατηλλάγημεν",
+        "καταλλαγέντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταλλαγή",
+    "transliteration": "katallagē",
+    "default_english": "reconciliation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:11"
+    ],
+    "source_forms": {
+      "Ro 5:11": [
+        "καταλλαγὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάκριμα",
+    "transliteration": "katakrima",
+    "default_english": "condemnation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:16",
+      "Ro 5:18"
+    ],
+    "source_forms": {
+      "Ro 5:16": [
+        "κατάκριμα"
+      ],
+      "Ro 5:18": [
+        "κατάκριμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δωρεά",
+    "transliteration": "dōrea",
+    "default_english": "free gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:15",
+      "Ro 5:17"
+    ],
+    "source_forms": {
+      "Ro 5:15": [
+        "δωρεὰ"
+      ],
+      "Ro 5:17": [
+        "δωρεᾶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δώρημα",
+    "transliteration": "dōrēma",
+    "default_english": "present",
+    "alternatives": [],
+    "reason": "A gift that is given.",
+    "source_examples": [
+      "Ro 5:16"
+    ],
+    "source_forms": {
+      "Ro 5:16": [
+        "δώρημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλπίς",
+    "transliteration": "elpis",
+    "default_english": "hope",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:18",
+      "Ro 5:2",
+      "Ro 5:4",
+      "Ro 5:5"
+    ],
+    "source_forms": {
+      "Ro 4:18": [
+        "ἐλπίδα",
+        "ἐλπίδι"
+      ],
+      "Ro 5:2": [
+        "ἐλπίδι"
+      ],
+      "Ro 5:4": [
+        "ἐλπίδα"
+      ],
+      "Ro 5:5": [
+        "ἐλπὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀτιμάζω",
+    "transliteration": "atimazō",
+    "default_english": "dishonor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:24",
+      "Ro 2:23"
+    ],
+    "source_forms": {
+      "Ro 1:24": [
+        "ἀτιμάζεσθαι"
+      ],
+      "Ro 2:23": [
+        "ἀτιμάζεις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀτιμία",
+    "transliteration": "atimia",
+    "default_english": "dishonor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:26"
+    ],
+    "source_forms": {
+      "Ro 1:26": [
+        "ἀτιμίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σεβάζομαι",
+    "transliteration": "sebazomai",
+    "default_english": "worship",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:25"
+    ],
+    "source_forms": {
+      "Ro 1:25": [
+        "ἐσεβάσθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νοῦς",
+    "transliteration": "nous",
+    "default_english": "mind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:28"
+    ],
+    "source_forms": {
+      "Ro 1:28": [
+        "νοῦν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναπολόγητος",
+    "transliteration": "anapologētos",
+    "default_english": "without excuse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:20",
+      "Ro 2:1"
+    ],
+    "source_forms": {
+      "Ro 1:20": [
+        "ἀναπολογήτους"
+      ],
+      "Ro 2:1": [
+        "ἀναπολόγητος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνοχή",
+    "transliteration": "anochē",
+    "default_english": "forbearance",
+    "alternatives": [],
+    "reason": "Patience that holds back punishment.",
+    "source_examples": [
+      "Ro 2:4",
+      "Ro 3:26"
+    ],
+    "source_forms": {
+      "Ro 2:4": [
+        "ἀνοχῆς"
+      ],
+      "Ro 3:26": [
+        "ἀνοχῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκληρότης",
+    "transliteration": "sklērotēs",
+    "default_english": "hardness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:5"
+    ],
+    "source_forms": {
+      "Ro 2:5": [
+        "σκληρότητά"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμετανόητος",
+    "transliteration": "ametanoētos",
+    "default_english": "unrepentant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:5"
+    ],
+    "source_forms": {
+      "Ro 2:5": [
+        "ἀμετανόητον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δικαιοκρισία",
+    "transliteration": "dikaiokrisia",
+    "default_english": "righteous judgment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:5"
+    ],
+    "source_forms": {
+      "Ro 2:5": [
+        "δικαιοκρισίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γραπτός",
+    "transliteration": "graptos",
+    "default_english": "written",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:15"
+    ],
+    "source_forms": {
+      "Ro 2:15": [
+        "γραπτὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱεροσυλέω",
+    "transliteration": "hierosyleō",
+    "default_english": "rob temples",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:22"
+    ],
+    "source_forms": {
+      "Ro 2:22": [
+        "ἱεροσυλεῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὠφέλεια",
+    "transliteration": "ōpheleia",
+    "default_english": "benefit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:1"
+    ],
+    "source_forms": {
+      "Ro 3:1": [
+        "ὠφέλεια"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάρεσις",
+    "transliteration": "paresis",
+    "default_english": "passing over",
+    "alternatives": [],
+    "reason": "Letting sins pass without punishment for a time.",
+    "source_examples": [
+      "Ro 3:25"
+    ],
+    "source_forms": {
+      "Ro 3:25": [
+        "πάρεσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προτίθημι",
+    "transliteration": "protithēmi",
+    "default_english": "set forth",
+    "alternatives": [
+      {
+        "english": "plan",
+        "condition": "In the middle voice with an infinitive: intend to do something (Romans 1:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:13",
+      "Ro 3:25"
+    ],
+    "source_forms": {
+      "Ro 1:13": [
+        "προεθέμην"
+      ],
+      "Ro 3:25": [
+        "προέθετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νέκρωσις",
+    "transliteration": "nekrōsis",
+    "default_english": "deadness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:19"
+    ],
+    "source_forms": {
+      "Ro 4:19": [
+        "νέκρωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσθενής",
+    "transliteration": "asthenēs",
+    "default_english": "weak",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:6"
+    ],
+    "source_forms": {
+      "Ro 5:6": [
+        "ἀσθενῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βασιλεύω",
+    "transliteration": "basileuō",
+    "default_english": "reign",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:14",
+      "Ro 5:17",
+      "Ro 5:21"
+    ],
+    "source_forms": {
+      "Ro 5:14": [
+        "ἐβασίλευσεν"
+      ],
+      "Ro 5:17": [
+        "ἐβασίλευσεν",
+        "βασιλεύσουσιν"
+      ],
+      "Ro 5:21": [
+        "ἐβασίλευσεν",
+        "βασιλεύσῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλεονάζω",
+    "transliteration": "pleonazō",
+    "default_english": "increase",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:20"
+    ],
+    "source_forms": {
+      "Ro 5:20": [
+        "πλεονάσῃ",
+        "ἐπλεόνασεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερπερισσεύω",
+    "transliteration": "hyperperisseuō",
+    "default_english": "abound even more",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:20"
+    ],
+    "source_forms": {
+      "Ro 5:20": [
+        "ὑπερεπερίσσευσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προεπαγγέλλομαι",
+    "transliteration": "proepangellomai",
+    "default_english": "promise beforehand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:2"
+    ],
+    "source_forms": {
+      "Ro 1:2": [
+        "προεπηγγείλατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπαρακαλέω",
+    "transliteration": "symparakaleō",
+    "default_english": "be encouraged together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:12"
+    ],
+    "source_forms": {
+      "Ro 1:12": [
+        "συμπαρακληθῆναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόθυμος",
+    "transliteration": "prothymos",
+    "default_english": "eager",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:15"
+    ],
+    "source_forms": {
+      "Ro 1:15": [
+        "πρόθυμον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γνωστός",
+    "transliteration": "gnōstos",
+    "default_english": "known",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:19"
+    ],
+    "source_forms": {
+      "Ro 1:19": [
+        "γνωστὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀΐδιος",
+    "transliteration": "aidios",
+    "default_english": "eternal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:20"
+    ],
+    "source_forms": {
+      "Ro 1:20": [
+        "ἀΐδιος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θειότης",
+    "transliteration": "theiotēs",
+    "default_english": "divinity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:20"
+    ],
+    "source_forms": {
+      "Ro 1:20": [
+        "θειότης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ματαιόω",
+    "transliteration": "mataioō",
+    "default_english": "become futile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:21"
+    ],
+    "source_forms": {
+      "Ro 1:21": [
+        "ἐματαιώθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσύνετος",
+    "transliteration": "asynetos",
+    "default_english": "senseless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:21",
+      "Ro 1:31"
+    ],
+    "source_forms": {
+      "Ro 1:21": [
+        "ἀσύνετος"
+      ],
+      "Ro 1:31": [
+        "ἀσυνέτους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πετεινόν",
+    "transliteration": "peteinon",
+    "default_english": "bird",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:23"
+    ],
+    "source_forms": {
+      "Ro 1:23": [
+        "πετεινῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τετράπους",
+    "transliteration": "tetrapous",
+    "default_english": "four-footed animal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:23"
+    ],
+    "source_forms": {
+      "Ro 1:23": [
+        "τετραπόδων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑρπετόν",
+    "transliteration": "herpeton",
+    "default_english": "creeping thing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:23"
+    ],
+    "source_forms": {
+      "Ro 1:23": [
+        "ἑρπετῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεταλλάσσω",
+    "transliteration": "metallassō",
+    "default_english": "exchange",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:25",
+      "Ro 1:26"
+    ],
+    "source_forms": {
+      "Ro 1:25": [
+        "μετήλλαξαν"
+      ],
+      "Ro 1:26": [
+        "μετήλλαξαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐλογητός",
+    "transliteration": "eulogētos",
+    "default_english": "blessed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:25"
+    ],
+    "source_forms": {
+      "Ro 1:25": [
+        "εὐλογητὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάθος",
+    "transliteration": "pathos",
+    "default_english": "passion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:26"
+    ],
+    "source_forms": {
+      "Ro 1:26": [
+        "πάθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φυσικός",
+    "transliteration": "physikos",
+    "default_english": "natural",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:26",
+      "Ro 1:27"
+    ],
+    "source_forms": {
+      "Ro 1:26": [
+        "φυσικὴν"
+      ],
+      "Ro 1:27": [
+        "φυσικὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρῆσις",
+    "transliteration": "chrēsis",
+    "default_english": "use",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:26",
+      "Ro 1:27"
+    ],
+    "source_forms": {
+      "Ro 1:26": [
+        "χρῆσιν"
+      ],
+      "Ro 1:27": [
+        "χρῆσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκκαίω",
+    "transliteration": "ekkaiō",
+    "default_english": "inflame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:27"
+    ],
+    "source_forms": {
+      "Ro 1:27": [
+        "ἐξεκαύθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄρεξις",
+    "transliteration": "orexis",
+    "default_english": "desire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:27"
+    ],
+    "source_forms": {
+      "Ro 1:27": [
+        "ὀρέξει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιμισθία",
+    "transliteration": "antimisthia",
+    "default_english": "payment",
+    "alternatives": [],
+    "reason": "What is paid back.",
+    "source_examples": [
+      "Ro 1:27"
+    ],
+    "source_forms": {
+      "Ro 1:27": [
+        "ἀντιμισθίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθήκω",
+    "transliteration": "kathēkō",
+    "default_english": "be proper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:28"
+    ],
+    "source_forms": {
+      "Ro 1:28": [
+        "καθήκοντα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κακοήθεια",
+    "transliteration": "kakoētheia",
+    "default_english": "malignity",
+    "alternatives": [],
+    "reason": "A habit of evil intent.",
+    "source_examples": [
+      "Ro 1:29"
+    ],
+    "source_forms": {
+      "Ro 1:29": [
+        "κακοηθείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψιθυριστής",
+    "transliteration": "psithyristēs",
+    "default_english": "gossip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:29"
+    ],
+    "source_forms": {
+      "Ro 1:29": [
+        "ψιθυριστάς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάλαλος",
+    "transliteration": "katalalos",
+    "default_english": "slanderer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:30"
+    ],
+    "source_forms": {
+      "Ro 1:30": [
+        "καταλάλους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεοστυγής",
+    "transliteration": "theostygēs",
+    "default_english": "hater of God",
+    "alternatives": [],
+    "reason": "Can also mean “hated by God”.",
+    "source_examples": [
+      "Ro 1:30"
+    ],
+    "source_forms": {
+      "Ro 1:30": [
+        "θεοστυγεῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐφευρετής",
+    "transliteration": "epheuretēs",
+    "default_english": "inventor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:30"
+    ],
+    "source_forms": {
+      "Ro 1:30": [
+        "ἐφευρετὰς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσύνθετος",
+    "transliteration": "asynthetos",
+    "default_english": "faithless",
+    "alternatives": [],
+    "reason": "Not keeping agreements.",
+    "source_examples": [
+      "Ro 1:31"
+    ],
+    "source_forms": {
+      "Ro 1:31": [
+        "ἀσυνθέτους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄστοργος",
+    "transliteration": "astorgos",
+    "default_english": "without natural affection",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:31"
+    ],
+    "source_forms": {
+      "Ro 1:31": [
+        "ἀστόργους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνελεήμων",
+    "transliteration": "aneleēmōn",
+    "default_english": "without mercy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:31"
+    ],
+    "source_forms": {
+      "Ro 1:31": [
+        "ἀνελεήμονας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνευδοκέω",
+    "transliteration": "syneudokeō",
+    "default_english": "approve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 1:32"
+    ],
+    "source_forms": {
+      "Ro 1:32": [
+        "συνευδοκοῦσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στενοχωρία",
+    "transliteration": "stenochōria",
+    "default_english": "anguish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:9"
+    ],
+    "source_forms": {
+      "Ro 2:9": [
+        "στενοχωρία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνόμως",
+    "transliteration": "anomōs",
+    "default_english": "without law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:12"
+    ],
+    "source_forms": {
+      "Ro 2:12": [
+        "ἀνόμως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπονομάζω",
+    "transliteration": "eponomazō",
+    "default_english": "call",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:17"
+    ],
+    "source_forms": {
+      "Ro 2:17": [
+        "ἐπονομάζῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαναπαύομαι",
+    "transliteration": "epanapauomai",
+    "default_english": "rely",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:17"
+    ],
+    "source_forms": {
+      "Ro 2:17": [
+        "ἐπαναπαύῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁδηγός",
+    "transliteration": "hodēgos",
+    "default_english": "guide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:19"
+    ],
+    "source_forms": {
+      "Ro 2:19": [
+        "ὁδηγὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τυφλός",
+    "transliteration": "typhlos",
+    "default_english": "blind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:19"
+    ],
+    "source_forms": {
+      "Ro 2:19": [
+        "τυφλῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μόρφωσις",
+    "transliteration": "morphōsis",
+    "default_english": "form",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 2:20"
+    ],
+    "source_forms": {
+      "Ro 2:20": [
+        "μόρφωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περισσός",
+    "transliteration": "perissos",
+    "default_english": "abundant",
+    "alternatives": [
+      {
+        "english": "advantage",
+        "condition": "For the neuter noun τὸ περισσόν: what is more that someone has (Romans 3:1)."
+      }
+    ],
+    "reason": "What is more; an advantage.",
+    "source_examples": [
+      "Ro 3:1"
+    ],
+    "source_forms": {
+      "Ro 3:1": [
+        "περισσὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λάρυγξ",
+    "transliteration": "larynx",
+    "default_english": "throat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:13"
+    ],
+    "source_forms": {
+      "Ro 3:13": [
+        "λάρυγξ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δολιόω",
+    "transliteration": "dolioō",
+    "default_english": "deceive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:13"
+    ],
+    "source_forms": {
+      "Ro 3:13": [
+        "ἐδολιοῦσαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσπίς",
+    "transliteration": "aspis",
+    "default_english": "asp",
+    "alternatives": [],
+    "reason": "A poisonous snake.",
+    "source_examples": [
+      "Ro 3:13"
+    ],
+    "source_forms": {
+      "Ro 3:13": [
+        "ἀσπίδων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χεῖλος",
+    "transliteration": "cheilos",
+    "default_english": "lip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:13"
+    ],
+    "source_forms": {
+      "Ro 3:13": [
+        "χείλη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρά",
+    "transliteration": "ara",
+    "default_english": "cursing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:14"
+    ],
+    "source_forms": {
+      "Ro 3:14": [
+        "ἀρᾶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύντριμμα",
+    "transliteration": "syntrimma",
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:16"
+    ],
+    "source_forms": {
+      "Ro 3:16": [
+        "σύντριμμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταλαιπωρία",
+    "transliteration": "talaipōria",
+    "default_english": "misery",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:16"
+    ],
+    "source_forms": {
+      "Ro 3:16": [
+        "ταλαιπωρία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόδικος",
+    "transliteration": "hypodikos",
+    "default_english": "accountable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:19"
+    ],
+    "source_forms": {
+      "Ro 3:19": [
+        "ὑπόδικος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαστολή",
+    "transliteration": "diastolē",
+    "default_english": "distinction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 3:22"
+    ],
+    "source_forms": {
+      "Ro 3:22": [
+        "διαστολή"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προπάτωρ",
+    "transliteration": "propatōr",
+    "default_english": "forefather",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:1"
+    ],
+    "source_forms": {
+      "Ro 4:1": [
+        "προπάτορα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπικαλύπτω",
+    "transliteration": "epikalyptō",
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:7"
+    ],
+    "source_forms": {
+      "Ro 4:7": [
+        "ἐπεκαλύφθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑκατονταετής",
+    "transliteration": "hekatontaetēs",
+    "default_english": "100 years old",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:19"
+    ],
+    "source_forms": {
+      "Ro 4:19": [
+        "ἑκατονταετής"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μήτρα",
+    "transliteration": "mētra",
+    "default_english": "womb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 4:19"
+    ],
+    "source_forms": {
+      "Ro 4:19": [
+        "μήτρας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μόλις",
+    "transliteration": "molis",
+    "default_english": "hardly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:7"
+    ],
+    "source_forms": {
+      "Ro 5:7": [
+        "μόλις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τολμάω",
+    "transliteration": "tolmaō",
+    "default_english": "dare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:7"
+    ],
+    "source_forms": {
+      "Ro 5:7": [
+        "τολμᾷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλλογέω",
+    "transliteration": "ellogeō",
+    "default_english": "count",
+    "alternatives": [],
+    "reason": "Put to someone’s account.",
+    "source_examples": [
+      "Ro 5:13"
+    ],
+    "source_forms": {
+      "Ro 5:13": [
+        "ἐλλογεῖται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περισσεία",
+    "transliteration": "perisseia",
+    "default_english": "abundance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 5:17"
+    ],
+    "source_forms": {
+      "Ro 5:17": [
+        "περισσείαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύμφυτος",
+    "transliteration": "symphytos",
+    "default_english": "united with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:5"
+    ],
+    "source_forms": {
+      "Ro 6:5": [
+        "σύμφυτοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παλαιός",
+    "transliteration": "palaios",
+    "default_english": "old",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:6"
+    ],
+    "source_forms": {
+      "Ro 6:6": [
+        "παλαιὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συζάω",
+    "transliteration": "syzaō",
+    "default_english": "live with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:8"
+    ],
+    "source_forms": {
+      "Ro 6:8": [
+        "συζήσομεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυριεύω",
+    "transliteration": "kyrieuō",
+    "default_english": "rule over",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:9",
+      "Ro 6:14",
+      "Ro 7:1"
+    ],
+    "source_forms": {
+      "Ro 6:9": [
+        "κυριεύει"
+      ],
+      "Ro 6:14": [
+        "κυριεύσει"
+      ],
+      "Ro 7:1": [
+        "κυριεύει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θνητός",
+    "transliteration": "thnētos",
+    "default_english": "mortal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:12",
+      "Ro 8:11"
+    ],
+    "source_forms": {
+      "Ro 6:12": [
+        "θνητῷ"
+      ],
+      "Ro 8:11": [
+        "θνητὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὅπλον",
+    "transliteration": "hoplon",
+    "default_english": "weapon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:13"
+    ],
+    "source_forms": {
+      "Ro 6:13": [
+        "ὅπλα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀψώνιον",
+    "transliteration": "opsōnion",
+    "default_english": "wages",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:23"
+    ],
+    "source_forms": {
+      "Ro 6:23": [
+        "ὀψώνια"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕπανδρος",
+    "transliteration": "hypandros",
+    "default_english": "married",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:2"
+    ],
+    "source_forms": {
+      "Ro 7:2": [
+        "ὕπανδρος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καινότης",
+    "transliteration": "kainotēs",
+    "default_english": "newness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 6:4",
+      "Ro 7:6"
+    ],
+    "source_forms": {
+      "Ro 6:4": [
+        "καινότητι"
+      ],
+      "Ro 7:6": [
+        "καινότητι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παλαιότης",
+    "transliteration": "palaiotēs",
+    "default_english": "oldness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:6"
+    ],
+    "source_forms": {
+      "Ro 7:6": [
+        "παλαιότητι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναζάω",
+    "transliteration": "anazaō",
+    "default_english": "come to life again",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:9"
+    ],
+    "source_forms": {
+      "Ro 7:9": [
+        "ἀνέζησεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πιπράσκω",
+    "transliteration": "pipraskō",
+    "default_english": "sell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:14"
+    ],
+    "source_forms": {
+      "Ro 7:14": [
+        "πεπραμένος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύμφημι",
+    "transliteration": "symphēmi",
+    "default_english": "agree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:16"
+    ],
+    "source_forms": {
+      "Ro 7:16": [
+        "σύμφημι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνήδομαι",
+    "transliteration": "synēdomai",
+    "default_english": "delight in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:22"
+    ],
+    "source_forms": {
+      "Ro 7:22": [
+        "συνήδομαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιστρατεύομαι",
+    "transliteration": "antistrateuomai",
+    "default_english": "wage war against",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:23"
+    ],
+    "source_forms": {
+      "Ro 7:23": [
+        "ἀντιστρατευόμενον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰχμαλωτίζω",
+    "transliteration": "aichmalōtizō",
+    "default_english": "take captive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:23"
+    ],
+    "source_forms": {
+      "Ro 7:23": [
+        "αἰχμαλωτίζοντά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρόνημα",
+    "transliteration": "phronēma",
+    "default_english": "mind",
+    "alternatives": [],
+    "reason": "The way of thinking that sets the mind on something.",
+    "source_examples": [
+      "Ro 8:6",
+      "Ro 8:7",
+      "Ro 8:27"
+    ],
+    "source_forms": {
+      "Ro 8:6": [
+        "φρόνημα"
+      ],
+      "Ro 8:7": [
+        "φρόνημα"
+      ],
+      "Ro 8:27": [
+        "φρόνημα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θανατόω",
+    "transliteration": "thanatoō",
+    "default_english": "put to death",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 7:4",
+      "Ro 8:13",
+      "Ro 8:36"
+    ],
+    "source_forms": {
+      "Ro 7:4": [
+        "ἐθανατώθητε"
+      ],
+      "Ro 8:13": [
+        "θανατοῦτε"
+      ],
+      "Ro 8:36": [
+        "θανατούμεθα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμμαρτυρέω",
+    "transliteration": "symmartyreō",
+    "default_english": "bear witness with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:16",
+      "Ro 9:1"
+    ],
+    "source_forms": {
+      "Ro 8:16": [
+        "συμμαρτυρεῖ"
+      ],
+      "Ro 9:1": [
+        "συμμαρτυρούσης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπάσχω",
+    "transliteration": "sympaschō",
+    "default_english": "suffer with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:17"
+    ],
+    "source_forms": {
+      "Ro 8:17": [
+        "συμπάσχομεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνδοξάζω",
+    "transliteration": "syndoxazō",
+    "default_english": "glorify with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:17"
+    ],
+    "source_forms": {
+      "Ro 8:17": [
+        "συνδοξασθῶμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συστενάζω",
+    "transliteration": "systenazō",
+    "default_english": "groan together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:22"
+    ],
+    "source_forms": {
+      "Ro 8:22": [
+        "συστενάζει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνωδίνω",
+    "transliteration": "synōdinō",
+    "default_english": "suffer the pains of childbirth together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:22"
+    ],
+    "source_forms": {
+      "Ro 8:22": [
+        "συνωδίνει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναντιλαμβάνομαι",
+    "transliteration": "synantilambanomai",
+    "default_english": "help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:26"
+    ],
+    "source_forms": {
+      "Ro 8:26": [
+        "συναντιλαμβάνεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερεντυγχάνω",
+    "transliteration": "hyperentynchanō",
+    "default_english": "intercede",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:26"
+    ],
+    "source_forms": {
+      "Ro 8:26": [
+        "ὑπερεντυγχάνει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στεναγμός",
+    "transliteration": "stenagmos",
+    "default_english": "groaning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:26"
+    ],
+    "source_forms": {
+      "Ro 8:26": [
+        "στεναγμοῖς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλάλητος",
+    "transliteration": "alalētos",
+    "default_english": "that cannot be spoken",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:26"
+    ],
+    "source_forms": {
+      "Ro 8:26": [
+        "ἀλαλήτοις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύμμορφος",
+    "transliteration": "symmorphos",
+    "default_english": "conformed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:29"
+    ],
+    "source_forms": {
+      "Ro 8:29": [
+        "συμμόρφους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φείδομαι",
+    "transliteration": "pheidomai",
+    "default_english": "spare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:32"
+    ],
+    "source_forms": {
+      "Ro 8:32": [
+        "ἐφείσατο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκαλέω",
+    "transliteration": "enkaleō",
+    "default_english": "bring a charge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:33"
+    ],
+    "source_forms": {
+      "Ro 8:33": [
+        "ἐγκαλέσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χωρίζω",
+    "transliteration": "chōrizō",
+    "default_english": "separate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:35",
+      "Ro 8:39"
+    ],
+    "source_forms": {
+      "Ro 8:35": [
+        "χωρίσει"
+      ],
+      "Ro 8:39": [
+        "χωρίσαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κίνδυνος",
+    "transliteration": "kindynos",
+    "default_english": "danger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:35"
+    ],
+    "source_forms": {
+      "Ro 8:35": [
+        "κίνδυνος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερνικάω",
+    "transliteration": "hypernikaō",
+    "default_english": "more than overcome",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:37"
+    ],
+    "source_forms": {
+      "Ro 8:37": [
+        "ὑπερνικῶμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕψωμα",
+    "transliteration": "hypsōma",
+    "default_english": "height",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:39"
+    ],
+    "source_forms": {
+      "Ro 8:39": [
+        "ὕψωμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βάθος",
+    "transliteration": "bathos",
+    "default_english": "depth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 8:39"
+    ],
+    "source_forms": {
+      "Ro 8:39": [
+        "βάθος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λύπη",
+    "transliteration": "lypē",
+    "default_english": "sorrow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:2"
+    ],
+    "source_forms": {
+      "Ro 9:2": [
+        "λύπη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀδύνη",
+    "transliteration": "odynē",
+    "default_english": "pain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:2"
+    ],
+    "source_forms": {
+      "Ro 9:2": [
+        "ὀδύνη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγγενής",
+    "transliteration": "syngenēs",
+    "default_english": "relative",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:3"
+    ],
+    "source_forms": {
+      "Ro 9:3": [
+        "συγγενῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ἰσραηλίτης",
+    "transliteration": "Israēlitēs",
+    "default_english": "Israelite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:4"
+    ],
+    "source_forms": {
+      "Ro 9:4": [
+        "Ἰσραηλῖται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νομοθεσία",
+    "transliteration": "nomothesia",
+    "default_english": "giving of the law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:4"
+    ],
+    "source_forms": {
+      "Ro 9:4": [
+        "νομοθεσία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοίτη",
+    "transliteration": "koitē",
+    "default_english": "bed",
+    "alternatives": [
+      {
+        "english": "sexual immorality",
+        "condition": "For the plural in a list of vices: illicit sexual relations (Romans 13:13)."
+      }
+    ],
+    "reason": "alt=conceive: In κοίτην ἔχω, to conceive a child (Romans 9:10).",
+    "source_examples": [
+      "Ro 9:10",
+      "Ro 13:13"
+    ],
+    "source_forms": {
+      "Ro 9:10": [
+        "κοίτην"
+      ],
+      "Ro 13:13": [
+        "κοίταις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φαῦλος",
+    "transliteration": "phaulos",
+    "default_english": "bad",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:11"
+    ],
+    "source_forms": {
+      "Ro 9:11": [
+        "φαῦλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκτίρω",
+    "transliteration": "oiktirō",
+    "default_english": "have compassion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:15"
+    ],
+    "source_forms": {
+      "Ro 9:15": [
+        "οἰκτιρήσω",
+        "οἰκτίρω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρέχω",
+    "transliteration": "trechō",
+    "default_english": "run",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:16"
+    ],
+    "source_forms": {
+      "Ro 9:16": [
+        "τρέχοντος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξεγείρω",
+    "transliteration": "exegeirō",
+    "default_english": "raise up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:17"
+    ],
+    "source_forms": {
+      "Ro 9:17": [
+        "ἐξήγειρά"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βούλημα",
+    "transliteration": "boulēma",
+    "default_english": "will",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:19"
+    ],
+    "source_forms": {
+      "Ro 9:19": [
+        "βουλήματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνταποκρίνομαι",
+    "transliteration": "antapokrinomai",
+    "default_english": "answer back",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:20"
+    ],
+    "source_forms": {
+      "Ro 9:20": [
+        "ἀνταποκρινόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλάσμα",
+    "transliteration": "plasma",
+    "default_english": "what is formed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:20"
+    ],
+    "source_forms": {
+      "Ro 9:20": [
+        "πλάσμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλάσσω",
+    "transliteration": "plassō",
+    "default_english": "form",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:20"
+    ],
+    "source_forms": {
+      "Ro 9:20": [
+        "πλάσαντι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεραμεύς",
+    "transliteration": "kerameus",
+    "default_english": "potter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:21"
+    ],
+    "source_forms": {
+      "Ro 9:21": [
+        "κεραμεὺς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πηλός",
+    "transliteration": "pēlos",
+    "default_english": "clay",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:21"
+    ],
+    "source_forms": {
+      "Ro 9:21": [
+        "πηλοῦ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόλειμμα",
+    "transliteration": "hypoleimma",
+    "default_english": "remnant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:27"
+    ],
+    "source_forms": {
+      "Ro 9:27": [
+        "ὑπόλειμμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συντέμνω",
+    "transliteration": "syntemnō",
+    "default_english": "cut short",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:28"
+    ],
+    "source_forms": {
+      "Ro 9:28": [
+        "συντέμνων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φθάνω",
+    "transliteration": "phthanō",
+    "default_english": "arrive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:31"
+    ],
+    "source_forms": {
+      "Ro 9:31": [
+        "ἔφθασεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδιάλειπτος",
+    "transliteration": "adialeiptos",
+    "default_english": "unceasing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 9:2"
+    ],
+    "source_forms": {
+      "Ro 9:2": [
+        "ἀδιάλειπτος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναβαίνω",
+    "transliteration": "anabainō",
+    "default_english": "go up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:6"
+    ],
+    "source_forms": {
+      "Ro 10:6": [
+        "ἀναβήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταβαίνω",
+    "transliteration": "katabainō",
+    "default_english": "go down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:7"
+    ],
+    "source_forms": {
+      "Ro 10:7": [
+        "καταβήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὡραῖος",
+    "transliteration": "hōraios",
+    "default_english": "beautiful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:15"
+    ],
+    "source_forms": {
+      "Ro 10:15": [
+        "ὡραῖοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φθόγγος",
+    "transliteration": "phthongos",
+    "default_english": "voice",
+    "alternatives": [],
+    "reason": "A sound or a voice that is heard.",
+    "source_examples": [
+      "Ro 10:18"
+    ],
+    "source_forms": {
+      "Ro 10:18": [
+        "φθόγγος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποτολμάω",
+    "transliteration": "apotolmaō",
+    "default_english": "be very bold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:20"
+    ],
+    "source_forms": {
+      "Ro 10:20": [
+        "ἀποτολμᾷ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμφανής",
+    "transliteration": "emphanēs",
+    "default_english": "visible",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:20"
+    ],
+    "source_forms": {
+      "Ro 10:20": [
+        "ἐμφανὴς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκπετάννυμι",
+    "transliteration": "ekpetannymi",
+    "default_english": "stretch out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:21"
+    ],
+    "source_forms": {
+      "Ro 10:21": [
+        "ἐξεπέτασα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιλέγω",
+    "transliteration": "antilegō",
+    "default_english": "contradict",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 10:21"
+    ],
+    "source_forms": {
+      "Ro 10:21": [
+        "ἀντιλέγοντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπωθέω",
+    "transliteration": "apōtheō",
+    "default_english": "reject",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:1",
+      "Ro 11:2"
+    ],
+    "source_forms": {
+      "Ro 11:1": [
+        "ἀπώσατο"
+      ],
+      "Ro 11:2": [
+        "ἀπώσατο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασκάπτω",
+    "transliteration": "kataskaptō",
+    "default_english": "tear down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:3"
+    ],
+    "source_forms": {
+      "Ro 11:3": [
+        "κατέσκαψαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπολείπω",
+    "transliteration": "hypoleipō",
+    "default_english": "leave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:3"
+    ],
+    "source_forms": {
+      "Ro 11:3": [
+        "ὑπελείφθην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρηματισμός",
+    "transliteration": "chrēmatismos",
+    "default_english": "divine answer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:4"
+    ],
+    "source_forms": {
+      "Ro 11:4": [
+        "χρηματισμός"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑπτακισχίλιοι",
+    "transliteration": "heptakischilioi",
+    "default_english": "7,000",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:4"
+    ],
+    "source_forms": {
+      "Ro 11:4": [
+        "ἑπτακισχιλίους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λεῖμμα",
+    "transliteration": "leimma",
+    "default_english": "remnant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:5"
+    ],
+    "source_forms": {
+      "Ro 11:5": [
+        "λεῖμμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πωρόω",
+    "transliteration": "pōroō",
+    "default_english": "harden",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:7"
+    ],
+    "source_forms": {
+      "Ro 11:7": [
+        "ἐπωρώθησαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάνυξις",
+    "transliteration": "katanyxis",
+    "default_english": "stupor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:8"
+    ],
+    "source_forms": {
+      "Ro 11:8": [
+        "κατανύξεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θήρα",
+    "transliteration": "thēra",
+    "default_english": "trap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:9"
+    ],
+    "source_forms": {
+      "Ro 11:9": [
+        "θήραν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνταπόδομα",
+    "transliteration": "antapodoma",
+    "default_english": "retribution",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:9"
+    ],
+    "source_forms": {
+      "Ro 11:9": [
+        "ἀνταπόδομα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νῶτος",
+    "transliteration": "nōtos",
+    "default_english": "back",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:10"
+    ],
+    "source_forms": {
+      "Ro 11:10": [
+        "νῶτον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκάμπτω",
+    "transliteration": "synkamptō",
+    "default_english": "bend",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:10"
+    ],
+    "source_forms": {
+      "Ro 11:10": [
+        "σύγκαμψον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἥττημα",
+    "transliteration": "hēttēma",
+    "default_english": "failure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:12"
+    ],
+    "source_forms": {
+      "Ro 11:12": [
+        "ἥττημα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποβολή",
+    "transliteration": "apobolē",
+    "default_english": "rejection",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:15"
+    ],
+    "source_forms": {
+      "Ro 11:15": [
+        "ἀποβολὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόσλημψις",
+    "transliteration": "proslēmpsis",
+    "default_english": "acceptance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:15"
+    ],
+    "source_forms": {
+      "Ro 11:15": [
+        "πρόσλημψις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλάδος",
+    "transliteration": "klados",
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:16",
+      "Ro 11:17",
+      "Ro 11:18",
+      "Ro 11:19",
+      "Ro 11:21"
+    ],
+    "source_forms": {
+      "Ro 11:16": [
+        "κλάδοι"
+      ],
+      "Ro 11:17": [
+        "κλάδων"
+      ],
+      "Ro 11:18": [
+        "κλάδων"
+      ],
+      "Ro 11:19": [
+        "κλάδοι"
+      ],
+      "Ro 11:21": [
+        "κλάδων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκκλάω",
+    "transliteration": "ekklaō",
+    "default_english": "break off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:17",
+      "Ro 11:19",
+      "Ro 11:20"
+    ],
+    "source_forms": {
+      "Ro 11:17": [
+        "ἐξεκλάσθησαν"
+      ],
+      "Ro 11:19": [
+        "Ἐξεκλάσθησαν"
+      ],
+      "Ro 11:20": [
+        "ἐξεκλάσθησαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγριέλαιος",
+    "transliteration": "agrielaios",
+    "default_english": "wild olive tree",
+    "alternatives": [],
+    "reason": "alt=wild olive [shoot]: When it describes a person grafted in like a shoot (Romans 11:17).",
+    "source_examples": [
+      "Ro 11:17",
+      "Ro 11:24"
+    ],
+    "source_forms": {
+      "Ro 11:17": [
+        "ἀγριέλαιος"
+      ],
+      "Ro 11:24": [
+        "ἀγριελαίου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκεντρίζω",
+    "transliteration": "enkentrizō",
+    "default_english": "graft in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:17",
+      "Ro 11:19",
+      "Ro 11:23",
+      "Ro 11:24"
+    ],
+    "source_forms": {
+      "Ro 11:17": [
+        "ἐνεκεντρίσθης"
+      ],
+      "Ro 11:19": [
+        "ἐγκεντρισθῶ"
+      ],
+      "Ro 11:23": [
+        "ἐγκεντρισθήσονται",
+        "ἐγκεντρίσαι"
+      ],
+      "Ro 11:24": [
+        "ἐνεκεντρίσθης",
+        "ἐγκεντρισθήσονται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πιότης",
+    "transliteration": "piotēs",
+    "default_english": "richness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:17"
+    ],
+    "source_forms": {
+      "Ro 11:17": [
+        "πιότητος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποτομία",
+    "transliteration": "apotomia",
+    "default_english": "severity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:22"
+    ],
+    "source_forms": {
+      "Ro 11:22": [
+        "ἀποτομίαν",
+        "ἀποτομία"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καλλιέλαιος",
+    "transliteration": "kallielaios",
+    "default_english": "cultivated olive tree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:24"
+    ],
+    "source_forms": {
+      "Ro 11:24": [
+        "καλλιέλαιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμεταμέλητος",
+    "transliteration": "ametamelētos",
+    "default_english": "irrevocable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:29"
+    ],
+    "source_forms": {
+      "Ro 11:29": [
+        "ἀμεταμέλητα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνεξεραύνητος",
+    "transliteration": "anexeraunētos",
+    "default_english": "inscrutable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:33"
+    ],
+    "source_forms": {
+      "Ro 11:33": [
+        "ἀνεξεραύνητα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύμβουλος",
+    "transliteration": "symboulos",
+    "default_english": "counselor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:34"
+    ],
+    "source_forms": {
+      "Ro 11:34": [
+        "σύμβουλος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προδίδωμι",
+    "transliteration": "prodidōmi",
+    "default_english": "give first",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 11:35"
+    ],
+    "source_forms": {
+      "Ro 11:35": [
+        "προέδωκεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεταμορφόω",
+    "transliteration": "metamorphoō",
+    "default_english": "transform",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:2"
+    ],
+    "source_forms": {
+      "Ro 12:2": [
+        "μεταμορφοῦσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερφρονέω",
+    "transliteration": "hyperphroneō",
+    "default_english": "think more highly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:3"
+    ],
+    "source_forms": {
+      "Ro 12:3": [
+        "ὑπερφρονεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναλογία",
+    "transliteration": "analogia",
+    "default_english": "proportion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:6"
+    ],
+    "source_forms": {
+      "Ro 12:6": [
+        "ἀναλογίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱλαρότης",
+    "transliteration": "hilarotēs",
+    "default_english": "cheerfulness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:8"
+    ],
+    "source_forms": {
+      "Ro 12:8": [
+        "ἱλαρότητι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστυγέω",
+    "transliteration": "apostygeō",
+    "default_english": "hate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:9"
+    ],
+    "source_forms": {
+      "Ro 12:9": [
+        "ἀποστυγοῦντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλόστοργος",
+    "transliteration": "philostorgos",
+    "default_english": "devoted",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:10"
+    ],
+    "source_forms": {
+      "Ro 12:10": [
+        "φιλόστοργοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προηγέομαι",
+    "transliteration": "proēgeomai",
+    "default_english": "prefer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:10"
+    ],
+    "source_forms": {
+      "Ro 12:10": [
+        "προηγούμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀκνηρός",
+    "transliteration": "oknēros",
+    "default_english": "lazy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:11"
+    ],
+    "source_forms": {
+      "Ro 12:11": [
+        "ὀκνηροί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζέω",
+    "transliteration": "zeō",
+    "default_english": "be fervent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 12:11"
+    ],
+    "source_forms": {
+      "Ro 12:11": [
+        "ζέοντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγγύτερον",
+    "transliteration": "engyteron",
+    "default_english": "nearer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 13:11"
+    ],
+    "source_forms": {
+      "Ro 13:11": [
+        "ἐγγύτερον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐσχημόνως",
+    "transliteration": "euschēmonōs",
+    "default_english": "properly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 13:13"
+    ],
+    "source_forms": {
+      "Ro 13:13": [
+        "εὐσχημόνως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόνοια",
+    "transliteration": "pronoia",
+    "default_english": "provision",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 13:14"
+    ],
+    "source_forms": {
+      "Ro 13:14": [
+        "πρόνοιαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λάχανον",
+    "transliteration": "lachanon",
+    "default_english": "vegetable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 14:2"
+    ],
+    "source_forms": {
+      "Ro 14:2": [
+        "λάχανα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βῆμα",
+    "transliteration": "bēma",
+    "default_english": "judgment seat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 14:10"
+    ],
+    "source_forms": {
+      "Ro 14:10": [
+        "βήματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμοθυμαδόν",
+    "transliteration": "homothymadon",
+    "default_english": "with one mind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:6"
+    ],
+    "source_forms": {
+      "Ro 15:6": [
+        "ὁμοθυμαδὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαινέω",
+    "transliteration": "epaineō",
+    "default_english": "praise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:11"
+    ],
+    "source_forms": {
+      "Ro 15:11": [
+        "ἐπαινεσάτωσαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεστός",
+    "transliteration": "mestos",
+    "default_english": "full",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:14"
+    ],
+    "source_forms": {
+      "Ro 15:14": [
+        "μεστοί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τολμηρός",
+    "transliteration": "tolmēros",
+    "default_english": "bold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:15"
+    ],
+    "source_forms": {
+      "Ro 15:15": [
+        "τολμηρότερον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαναμιμνῄσκω",
+    "transliteration": "epanamimnēskō",
+    "default_english": "remind again",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:15"
+    ],
+    "source_forms": {
+      "Ro 15:15": [
+        "ἐπαναμιμνῄσκων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱερουργέω",
+    "transliteration": "hierourgeō",
+    "default_english": "serve as a priest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:16"
+    ],
+    "source_forms": {
+      "Ro 15:16": [
+        "ἱερουργοῦντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλοτιμέομαι",
+    "transliteration": "philotimeomai",
+    "default_english": "aspire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:20"
+    ],
+    "source_forms": {
+      "Ro 15:20": [
+        "φιλοτιμούμενον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀνομάζω",
+    "transliteration": "onomazō",
+    "default_english": "name",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:20"
+    ],
+    "source_forms": {
+      "Ro 15:20": [
+        "ὠνομάσθη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιποθία",
+    "transliteration": "epipothia",
+    "default_english": "longing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:23"
+    ],
+    "source_forms": {
+      "Ro 15:23": [
+        "ἐπιποθίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαπορεύομαι",
+    "transliteration": "diaporeuomai",
+    "default_english": "pass through",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:24"
+    ],
+    "source_forms": {
+      "Ro 15:24": [
+        "διαπορευόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προπέμπω",
+    "transliteration": "propempō",
+    "default_english": "send on one's way",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:24"
+    ],
+    "source_forms": {
+      "Ro 15:24": [
+        "προπεμφθῆναι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμπίπλημι",
+    "transliteration": "empiplēmi",
+    "default_english": "fill",
+    "alternatives": [],
+    "reason": "alt=enjoy: In ὑμῶν … ἐμπλησθῶ, to enjoy someone’s company (Romans 15:24).",
+    "source_examples": [
+      "Ro 15:24"
+    ],
+    "source_forms": {
+      "Ro 15:24": [
+        "ἐμπλησθῶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναγωνίζομαι",
+    "transliteration": "synagōnizomai",
+    "default_english": "struggle together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:30"
+    ],
+    "source_forms": {
+      "Ro 15:30": [
+        "συναγωνίσασθαί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναναπαύομαι",
+    "transliteration": "synanapauomai",
+    "default_english": "be refreshed together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 15:32"
+    ],
+    "source_forms": {
+      "Ro 15:32": [
+        "συναναπαύσωμαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προστάτις",
+    "transliteration": "prostatis",
+    "default_english": "helper",
+    "alternatives": [],
+    "reason": "A woman who supports and protects others.",
+    "source_examples": [
+      "Ro 16:2"
+    ],
+    "source_forms": {
+      "Ro 16:2": [
+        "προστάτις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τράχηλος",
+    "transliteration": "trachēlos",
+    "default_english": "neck",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:4"
+    ],
+    "source_forms": {
+      "Ro 16:4": [
+        "τράχηλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποτίθημι",
+    "transliteration": "hypotithēmi",
+    "default_english": "lay down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:4"
+    ],
+    "source_forms": {
+      "Ro 16:4": [
+        "ὑπέθηκαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίσημος",
+    "transliteration": "episēmos",
+    "default_english": "well known",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:7"
+    ],
+    "source_forms": {
+      "Ro 16:7": [
+        "ἐπίσημοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκοπέω",
+    "transliteration": "skopeō",
+    "default_english": "watch out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:17"
+    ],
+    "source_forms": {
+      "Ro 16:17": [
+        "σκοπεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρηστολογία",
+    "transliteration": "chrēstologia",
+    "default_english": "smooth talk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:18"
+    ],
+    "source_forms": {
+      "Ro 16:18": [
+        "χρηστολογίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφικνέομαι",
+    "transliteration": "aphikneomai",
+    "default_english": "reach",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:19"
+    ],
+    "source_forms": {
+      "Ro 16:19": [
+        "ἀφίκετο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συντρίβω",
+    "transliteration": "syntribō",
+    "default_english": "crush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ro 16:20"
+    ],
+    "source_forms": {
+      "Ro 16:20": [
+        "συντρίψει"
+      ]
+    },
+    "status": "draft"
   }
 ]
