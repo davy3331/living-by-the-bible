@@ -1887,11 +1887,19 @@
     ],
     "reason": "Use the same status term as for doulos in the passage.",
     "source_examples": [
-      "Mt 18:28-33"
+      "Mt 18:28-33",
+      "Col 1:7",
+      "Col 4:7"
     ],
     "source_forms": {
       "Mt 18:28-33": [
         "συνδουλοσ"
+      ],
+      "Col 1:7": [
+        "συνδούλου"
+      ],
+      "Col 4:7": [
+        "σύνδουλος"
       ]
     }
   },
@@ -2121,7 +2129,8 @@
     "reason": "Avoid adding an unfavorable verdict if the underlying term is neutral in context.",
     "source_examples": [
       "Ro 13:2",
-      "1Tim 5:12"
+      "1Tim 5:12",
+      "1Tim 3:6"
     ],
     "source_forms": {
       "Ro 13:2": [
@@ -2129,6 +2138,9 @@
       ],
       "1Tim 5:12": [
         "κριμα"
+      ],
+      "1Tim 3:6": [
+        "κρίμα"
       ]
     }
   },
@@ -2217,11 +2229,16 @@
     "alternatives": [],
     "reason": "Keep the wrongdoing named in the forgiveness passage.",
     "source_examples": [
-      "Mt 6:14-15"
+      "Mt 6:14-15",
+      "Col 2:13"
     ],
     "source_forms": {
       "Mt 6:14-15": [
         "παραπτωματα"
+      ],
+      "Col 2:13": [
+        "παραπτώμασιν",
+        "παραπτώματα"
       ]
     }
   },
@@ -5530,13 +5547,15 @@
     "alternatives": [
       {
         "english": "fill",
-        "condition": "When a place is filled with something."
+        "condition": "When a place or a person is filled with something."
       }
     ],
     "reason": "Keep fulfillment of the law distinct from filling a place.",
     "source_examples": [
       "Mt 5:17",
-      "Ac 5:28"
+      "Ac 5:28",
+      "Col 1:9",
+      "Col 2:10"
     ],
     "source_forms": {
       "Mt 5:17": [
@@ -5544,6 +5563,12 @@
       ],
       "Ac 5:28": [
         "πεπληρωκατε"
+      ],
+      "Col 1:9": [
+        "πληρωθῆτε"
+      ],
+      "Col 2:10": [
+        "πεπληρωμένοι"
       ]
     }
   },
@@ -5695,12 +5720,17 @@
       {
         "english": "price",
         "condition": "When the word refers to the cost of something purchased."
+      },
+      {
+        "english": "value",
+        "condition": "When the word refers to the worth of a thing."
       }
     ],
     "reason": "Distinguish respect from a payment.",
     "source_examples": [
       "Ro 13:7",
-      "1Co 6:20"
+      "1Co 6:20",
+      "Col 2:23"
     ],
     "source_forms": {
       "Ro 13:7": [
@@ -5708,6 +5738,9 @@
       ],
       "1Co 6:20": [
         "τιμησ"
+      ],
+      "Col 2:23": [
+        "τιμῇ"
       ]
     }
   },
@@ -6306,11 +6339,15 @@
     "alternatives": [],
     "reason": "Preserve the reference to deceiving oneself.",
     "source_examples": [
-      "Jam 1:22"
+      "Jam 1:22",
+      "Col 2:4"
     ],
     "source_forms": {
       "Jam 1:22": [
         "παραλογιζομενοι"
+      ],
+      "Col 2:4": [
+        "παραλογίζηται"
       ]
     }
   },
@@ -8761,11 +8798,15 @@
     "alternatives": [],
     "reason": "Preserve the person to whom the act is pleasing.",
     "source_examples": [
-      "Ro 14:18"
+      "Ro 14:18",
+      "Col 3:20"
     ],
     "source_forms": {
       "Ro 14:18": [
         "ευαρεστοσ"
+      ],
+      "Col 3:20": [
+        "εὐάρεστόν"
       ]
     }
   },
@@ -9426,7 +9467,8 @@
     "source_examples": [
       "Mt 6:2",
       "1Th 4:3",
-      "1Th 5:22"
+      "1Th 5:22",
+      "1Tim 4:3"
     ],
     "source_forms": {
       "Mt 6:2": [
@@ -9437,6 +9479,9 @@
       ],
       "1Th 5:22": [
         "ἀπέχεσθε"
+      ],
+      "1Tim 4:3": [
+        "ἀπέχεσθαι"
       ]
     }
   },
@@ -9547,12 +9592,18 @@
     "lemma": "ὁμολογέω",
     "transliteration": "homologeō",
     "default_english": "acknowledge",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make",
+        "condition": "When the object is ὁμολογία (“make the confession”)."
+      }
+    ],
     "reason": "Public acknowledgment of Jesus is matched by his acknowledgment before the Father.",
     "source_examples": [
       "Mt 10:32",
       "1Jn 1:9",
-      "1Jn 4:2"
+      "1Jn 4:2",
+      "1Tim 6:12"
     ],
     "source_forms": {
       "Mt 10:32": [
@@ -9564,6 +9615,9 @@
       ],
       "1Jn 4:2": [
         "ὁμολογεῖ"
+      ],
+      "1Tim 6:12": [
+        "ὡμολόγησας"
       ]
     }
   },
@@ -10300,11 +10354,19 @@
     "alternatives": [],
     "reason": "The crowd recognizes those they see leaving. The verb leaves its object unstated.",
     "source_examples": [
-      "Mk 6:33"
+      "Mk 6:33",
+      "1Tim 4:3",
+      "Col 1:6"
     ],
     "source_forms": {
       "Mk 6:33": [
         "ἐπέγνωσαν"
+      ],
+      "1Tim 4:3": [
+        "ἐπεγνωκόσι"
+      ],
+      "Col 1:6": [
+        "ἐπέγνωτε"
       ]
     }
   },
@@ -11272,14 +11334,23 @@
     "lemma": "ἀπιστία",
     "transliteration": "apistia",
     "default_english": "unfaithfulness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "unbelief",
+        "condition": "When it means not believing, not broken trust."
+      }
+    ],
     "reason": "The question contrasts it with God's faithfulness.",
     "source_examples": [
-      "Ro 3:3"
+      "Ro 3:3",
+      "1Tim 1:13"
     ],
     "source_forms": {
       "Ro 3:3": [
         "ἀπιστία"
+      ],
+      "1Tim 1:13": [
+        "ἀπιστίᾳ"
       ]
     }
   },
@@ -11381,14 +11452,23 @@
     "lemma": "φρονέω",
     "transliteration": "phroneō",
     "default_english": "think",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "set [one's] mind on",
+        "condition": "When the object is a direction of thought and desire (τὰ ἄνω, things above)."
+      }
+    ],
     "reason": "The sentence addresses how members of the community think toward one another.",
     "source_examples": [
-      "Ro 12:16"
+      "Ro 12:16",
+      "Col 3:2"
     ],
     "source_forms": {
       "Ro 12:16": [
         "φρονοῦντες"
+      ],
+      "Col 3:2": [
+        "φρονεῖτε"
       ]
     }
   },
@@ -11554,18 +11634,30 @@
       {
         "english": "all that fills",
         "condition": "When the word names the contents of a place, for example the earth and all that fills it."
+      },
+      {
+        "english": "fullness",
+        "condition": "When it names the complete measure of God or of deity that dwells in Christ."
       }
     ],
     "reason": "Paul names love as fulfillment of the law. The expression encompasses what fills the earth along with the earth itself.",
     "source_examples": [
       "Ro 13:10",
-      "1Co 10:26"
+      "1Co 10:26",
+      "Col 1:19",
+      "Col 2:9"
     ],
     "source_forms": {
       "Ro 13:10": [
         "πλήρωμα"
       ],
       "1Co 10:26": [
+        "πλήρωμα"
+      ],
+      "Col 1:19": [
+        "πλήρωμα"
+      ],
+      "Col 2:9": [
         "πλήρωμα"
       ]
     }
@@ -11644,11 +11736,15 @@
     "alternatives": [],
     "reason": "The food may grieve a brother in the community.",
     "source_examples": [
-      "Ro 14:15"
+      "Ro 14:15",
+      "1Tim 4:3"
     ],
     "source_forms": {
       "Ro 14:15": [
         "βρῶμα"
+      ],
+      "1Tim 4:3": [
+        "βρωμάτων"
       ]
     }
   },
@@ -12266,11 +12362,15 @@
     "alternatives": [],
     "reason": "The image describes pride alongside boasting.",
     "source_examples": [
-      "1Co 13:4"
+      "1Co 13:4",
+      "Col 2:18"
     ],
     "source_forms": {
       "1Co 13:4": [
         "φυσιοῦται"
+      ],
+      "Col 2:18": [
+        "φυσιούμενος"
       ]
     }
   },
@@ -12394,11 +12494,23 @@
     "alternatives": [],
     "reason": "The elders who lead well are to be considered worthy of double honor.",
     "source_examples": [
-      "1Tim 5:17"
+      "1Tim 5:17",
+      "1Tim 3:4",
+      "1Tim 3:5",
+      "1Tim 3:12"
     ],
     "source_forms": {
       "1Tim 5:17": [
         "προεστῶτες"
+      ],
+      "1Tim 3:4": [
+        "προϊστάμενον"
+      ],
+      "1Tim 3:5": [
+        "προστῆναι"
+      ],
+      "1Tim 3:12": [
+        "προϊστάμενοι"
       ]
     }
   },
@@ -13577,14 +13689,23 @@
     "lemma": "θρησκεία",
     "transliteration": "thrēskeia",
     "default_english": "religion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "worship",
+        "condition": "When the object of the devotion follows in the genitive."
+      }
+    ],
     "reason": "The verse tests religion by how a person speaks.",
     "source_examples": [
-      "Jam 1:26"
+      "Jam 1:26",
+      "Col 2:18"
     ],
     "source_forms": {
       "Jam 1:26": [
         "θρησκεία"
+      ],
+      "Col 2:18": [
+        "θρησκείᾳ"
       ]
     }
   },
@@ -13996,11 +14117,19 @@
     "alternatives": [],
     "reason": "The following phrase “behind Satan” depicts a departure from an earlier course.",
     "source_examples": [
-      "1Tim 5:15"
+      "1Tim 5:15",
+      "1Tim 1:6",
+      "1Tim 6:20"
     ],
     "source_forms": {
       "1Tim 5:15": [
         "ἐξετράπησαν"
+      ],
+      "1Tim 1:6": [
+        "ἐξετράπησαν"
+      ],
+      "1Tim 6:20": [
+        "ἐκτρεπόμενος"
       ]
     }
   },
@@ -15964,14 +16093,23 @@
     "lemma": "παρρησία",
     "transliteration": "parrēsia",
     "default_english": "boldness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "public",
+        "condition": "In the phrase ἐν παρρησίᾳ when it means openly, before others."
+      }
+    ],
     "reason": "Freedom and confidence to speak or act.",
     "source_examples": [
-      "Phm 1:8"
+      "Phm 1:8",
+      "Col 2:15"
     ],
     "source_forms": {
       "Phm 1:8": [
         "παρρησίαν"
+      ],
+      "Col 2:15": [
+        "παρρησίᾳ"
       ]
     }
   },
@@ -16069,14 +16207,16 @@
       },
       {
         "english": "ruler",
-        "condition": "When the plural is paired with ἐξουσίαι as human or spiritual powers."
+        "condition": "When paired with ἐξουσία (singular or plural) as human or spiritual powers."
       }
     ],
     "reason": "Keep the time sense distinct from the sense of rule.",
     "source_examples": [
       "2Jn 1:5",
       "Jud 1:6",
-      "Tit 3:1"
+      "Tit 3:1",
+      "Col 2:10",
+      "Col 2:15"
     ],
     "source_forms": {
       "2Jn 1:5": [
@@ -16087,6 +16227,12 @@
       ],
       "Tit 3:1": [
         "ἀρχαῖς"
+      ],
+      "Col 2:10": [
+        "ἀρχῆς"
+      ],
+      "Col 2:15": [
+        "ἀρχὰς"
       ]
     }
   },
@@ -16401,14 +16547,23 @@
     "lemma": "πλάνος",
     "transliteration": "planos",
     "default_english": "deceiver",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "deceiving",
+        "condition": "When it is used as an adjective."
+      }
+    ],
     "reason": "A person who leads others astray.",
     "source_examples": [
-      "2Jn 1:7"
+      "2Jn 1:7",
+      "1Tim 4:1"
     ],
     "source_forms": {
       "2Jn 1:7": [
         "πλάνοι"
+      ],
+      "1Tim 4:1": [
+        "πλάνοις"
       ]
     }
   },
@@ -16561,11 +16716,15 @@
     "alternatives": [],
     "reason": "Keep distinct from ἅγιος (holy).",
     "source_examples": [
-      "Tit 1:8"
+      "Tit 1:8",
+      "1Tim 2:8"
     ],
     "source_forms": {
       "Tit 1:8": [
         "ὅσιον"
+      ],
+      "1Tim 2:8": [
+        "ὁσίους"
       ]
     }
   },
@@ -16578,7 +16737,8 @@
     "reason": "Not submitting to authority.",
     "source_examples": [
       "Tit 1:6",
-      "Tit 1:10"
+      "Tit 1:10",
+      "1Tim 1:9"
     ],
     "source_forms": {
       "Tit 1:6": [
@@ -16586,6 +16746,9 @@
       ],
       "Tit 1:10": [
         "ἀνυπότακτοι"
+      ],
+      "1Tim 1:9": [
+        "ἀνυποτάκτοις"
       ]
     }
   },
@@ -17668,13 +17831,22 @@
     "lemma": "ὄλεθρος",
     "transliteration": "olethros",
     "default_english": "destruction",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ruin",
+        "condition": "When it stands next to ἀπώλεια (destruction)."
+      }
+    ],
     "reason": "The same English as ἀπώλεια; both name ruin.",
     "source_examples": [
-      "2Th 1:9"
+      "2Th 1:9",
+      "1Tim 6:9"
     ],
     "source_forms": {
       "2Th 1:9": [
+        "ὄλεθρον"
+      ],
+      "1Tim 6:9": [
         "ὄλεθρον"
       ]
     }
@@ -18343,14 +18515,23 @@
     "lemma": "βλάσφημος",
     "transliteration": "blasphēmos",
     "default_english": "abusive",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "blasphemer",
+        "condition": "When the abusive speech is against God or Christ."
+      }
+    ],
     "reason": "Abusive in speech. “Slanderers” is kept for διάβολοι.",
     "source_examples": [
-      "2Tim 3:2"
+      "2Tim 3:2",
+      "1Tim 1:13"
     ],
     "source_forms": {
       "2Tim 3:2": [
         "βλάσφημοι"
+      ],
+      "1Tim 1:13": [
+        "βλάσφημον"
       ]
     }
   },
@@ -18687,14 +18868,23 @@
     "lemma": "φυλάσσω",
     "transliteration": "phylassō",
     "default_english": "guard",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "keep",
+        "condition": "When the object is a rule or an instruction."
+      }
+    ],
     "reason": "To protect or watch over; reflexive “guard oneself”.",
     "source_examples": [
-      "1Jn 5:21"
+      "1Jn 5:21",
+      "1Tim 5:21"
     ],
     "source_forms": {
       "1Jn 5:21": [
         "φυλάξατε"
+      ],
+      "1Tim 5:21": [
+        "φυλάξῃς"
       ]
     }
   },
@@ -18906,14 +19096,27 @@
     "lemma": "ἐπαγγέλλομαι",
     "transliteration": "epangellomai",
     "default_english": "promise",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "profess",
+        "condition": "When the object is a quality or a knowledge that a person claims."
+      }
+    ],
     "reason": "Verb related to ἐπαγγελία (promise).",
     "source_examples": [
-      "1Jn 2:25"
+      "1Jn 2:25",
+      "1Tim 2:10",
+      "1Tim 6:21"
     ],
     "source_forms": {
       "1Jn 2:25": [
         "ἐπηγγείλατο"
+      ],
+      "1Tim 2:10": [
+        "ἐπαγγελλομέναις"
+      ],
+      "1Tim 6:21": [
+        "ἐπαγγελλόμενοι"
       ]
     }
   },
@@ -18963,14 +19166,23 @@
     "lemma": "διάνοια",
     "transliteration": "dianoia",
     "default_english": "insight",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mind",
+        "condition": "When it is the seat of thinking and attitude (Colossians 1:21)."
+      }
+    ],
     "reason": "The power to understand. Keep distinct from σύνεσις (understanding) and νοῦς (mind).",
     "source_examples": [
-      "1Jn 5:20"
+      "1Jn 5:20",
+      "Col 1:21"
     ],
     "source_forms": {
       "1Jn 5:20": [
         "διάνοιαν"
+      ],
+      "Col 1:21": [
+        "διανοίᾳ"
       ]
     }
   },
@@ -18995,6 +19207,1666 @@
       ],
       "1Jn 4:18": [
         "τετελείωται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκονομία",
+    "transliteration": "oikonomia",
+    "default_english": "stewardship",
+    "alternatives": [],
+    "reason": "The office or plan of a steward; related to οἰκονόμος (steward).",
+    "source_examples": [
+      "1Tim 1:4",
+      "Col 1:25"
+    ],
+    "source_forms": {
+      "1Tim 1:4": [
+        "οἰκονομίαν"
+      ],
+      "Col 1:25": [
+        "οἰκονομίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γενεαλογία",
+    "transliteration": "genealogia",
+    "default_english": "genealogy",
+    "alternatives": [],
+    "reason": "A list of ancestors.",
+    "source_examples": [
+      "1Tim 1:4"
+    ],
+    "source_forms": {
+      "1Tim 1:4": [
+        "γενεαλογίαις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκζήτησις",
+    "transliteration": "ekzētēsis",
+    "default_english": "speculation",
+    "alternatives": [],
+    "reason": "Useless searching or questioning.",
+    "source_examples": [
+      "1Tim 1:4"
+    ],
+    "source_forms": {
+      "1Tim 1:4": [
+        "ἐκζητήσεις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑτεροδιδασκαλέω",
+    "transliteration": "heterodidaskaleō",
+    "default_english": "teach a different teaching",
+    "alternatives": [],
+    "reason": "To teach what differs from the apostolic teaching.",
+    "source_examples": [
+      "1Tim 1:3",
+      "1Tim 6:3"
+    ],
+    "source_forms": {
+      "1Tim 1:3": [
+        "ἑτεροδιδασκαλεῖν"
+      ],
+      "1Tim 6:3": [
+        "ἑτεροδιδασκαλεῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ματαιολογία",
+    "transliteration": "mataiologia",
+    "default_english": "futile talk",
+    "alternatives": [],
+    "reason": "Keep distinct from κενοφωνία (empty talk).",
+    "source_examples": [
+      "1Tim 1:6"
+    ],
+    "source_forms": {
+      "1Tim 1:6": [
+        "ματαιολογίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀστοχέω",
+    "transliteration": "astocheō",
+    "default_english": "miss the mark",
+    "alternatives": [],
+    "reason": "Keep the image of missing a target.",
+    "source_examples": [
+      "1Tim 1:6",
+      "1Tim 6:21"
+    ],
+    "source_forms": {
+      "1Tim 1:6": [
+        "ἀστοχήσαντες"
+      ],
+      "1Tim 6:21": [
+        "ἠστόχησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νομοδιδάσκαλος",
+    "transliteration": "nomodidaskalos",
+    "default_english": "teacher of the law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 1:7"
+    ],
+    "source_forms": {
+      "1Tim 1:7": [
+        "νομοδιδάσκαλοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνδροφόνος",
+    "transliteration": "androphonos",
+    "default_english": "killer",
+    "alternatives": [],
+    "reason": "Keep distinct from ἀνθρωποκτόνος (murderer).",
+    "source_examples": [
+      "1Tim 1:9"
+    ],
+    "source_forms": {
+      "1Tim 1:9": [
+        "ἀνδροφόνοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόρνος",
+    "transliteration": "pornos",
+    "default_english": "sexually immoral [person]",
+    "alternatives": [],
+    "reason": "Related to πορνεία (sexual immorality).",
+    "source_examples": [
+      "1Tim 1:10"
+    ],
+    "source_forms": {
+      "1Tim 1:10": [
+        "πόρνοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρσενοκοίτης",
+    "transliteration": "arsenokoitēs",
+    "default_english": "man who lies with males",
+    "alternatives": [],
+    "reason": "A compound of “male” and “bed”; rendered literally.",
+    "source_examples": [
+      "1Tim 1:10"
+    ],
+    "source_forms": {
+      "1Tim 1:10": [
+        "ἀρσενοκοίταις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνδραποδιστής",
+    "transliteration": "andrapodistēs",
+    "default_english": "slave trader",
+    "alternatives": [],
+    "reason": "One who captures or sells people as slaves.",
+    "source_examples": [
+      "1Tim 1:10"
+    ],
+    "source_forms": {
+      "1Tim 1:10": [
+        "ἀνδραποδισταῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίορκος",
+    "transliteration": "epiorkos",
+    "default_english": "perjurer",
+    "alternatives": [],
+    "reason": "One who swears falsely.",
+    "source_examples": [
+      "1Tim 1:10"
+    ],
+    "source_forms": {
+      "1Tim 1:10": [
+        "ἐπιόρκοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διώκτης",
+    "transliteration": "diōktēs",
+    "default_english": "persecutor",
+    "alternatives": [],
+    "reason": "Related to διώκω (alternative “persecute”).",
+    "source_examples": [
+      "1Tim 1:13"
+    ],
+    "source_forms": {
+      "1Tim 1:13": [
+        "διώκτην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑβριστής",
+    "transliteration": "hybristēs",
+    "default_english": "violent man",
+    "alternatives": [
+      {
+        "english": "violent person",
+        "condition": "In plural lists that apply to people regardless of sex (plural: violent people)."
+      }
+    ],
+    "reason": "A person who treats others with violent insult.",
+    "source_examples": [
+      "1Tim 1:13"
+    ],
+    "source_forms": {
+      "1Tim 1:13": [
+        "ὑβριστήν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποδοχή",
+    "transliteration": "apodochē",
+    "default_english": "acceptance",
+    "alternatives": [],
+    "reason": "As in the pilot verse 1 Timothy 4:9 (“full acceptance”).",
+    "source_examples": [
+      "1Tim 1:15"
+    ],
+    "source_forms": {
+      "1Tim 1:15": [
+        "ἀποδοχῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποτύπωσις",
+    "transliteration": "hypotypōsis",
+    "default_english": "pattern",
+    "alternatives": [],
+    "reason": "A model to follow; as in 2 Timothy 1:13.",
+    "source_examples": [
+      "1Tim 1:16"
+    ],
+    "source_forms": {
+      "1Tim 1:16": [
+        "ὑποτύπωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄφθαρτος",
+    "transliteration": "aphthartos",
+    "default_english": "incorruptible",
+    "alternatives": [],
+    "reason": "Related to ἀφθαρσία (incorruption).",
+    "source_examples": [
+      "1Tim 1:17"
+    ],
+    "source_forms": {
+      "1Tim 1:17": [
+        "ἀφθάρτῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀόρατος",
+    "transliteration": "aoratos",
+    "default_english": "invisible",
+    "alternatives": [],
+    "reason": "Not able to be seen.",
+    "source_examples": [
+      "1Tim 1:17",
+      "Col 1:15",
+      "Col 1:16"
+    ],
+    "source_forms": {
+      "1Tim 1:17": [
+        "ἀοράτῳ"
+      ],
+      "Col 1:15": [
+        "ἀοράτου"
+      ],
+      "Col 1:16": [
+        "ἀόρατα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στρατεία",
+    "transliteration": "strateia",
+    "default_english": "warfare",
+    "alternatives": [],
+    "reason": "Keep the military image.",
+    "source_examples": [
+      "1Tim 1:18"
+    ],
+    "source_forms": {
+      "1Tim 1:18": [
+        "στρατείαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔντευξις",
+    "transliteration": "enteuxis",
+    "default_english": "intercession",
+    "alternatives": [],
+    "reason": "A request made to God.",
+    "source_examples": [
+      "1Tim 2:1",
+      "1Tim 4:5"
+    ],
+    "source_forms": {
+      "1Tim 2:1": [
+        "ἐντεύξεις"
+      ],
+      "1Tim 4:5": [
+        "ἐντεύξεως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σεμνότης",
+    "transliteration": "semnotēs",
+    "default_english": "dignity",
+    "alternatives": [],
+    "reason": "Related to σεμνός (honorable).",
+    "source_examples": [
+      "1Tim 2:2",
+      "1Tim 3:4"
+    ],
+    "source_forms": {
+      "1Tim 2:2": [
+        "σεμνότητι"
+      ],
+      "1Tim 3:4": [
+        "σεμνότητος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεσίτης",
+    "transliteration": "mesitēs",
+    "default_english": "mediator",
+    "alternatives": [],
+    "reason": "One who stands between two parties.",
+    "source_examples": [
+      "1Tim 2:5"
+    ],
+    "source_forms": {
+      "1Tim 2:5": [
+        "μεσίτης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντίλυτρον",
+    "transliteration": "antilytron",
+    "default_english": "ransom",
+    "alternatives": [],
+    "reason": "A price paid to set others free.",
+    "source_examples": [
+      "1Tim 2:6"
+    ],
+    "source_forms": {
+      "1Tim 2:6": [
+        "ἀντίλυτρον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαλογισμός",
+    "transliteration": "dialogismos",
+    "default_english": "thought",
+    "alternatives": [
+      {
+        "english": "dispute",
+        "condition": "When the context is arguing between people (for example next to ὀργή, anger)."
+      }
+    ],
+    "reason": "An inner reasoning; it can also mean arguing.",
+    "source_examples": [
+      "1Tim 2:8"
+    ],
+    "source_forms": {
+      "1Tim 2:8": [
+        "διαλογισμοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σωφροσύνη",
+    "transliteration": "sōphrosynē",
+    "default_english": "good sense",
+    "alternatives": [],
+    "reason": "Related to σώφρων (sensible); keep distinct from ἐγκράτεια (self-control).",
+    "source_examples": [
+      "1Tim 2:9",
+      "1Tim 2:15"
+    ],
+    "source_forms": {
+      "1Tim 2:9": [
+        "σωφροσύνης"
+      ],
+      "1Tim 2:15": [
+        "σωφροσύνης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰδώς",
+    "transliteration": "aidōs",
+    "default_english": "modesty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 2:9"
+    ],
+    "source_forms": {
+      "1Tim 2:9": [
+        "αἰδοῦς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόσμιος",
+    "transliteration": "kosmios",
+    "default_english": "respectable",
+    "alternatives": [],
+    "reason": "Orderly in conduct and dress.",
+    "source_examples": [
+      "1Tim 2:9",
+      "1Tim 3:2"
+    ],
+    "source_forms": {
+      "1Tim 2:9": [
+        "κοσμίῳ"
+      ],
+      "1Tim 3:2": [
+        "κόσμιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεοσέβεια",
+    "transliteration": "theosebeia",
+    "default_english": "reverence for God",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 2:10"
+    ],
+    "source_forms": {
+      "1Tim 2:10": [
+        "θεοσέβειαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποταγή",
+    "transliteration": "hypotagē",
+    "default_english": "submission",
+    "alternatives": [],
+    "reason": "Related to ὑποτάσσω (submit).",
+    "source_examples": [
+      "1Tim 2:11",
+      "1Tim 3:4"
+    ],
+    "source_forms": {
+      "1Tim 2:11": [
+        "ὑποταγῇ"
+      ],
+      "1Tim 3:4": [
+        "ὑποταγῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐθεντέω",
+    "transliteration": "authenteō",
+    "default_english": "have authority over",
+    "alternatives": [],
+    "reason": "A rare verb; a note records the other proposed meaning.",
+    "source_examples": [
+      "1Tim 2:12"
+    ],
+    "source_forms": {
+      "1Tim 2:12": [
+        "αὐθεντεῖν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράβασις",
+    "transliteration": "parabasis",
+    "default_english": "transgression",
+    "alternatives": [],
+    "reason": "Stepping over a boundary or command.",
+    "source_examples": [
+      "1Tim 2:14"
+    ],
+    "source_forms": {
+      "1Tim 2:14": [
+        "παραβάσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τεκνογονία",
+    "transliteration": "teknogonia",
+    "default_english": "childbearing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 2:15"
+    ],
+    "source_forms": {
+      "1Tim 2:15": [
+        "τεκνογονίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπισκοπή",
+    "transliteration": "episkopē",
+    "default_english": "office of overseer",
+    "alternatives": [],
+    "reason": "Related to ἐπίσκοπος (overseer).",
+    "source_examples": [
+      "1Tim 3:1"
+    ],
+    "source_forms": {
+      "1Tim 3:1": [
+        "ἐπισκοπῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀρέγομαι",
+    "transliteration": "oregomai",
+    "default_english": "aspire to",
+    "alternatives": [],
+    "reason": "To reach out for something.",
+    "source_examples": [
+      "1Tim 3:1",
+      "1Tim 6:10"
+    ],
+    "source_forms": {
+      "1Tim 3:1": [
+        "ὀρέγεται"
+      ],
+      "1Tim 6:10": [
+        "ὀρεγόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νηφάλιος",
+    "transliteration": "nēphalios",
+    "default_english": "sober-minded",
+    "alternatives": [],
+    "reason": "As in Titus 2:2.",
+    "source_examples": [
+      "1Tim 3:2",
+      "1Tim 3:11"
+    ],
+    "source_forms": {
+      "1Tim 3:2": [
+        "νηφάλιον"
+      ],
+      "1Tim 3:11": [
+        "νηφαλίους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νεόφυτος",
+    "transliteration": "neophytos",
+    "default_english": "new convert",
+    "alternatives": [],
+    "reason": "Literally “newly planted”; a note keeps the image.",
+    "source_examples": [
+      "1Tim 3:6"
+    ],
+    "source_forms": {
+      "1Tim 3:6": [
+        "νεόφυτον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τυφόω",
+    "transliteration": "typhoō",
+    "default_english": "be puffed up",
+    "alternatives": [],
+    "reason": "The same English as φυσιόω (puff up); both mean conceit.",
+    "source_examples": [
+      "1Tim 3:6",
+      "1Tim 6:4"
+    ],
+    "source_forms": {
+      "1Tim 3:6": [
+        "τυφωθεὶς"
+      ],
+      "1Tim 6:4": [
+        "τετύφωται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀνειδισμός",
+    "transliteration": "oneidismos",
+    "default_english": "disgrace",
+    "alternatives": [],
+    "reason": "Reproach from others.",
+    "source_examples": [
+      "1Tim 3:7"
+    ],
+    "source_forms": {
+      "1Tim 3:7": [
+        "ὀνειδισμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παγίς",
+    "transliteration": "pagis",
+    "default_english": "snare",
+    "alternatives": [],
+    "reason": "Keep the image of a trap.",
+    "source_examples": [
+      "1Tim 3:7",
+      "1Tim 6:9"
+    ],
+    "source_forms": {
+      "1Tim 3:7": [
+        "παγίδα"
+      ],
+      "1Tim 6:9": [
+        "παγίδα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δίλογος",
+    "transliteration": "dilogos",
+    "default_english": "double-tongued",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 3:8"
+    ],
+    "source_forms": {
+      "1Tim 3:8": [
+        "διλόγους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαθμός",
+    "transliteration": "bathmos",
+    "default_english": "standing",
+    "alternatives": [],
+    "reason": "Literally a step.",
+    "source_examples": [
+      "1Tim 3:13"
+    ],
+    "source_forms": {
+      "1Tim 3:13": [
+        "βαθμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑδραίωμα",
+    "transliteration": "hedraiōma",
+    "default_english": "support",
+    "alternatives": [],
+    "reason": "Keep distinct from θεμέλιον (foundation).",
+    "source_examples": [
+      "1Tim 3:15"
+    ],
+    "source_forms": {
+      "1Tim 3:15": [
+        "ἑδραίωμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμολογουμένως",
+    "transliteration": "homologoumenōs",
+    "default_english": "by common confession",
+    "alternatives": [],
+    "reason": "Related to ὁμολογέω.",
+    "source_examples": [
+      "1Tim 3:16"
+    ],
+    "source_forms": {
+      "1Tim 3:16": [
+        "ὁμολογουμένως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόκρισις",
+    "transliteration": "hypokrisis",
+    "default_english": "hypocrisy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 4:2"
+    ],
+    "source_forms": {
+      "1Tim 4:2": [
+        "ὑποκρίσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψευδολόγος",
+    "transliteration": "pseudologos",
+    "default_english": "false speaker",
+    "alternatives": [],
+    "reason": "Keep distinct from ψεύστης (liar).",
+    "source_examples": [
+      "1Tim 4:2"
+    ],
+    "source_forms": {
+      "1Tim 4:2": [
+        "ψευδολόγων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κωλύω",
+    "transliteration": "kōlyō",
+    "default_english": "forbid",
+    "alternatives": [],
+    "reason": "To hinder or prevent.",
+    "source_examples": [
+      "1Tim 4:3"
+    ],
+    "source_forms": {
+      "1Tim 4:3": [
+        "κωλυόντων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κτίσμα",
+    "transliteration": "ktisma",
+    "default_english": "created thing",
+    "alternatives": [],
+    "reason": "What God created; not limited to animals.",
+    "source_examples": [
+      "1Tim 4:4"
+    ],
+    "source_forms": {
+      "1Tim 4:4": [
+        "κτίσμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταφρονέω",
+    "transliteration": "kataphroneō",
+    "default_english": "look down on",
+    "alternatives": [],
+    "reason": "Keep distinct from ἐξουθενέω (despise).",
+    "source_examples": [
+      "1Tim 4:12",
+      "1Tim 6:2"
+    ],
+    "source_forms": {
+      "1Tim 4:12": [
+        "καταφρονείτω"
+      ],
+      "1Tim 6:2": [
+        "καταφρονείτωσαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναστροφή",
+    "transliteration": "anastrophē",
+    "default_english": "way of life",
+    "alternatives": [],
+    "reason": "Keep distinct from ἀγωγή (conduct).",
+    "source_examples": [
+      "1Tim 4:12"
+    ],
+    "source_forms": {
+      "1Tim 4:12": [
+        "ἀναστροφῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάγνωσις",
+    "transliteration": "anagnōsis",
+    "default_english": "reading",
+    "alternatives": [],
+    "reason": "The public reading of Scripture.",
+    "source_examples": [
+      "1Tim 4:13"
+    ],
+    "source_forms": {
+      "1Tim 4:13": [
+        "ἀναγνώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρεσβυτέριον",
+    "transliteration": "presbyterion",
+    "default_english": "council of elders",
+    "alternatives": [],
+    "reason": "Related to πρεσβύτερος (elder).",
+    "source_examples": [
+      "1Tim 4:14"
+    ],
+    "source_forms": {
+      "1Tim 4:14": [
+        "πρεσβυτερίου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προκοπή",
+    "transliteration": "prokopē",
+    "default_english": "progress",
+    "alternatives": [],
+    "reason": "Related to προκόπτω (advance).",
+    "source_examples": [
+      "1Tim 4:15"
+    ],
+    "source_forms": {
+      "1Tim 4:15": [
+        "προκοπὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιμένω",
+    "transliteration": "epimenō",
+    "default_english": "continue",
+    "alternatives": [],
+    "reason": "To stay in something.",
+    "source_examples": [
+      "1Tim 4:16",
+      "Col 1:23"
+    ],
+    "source_forms": {
+      "1Tim 4:16": [
+        "ἐπίμενε"
+      ],
+      "Col 1:23": [
+        "ἐπιμένετε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατηγορία",
+    "transliteration": "katēgoria",
+    "default_english": "accusation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 5:19"
+    ],
+    "source_forms": {
+      "1Tim 5:19": [
+        "κατηγορίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοινωνέω",
+    "transliteration": "koinōneō",
+    "default_english": "share",
+    "alternatives": [],
+    "reason": "Related to κοινωνία (fellowship).",
+    "source_examples": [
+      "1Tim 5:22"
+    ],
+    "source_forms": {
+      "1Tim 5:22": [
+        "κοινώνει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσθένεια",
+    "transliteration": "astheneia",
+    "default_english": "sickness",
+    "alternatives": [],
+    "reason": "Related to ἀσθενέω (be sick).",
+    "source_examples": [
+      "1Tim 5:23"
+    ],
+    "source_forms": {
+      "1Tim 5:23": [
+        "ἀσθενείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόδηλος",
+    "transliteration": "prodēlos",
+    "default_english": "obvious",
+    "alternatives": [],
+    "reason": "Clear to all beforehand.",
+    "source_examples": [
+      "1Tim 5:24",
+      "1Tim 5:25"
+    ],
+    "source_forms": {
+      "1Tim 5:24": [
+        "πρόδηλοί"
+      ],
+      "1Tim 5:25": [
+        "πρόδηλα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζυγός",
+    "transliteration": "zygos",
+    "default_english": "yoke",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "1Tim 6:1"
+    ],
+    "source_forms": {
+      "1Tim 6:1": [
+        "ζυγὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λογομαχία",
+    "transliteration": "logomachia",
+    "default_english": "fight about words",
+    "alternatives": [],
+    "reason": "Related to λογομαχέω (2 Timothy 2:14).",
+    "source_examples": [
+      "1Tim 6:4"
+    ],
+    "source_forms": {
+      "1Tim 6:4": [
+        "λογομαχίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νοσέω",
+    "transliteration": "noseō",
+    "default_english": "be sick",
+    "alternatives": [],
+    "reason": "Keep the image; contrast with ὑγιαίνω (be healthy).",
+    "source_examples": [
+      "1Tim 6:4"
+    ],
+    "source_forms": {
+      "1Tim 6:4": [
+        "νοσῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορισμός",
+    "transliteration": "porismos",
+    "default_english": "means of gain",
+    "alternatives": [],
+    "reason": "A way to make a profit; 1 Timothy 6:5-6 repeats the word.",
+    "source_examples": [
+      "1Tim 6:5",
+      "1Tim 6:6"
+    ],
+    "source_forms": {
+      "1Tim 6:5": [
+        "πορισμὸν"
+      ],
+      "1Tim 6:6": [
+        "πορισμὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐτάρκεια",
+    "transliteration": "autarkeia",
+    "default_english": "contentment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 6:6"
+    ],
+    "source_forms": {
+      "1Tim 6:6": [
+        "αὐταρκείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλαργυρία",
+    "transliteration": "philargyria",
+    "default_english": "love of money",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 6:10"
+    ],
+    "source_forms": {
+      "1Tim 6:10": [
+        "φιλαργυρία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμολογία",
+    "transliteration": "homologia",
+    "default_english": "confession",
+    "alternatives": [],
+    "reason": "Related to ὁμολογέω.",
+    "source_examples": [
+      "1Tim 6:12",
+      "1Tim 6:13"
+    ],
+    "source_forms": {
+      "1Tim 6:12": [
+        "ὁμολογίαν"
+      ],
+      "1Tim 6:13": [
+        "ὁμολογίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀθανασία",
+    "transliteration": "athanasia",
+    "default_english": "immortality",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Tim 6:16"
+    ],
+    "source_forms": {
+      "1Tim 6:16": [
+        "ἀθανασίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κράτος",
+    "transliteration": "kratos",
+    "default_english": "might",
+    "alternatives": [],
+    "reason": "Keep distinct from ἰσχύς (strength) and δύναμις (power).",
+    "source_examples": [
+      "1Tim 6:16",
+      "Col 1:11"
+    ],
+    "source_forms": {
+      "1Tim 6:16": [
+        "κράτος"
+      ],
+      "Col 1:11": [
+        "κράτος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σοφία",
+    "transliteration": "sophia",
+    "default_english": "wisdom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 1:9",
+      "Col 1:28",
+      "Col 2:3"
+    ],
+    "source_forms": {
+      "Col 1:9": [
+        "σοφίᾳ"
+      ],
+      "Col 1:28": [
+        "σοφίᾳ"
+      ],
+      "Col 2:3": [
+        "σοφίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύνεσις",
+    "transliteration": "synesis",
+    "default_english": "understanding",
+    "alternatives": [],
+    "reason": "Keep distinct from διάνοια (insight).",
+    "source_examples": [
+      "Col 1:9",
+      "Col 2:2"
+    ],
+    "source_forms": {
+      "Col 1:9": [
+        "συνέσει"
+      ],
+      "Col 2:2": [
+        "συνέσεως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλῆρος",
+    "transliteration": "klēros",
+    "default_english": "lot",
+    "alternatives": [],
+    "reason": "Keep the image of land given by lot.",
+    "source_examples": [
+      "Col 1:12"
+    ],
+    "source_forms": {
+      "Col 1:12": [
+        "κλήρου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κτίσις",
+    "transliteration": "ktisis",
+    "default_english": "creation",
+    "alternatives": [],
+    "reason": "Related to κτίζω (create).",
+    "source_examples": [
+      "Col 1:15",
+      "Col 1:23"
+    ],
+    "source_forms": {
+      "Col 1:15": [
+        "κτίσεως"
+      ],
+      "Col 1:23": [
+        "κτίσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρωτότοκος",
+    "transliteration": "prōtotokos",
+    "default_english": "firstborn",
+    "alternatives": [],
+    "reason": "A note gives the sense of rank where it applies.",
+    "source_examples": [
+      "Col 1:15",
+      "Col 1:18"
+    ],
+    "source_forms": {
+      "Col 1:15": [
+        "πρωτότοκος"
+      ],
+      "Col 1:18": [
+        "πρωτότοκος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεφαλή",
+    "transliteration": "kephalē",
+    "default_english": "head",
+    "alternatives": [],
+    "reason": "Keep the image of the head and the body.",
+    "source_examples": [
+      "Col 1:18",
+      "Col 2:10",
+      "Col 2:19"
+    ],
+    "source_forms": {
+      "Col 1:18": [
+        "κεφαλὴ"
+      ],
+      "Col 2:10": [
+        "κεφαλὴ"
+      ],
+      "Col 2:19": [
+        "κεφαλήν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκαταλλάσσω",
+    "transliteration": "apokatallassō",
+    "default_english": "reconcile",
+    "alternatives": [],
+    "reason": "To bring back into peace.",
+    "source_examples": [
+      "Col 1:20",
+      "Col 1:22"
+    ],
+    "source_forms": {
+      "Col 1:20": [
+        "ἀποκαταλλάξαι"
+      ],
+      "Col 1:22": [
+        "ἀποκατηλλάγητε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄμωμος",
+    "transliteration": "amōmos",
+    "default_english": "without blemish",
+    "alternatives": [],
+    "reason": "Related to μῶμος (blemish); keep distinct from ἀνέγκλητος and ἄμεμπτος (blameless).",
+    "source_examples": [
+      "Col 1:22"
+    ],
+    "source_forms": {
+      "Col 1:22": [
+        "ἀμώμους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γνωρίζω",
+    "transliteration": "gnōrizō",
+    "default_english": "make known",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 1:27",
+      "Col 4:7",
+      "Col 4:9"
+    ],
+    "source_forms": {
+      "Col 1:27": [
+        "γνωρίσαι"
+      ],
+      "Col 4:7": [
+        "γνωρίσει"
+      ],
+      "Col 4:9": [
+        "γνωρίσουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταγγέλλω",
+    "transliteration": "katangellō",
+    "default_english": "declare",
+    "alternatives": [],
+    "reason": "Keep distinct from κηρύσσω (proclaim), ἀναγγέλλω (announce) and ἀπαγγέλλω (report).",
+    "source_examples": [
+      "Col 1:28"
+    ],
+    "source_forms": {
+      "Col 1:28": [
+        "καταγγέλλομεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνέργεια",
+    "transliteration": "energeia",
+    "default_english": "working",
+    "alternatives": [],
+    "reason": "Related to ἐνεργέω (work).",
+    "source_examples": [
+      "Col 1:29",
+      "Col 2:12"
+    ],
+    "source_forms": {
+      "Col 1:29": [
+        "ἐνέργειαν"
+      ],
+      "Col 2:12": [
+        "ἐνεργείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμβιβάζω",
+    "transliteration": "symbibazō",
+    "default_english": "hold together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 2:2",
+      "Col 2:19"
+    ],
+    "source_forms": {
+      "Col 2:2": [
+        "συμβιβασθέντες"
+      ],
+      "Col 2:19": [
+        "συμβιβαζόμενον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περισσεύω",
+    "transliteration": "perisseuō",
+    "default_english": "abound",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 2:7"
+    ],
+    "source_forms": {
+      "Col 2:7": [
+        "περισσεύοντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συλαγωγέω",
+    "transliteration": "sylagōgeō",
+    "default_english": "carry off as plunder",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Col 2:8"
+    ],
+    "source_forms": {
+      "Col 2:8": [
+        "συλαγωγῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεότης",
+    "transliteration": "theotēs",
+    "default_english": "deity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 2:9"
+    ],
+    "source_forms": {
+      "Col 2:9": [
+        "θεότητος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνεγείρω",
+    "transliteration": "synegeirō",
+    "default_english": "raise with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 2:12",
+      "Col 3:1"
+    ],
+    "source_forms": {
+      "Col 2:12": [
+        "συνηγέρθητε"
+      ],
+      "Col 3:1": [
+        "συνηγέρθητε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαρίζομαι",
+    "transliteration": "charizomai",
+    "default_english": "forgive",
+    "alternatives": [],
+    "reason": "Related to χάρις; the context here is forgiving.",
+    "source_examples": [
+      "Col 2:13",
+      "Col 3:13"
+    ],
+    "source_forms": {
+      "Col 2:13": [
+        "χαρισάμενος"
+      ],
+      "Col 3:13": [
+        "χαριζόμενοι",
+        "ἐχαρίσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χειρόγραφον",
+    "transliteration": "cheirographon",
+    "default_english": "handwritten record",
+    "alternatives": [],
+    "reason": "A record of debt; a note explains the image.",
+    "source_examples": [
+      "Col 2:14"
+    ],
+    "source_forms": {
+      "Col 2:14": [
+        "χειρόγραφον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δόγμα",
+    "transliteration": "dogma",
+    "default_english": "decree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 2:14"
+    ],
+    "source_forms": {
+      "Col 2:14": [
+        "δόγμασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκιά",
+    "transliteration": "skia",
+    "default_english": "shadow",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Col 2:17"
+    ],
+    "source_forms": {
+      "Col 2:17": [
+        "σκιὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύνδεσμος",
+    "transliteration": "syndesmos",
+    "default_english": "bond",
+    "alternatives": [],
+    "reason": "That which binds together.",
+    "source_examples": [
+      "Col 2:19",
+      "Col 3:14"
+    ],
+    "source_forms": {
+      "Col 2:19": [
+        "συνδέσμων"
+      ],
+      "Col 3:14": [
+        "σύνδεσμος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βραβεύω",
+    "transliteration": "brabeuō",
+    "default_english": "rule",
+    "alternatives": [],
+    "reason": "To act as judge in a contest; a note keeps the image.",
+    "source_examples": [
+      "Col 3:15"
+    ],
+    "source_forms": {
+      "Col 3:15": [
+        "βραβευέτω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπείθεια",
+    "transliteration": "apeitheia",
+    "default_english": "disobedience",
+    "alternatives": [],
+    "reason": "Related to ἀπειθής (disobedient).",
+    "source_examples": [
+      "Col 3:6"
+    ],
+    "source_forms": {
+      "Col 3:6": [
+        "ἀπειθείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκαθαρσία",
+    "transliteration": "akatharsia",
+    "default_english": "impurity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Col 3:5"
+    ],
+    "source_forms": {
+      "Col 3:5": [
+        "ἀκαθαρσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαγοράζω",
+    "transliteration": "exagorazō",
+    "default_english": "buy up",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Col 4:5"
+    ],
+    "source_forms": {
+      "Col 4:5": [
+        "ἐξαγοραζόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναιχμάλωτος",
+    "transliteration": "synaichmalōtos",
+    "default_english": "fellow prisoner",
+    "alternatives": [],
+    "reason": "Literally a fellow captive of war.",
+    "source_examples": [
+      "Col 4:10"
+    ],
+    "source_forms": {
+      "Col 4:10": [
+        "συναιχμάλωτός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πληροφορέω",
+    "transliteration": "plērophoreō",
+    "default_english": "fully carry out",
+    "alternatives": [
+      {
+        "english": "be fully assured",
+        "condition": "For the passive with persons as subject."
+      }
+    ],
+    "reason": "Related to πληροφορία (full conviction).",
+    "source_examples": [
+      "Col 4:12"
+    ],
+    "source_forms": {
+      "Col 4:12": [
+        "πεπληροφορημένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόνος",
+    "transliteration": "ponos",
+    "default_english": "hard work",
+    "alternatives": [],
+    "reason": "Keep distinct from κόπος (labor) and μόχθος (toil).",
+    "source_examples": [
+      "Col 4:13"
+    ],
+    "source_forms": {
+      "Col 4:13": [
+        "πόνον"
       ]
     }
   }
