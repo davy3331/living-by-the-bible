@@ -3114,15 +3114,23 @@
       {
         "english": "the poor",
         "condition": "When the substantive plural refers to poor people as a group."
+      },
+      {
+        "english": "poor",
+        "condition": "When it is an adjective that describes a person (Revelation 3:17)."
       }
     ],
     "reason": "Name the person's lack of resources directly.",
     "source_examples": [
-      "Lu 19:8"
+      "Lu 19:8",
+      "Re 3:17"
     ],
     "source_forms": {
       "Lu 19:8": [
         "πτωχοισ"
+      ],
+      "Re 3:17": [
+        "πτωχὸς"
       ]
     }
   },
@@ -11392,11 +11400,18 @@
     "lemma": "βαστάζω",
     "transliteration": "bastazō",
     "default_english": "carry",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bear",
+        "condition": "When the object is people or hardship that a person endures or tolerates (Revelation 2:2-3)."
+      }
+    ],
     "reason": "The object is a cross in Luke and weaknesses in Romans. The verb preserves the image of carrying another's load.",
     "source_examples": [
       "Lu 14:27",
-      "Gal 6:2"
+      "Gal 6:2",
+      "Re 2:2",
+      "Re 2:3"
     ],
     "source_forms": {
       "Lu 14:27": [
@@ -11404,6 +11419,12 @@
       ],
       "Gal 6:2": [
         "βαστάζετε"
+      ],
+      "Re 2:2": [
+        "βαστάσαι"
+      ],
+      "Re 2:3": [
+        "ἐβάστασας"
       ]
     }
   },
@@ -12970,11 +12991,17 @@
     "lemma": "κοπιάω",
     "transliteration": "kopiaō",
     "default_english": "labor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow weary",
+        "condition": "When the perfect with a negation contrasts endurance with exhaustion (Revelation 2:3)."
+      }
+    ],
     "reason": "The elders are described as laboring in the word and teaching.",
     "source_examples": [
       "1Tim 5:17",
-      "Gal 4:11"
+      "Gal 4:11",
+      "Re 2:3"
     ],
     "source_forms": {
       "1Tim 5:17": [
@@ -12982,6 +13009,9 @@
       ],
       "Gal 4:11": [
         "κεκοπίακα"
+      ],
+      "Re 2:3": [
+        "κεκοπίακες"
       ]
     }
   },
@@ -13586,14 +13616,31 @@
     "lemma": "ἀδικέω",
     "transliteration": "adikeō",
     "default_english": "do wrong",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "harm",
+        "condition": "When the subject is a force or the object is a thing, not a wrong against a person (Revelation 2:11, 6:6, 7:2-3)."
+      }
+    ],
     "reason": "The verse describes someone receiving what corresponds to the wrong he did.",
     "source_examples": [
-      "Col 3:25"
+      "Col 3:25",
+      "Re 2:11",
+      "Re 6:6",
+      "Re 7:3"
     ],
     "source_forms": {
       "Col 3:25": [
         "ἀδικῶν"
+      ],
+      "Re 2:11": [
+        "ἀδικηθῇ"
+      ],
+      "Re 6:6": [
+        "ἀδικήσῃς"
+      ],
+      "Re 7:3": [
+        "ἀδικήσητε"
       ]
     }
   },
@@ -16530,13 +16577,22 @@
     "lemma": "ἐξέρχομαι",
     "transliteration": "exerchomai",
     "default_english": "come out",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "go out",
+        "condition": "When the movement is away from the place where the speaker sets the scene, for example out of the temple (Revelation 3:12)."
+      }
+    ],
     "reason": "The woman's child is the subject of coming out.",
     "source_examples": [
-      "Swete 2 21:22"
+      "Swete 2 21:22",
+      "Re 3:12"
     ],
     "source_forms": {
       "Swete 2 21:22": [
+        "ἐξέλθῃ"
+      ],
+      "Re 3:12": [
         "ἐξέλθῃ"
       ]
     },
@@ -19014,17 +19070,31 @@
     "lemma": "αἰών",
     "transliteration": "aiōn",
     "default_english": "age",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "forever",
+        "condition": "In εἰς τοὺς αἰῶνας; with τῶν αἰώνων: forever and ever."
+      }
+    ],
     "reason": "A long period of time; “to the ages of the ages” is kept literally.",
     "source_examples": [
       "2Tim 4:10",
-      "2Tim 4:18"
+      "2Tim 4:18",
+      "Re 1:6",
+      "Re 4:9"
     ],
     "source_forms": {
       "2Tim 4:10": [
         "αἰῶνα"
       ],
       "2Tim 4:18": [
+        "αἰῶνας",
+        "αἰώνων"
+      ],
+      "Re 1:6": [
+        "αἰῶνας"
+      ],
+      "Re 4:9": [
         "αἰῶνας",
         "αἰώνων"
       ]
@@ -20949,13 +21019,22 @@
     "lemma": "ζυγός",
     "transliteration": "zygos",
     "default_english": "yoke",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pair of scales",
+        "condition": "When it is a balance for weighing (Revelation 6:5)."
+      }
+    ],
     "reason": "Keep the image.",
     "source_examples": [
-      "1Tim 6:1"
+      "1Tim 6:1",
+      "Re 6:5"
     ],
     "source_forms": {
       "1Tim 6:1": [
+        "ζυγὸν"
+      ],
+      "Re 6:5": [
         "ζυγὸν"
       ]
     }
@@ -25214,11 +25293,15 @@
     "alternatives": [],
     "reason": "Keep the image.",
     "source_examples": [
-      "Gal 2:9"
+      "Gal 2:9",
+      "Re 3:12"
     ],
     "source_forms": {
       "Gal 2:9": [
         "στῦλοι"
+      ],
+      "Re 3:12": [
+        "στῦλον"
       ]
     }
   },
@@ -25893,14 +25976,31 @@
     "lemma": "κράζω",
     "transliteration": "krazō",
     "default_english": "cry",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cry out",
+        "condition": "When the cry is followed by words that are spoken, or with φωνῇ μεγάλῃ (Revelation 6:10, 7:2, 7:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gal 4:6"
+      "Gal 4:6",
+      "Re 6:10",
+      "Re 7:2",
+      "Re 7:10"
     ],
     "source_forms": {
       "Gal 4:6": [
         "κρᾶζον"
+      ],
+      "Re 6:10": [
+        "ἔκραξαν"
+      ],
+      "Re 7:2": [
+        "ἔκραξεν"
+      ],
+      "Re 7:10": [
+        "κράζουσι"
       ]
     }
   },
@@ -29418,10 +29518,18 @@
     "alternatives": [],
     "reason": "Literally two-mouthed.",
     "source_examples": [
-      "Heb 4:12"
+      "Heb 4:12",
+      "Re 1:16",
+      "Re 2:12"
     ],
     "source_forms": {
       "Heb 4:12": [
+        "δίστομον"
+      ],
+      "Re 1:16": [
+        "δίστομος"
+      ],
+      "Re 2:12": [
         "δίστομον"
       ]
     }
@@ -31945,7 +32053,8 @@
     "reason": "",
     "source_examples": [
       "Heb 9:12",
-      "Heb 9:19"
+      "Heb 9:19",
+      "Re 4:7"
     ],
     "source_forms": {
       "Heb 9:12": [
@@ -31953,6 +32062,9 @@
       ],
       "Heb 9:19": [
         "μόσχων"
+      ],
+      "Re 4:7": [
+        "μόσχῳ"
       ]
     }
   },
@@ -32112,11 +32224,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 9:19"
+      "Heb 9:19",
+      "Re 1:14"
     ],
     "source_forms": {
       "Heb 9:19": [
         "ἐρίου"
+      ],
+      "Re 1:14": [
+        "ἔριον"
       ]
     }
   },
@@ -34132,6 +34248,1644 @@
     "source_forms": {
       "Heb 13:22": [
         "ἐπέστειλα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σημαίνω",
+    "transliteration": "sēmainō",
+    "default_english": "make known",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:1"
+    ],
+    "source_forms": {
+      "Re 1:1": [
+        "ἐσήμανεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παντοκράτωρ",
+    "transliteration": "pantokratōr",
+    "default_english": "Almighty",
+    "alternatives": [],
+    "reason": "A title of God.",
+    "source_examples": [
+      "Re 1:8",
+      "Re 4:8"
+    ],
+    "source_forms": {
+      "Re 1:8": [
+        "παντοκράτωρ"
+      ],
+      "Re 4:8": [
+        "παντοκράτωρ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκκεντέω",
+    "transliteration": "ekkenteō",
+    "default_english": "pierce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:7"
+    ],
+    "source_forms": {
+      "Re 1:7": [
+        "ἐξεκέντησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόπτω",
+    "transliteration": "koptō",
+    "default_english": "beat [the breast]",
+    "alternatives": [],
+    "reason": "Middle: beat oneself in mourning.",
+    "source_examples": [
+      "Re 1:7"
+    ],
+    "source_forms": {
+      "Re 1:7": [
+        "κόψονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυριακός",
+    "transliteration": "kyriakos",
+    "default_english": "Lord’s",
+    "alternatives": [],
+    "reason": "Belonging to the Lord.",
+    "source_examples": [
+      "Re 1:10"
+    ],
+    "source_forms": {
+      "Re 1:10": [
+        "κυριακῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βιβλίον",
+    "transliteration": "biblion",
+    "default_english": "scroll",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:11",
+      "Re 5:1",
+      "Re 5:2",
+      "Re 6:14"
+    ],
+    "source_forms": {
+      "Re 1:11": [
+        "βιβλίον"
+      ],
+      "Re 5:1": [
+        "βιβλίον"
+      ],
+      "Re 5:2": [
+        "βιβλίον"
+      ],
+      "Re 6:14": [
+        "βιβλίον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βίβλος",
+    "transliteration": "biblos",
+    "default_english": "book",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:5"
+    ],
+    "source_forms": {
+      "Re 3:5": [
+        "βίβλου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποδήρης",
+    "transliteration": "podērēs",
+    "default_english": "robe that reaches to the feet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:13"
+    ],
+    "source_forms": {
+      "Re 1:13": [
+        "ποδήρη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζώνη",
+    "transliteration": "zōnē",
+    "default_english": "belt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:13"
+    ],
+    "source_forms": {
+      "Re 1:13": [
+        "ζώνην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θρίξ",
+    "transliteration": "thrix",
+    "default_english": "hair",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:14"
+    ],
+    "source_forms": {
+      "Re 1:14": [
+        "τρίχες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χιών",
+    "transliteration": "chiōn",
+    "default_english": "snow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:14"
+    ],
+    "source_forms": {
+      "Re 1:14": [
+        "χιών"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαλκολίβανον",
+    "transliteration": "chalkolibanon",
+    "default_english": "fine bronze",
+    "alternatives": [],
+    "reason": "A shining metal like bronze; the exact meaning is not certain.",
+    "source_examples": [
+      "Re 1:15",
+      "Re 2:18"
+    ],
+    "source_forms": {
+      "Re 1:15": [
+        "χαλκολιβάνῳ"
+      ],
+      "Re 2:18": [
+        "χαλκολιβάνῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κάμινος",
+    "transliteration": "kaminos",
+    "default_english": "furnace",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:15"
+    ],
+    "source_forms": {
+      "Re 1:15": [
+        "καμίνῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀστήρ",
+    "transliteration": "astēr",
+    "default_english": "star",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:16",
+      "Re 1:20",
+      "Re 2:28",
+      "Re 6:13"
+    ],
+    "source_forms": {
+      "Re 1:16": [
+        "ἀστέρας"
+      ],
+      "Re 1:20": [
+        "ἀστέρων"
+      ],
+      "Re 2:28": [
+        "ἀστέρα"
+      ],
+      "Re 6:13": [
+        "ἀστέρες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥομφαία",
+    "transliteration": "rhomphaia",
+    "default_english": "sword",
+    "alternatives": [],
+    "reason": "A large sword.",
+    "source_examples": [
+      "Re 1:16",
+      "Re 2:12",
+      "Re 6:8"
+    ],
+    "source_forms": {
+      "Re 1:16": [
+        "ῥομφαία"
+      ],
+      "Re 2:12": [
+        "ῥομφαίαν"
+      ],
+      "Re 6:8": [
+        "ῥομφαίᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄψις",
+    "transliteration": "opsis",
+    "default_english": "appearance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:16"
+    ],
+    "source_forms": {
+      "Re 1:16": [
+        "ὄψις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλείς",
+    "transliteration": "kleis",
+    "default_english": "key",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 1:18",
+      "Re 3:7"
+    ],
+    "source_forms": {
+      "Re 1:18": [
+        "κλεῖς"
+      ],
+      "Re 3:7": [
+        "κλεῖν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ᾅδης",
+    "transliteration": "hadēs",
+    "default_english": "Hades",
+    "alternatives": [],
+    "reason": "The place of the dead.",
+    "source_examples": [
+      "Re 1:18",
+      "Re 6:8"
+    ],
+    "source_forms": {
+      "Re 1:18": [
+        "ᾅδου"
+      ],
+      "Re 6:8": [
+        "ᾅδης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρατέω",
+    "transliteration": "krateō",
+    "default_english": "hold fast",
+    "alternatives": [
+      {
+        "english": "hold",
+        "condition": "When the object is held in the hand (Revelation 2:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Re 2:13",
+      "Re 2:14",
+      "Re 2:25",
+      "Re 3:11",
+      "Re 7:1"
+    ],
+    "source_forms": {
+      "Re 2:13": [
+        "κρατεῖς"
+      ],
+      "Re 2:14": [
+        "κρατοῦντας"
+      ],
+      "Re 2:25": [
+        "κρατήσατε"
+      ],
+      "Re 3:11": [
+        "κράτει"
+      ],
+      "Re 7:1": [
+        "κρατοῦντας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετανοέω",
+    "transliteration": "metanoeō",
+    "default_english": "repent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:5",
+      "Re 2:21",
+      "Re 3:3"
+    ],
+    "source_forms": {
+      "Re 2:5": [
+        "μετανόησον"
+      ],
+      "Re 2:21": [
+        "μετανοήσῃ"
+      ],
+      "Re 3:3": [
+        "μετανόησον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κινέω",
+    "transliteration": "kineō",
+    "default_english": "move",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:5",
+      "Re 6:14"
+    ],
+    "source_forms": {
+      "Re 2:5": [
+        "κινήσω"
+      ],
+      "Re 6:14": [
+        "ἐκινήθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράδεισος",
+    "transliteration": "paradeisos",
+    "default_english": "paradise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:7"
+    ],
+    "source_forms": {
+      "Re 2:7": [
+        "παραδείσῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτωχεία",
+    "transliteration": "ptōcheia",
+    "default_english": "poverty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:9"
+    ],
+    "source_forms": {
+      "Re 2:9": [
+        "πτωχείαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰδωλόθυτος",
+    "transliteration": "eidōlothytos",
+    "default_english": "food sacrificed to idols",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:14",
+      "Re 2:20"
+    ],
+    "source_forms": {
+      "Re 2:14": [
+        "εἰδωλόθυτα"
+      ],
+      "Re 2:20": [
+        "εἰδωλόθυτα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψῆφος",
+    "transliteration": "psēphos",
+    "default_english": "stone",
+    "alternatives": [],
+    "reason": "A small smooth stone, used for votes or as a token.",
+    "source_examples": [
+      "Re 2:17"
+    ],
+    "source_forms": {
+      "Re 2:17": [
+        "ψῆφον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προφῆτις",
+    "transliteration": "prophētis",
+    "default_english": "prophetess",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:20"
+    ],
+    "source_forms": {
+      "Re 2:20": [
+        "προφῆτιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλίνη",
+    "transliteration": "klinē",
+    "default_english": "bed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:22"
+    ],
+    "source_forms": {
+      "Re 2:22": [
+        "κλίνην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νεφρός",
+    "transliteration": "nephros",
+    "default_english": "kidney",
+    "alternatives": [],
+    "reason": "In the Bible the kidneys picture the inner feelings.",
+    "source_examples": [
+      "Re 2:23"
+    ],
+    "source_forms": {
+      "Re 2:23": [
+        "νεφροὺς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαθύς",
+    "transliteration": "bathys",
+    "default_english": "deep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:24"
+    ],
+    "source_forms": {
+      "Re 2:24": [
+        "βαθέα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεραμικός",
+    "transliteration": "keramikos",
+    "default_english": "clay",
+    "alternatives": [],
+    "reason": "Made of clay.",
+    "source_examples": [
+      "Re 2:27"
+    ],
+    "source_forms": {
+      "Re 2:27": [
+        "κεραμικὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σιδηροῦς",
+    "transliteration": "sidērous",
+    "default_english": "iron",
+    "alternatives": [],
+    "reason": "Made of iron.",
+    "source_examples": [
+      "Re 2:27"
+    ],
+    "source_forms": {
+      "Re 2:27": [
+        "σιδηρᾷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρωϊνός",
+    "transliteration": "prōinos",
+    "default_english": "morning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 2:28"
+    ],
+    "source_forms": {
+      "Re 2:28": [
+        "πρωϊνόν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαλείφω",
+    "transliteration": "exaleiphō",
+    "default_english": "wipe out",
+    "alternatives": [
+      {
+        "english": "wipe away",
+        "condition": "When the object is tears (Revelation 7:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Re 3:5"
+    ],
+    "source_forms": {
+      "Re 3:5": [
+        "ἐξαλείψω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψυχρός",
+    "transliteration": "psychros",
+    "default_english": "cold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:15"
+    ],
+    "source_forms": {
+      "Re 3:15": [
+        "ψυχρὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζεστός",
+    "transliteration": "zestos",
+    "default_english": "hot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:15"
+    ],
+    "source_forms": {
+      "Re 3:15": [
+        "ζεστός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χλιαρός",
+    "transliteration": "chliaros",
+    "default_english": "lukewarm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:16"
+    ],
+    "source_forms": {
+      "Re 3:16": [
+        "χλιαρὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμέω",
+    "transliteration": "emeō",
+    "default_english": "vomit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:16"
+    ],
+    "source_forms": {
+      "Re 3:16": [
+        "ἐμέσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταλαίπωρος",
+    "transliteration": "talaipōros",
+    "default_english": "wretched",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:17"
+    ],
+    "source_forms": {
+      "Re 3:17": [
+        "ταλαίπωρος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλεεινός",
+    "transliteration": "eleeinos",
+    "default_english": "pitiful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:17"
+    ],
+    "source_forms": {
+      "Re 3:17": [
+        "ἐλεεινὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμβουλεύω",
+    "transliteration": "symbouleuō",
+    "default_english": "advise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:18"
+    ],
+    "source_forms": {
+      "Re 3:18": [
+        "συμβουλεύω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γυμνότης",
+    "transliteration": "gymnotēs",
+    "default_english": "nakedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:18"
+    ],
+    "source_forms": {
+      "Re 3:18": [
+        "γυμνότητός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κολλούριον",
+    "transliteration": "kollourion",
+    "default_english": "eye salve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:18"
+    ],
+    "source_forms": {
+      "Re 3:18": [
+        "κολλούριον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζηλεύω",
+    "transliteration": "zēleuō",
+    "default_english": "be zealous",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:19"
+    ],
+    "source_forms": {
+      "Re 3:19": [
+        "ζήλευε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρούω",
+    "transliteration": "krouō",
+    "default_english": "knock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:20"
+    ],
+    "source_forms": {
+      "Re 3:20": [
+        "κρούω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δειπνέω",
+    "transliteration": "deipneō",
+    "default_english": "eat dinner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 3:20"
+    ],
+    "source_forms": {
+      "Re 3:20": [
+        "δειπνήσω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἴασπις",
+    "transliteration": "iaspis",
+    "default_english": "jasper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:3"
+    ],
+    "source_forms": {
+      "Re 4:3": [
+        "ἰάσπιδι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σάρδιον",
+    "transliteration": "sardion",
+    "default_english": "carnelian",
+    "alternatives": [],
+    "reason": "A red stone.",
+    "source_examples": [
+      "Re 4:3"
+    ],
+    "source_forms": {
+      "Re 4:3": [
+        "σαρδίῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἶρις",
+    "transliteration": "iris",
+    "default_english": "rainbow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:3"
+    ],
+    "source_forms": {
+      "Re 4:3": [
+        "ἶρις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σμαράγδινος",
+    "transliteration": "smaragdinos",
+    "default_english": "emerald",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:3"
+    ],
+    "source_forms": {
+      "Re 4:3": [
+        "σμαραγδίνῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀστραπή",
+    "transliteration": "astrapē",
+    "default_english": "lightning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:5"
+    ],
+    "source_forms": {
+      "Re 4:5": [
+        "ἀστραπαὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βροντή",
+    "transliteration": "brontē",
+    "default_english": "thunder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:5",
+      "Re 6:1"
+    ],
+    "source_forms": {
+      "Re 4:5": [
+        "βρονταί"
+      ],
+      "Re 6:1": [
+        "βροντῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λαμπάς",
+    "transliteration": "lampas",
+    "default_english": "lamp",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:5"
+    ],
+    "source_forms": {
+      "Re 4:5": [
+        "λαμπάδες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑάλινος",
+    "transliteration": "hyalinos",
+    "default_english": "of glass",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:6"
+    ],
+    "source_forms": {
+      "Re 4:6": [
+        "ὑαλίνη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρύσταλλος",
+    "transliteration": "krystallos",
+    "default_english": "crystal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:6"
+    ],
+    "source_forms": {
+      "Re 4:6": [
+        "κρυστάλλῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζῷον",
+    "transliteration": "zōon",
+    "default_english": "living creature",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:6",
+      "Re 4:7",
+      "Re 5:6"
+    ],
+    "source_forms": {
+      "Re 4:6": [
+        "ζῷα"
+      ],
+      "Re 4:7": [
+        "ζῷον"
+      ],
+      "Re 5:6": [
+        "ζῴων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λέων",
+    "transliteration": "leōn",
+    "default_english": "lion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:7",
+      "Re 5:5"
+    ],
+    "source_forms": {
+      "Re 4:7": [
+        "λέοντι"
+      ],
+      "Re 5:5": [
+        "λέων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀετός",
+    "transliteration": "aetos",
+    "default_english": "eagle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:7"
+    ],
+    "source_forms": {
+      "Re 4:7": [
+        "ἀετῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτέρυξ",
+    "transliteration": "pteryx",
+    "default_english": "wing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 4:8"
+    ],
+    "source_forms": {
+      "Re 4:8": [
+        "πτέρυγας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σφραγίς",
+    "transliteration": "sphragis",
+    "default_english": "seal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:1",
+      "Re 5:2",
+      "Re 7:2"
+    ],
+    "source_forms": {
+      "Re 5:1": [
+        "σφραγῖσιν"
+      ],
+      "Re 5:2": [
+        "σφραγῖδας"
+      ],
+      "Re 7:2": [
+        "σφραγῖδα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰσχυρός",
+    "transliteration": "ischyros",
+    "default_english": "strong",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:2",
+      "Re 6:15"
+    ],
+    "source_forms": {
+      "Re 5:2": [
+        "ἰσχυρὸν"
+      ],
+      "Re 6:15": [
+        "ἰσχυροὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρνίον",
+    "transliteration": "arnion",
+    "default_english": "lamb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:6",
+      "Re 5:8",
+      "Re 6:16"
+    ],
+    "source_forms": {
+      "Re 5:6": [
+        "ἀρνίον"
+      ],
+      "Re 5:8": [
+        "ἀρνίου"
+      ],
+      "Re 6:16": [
+        "ἀρνίου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κέρας",
+    "transliteration": "keras",
+    "default_english": "horn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:6"
+    ],
+    "source_forms": {
+      "Re 5:6": [
+        "κέρατα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κιθάρα",
+    "transliteration": "kithara",
+    "default_english": "harp",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:8"
+    ],
+    "source_forms": {
+      "Re 5:8": [
+        "κιθάραν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιάλη",
+    "transliteration": "phialē",
+    "default_english": "bowl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:8"
+    ],
+    "source_forms": {
+      "Re 5:8": [
+        "φιάλας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυμίαμα",
+    "transliteration": "thymiama",
+    "default_english": "incense",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:8"
+    ],
+    "source_forms": {
+      "Re 5:8": [
+        "θυμιαμάτων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μυριάς",
+    "transliteration": "myrias",
+    "default_english": "ten thousand",
+    "alternatives": [],
+    "reason": "Plural: tens of thousands.",
+    "source_examples": [
+      "Re 5:11"
+    ],
+    "source_forms": {
+      "Re 5:11": [
+        "μυριάδες",
+        "μυριάδων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χιλιάς",
+    "transliteration": "chilias",
+    "default_english": "thousand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 5:11",
+      "Re 7:5"
+    ],
+    "source_forms": {
+      "Re 5:11": [
+        "χιλιάδες",
+        "χιλιάδων"
+      ],
+      "Re 7:5": [
+        "χιλιάδες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τόξον",
+    "transliteration": "toxon",
+    "default_english": "bow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:2"
+    ],
+    "source_forms": {
+      "Re 6:2": [
+        "τόξον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πυρρός",
+    "transliteration": "pyrros",
+    "default_english": "fiery red",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:4"
+    ],
+    "source_forms": {
+      "Re 6:4": [
+        "πυρρός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέλας",
+    "transliteration": "melas",
+    "default_english": "black",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:5",
+      "Re 6:12"
+    ],
+    "source_forms": {
+      "Re 6:5": [
+        "μέλας"
+      ],
+      "Re 6:12": [
+        "μέλας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χοῖνιξ",
+    "transliteration": "choinix",
+    "default_english": "choenix",
+    "alternatives": [],
+    "reason": "A dry measure of a little more than one liter.",
+    "source_examples": [
+      "Re 6:6"
+    ],
+    "source_forms": {
+      "Re 6:6": [
+        "Χοῖνιξ",
+        "χοίνικες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σῖτος",
+    "transliteration": "sitos",
+    "default_english": "wheat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:6"
+    ],
+    "source_forms": {
+      "Re 6:6": [
+        "σίτου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κριθή",
+    "transliteration": "krithē",
+    "default_english": "barley",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:6"
+    ],
+    "source_forms": {
+      "Re 6:6": [
+        "κριθῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χλωρός",
+    "transliteration": "chlōros",
+    "default_english": "pale green",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:8"
+    ],
+    "source_forms": {
+      "Re 6:8": [
+        "χλωρός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λιμός",
+    "transliteration": "limos",
+    "default_english": "famine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:8"
+    ],
+    "source_forms": {
+      "Re 6:8": [
+        "λιμῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θηρίον",
+    "transliteration": "thērion",
+    "default_english": "wild animal",
+    "alternatives": [
+      {
+        "english": "animal",
+        "condition": "When any animal is meant, not only a wild one (Hebrews 12:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Re 6:8"
+    ],
+    "source_forms": {
+      "Re 6:8": [
+        "θηρίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στολή",
+    "transliteration": "stolē",
+    "default_english": "robe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:11",
+      "Re 7:9",
+      "Re 7:14"
+    ],
+    "source_forms": {
+      "Re 6:11": [
+        "στολὴ"
+      ],
+      "Re 7:9": [
+        "στολὰς"
+      ],
+      "Re 7:14": [
+        "στολὰς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σεισμός",
+    "transliteration": "seismos",
+    "default_english": "earthquake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:12"
+    ],
+    "source_forms": {
+      "Re 6:12": [
+        "σεισμὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σάκκος",
+    "transliteration": "sakkos",
+    "default_english": "sackcloth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:12"
+    ],
+    "source_forms": {
+      "Re 6:12": [
+        "σάκκος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρίχινος",
+    "transliteration": "trichinos",
+    "default_english": "made of hair",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:12"
+    ],
+    "source_forms": {
+      "Re 6:12": [
+        "τρίχινος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σελήνη",
+    "transliteration": "selēnē",
+    "default_english": "moon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:12"
+    ],
+    "source_forms": {
+      "Re 6:12": [
+        "σελήνη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄλυνθος",
+    "transliteration": "olynthos",
+    "default_english": "unripe fig",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:13"
+    ],
+    "source_forms": {
+      "Re 6:13": [
+        "ὀλύνθους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποχωρίζω",
+    "transliteration": "apochōrizō",
+    "default_english": "separate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 6:14"
+    ],
+    "source_forms": {
+      "Re 6:14": [
+        "ἀπεχωρίσθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεγιστάν",
+    "transliteration": "megistan",
+    "default_english": "great man",
+    "alternatives": [],
+    "reason": "A person of high rank.",
+    "source_examples": [
+      "Re 6:15"
+    ],
+    "source_forms": {
+      "Re 6:15": [
+        "μεγιστᾶνες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χιλίαρχος",
+    "transliteration": "chiliarchos",
+    "default_english": "commander",
+    "alternatives": [],
+    "reason": "Literally commander of a thousand.",
+    "source_examples": [
+      "Re 6:15"
+    ],
+    "source_forms": {
+      "Re 6:15": [
+        "χιλίαρχοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γωνία",
+    "transliteration": "gōnia",
+    "default_english": "corner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:1"
+    ],
+    "source_forms": {
+      "Re 7:1": [
+        "γωνίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέτωπον",
+    "transliteration": "metōpon",
+    "default_english": "forehead",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:3"
+    ],
+    "source_forms": {
+      "Re 7:3": [
+        "μετώπων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φοῖνιξ",
+    "transliteration": "phoinix",
+    "default_english": "palm branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:9"
+    ],
+    "source_forms": {
+      "Re 7:9": [
+        "φοίνικες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λευκαίνω",
+    "transliteration": "leukainō",
+    "default_english": "make white",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:14"
+    ],
+    "source_forms": {
+      "Re 7:14": [
+        "ἐλεύκαναν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκηνόω",
+    "transliteration": "skēnoō",
+    "default_english": "spread a tent",
+    "alternatives": [],
+    "reason": "Live in a tent; of God: live with and protect.",
+    "source_examples": [
+      "Re 7:15"
+    ],
+    "source_forms": {
+      "Re 7:15": [
+        "σκηνώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καῦμα",
+    "transliteration": "kauma",
+    "default_english": "heat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:16"
+    ],
+    "source_forms": {
+      "Re 7:16": [
+        "καῦμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁδηγέω",
+    "transliteration": "hodēgeō",
+    "default_english": "guide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:17"
+    ],
+    "source_forms": {
+      "Re 7:17": [
+        "ὁδηγήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δάκρυον",
+    "transliteration": "dakryon",
+    "default_english": "tear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Re 7:17"
+    ],
+    "source_forms": {
+      "Re 7:17": [
+        "δάκρυον"
       ]
     }
   }
