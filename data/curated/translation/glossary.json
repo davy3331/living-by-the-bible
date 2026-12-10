@@ -1155,7 +1155,9 @@
       "Heb 9:16-17",
       "Gal 3:15",
       "Gal 3:17",
-      "Gal 4:24"
+      "Gal 4:24",
+      "Heb 9:16",
+      "Heb 9:17"
     ],
     "status": "draft",
     "source_forms": {
@@ -1173,6 +1175,12 @@
       ],
       "Gal 4:24": [
         "διαθῆκαι"
+      ],
+      "Heb 9:16": [
+        "διαθήκη"
+      ],
+      "Heb 9:17": [
+        "διαθήκη"
       ]
     }
   },
@@ -3163,14 +3171,40 @@
     "lemma": "ὀμνύω",
     "transliteration": "omnyo",
     "default_english": "swear an oath",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "swear",
+        "condition": "When the person sworn by or the content of the oath follows (swear by, swear that)."
+      }
+    ],
     "reason": "Distinguish an oath from offensive speech.",
     "source_examples": [
-      "Mt 5:34-36"
+      "Mt 5:34-36",
+      "Heb 3:11",
+      "Heb 3:18",
+      "Heb 6:13",
+      "Heb 6:16",
+      "Heb 7:21"
     ],
     "source_forms": {
       "Mt 5:34-36": [
         "ομοσαι"
+      ],
+      "Heb 3:11": [
+        "ὤμοσα"
+      ],
+      "Heb 3:18": [
+        "ὤμοσεν"
+      ],
+      "Heb 6:13": [
+        "ὤμοσεν",
+        "ὀμόσαι"
+      ],
+      "Heb 6:16": [
+        "ὀμνύουσιν"
+      ],
+      "Heb 7:21": [
+        "Ὤμοσεν"
       ]
     }
   },
@@ -7033,16 +7067,24 @@
       {
         "english": "look after",
         "condition": "When the context emphasizes care beyond visiting."
+      },
+      {
+        "english": "care for",
+        "condition": "When God is the subject and the object is a human being (Hebrews 2:6)."
       }
     ],
     "reason": "Keep the action toward the sick explicit.",
     "source_examples": [
-      "Mt 25:36"
+      "Mt 25:36",
+      "Heb 2:6"
     ],
     "source_forms": {
       "Mt 25:36": [
         "επεσκεψασθε",
         "ἐπεσκέψασθέ"
+      ],
+      "Heb 2:6": [
+        "ἐπισκέπτῃ"
       ]
     }
   },
@@ -8663,14 +8705,27 @@
     "lemma": "μετέχω",
     "transliteration": "metecho",
     "default_english": "take part",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "partake of",
+        "condition": "When the object is food or drink, or the shared human nature (Hebrews 2:14, 5:13)."
+      }
+    ],
     "reason": "Keep the participation distinct from the act of giving thanks.",
     "source_examples": [
-      "1Co 10:30"
+      "1Co 10:30",
+      "Heb 2:14",
+      "Heb 5:13"
     ],
     "source_forms": {
       "1Co 10:30": [
         "μετεχω"
+      ],
+      "Heb 2:14": [
+        "μετέσχεν"
+      ],
+      "Heb 5:13": [
+        "μετέχων"
       ]
     }
   },
@@ -10471,14 +10526,23 @@
     "lemma": "ἀνατέλλω",
     "transliteration": "anatellō",
     "default_english": "make rise",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rise",
+        "condition": "When the verb is intransitive (a person or a light rises, Hebrews 7:14)."
+      }
+    ],
     "reason": "God causes his sun to rise over both groups.",
     "source_examples": [
-      "Mt 5:45"
+      "Mt 5:45",
+      "Heb 7:14"
     ],
     "source_forms": {
       "Mt 5:45": [
         "ἀνατέλλει"
+      ],
+      "Heb 7:14": [
+        "ἀνατέταλκεν"
       ]
     }
   },
@@ -10665,14 +10729,23 @@
     "lemma": "ἀπαγγέλλω",
     "transliteration": "apangellō",
     "default_english": "report",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "proclaim",
+        "condition": "When the speaker declares the name or the deeds of God to others."
+      }
+    ],
     "reason": "Report of the prisoners' location.",
     "source_examples": [
-      "Ac 5:25"
+      "Ac 5:25",
+      "Heb 2:12"
     ],
     "source_forms": {
       "Ac 5:25": [
         "ἀπήγγειλεν"
+      ],
+      "Heb 2:12": [
+        "Ἀπαγγελῶ"
       ]
     }
   },
@@ -11577,7 +11650,9 @@
     "reason": "The question contrasts it with God's faithfulness.",
     "source_examples": [
       "Ro 3:3",
-      "1Tim 1:13"
+      "1Tim 1:13",
+      "Heb 3:12",
+      "Heb 3:19"
     ],
     "source_forms": {
       "Ro 3:3": [
@@ -11585,6 +11660,12 @@
       ],
       "1Tim 1:13": [
         "ἀπιστίᾳ"
+      ],
+      "Heb 3:12": [
+        "ἀπιστίας"
+      ],
+      "Heb 3:19": [
+        "ἀπιστίαν"
       ]
     }
   },
@@ -12904,13 +12985,22 @@
     "lemma": "τύπος",
     "transliteration": "typos",
     "default_english": "example",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pattern",
+        "condition": "When it is a model that something must be made after (Hebrews 8:5)."
+      }
+    ],
     "reason": "The writers offer themselves as something the readers can imitate.",
     "source_examples": [
-      "2Th 3:9"
+      "2Th 3:9",
+      "Heb 8:5"
     ],
     "source_forms": {
       "2Th 3:9": [
+        "τύπον"
+      ],
+      "Heb 8:5": [
         "τύπον"
       ]
     }
@@ -13715,13 +13805,17 @@
     "reason": "Jealousy is listed among the works of the flesh.",
     "source_examples": [
       "Gal 5:20",
-      "Php 3:6"
+      "Php 3:6",
+      "Heb 10:27"
     ],
     "source_forms": {
       "Gal 5:20": [
         "ζῆλος"
       ],
       "Php 3:6": [
+        "ζῆλος"
+      ],
+      "Heb 10:27": [
         "ζῆλος"
       ]
     }
@@ -18443,11 +18537,17 @@
     "lemma": "πρόθεσις",
     "transliteration": "prothesis",
     "default_english": "purpose",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "presentation",
+        "condition": "In ἡ πρόθεσις τῶν ἄρτων, the loaves set out before God (Hebrews 9:2)."
+      }
+    ],
     "reason": "A plan or intention.",
     "source_examples": [
       "2Tim 1:9",
-      "2Tim 3:10"
+      "2Tim 3:10",
+      "Heb 9:2"
     ],
     "source_forms": {
       "2Tim 1:9": [
@@ -18455,6 +18555,9 @@
       ],
       "2Tim 3:10": [
         "προθέσει"
+      ],
+      "Heb 9:2": [
+        "πρόθεσις"
       ]
     }
   },
@@ -20444,14 +20547,23 @@
     "lemma": "κωλύω",
     "transliteration": "kōlyō",
     "default_english": "forbid",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "prevent",
+        "condition": "When a circumstance, not a person, stops an action (Hebrews 7:23)."
+      }
+    ],
     "reason": "To hinder or prevent.",
     "source_examples": [
-      "1Tim 4:3"
+      "1Tim 4:3",
+      "Heb 7:23"
     ],
     "source_forms": {
       "1Tim 4:3": [
         "κωλυόντων"
+      ],
+      "Heb 7:23": [
+        "κωλύεσθαι"
       ]
     }
   },
@@ -20616,14 +20728,31 @@
     "lemma": "ἀσθένεια",
     "transliteration": "astheneia",
     "default_english": "sickness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "weakness",
+        "condition": "When the context is human frailty, not illness."
+      }
+    ],
     "reason": "Related to ἀσθενέω (be sick).",
     "source_examples": [
-      "1Tim 5:23"
+      "1Tim 5:23",
+      "Heb 4:15",
+      "Heb 5:2",
+      "Heb 7:28"
     ],
     "source_forms": {
       "1Tim 5:23": [
         "ἀσθενείας"
+      ],
+      "Heb 4:15": [
+        "ἀσθενείαις"
+      ],
+      "Heb 5:2": [
+        "ἀσθένειαν"
+      ],
+      "Heb 7:28": [
+        "ἀσθένειαν"
       ]
     }
   },
@@ -20868,11 +20997,17 @@
     "lemma": "κτίσις",
     "transliteration": "ktisis",
     "default_english": "creation",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "creature",
+        "condition": "When it names a single created being (Hebrews 4:13)."
+      }
+    ],
     "reason": "Related to κτίζω (create).",
     "source_examples": [
       "Col 1:15",
-      "Col 1:23"
+      "Col 1:23",
+      "Heb 4:13"
     ],
     "source_forms": {
       "Col 1:15": [
@@ -20880,6 +21015,9 @@
       ],
       "Col 1:23": [
         "κτίσει"
+      ],
+      "Heb 4:13": [
+        "κτίσις"
       ]
     }
   },
@@ -21364,14 +21502,31 @@
     "lemma": "ἐπιτελέω",
     "transliteration": "epiteleō",
     "default_english": "bring to completion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "perform",
+        "condition": "When the object is a religious service (Hebrews 9:6)."
+      },
+      {
+        "english": "complete",
+        "condition": "When the object is a building or a structure to be finished (Hebrews 8:5)."
+      }
+    ],
     "reason": "Keep distinct from τελέω (complete).",
     "source_examples": [
-      "Php 1:6"
+      "Php 1:6",
+      "Heb 9:6",
+      "Heb 8:5"
     ],
     "source_forms": {
       "Php 1:6": [
         "ἐπιτελέσει"
+      ],
+      "Heb 9:6": [
+        "ἐπιτελοῦντες"
+      ],
+      "Heb 8:5": [
+        "ἐπιτελεῖν"
       ]
     }
   },
@@ -23975,14 +24130,23 @@
     "lemma": "ἀντίτυπος",
     "transliteration": "antitypos",
     "default_english": "antitype",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "copy",
+        "condition": "For the neuter plural noun that names earthly copies of heavenly realities (Hebrews 9:24)."
+      }
+    ],
     "reason": "What corresponds to a type; a note gives the meaning.",
     "source_examples": [
-      "1Pe 3:21"
+      "1Pe 3:21",
+      "Heb 9:24"
     ],
     "source_forms": {
       "1Pe 3:21": [
         "ἀντίτυπον"
+      ],
+      "Heb 9:24": [
+        "ἀντίτυπα"
       ]
     }
   },
@@ -24551,11 +24715,19 @@
     "alternatives": [],
     "reason": "Related to εὐδοκία (good pleasure).",
     "source_examples": [
-      "Gal 1:15"
+      "Gal 1:15",
+      "Heb 10:6",
+      "Heb 10:38"
     ],
     "source_forms": {
       "Gal 1:15": [
         "εὐδόκησεν"
+      ],
+      "Heb 10:6": [
+        "εὐδόκησας"
+      ],
+      "Heb 10:38": [
+        "εὐδοκεῖ"
       ]
     }
   },
@@ -24894,11 +25066,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Gal 2:12"
+      "Gal 2:12",
+      "Heb 10:38"
     ],
     "source_forms": {
       "Gal 2:12": [
         "ὑπέστελλεν"
+      ],
+      "Heb 10:38": [
+        "ὑποστείληται"
       ]
     }
   },
@@ -25195,11 +25371,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Gal 3:10"
+      "Gal 3:10",
+      "Heb 8:9"
     ],
     "source_forms": {
       "Gal 3:10": [
         "ἐμμένει"
+      ],
+      "Heb 8:9": [
+        "ἐνέμειναν"
       ]
     }
   },
@@ -26210,14 +26390,23 @@
     "lemma": "πηλίκος",
     "transliteration": "pēlikos",
     "default_english": "how large",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "how great",
+        "condition": "When it describes the rank or importance of a person (Hebrews 7:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gal 6:11"
+      "Gal 6:11",
+      "Heb 7:4"
     ],
     "source_forms": {
       "Gal 6:11": [
         "πηλίκοις"
+      ],
+      "Heb 7:4": [
+        "πηλίκος"
       ]
     }
   },
@@ -26785,14 +26974,23 @@
     "lemma": "κραυγή",
     "transliteration": "kraugē",
     "default_english": "shouting",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "crying",
+        "condition": "When it is a cry of pain or of prayer (Hebrews 5:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Eph 4:31"
+      "Eph 4:31",
+      "Heb 5:7"
     ],
     "source_forms": {
       "Eph 4:31": [
         "κραυγὴ"
+      ],
+      "Heb 5:7": [
+        "κραυγῆς"
       ]
     }
   },
@@ -27614,14 +27812,23 @@
     "lemma": "θεμελιόω",
     "transliteration": "themelioō",
     "default_english": "establish",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lay the foundation",
+        "condition": "When the object is the earth or a building, not a person (Hebrews 1:10)."
+      }
+    ],
     "reason": "Literally lay a foundation.",
     "source_examples": [
-      "Eph 3:17"
+      "Eph 3:17",
+      "Heb 1:10"
     ],
     "source_forms": {
       "Eph 3:17": [
         "τεθεμελιωμένοι"
+      ],
+      "Heb 1:10": [
+        "ἐθεμελίωσας"
       ]
     }
   },
@@ -27868,5 +28075,4541 @@
         "ἀνοίξει"
       ]
     }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολυμερῶς",
+    "transliteration": "polymerōs",
+    "default_english": "in many parts",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:1"
+    ],
+    "source_forms": {
+      "Heb 1:1": [
+        "Πολυμερῶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολυτρόπως",
+    "transliteration": "polytropōs",
+    "default_english": "in many ways",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:1"
+    ],
+    "source_forms": {
+      "Heb 1:1": [
+        "πολυτρόπως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαύγασμα",
+    "transliteration": "apaugasma",
+    "default_english": "radiance",
+    "alternatives": [],
+    "reason": "Light that shines out from a source.",
+    "source_examples": [
+      "Heb 1:3"
+    ],
+    "source_forms": {
+      "Heb 1:3": [
+        "ἀπαύγασμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαρακτήρ",
+    "transliteration": "charaktēr",
+    "default_english": "exact imprint",
+    "alternatives": [],
+    "reason": "The mark that a seal or stamp makes.",
+    "source_examples": [
+      "Heb 1:3"
+    ],
+    "source_forms": {
+      "Heb 1:3": [
+        "χαρακτὴρ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόστασις",
+    "transliteration": "hypostasis",
+    "default_english": "being",
+    "alternatives": [
+      {
+        "english": "confidence",
+        "condition": "When it names a firm attitude that a person holds (Hebrews 3:14)."
+      }
+    ],
+    "reason": "The real nature of something.",
+    "source_examples": [
+      "Heb 1:3"
+    ],
+    "source_forms": {
+      "Heb 1:3": [
+        "ὑποστάσεως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθαρισμός",
+    "transliteration": "katharismos",
+    "default_english": "purification",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:3"
+    ],
+    "source_forms": {
+      "Heb 1:3": [
+        "καθαρισμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεγαλωσύνη",
+    "transliteration": "megalōsynē",
+    "default_english": "Majesty",
+    "alternatives": [
+      {
+        "english": "majesty",
+        "condition": "When it is an attribute, not a name for God."
+      }
+    ],
+    "reason": "Here a reverent name for God.",
+    "source_examples": [
+      "Heb 1:3"
+    ],
+    "source_forms": {
+      "Heb 1:3": [
+        "μεγαλωσύνης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρείττων",
+    "transliteration": "kreittōn",
+    "default_english": "better",
+    "alternatives": [
+      {
+        "english": "superior",
+        "condition": "When a person is compared in rank with others (Hebrews 1:4)."
+      },
+      {
+        "english": "greater",
+        "condition": "When the comparison is between the one who blesses and the one blessed (Hebrews 7:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:9",
+      "Heb 7:19",
+      "Heb 7:22"
+    ],
+    "source_forms": {
+      "Heb 6:9": [
+        "κρείσσονα"
+      ],
+      "Heb 7:19": [
+        "κρείττονος"
+      ],
+      "Heb 7:22": [
+        "κρείττονος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διάφορος",
+    "transliteration": "diaphoros",
+    "default_english": "excellent",
+    "alternatives": [],
+    "reason": "Comparative: more excellent.",
+    "source_examples": [
+      "Heb 1:4"
+    ],
+    "source_forms": {
+      "Heb 1:4": [
+        "διαφορώτερον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκουμένη",
+    "transliteration": "oikoumenē",
+    "default_english": "inhabited world",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:6",
+      "Heb 2:5"
+    ],
+    "source_forms": {
+      "Heb 1:6": [
+        "οἰκουμένην"
+      ],
+      "Heb 2:5": [
+        "οἰκουμένην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φλόξ",
+    "transliteration": "phlox",
+    "default_english": "flame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:7"
+    ],
+    "source_forms": {
+      "Heb 1:7": [
+        "φλόγα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥάβδος",
+    "transliteration": "rhabdos",
+    "default_english": "staff",
+    "alternatives": [
+      {
+        "english": "scepter",
+        "condition": "When it is the staff of a king."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:8"
+    ],
+    "source_forms": {
+      "Heb 1:8": [
+        "ῥάβδος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐθύτης",
+    "transliteration": "euthytēs",
+    "default_english": "uprightness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:8"
+    ],
+    "source_forms": {
+      "Heb 1:8": [
+        "εὐθύτητος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρίω",
+    "transliteration": "chriō",
+    "default_english": "anoint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:9"
+    ],
+    "source_forms": {
+      "Heb 1:9": [
+        "ἔχρισέν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέτοχος",
+    "transliteration": "metochos",
+    "default_english": "sharer",
+    "alternatives": [
+      {
+        "english": "companion",
+        "condition": "When it names the fellows of a king (Hebrews 1:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:1",
+      "Heb 3:14",
+      "Heb 6:4"
+    ],
+    "source_forms": {
+      "Heb 3:1": [
+        "μέτοχοι"
+      ],
+      "Heb 3:14": [
+        "μέτοχοι"
+      ],
+      "Heb 6:4": [
+        "μετόχους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παλαιόω",
+    "transliteration": "palaioō",
+    "default_english": "grow old",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:11"
+    ],
+    "source_forms": {
+      "Heb 1:11": [
+        "παλαιωθήσονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιβόλαιον",
+    "transliteration": "peribolaion",
+    "default_english": "cloak",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:12"
+    ],
+    "source_forms": {
+      "Heb 1:12": [
+        "περιβόλαιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑλίσσω",
+    "transliteration": "helissō",
+    "default_english": "roll up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:12"
+    ],
+    "source_forms": {
+      "Heb 1:12": [
+        "ἑλίξεις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκλείπω",
+    "transliteration": "ekleipō",
+    "default_english": "come to an end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:12"
+    ],
+    "source_forms": {
+      "Heb 1:12": [
+        "ἐκλείψουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λειτουργικός",
+    "transliteration": "leitourgikos",
+    "default_english": "ministering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 1:14"
+    ],
+    "source_forms": {
+      "Heb 1:14": [
+        "λειτουργικὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραρρέω",
+    "transliteration": "pararreō",
+    "default_english": "drift away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:1"
+    ],
+    "source_forms": {
+      "Heb 2:1": [
+        "παραρυῶμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βέβαιος",
+    "transliteration": "bebaios",
+    "default_english": "firm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:2",
+      "Heb 3:14",
+      "Heb 6:19"
+    ],
+    "source_forms": {
+      "Heb 2:2": [
+        "βέβαιος"
+      ],
+      "Heb 3:14": [
+        "βεβαίαν"
+      ],
+      "Heb 6:19": [
+        "βεβαίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρακοή",
+    "transliteration": "parakoē",
+    "default_english": "disobedience",
+    "alternatives": [],
+    "reason": "Literally failure to listen.",
+    "source_examples": [
+      "Heb 2:2"
+    ],
+    "source_forms": {
+      "Heb 2:2": [
+        "παρακοὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μισθαποδοσία",
+    "transliteration": "misthapodosia",
+    "default_english": "repayment",
+    "alternatives": [
+      {
+        "english": "penalty",
+        "condition": "When the repayment is a punishment (Hebrews 2:2)."
+      },
+      {
+        "english": "reward",
+        "condition": "When the repayment is good."
+      }
+    ],
+    "reason": "Payment of what is due, as a penalty or as a reward.",
+    "source_examples": [
+      "Heb 2:2",
+      "Heb 10:35"
+    ],
+    "source_forms": {
+      "Heb 2:2": [
+        "μισθαποδοσίαν"
+      ],
+      "Heb 10:35": [
+        "μισθαποδοσίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκφεύγω",
+    "transliteration": "ekpheugō",
+    "default_english": "escape",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:3"
+    ],
+    "source_forms": {
+      "Heb 2:3": [
+        "ἐκφευξόμεθα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμελέω",
+    "transliteration": "ameleō",
+    "default_english": "neglect",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:3"
+    ],
+    "source_forms": {
+      "Heb 2:3": [
+        "ἀμελήσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βεβαιόω",
+    "transliteration": "bebaioō",
+    "default_english": "confirm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:3"
+    ],
+    "source_forms": {
+      "Heb 2:3": [
+        "ἐβεβαιώθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνεπιμαρτυρέω",
+    "transliteration": "synepimartyreō",
+    "default_english": "testify with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:4"
+    ],
+    "source_forms": {
+      "Heb 2:4": [
+        "συνεπιμαρτυροῦντος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποικίλος",
+    "transliteration": "poikilos",
+    "default_english": "various",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:4"
+    ],
+    "source_forms": {
+      "Heb 2:4": [
+        "ποικίλαις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μερισμός",
+    "transliteration": "merismos",
+    "default_english": "distribution",
+    "alternatives": [
+      {
+        "english": "division",
+        "condition": "When it means a cut that separates (Hebrews 4:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:4"
+    ],
+    "source_forms": {
+      "Heb 2:4": [
+        "μερισμοῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλαττόω",
+    "transliteration": "elattoō",
+    "default_english": "make lower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:7",
+      "Heb 2:9"
+    ],
+    "source_forms": {
+      "Heb 2:7": [
+        "ἠλάττωσας"
+      ],
+      "Heb 2:9": [
+        "ἠλαττωμένον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρέπω",
+    "transliteration": "prepō",
+    "default_english": "be fitting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:10",
+      "Heb 7:26"
+    ],
+    "source_forms": {
+      "Heb 2:10": [
+        "Ἔπρεπεν"
+      ],
+      "Heb 7:26": [
+        "ἔπρεπεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑμνέω",
+    "transliteration": "hymneō",
+    "default_english": "sing hymns",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:12"
+    ],
+    "source_forms": {
+      "Heb 2:12": [
+        "ὑμνήσω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαλλάσσω",
+    "transliteration": "apallassō",
+    "default_english": "set free",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:15"
+    ],
+    "source_forms": {
+      "Heb 2:15": [
+        "ἀπαλλάξῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιλαμβάνομαι",
+    "transliteration": "epilambanomai",
+    "default_english": "take hold of",
+    "alternatives": [
+      {
+        "english": "help",
+        "condition": "When the subject takes hold of people to help them (Hebrews 2:16)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:16"
+    ],
+    "source_forms": {
+      "Heb 2:16": [
+        "ἐπιλαμβάνεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλεήμων",
+    "transliteration": "eleēmōn",
+    "default_english": "merciful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:17"
+    ],
+    "source_forms": {
+      "Heb 2:17": [
+        "ἐλεήμων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱλάσκομαι",
+    "transliteration": "hilaskomai",
+    "default_english": "make atonement for",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:17"
+    ],
+    "source_forms": {
+      "Heb 2:17": [
+        "ἱλάσκεσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βοηθέω",
+    "transliteration": "boētheō",
+    "default_english": "help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:18"
+    ],
+    "source_forms": {
+      "Heb 2:18": [
+        "βοηθῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατανοέω",
+    "transliteration": "katanoeō",
+    "default_english": "consider",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:1"
+    ],
+    "source_forms": {
+      "Heb 3:1": [
+        "κατανοήσατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασκευάζω",
+    "transliteration": "kataskeuazō",
+    "default_english": "build",
+    "alternatives": [
+      {
+        "english": "prepare",
+        "condition": "When a tent or a room is set up and furnished with its objects (Hebrews 9:2, 9:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:3",
+      "Heb 3:4",
+      "Heb 9:2",
+      "Heb 9:6"
+    ],
+    "source_forms": {
+      "Heb 3:3": [
+        "κατασκευάσας"
+      ],
+      "Heb 3:4": [
+        "κατασκευάζεται",
+        "κατασκευάσας"
+      ],
+      "Heb 9:2": [
+        "κατεσκευάσθη"
+      ],
+      "Heb 9:6": [
+        "κατεσκευασμένων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεράπων",
+    "transliteration": "therapōn",
+    "default_english": "servant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:5"
+    ],
+    "source_forms": {
+      "Heb 3:5": [
+        "θεράπων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατέχω",
+    "transliteration": "katechō",
+    "default_english": "hold firmly",
+    "alternatives": [
+      {
+        "english": "hold",
+        "condition": "When an adjective that describes the object follows (hold ... firm)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:6"
+    ],
+    "source_forms": {
+      "Heb 3:6": [
+        "κατάσχωμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκληρύνω",
+    "transliteration": "sklērynō",
+    "default_english": "harden",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:8",
+      "Heb 3:13"
+    ],
+    "source_forms": {
+      "Heb 3:8": [
+        "σκληρύνητε"
+      ],
+      "Heb 3:13": [
+        "σκληρυνθῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραπικρασμός",
+    "transliteration": "parapikrasmos",
+    "default_english": "rebellion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:8",
+      "Heb 3:15"
+    ],
+    "source_forms": {
+      "Heb 3:8": [
+        "παραπικρασμῷ"
+      ],
+      "Heb 3:15": [
+        "παραπικρασμῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δοκιμασία",
+    "transliteration": "dokimasia",
+    "default_english": "putting to the proof",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:9"
+    ],
+    "source_forms": {
+      "Heb 3:9": [
+        "δοκιμασίᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσοχθίζω",
+    "transliteration": "prosochthizō",
+    "default_english": "be angry with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:10",
+      "Heb 3:17"
+    ],
+    "source_forms": {
+      "Heb 3:10": [
+        "προσώχθισα"
+      ],
+      "Heb 3:17": [
+        "προσώχθισεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάπαυσις",
+    "transliteration": "katapausis",
+    "default_english": "rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:11",
+      "Heb 4:1"
+    ],
+    "source_forms": {
+      "Heb 3:11": [
+        "κατάπαυσίν"
+      ],
+      "Heb 4:1": [
+        "κατάπαυσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπάτη",
+    "transliteration": "apatē",
+    "default_english": "deceitfulness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:13"
+    ],
+    "source_forms": {
+      "Heb 3:13": [
+        "ἀπάτῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραπικραίνω",
+    "transliteration": "parapikrainō",
+    "default_english": "rebel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:16"
+    ],
+    "source_forms": {
+      "Heb 3:16": [
+        "παρεπίκραναν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κῶλον",
+    "transliteration": "kōlon",
+    "default_english": "corpse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 3:17"
+    ],
+    "source_forms": {
+      "Heb 3:17": [
+        "κῶλα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑστερέω",
+    "transliteration": "hystereō",
+    "default_english": "fall short",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:1"
+    ],
+    "source_forms": {
+      "Heb 4:1": [
+        "ὑστερηκέναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκεράννυμι",
+    "transliteration": "synkerannymi",
+    "default_english": "unite",
+    "alternatives": [],
+    "reason": "Literally mix together.",
+    "source_examples": [
+      "Heb 4:2"
+    ],
+    "source_forms": {
+      "Heb 4:2": [
+        "συγκεκερασμένους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταπαύω",
+    "transliteration": "katapauō",
+    "default_english": "rest",
+    "alternatives": [
+      {
+        "english": "give rest",
+        "condition": "When the verb is transitive and has an object (Hebrews 4:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:4",
+      "Heb 4:10"
+    ],
+    "source_forms": {
+      "Heb 4:4": [
+        "κατέπαυσεν"
+      ],
+      "Heb 4:10": [
+        "κατέπαυσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπολείπω",
+    "transliteration": "apoleipō",
+    "default_english": "remain",
+    "alternatives": [
+      {
+        "english": "leave behind",
+        "condition": "For the active voice."
+      }
+    ],
+    "reason": "Passive: be left, remain.",
+    "source_examples": [
+      "Heb 4:6",
+      "Heb 4:9"
+    ],
+    "source_forms": {
+      "Heb 4:6": [
+        "ἀπολείπεται"
+      ],
+      "Heb 4:9": [
+        "ἀπολείπεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σαββατισμός",
+    "transliteration": "sabbatismos",
+    "default_english": "Sabbath rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:9"
+    ],
+    "source_forms": {
+      "Heb 4:9": [
+        "σαββατισμὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόδειγμα",
+    "transliteration": "hypodeigma",
+    "default_english": "example",
+    "alternatives": [
+      {
+        "english": "copy",
+        "condition": "When it is an earthly copy of a heavenly original (Hebrews 8:5, 9:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:11",
+      "Heb 8:5",
+      "Heb 9:23"
+    ],
+    "source_forms": {
+      "Heb 4:11": [
+        "ὑποδείγματι"
+      ],
+      "Heb 8:5": [
+        "ὑποδείγματι"
+      ],
+      "Heb 9:23": [
+        "ὑποδείγματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνεργής",
+    "transliteration": "energēs",
+    "default_english": "active",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "ἐνεργὴς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δίστομος",
+    "transliteration": "distomos",
+    "default_english": "two-edged",
+    "alternatives": [],
+    "reason": "Literally two-mouthed.",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "δίστομον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διϊκνέομαι",
+    "transliteration": "diikneomai",
+    "default_english": "pierce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "διϊκνούμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁρμός",
+    "transliteration": "harmos",
+    "default_english": "joint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "ἁρμῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μυελός",
+    "transliteration": "myelos",
+    "default_english": "marrow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "μυελῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κριτικός",
+    "transliteration": "kritikos",
+    "default_english": "able to judge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "κριτικὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνθύμησις",
+    "transliteration": "enthymēsis",
+    "default_english": "thought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:12"
+    ],
+    "source_forms": {
+      "Heb 4:12": [
+        "ἐνθυμήσεων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφανής",
+    "transliteration": "aphanēs",
+    "default_english": "hidden",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:13"
+    ],
+    "source_forms": {
+      "Heb 4:13": [
+        "ἀφανὴς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τραχηλίζω",
+    "transliteration": "trachēlizō",
+    "default_english": "lay bare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:13"
+    ],
+    "source_forms": {
+      "Heb 4:13": [
+        "τετραχηλισμένα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπαθέω",
+    "transliteration": "sympatheō",
+    "default_english": "sympathize",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:15"
+    ],
+    "source_forms": {
+      "Heb 4:15": [
+        "συμπαθῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμοιότης",
+    "transliteration": "homoiotēs",
+    "default_english": "likeness",
+    "alternatives": [
+      {
+        "english": "same way",
+        "condition": "In καθʼ ὁμοιότητα (“in the same way”, Hebrews 4:15)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:15"
+    ],
+    "source_forms": {
+      "Heb 7:15": [
+        "ὁμοιότητα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὔκαιρος",
+    "transliteration": "eukairos",
+    "default_english": "at the right time",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:16"
+    ],
+    "source_forms": {
+      "Heb 4:16": [
+        "εὔκαιρον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βοήθεια",
+    "transliteration": "boētheia",
+    "default_english": "help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:16"
+    ],
+    "source_forms": {
+      "Heb 4:16": [
+        "βοήθειαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετριοπαθέω",
+    "transliteration": "metriopatheō",
+    "default_english": "deal gently",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:2"
+    ],
+    "source_forms": {
+      "Heb 5:2": [
+        "μετριοπαθεῖν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περίκειμαι",
+    "transliteration": "perikeimai",
+    "default_english": "be surrounded",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:2"
+    ],
+    "source_forms": {
+      "Heb 5:2": [
+        "περίκειται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱκετηρία",
+    "transliteration": "hiketēria",
+    "default_english": "plea",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:7"
+    ],
+    "source_forms": {
+      "Heb 5:7": [
+        "ἱκετηρίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐλάβεια",
+    "transliteration": "eulabeia",
+    "default_english": "reverence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:7"
+    ],
+    "source_forms": {
+      "Heb 5:7": [
+        "εὐλαβείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰσακούω",
+    "transliteration": "eisakouō",
+    "default_english": "hear",
+    "alternatives": [],
+    "reason": "Of a prayer that is heard and answered.",
+    "source_examples": [
+      "Heb 5:7"
+    ],
+    "source_forms": {
+      "Heb 5:7": [
+        "εἰσακουσθεὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἴτιος",
+    "transliteration": "aitios",
+    "default_english": "source",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:9"
+    ],
+    "source_forms": {
+      "Heb 5:9": [
+        "αἴτιος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσαγορεύω",
+    "transliteration": "prosagoreuō",
+    "default_english": "designate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:10"
+    ],
+    "source_forms": {
+      "Heb 5:10": [
+        "προσαγορευθεὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τάξις",
+    "transliteration": "taxis",
+    "default_english": "order",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:6",
+      "Heb 5:10",
+      "Heb 7:11"
+    ],
+    "source_forms": {
+      "Heb 5:6": [
+        "τάξιν"
+      ],
+      "Heb 5:10": [
+        "τάξιν"
+      ],
+      "Heb 7:11": [
+        "τάξιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δυσερμήνευτος",
+    "transliteration": "dysermēneutos",
+    "default_english": "hard to explain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:11"
+    ],
+    "source_forms": {
+      "Heb 5:11": [
+        "δυσερμήνευτος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νωθρός",
+    "transliteration": "nōthros",
+    "default_english": "sluggish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:11",
+      "Heb 6:12"
+    ],
+    "source_forms": {
+      "Heb 5:11": [
+        "νωθροὶ"
+      ],
+      "Heb 6:12": [
+        "νωθροὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λόγιον",
+    "transliteration": "logion",
+    "default_english": "oracle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:12"
+    ],
+    "source_forms": {
+      "Heb 5:12": [
+        "λογίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στερεός",
+    "transliteration": "stereos",
+    "default_english": "solid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:12",
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:12": [
+        "στερεᾶς"
+      ],
+      "Heb 5:14": [
+        "στερεὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τροφή",
+    "transliteration": "trophē",
+    "default_english": "food",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:12",
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:12": [
+        "τροφῆς"
+      ],
+      "Heb 5:14": [
+        "τροφή"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄπειρος",
+    "transliteration": "apeiros",
+    "default_english": "unskilled",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:13"
+    ],
+    "source_forms": {
+      "Heb 5:13": [
+        "ἄπειρος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἕξις",
+    "transliteration": "hexis",
+    "default_english": "practice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:14": [
+        "ἕξιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰσθητήριον",
+    "transliteration": "aisthētērion",
+    "default_english": "sense",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:14": [
+        "αἰσθητήρια"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γυμνάζω",
+    "transliteration": "gymnazō",
+    "default_english": "train",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:14": [
+        "γεγυμνασμένα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διάκρισις",
+    "transliteration": "diakrisis",
+    "default_english": "distinguishing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:14"
+    ],
+    "source_forms": {
+      "Heb 5:14": [
+        "διάκρισιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τελειότης",
+    "transliteration": "teleiotēs",
+    "default_english": "maturity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:1"
+    ],
+    "source_forms": {
+      "Heb 6:1": [
+        "τελειότητα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαπτισμός",
+    "transliteration": "baptismos",
+    "default_english": "washing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:2"
+    ],
+    "source_forms": {
+      "Heb 6:2": [
+        "βαπτισμῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίθεσις",
+    "transliteration": "epithesis",
+    "default_english": "laying on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:2"
+    ],
+    "source_forms": {
+      "Heb 6:2": [
+        "ἐπιθέσεώς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιτρέπω",
+    "transliteration": "epitrepō",
+    "default_english": "permit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:3"
+    ],
+    "source_forms": {
+      "Heb 6:3": [
+        "ἐπιτρέπῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γεύομαι",
+    "transliteration": "geuomai",
+    "default_english": "taste",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 2:9",
+      "Heb 6:4",
+      "Heb 6:5"
+    ],
+    "source_forms": {
+      "Heb 2:9": [
+        "γεύσηται"
+      ],
+      "Heb 6:4": [
+        "γευσαμένους"
+      ],
+      "Heb 6:5": [
+        "γευσαμένους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραπίπτω",
+    "transliteration": "parapiptō",
+    "default_english": "fall away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:6"
+    ],
+    "source_forms": {
+      "Heb 6:6": [
+        "παραπεσόντας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνακαινίζω",
+    "transliteration": "anakainizō",
+    "default_english": "renew",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:6"
+    ],
+    "source_forms": {
+      "Heb 6:6": [
+        "ἀνακαινίζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνασταυρόω",
+    "transliteration": "anastauroō",
+    "default_english": "crucify again",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:6"
+    ],
+    "source_forms": {
+      "Heb 6:6": [
+        "ἀνασταυροῦντας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραδειγματίζω",
+    "transliteration": "paradeigmatizō",
+    "default_english": "put to open shame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:6"
+    ],
+    "source_forms": {
+      "Heb 6:6": [
+        "παραδειγματίζοντας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑετός",
+    "transliteration": "hyetos",
+    "default_english": "rain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:7"
+    ],
+    "source_forms": {
+      "Heb 6:7": [
+        "ὑετόν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βοτάνη",
+    "transliteration": "botanē",
+    "default_english": "vegetation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:7"
+    ],
+    "source_forms": {
+      "Heb 6:7": [
+        "βοτάνην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὔθετος",
+    "transliteration": "euthetos",
+    "default_english": "useful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:7"
+    ],
+    "source_forms": {
+      "Heb 6:7": [
+        "εὔθετον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γεωργέω",
+    "transliteration": "geōrgeō",
+    "default_english": "cultivate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:7"
+    ],
+    "source_forms": {
+      "Heb 6:7": [
+        "γεωργεῖται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄκανθα",
+    "transliteration": "akantha",
+    "default_english": "thorn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:8"
+    ],
+    "source_forms": {
+      "Heb 6:8": [
+        "ἀκάνθας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρίβολος",
+    "transliteration": "tribolos",
+    "default_english": "thistle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:8"
+    ],
+    "source_forms": {
+      "Heb 6:8": [
+        "τριβόλους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδόκιμος",
+    "transliteration": "adokimos",
+    "default_english": "worthless",
+    "alternatives": [],
+    "reason": "Not approved after testing.",
+    "source_examples": [
+      "Heb 6:8"
+    ],
+    "source_forms": {
+      "Heb 6:8": [
+        "ἀδόκιμος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καῦσις",
+    "transliteration": "kausis",
+    "default_english": "burning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:8"
+    ],
+    "source_forms": {
+      "Heb 6:8": [
+        "καῦσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιλανθάνομαι",
+    "transliteration": "epilanthanomai",
+    "default_english": "forget",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:10"
+    ],
+    "source_forms": {
+      "Heb 6:10": [
+        "ἐπιλαθέσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνδείκνυμι",
+    "transliteration": "endeiknymi",
+    "default_english": "show",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:10",
+      "Heb 6:11"
+    ],
+    "source_forms": {
+      "Heb 6:10": [
+        "ἐνεδείξασθε"
+      ],
+      "Heb 6:11": [
+        "ἐνδείκνυσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπουδή",
+    "transliteration": "spoudē",
+    "default_english": "eagerness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:11"
+    ],
+    "source_forms": {
+      "Heb 6:11": [
+        "σπουδὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιτυγχάνω",
+    "transliteration": "epitynchanō",
+    "default_english": "obtain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:15"
+    ],
+    "source_forms": {
+      "Heb 6:15": [
+        "ἐπέτυχεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιλογία",
+    "transliteration": "antilogia",
+    "default_english": "dispute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:16",
+      "Heb 7:7"
+    ],
+    "source_forms": {
+      "Heb 6:16": [
+        "ἀντιλογίας"
+      ],
+      "Heb 7:7": [
+        "ἀντιλογίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πέρας",
+    "transliteration": "peras",
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:16"
+    ],
+    "source_forms": {
+      "Heb 6:16": [
+        "πέρας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιδείκνυμι",
+    "transliteration": "epideiknymi",
+    "default_english": "show",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:17"
+    ],
+    "source_forms": {
+      "Heb 6:17": [
+        "ἐπιδεῖξαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμετάθετος",
+    "transliteration": "ametathetos",
+    "default_english": "unchangeable",
+    "alternatives": [
+      {
+        "english": "could not be changed",
+        "condition": "For the neuter substantive τὸ ἀμετάθετον when English needs a clause (Hebrews 6:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:18"
+    ],
+    "source_forms": {
+      "Heb 6:18": [
+        "ἀμεταθέτων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεσιτεύω",
+    "transliteration": "mesiteuō",
+    "default_english": "guarantee",
+    "alternatives": [],
+    "reason": "Literally act as a mediator.",
+    "source_examples": [
+      "Heb 6:17"
+    ],
+    "source_forms": {
+      "Heb 6:17": [
+        "ἐμεσίτευσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταφεύγω",
+    "transliteration": "katapheugō",
+    "default_english": "flee for refuge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:18"
+    ],
+    "source_forms": {
+      "Heb 6:18": [
+        "καταφυγόντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόκειμαι",
+    "transliteration": "prokeimai",
+    "default_english": "be set before",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:18"
+    ],
+    "source_forms": {
+      "Heb 6:18": [
+        "προκειμένης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄγκυρα",
+    "transliteration": "ankyra",
+    "default_english": "anchor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:19"
+    ],
+    "source_forms": {
+      "Heb 6:19": [
+        "ἄγκυραν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσφαλής",
+    "transliteration": "asphalēs",
+    "default_english": "safe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:19"
+    ],
+    "source_forms": {
+      "Heb 6:19": [
+        "ἀσφαλῆ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταπέτασμα",
+    "transliteration": "katapetasma",
+    "default_english": "curtain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:19"
+    ],
+    "source_forms": {
+      "Heb 6:19": [
+        "καταπετάσματος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόδρομος",
+    "transliteration": "prodromos",
+    "default_english": "forerunner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 6:20"
+    ],
+    "source_forms": {
+      "Heb 6:20": [
+        "πρόδρομος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕψιστος",
+    "transliteration": "hypsistos",
+    "default_english": "Most High",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:1"
+    ],
+    "source_forms": {
+      "Heb 7:1": [
+        "ὑψίστου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναντάω",
+    "transliteration": "synantaō",
+    "default_english": "meet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:1",
+      "Heb 7:10"
+    ],
+    "source_forms": {
+      "Heb 7:1": [
+        "συναντήσας"
+      ],
+      "Heb 7:10": [
+        "συνήντησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοπή",
+    "transliteration": "kopē",
+    "default_english": "defeat",
+    "alternatives": [],
+    "reason": "Literally a cutting down.",
+    "source_examples": [
+      "Heb 7:1"
+    ],
+    "source_forms": {
+      "Heb 7:1": [
+        "κοπῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεκάτη",
+    "transliteration": "dekatē",
+    "default_english": "tenth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:2",
+      "Heb 7:4",
+      "Heb 7:8",
+      "Heb 7:9"
+    ],
+    "source_forms": {
+      "Heb 7:2": [
+        "δεκάτην"
+      ],
+      "Heb 7:4": [
+        "δεκάτην"
+      ],
+      "Heb 7:8": [
+        "δεκάτας"
+      ],
+      "Heb 7:9": [
+        "δεκάτας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑρμηνεύω",
+    "transliteration": "hermēneuō",
+    "default_english": "translate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:2"
+    ],
+    "source_forms": {
+      "Heb 7:2": [
+        "ἑρμηνευόμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπάτωρ",
+    "transliteration": "apatōr",
+    "default_english": "without father",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:3"
+    ],
+    "source_forms": {
+      "Heb 7:3": [
+        "ἀπάτωρ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμήτωρ",
+    "transliteration": "amētōr",
+    "default_english": "without mother",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:3"
+    ],
+    "source_forms": {
+      "Heb 7:3": [
+        "ἀμήτωρ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγενεαλόγητος",
+    "transliteration": "agenealogētos",
+    "default_english": "without genealogy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:3"
+    ],
+    "source_forms": {
+      "Heb 7:3": [
+        "ἀγενεαλόγητος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφομοιόω",
+    "transliteration": "aphomoioō",
+    "default_english": "make like",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:3"
+    ],
+    "source_forms": {
+      "Heb 7:3": [
+        "ἀφωμοιωμένος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διηνεκής",
+    "transliteration": "diēnekēs",
+    "default_english": "continual",
+    "alternatives": [],
+    "reason": "In εἰς τὸ διηνεκές: continually.",
+    "source_examples": [
+      "Heb 7:3"
+    ],
+    "source_forms": {
+      "Heb 7:3": [
+        "διηνεκές"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκροθίνιον",
+    "transliteration": "akrothinion",
+    "default_english": "best of the plunder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:4"
+    ],
+    "source_forms": {
+      "Heb 7:4": [
+        "ἀκροθινίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατριάρχης",
+    "transliteration": "patriarchēs",
+    "default_english": "patriarch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:4"
+    ],
+    "source_forms": {
+      "Heb 7:4": [
+        "πατριάρχης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱερατεία",
+    "transliteration": "hierateia",
+    "default_english": "priestly office",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:5"
+    ],
+    "source_forms": {
+      "Heb 7:5": [
+        "ἱερατείαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποδεκατόω",
+    "transliteration": "apodekatoō",
+    "default_english": "collect a tenth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:5"
+    ],
+    "source_forms": {
+      "Heb 7:5": [
+        "ἀποδεκατοῦν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γενεαλογέω",
+    "transliteration": "genealogeō",
+    "default_english": "trace genealogy",
+    "alternatives": [],
+    "reason": "Passive: have one's genealogy traced.",
+    "source_examples": [
+      "Heb 7:6"
+    ],
+    "source_forms": {
+      "Heb 7:6": [
+        "γενεαλογούμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεκατόω",
+    "transliteration": "dekatoō",
+    "default_english": "collect a tenth",
+    "alternatives": [
+      {
+        "english": "pay a tenth",
+        "condition": "For the passive (Hebrews 7:9)."
+      }
+    ],
+    "reason": "Passive: pay a tenth.",
+    "source_examples": [
+      "Heb 7:6",
+      "Heb 7:9"
+    ],
+    "source_forms": {
+      "Heb 7:6": [
+        "δεδεκάτωκεν"
+      ],
+      "Heb 7:9": [
+        "δεδεκάτωται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλάσσων",
+    "transliteration": "elassōn",
+    "default_english": "lesser",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:7"
+    ],
+    "source_forms": {
+      "Heb 7:7": [
+        "ἔλαττον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τελείωσις",
+    "transliteration": "teleiōsis",
+    "default_english": "completion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:11"
+    ],
+    "source_forms": {
+      "Heb 7:11": [
+        "τελείωσις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Λευιτικός",
+    "transliteration": "Leuitikos",
+    "default_english": "Levitical",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:11"
+    ],
+    "source_forms": {
+      "Heb 7:11": [
+        "Λευιτικῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱερωσύνη",
+    "transliteration": "hierōsynē",
+    "default_english": "priesthood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:11",
+      "Heb 7:12",
+      "Heb 7:24"
+    ],
+    "source_forms": {
+      "Heb 7:11": [
+        "ἱερωσύνης"
+      ],
+      "Heb 7:12": [
+        "ἱερωσύνης"
+      ],
+      "Heb 7:24": [
+        "ἱερωσύνην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νομοθετέω",
+    "transliteration": "nomotheteō",
+    "default_english": "give the law",
+    "alternatives": [
+      {
+        "english": "receive the law",
+        "condition": "For the passive (Hebrews 7:11)."
+      }
+    ],
+    "reason": "Passive: receive the law.",
+    "source_examples": [
+      "Heb 7:11"
+    ],
+    "source_forms": {
+      "Heb 7:11": [
+        "νενομοθέτηται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετάθεσις",
+    "transliteration": "metathesis",
+    "default_english": "change",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:12"
+    ],
+    "source_forms": {
+      "Heb 7:12": [
+        "μετάθεσις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φυλή",
+    "transliteration": "phylē",
+    "default_english": "tribe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:13",
+      "Heb 7:14"
+    ],
+    "source_forms": {
+      "Heb 7:13": [
+        "φυλῆς"
+      ],
+      "Heb 7:14": [
+        "φυλὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυσιαστήριον",
+    "transliteration": "thysiastērion",
+    "default_english": "altar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:13"
+    ],
+    "source_forms": {
+      "Heb 7:13": [
+        "θυσιαστηρίῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάδηλος",
+    "transliteration": "katadēlos",
+    "default_english": "evident",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:15"
+    ],
+    "source_forms": {
+      "Heb 7:15": [
+        "κατάδηλόν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σάρκινος",
+    "transliteration": "sarkinos",
+    "default_english": "fleshly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:16"
+    ],
+    "source_forms": {
+      "Heb 7:16": [
+        "σαρκίνης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκατάλυτος",
+    "transliteration": "akatalytos",
+    "default_english": "indestructible",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:16"
+    ],
+    "source_forms": {
+      "Heb 7:16": [
+        "ἀκαταλύτου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀθέτησις",
+    "transliteration": "athetēsis",
+    "default_english": "setting aside",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:18"
+    ],
+    "source_forms": {
+      "Heb 7:18": [
+        "ἀθέτησις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνωφελής",
+    "transliteration": "anōphelēs",
+    "default_english": "useless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:18"
+    ],
+    "source_forms": {
+      "Heb 7:18": [
+        "ἀνωφελές"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπεισαγωγή",
+    "transliteration": "epeisagōgē",
+    "default_english": "bringing in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:19"
+    ],
+    "source_forms": {
+      "Heb 7:19": [
+        "ἐπεισαγωγὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγγίζω",
+    "transliteration": "engizō",
+    "default_english": "draw near",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:19"
+    ],
+    "source_forms": {
+      "Heb 7:19": [
+        "ἐγγίζομεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁρκωμοσία",
+    "transliteration": "horkōmosia",
+    "default_english": "oath-taking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:20",
+      "Heb 7:21",
+      "Heb 7:28"
+    ],
+    "source_forms": {
+      "Heb 7:20": [
+        "ὁρκωμοσίας"
+      ],
+      "Heb 7:21": [
+        "ὁρκωμοσίας"
+      ],
+      "Heb 7:28": [
+        "ὁρκωμοσίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεταμέλομαι",
+    "transliteration": "metamelomai",
+    "default_english": "change one's mind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:21"
+    ],
+    "source_forms": {
+      "Heb 7:21": [
+        "μεταμεληθήσεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔγγυος",
+    "transliteration": "engyos",
+    "default_english": "guarantor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:22"
+    ],
+    "source_forms": {
+      "Heb 7:22": [
+        "ἔγγυος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραμένω",
+    "transliteration": "paramenō",
+    "default_english": "continue",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:23"
+    ],
+    "source_forms": {
+      "Heb 7:23": [
+        "παραμένειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαράβατος",
+    "transliteration": "aparabatos",
+    "default_english": "permanent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:24"
+    ],
+    "source_forms": {
+      "Heb 7:24": [
+        "ἀπαράβατον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παντελής",
+    "transliteration": "pantelēs",
+    "default_english": "complete",
+    "alternatives": [],
+    "reason": "In εἰς τὸ παντελές: completely.",
+    "source_examples": [
+      "Heb 7:25"
+    ],
+    "source_forms": {
+      "Heb 7:25": [
+        "παντελὲς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐντυγχάνω",
+    "transliteration": "entynchanō",
+    "default_english": "intercede",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:25"
+    ],
+    "source_forms": {
+      "Heb 7:25": [
+        "ἐντυγχάνειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσέρχομαι",
+    "transliteration": "proserchomai",
+    "default_english": "approach",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 4:16",
+      "Heb 7:25"
+    ],
+    "source_forms": {
+      "Heb 4:16": [
+        "προσερχώμεθα"
+      ],
+      "Heb 7:25": [
+        "προσερχομένους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄκακος",
+    "transliteration": "akakos",
+    "default_english": "innocent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:26"
+    ],
+    "source_forms": {
+      "Heb 7:26": [
+        "ἄκακος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναφέρω",
+    "transliteration": "anapherō",
+    "default_english": "offer up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:27"
+    ],
+    "source_forms": {
+      "Heb 7:27": [
+        "ἀναφέρειν",
+        "ἀνενέγκας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐφάπαξ",
+    "transliteration": "ephapax",
+    "default_english": "once for all",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 7:27"
+    ],
+    "source_forms": {
+      "Heb 7:27": [
+        "ἐφάπαξ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθίστημι",
+    "transliteration": "kathistēmi",
+    "default_english": "appoint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:1",
+      "Heb 7:28"
+    ],
+    "source_forms": {
+      "Heb 5:1": [
+        "καθίσταται"
+      ],
+      "Heb 7:28": [
+        "καθίστησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσφέρω",
+    "transliteration": "prospherō",
+    "default_english": "offer",
+    "alternatives": [
+      {
+        "english": "offer up",
+        "condition": "When the object is prayers that are brought to God (Hebrews 5:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:1",
+      "Heb 5:3"
+    ],
+    "source_forms": {
+      "Heb 5:1": [
+        "προσφέρῃ"
+      ],
+      "Heb 5:3": [
+        "προσφέρειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυσία",
+    "transliteration": "thysia",
+    "default_english": "sacrifice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:1",
+      "Heb 7:27"
+    ],
+    "source_forms": {
+      "Heb 5:1": [
+        "θυσίας"
+      ],
+      "Heb 7:27": [
+        "θυσίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δῶρον",
+    "transliteration": "dōron",
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 5:1"
+    ],
+    "source_forms": {
+      "Heb 5:1": [
+        "δῶρά"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεφάλαιον",
+    "transliteration": "kephalaion",
+    "default_english": "main point",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:1"
+    ],
+    "source_forms": {
+      "Heb 8:1": [
+        "Κεφάλαιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκηνή",
+    "transliteration": "skēnē",
+    "default_english": "tent",
+    "alternatives": [],
+    "reason": "The tabernacle is called “the tent”.",
+    "source_examples": [
+      "Heb 8:2",
+      "Heb 8:5",
+      "Heb 9:2"
+    ],
+    "source_forms": {
+      "Heb 8:2": [
+        "σκηνῆς"
+      ],
+      "Heb 8:5": [
+        "σκηνήν"
+      ],
+      "Heb 9:2": [
+        "σκηνὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πήγνυμι",
+    "transliteration": "pēgnymi",
+    "default_english": "set up",
+    "alternatives": [],
+    "reason": "Of a tent.",
+    "source_examples": [
+      "Heb 8:2"
+    ],
+    "source_forms": {
+      "Heb 8:2": [
+        "ἔπηξεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγκαῖος",
+    "transliteration": "anankaios",
+    "default_english": "necessary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:3"
+    ],
+    "source_forms": {
+      "Heb 8:3": [
+        "ἀναγκαῖον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρηματίζω",
+    "transliteration": "chrēmatizō",
+    "default_english": "warn",
+    "alternatives": [],
+    "reason": "Passive: be warned by God.",
+    "source_examples": [
+      "Heb 8:5"
+    ],
+    "source_forms": {
+      "Heb 8:5": [
+        "κεχρημάτισται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λειτουργία",
+    "transliteration": "leitourgia",
+    "default_english": "ministry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:6",
+      "Heb 9:21"
+    ],
+    "source_forms": {
+      "Heb 8:6": [
+        "λειτουργίας"
+      ],
+      "Heb 9:21": [
+        "λειτουργίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τυγχάνω",
+    "transliteration": "tynchanō",
+    "default_english": "obtain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:6"
+    ],
+    "source_forms": {
+      "Heb 8:6": [
+        "τέτυχεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέμφομαι",
+    "transliteration": "memphomai",
+    "default_english": "find fault",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:8"
+    ],
+    "source_forms": {
+      "Heb 8:8": [
+        "μεμφόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συντελέω",
+    "transliteration": "synteleō",
+    "default_english": "complete",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:8"
+    ],
+    "source_forms": {
+      "Heb 8:8": [
+        "συντελέσω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διατίθημι",
+    "transliteration": "diatithēmi",
+    "default_english": "make",
+    "alternatives": [],
+    "reason": "Of a covenant or a will. The participle ὁ διαθέμενος: the one who made [it].",
+    "source_examples": [
+      "Heb 8:10",
+      "Heb 9:16",
+      "Heb 9:17",
+      "Heb 10:16"
+    ],
+    "source_forms": {
+      "Heb 8:10": [
+        "διαθήσομαι"
+      ],
+      "Heb 9:16": [
+        "διαθεμένου"
+      ],
+      "Heb 9:17": [
+        "διαθέμενος"
+      ],
+      "Heb 10:16": [
+        "διαθήσομαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιγράφω",
+    "transliteration": "epigraphō",
+    "default_english": "write",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:10",
+      "Heb 10:16"
+    ],
+    "source_forms": {
+      "Heb 8:10": [
+        "ἐπιγράψω"
+      ],
+      "Heb 10:16": [
+        "ἐπιγράψω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολίτης",
+    "transliteration": "politēs",
+    "default_english": "fellow citizen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:11"
+    ],
+    "source_forms": {
+      "Heb 8:11": [
+        "πολίτην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἵλεως",
+    "transliteration": "hileōs",
+    "default_english": "merciful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:12"
+    ],
+    "source_forms": {
+      "Heb 8:12": [
+        "ἵλεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γηράσκω",
+    "transliteration": "gēraskō",
+    "default_english": "grow aged",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:13"
+    ],
+    "source_forms": {
+      "Heb 8:13": [
+        "γηράσκον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφανισμός",
+    "transliteration": "aphanismos",
+    "default_english": "disappearing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 8:13"
+    ],
+    "source_forms": {
+      "Heb 8:13": [
+        "ἀφανισμοῦ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δικαίωμα",
+    "transliteration": "dikaiōma",
+    "default_english": "regulation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:1",
+      "Heb 9:10"
+    ],
+    "source_forms": {
+      "Heb 9:1": [
+        "δικαιώματα"
+      ],
+      "Heb 9:10": [
+        "δικαιώματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λατρεία",
+    "transliteration": "latreia",
+    "default_english": "worship",
+    "alternatives": [],
+    "reason": "Plural: services of worship.",
+    "source_examples": [
+      "Heb 9:1",
+      "Heb 9:6"
+    ],
+    "source_forms": {
+      "Heb 9:1": [
+        "λατρείας"
+      ],
+      "Heb 9:6": [
+        "λατρείας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοσμικός",
+    "transliteration": "kosmikos",
+    "default_english": "earthly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:1"
+    ],
+    "source_forms": {
+      "Heb 9:1": [
+        "κοσμικόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυμιατήριον",
+    "transliteration": "thymiatērion",
+    "default_english": "altar of incense",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "θυμιατήριον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περικαλύπτω",
+    "transliteration": "perikalyptō",
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "περικεκαλυμμένην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στάμνος",
+    "transliteration": "stamnos",
+    "default_english": "jar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "στάμνος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάννα",
+    "transliteration": "manna",
+    "default_english": "manna",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "μάννα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βλαστάνω",
+    "transliteration": "blastanō",
+    "default_english": "bud",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "βλαστήσασα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλάξ",
+    "transliteration": "plax",
+    "default_english": "tablet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:4"
+    ],
+    "source_forms": {
+      "Heb 9:4": [
+        "πλάκες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Χερούβ",
+    "transliteration": "Cheroub",
+    "default_english": "cherub",
+    "alternatives": [],
+    "reason": "Plural: cherubim.",
+    "source_examples": [
+      "Heb 9:5"
+    ],
+    "source_forms": {
+      "Heb 9:5": [
+        "Χερουβὶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασκιάζω",
+    "transliteration": "kataskiazō",
+    "default_english": "overshadow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:5"
+    ],
+    "source_forms": {
+      "Heb 9:5": [
+        "κατασκιάζοντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱλαστήριον",
+    "transliteration": "hilastērion",
+    "default_english": "mercy seat",
+    "alternatives": [],
+    "reason": "The cover of the ark, where atonement was made.",
+    "source_examples": [
+      "Heb 9:5"
+    ],
+    "source_forms": {
+      "Heb 9:5": [
+        "ἱλαστήριον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνιαυτός",
+    "transliteration": "eniautos",
+    "default_english": "year",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:7",
+      "Heb 9:25",
+      "Heb 10:1",
+      "Heb 10:3"
+    ],
+    "source_forms": {
+      "Heb 9:7": [
+        "ἐνιαυτοῦ"
+      ],
+      "Heb 9:25": [
+        "ἐνιαυτὸν"
+      ],
+      "Heb 10:1": [
+        "ἐνιαυτὸν"
+      ],
+      "Heb 10:3": [
+        "ἐνιαυτόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγνόημα",
+    "transliteration": "agnoēma",
+    "default_english": "sin of ignorance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:7"
+    ],
+    "source_forms": {
+      "Heb 9:7": [
+        "ἀγνοημάτων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δηλόω",
+    "transliteration": "dēloō",
+    "default_english": "make clear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:8"
+    ],
+    "source_forms": {
+      "Heb 9:8": [
+        "δηλοῦντος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στάσις",
+    "transliteration": "stasis",
+    "default_english": "standing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:8"
+    ],
+    "source_forms": {
+      "Heb 9:8": [
+        "στάσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόμα",
+    "transliteration": "poma",
+    "default_english": "drink",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:10"
+    ],
+    "source_forms": {
+      "Heb 9:10": [
+        "πόμασιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διόρθωσις",
+    "transliteration": "diorthōsis",
+    "default_english": "setting right",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:10"
+    ],
+    "source_forms": {
+      "Heb 9:10": [
+        "διορθώσεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίκειμαι",
+    "transliteration": "epikeimai",
+    "default_english": "be imposed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:10"
+    ],
+    "source_forms": {
+      "Heb 9:10": [
+        "ἐπικείμενα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τράγος",
+    "transliteration": "tragos",
+    "default_english": "goat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:12",
+      "Heb 9:13",
+      "Heb 10:4"
+    ],
+    "source_forms": {
+      "Heb 9:12": [
+        "τράγων"
+      ],
+      "Heb 9:13": [
+        "τράγων"
+      ],
+      "Heb 10:4": [
+        "τράγων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μόσχος",
+    "transliteration": "moschos",
+    "default_english": "calf",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:12",
+      "Heb 9:19"
+    ],
+    "source_forms": {
+      "Heb 9:12": [
+        "μόσχων"
+      ],
+      "Heb 9:19": [
+        "μόσχων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λύτρωσις",
+    "transliteration": "lytrōsis",
+    "default_english": "redemption",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:12"
+    ],
+    "source_forms": {
+      "Heb 9:12": [
+        "λύτρωσιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταῦρος",
+    "transliteration": "tauros",
+    "default_english": "bull",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13",
+      "Heb 10:4"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "ταύρων"
+      ],
+      "Heb 10:4": [
+        "ταύρων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σποδός",
+    "transliteration": "spodos",
+    "default_english": "ashes",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "σποδὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δάμαλις",
+    "transliteration": "damalis",
+    "default_english": "heifer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "δαμάλεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥαντίζω",
+    "transliteration": "rhantizō",
+    "default_english": "sprinkle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13",
+      "Heb 9:19",
+      "Heb 9:21",
+      "Heb 10:22"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "ῥαντίζουσα"
+      ],
+      "Heb 9:19": [
+        "ἐράντισεν"
+      ],
+      "Heb 9:21": [
+        "ἐράντισεν"
+      ],
+      "Heb 10:22": [
+        "ῥεραντισμένοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοινόω",
+    "transliteration": "koinoō",
+    "default_english": "defile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "κεκοινωμένους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθαρότης",
+    "transliteration": "katharotēs",
+    "default_english": "purity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:13"
+    ],
+    "source_forms": {
+      "Heb 9:13": [
+        "καθαρότητα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκαινίζω",
+    "transliteration": "enkainizō",
+    "default_english": "inaugurate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:18",
+      "Heb 10:20"
+    ],
+    "source_forms": {
+      "Heb 9:18": [
+        "ἐγκεκαίνισται"
+      ],
+      "Heb 10:20": [
+        "ἐνεκαίνισεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔριον",
+    "transliteration": "erion",
+    "default_english": "wool",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:19"
+    ],
+    "source_forms": {
+      "Heb 9:19": [
+        "ἐρίου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόκκινος",
+    "transliteration": "kokkinos",
+    "default_english": "scarlet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:19"
+    ],
+    "source_forms": {
+      "Heb 9:19": [
+        "κοκκίνου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕσσωπος",
+    "transliteration": "hyssōpos",
+    "default_english": "hyssop",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:19"
+    ],
+    "source_forms": {
+      "Heb 9:19": [
+        "ὑσσώπου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σχεδόν",
+    "transliteration": "schedon",
+    "default_english": "almost",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:22"
+    ],
+    "source_forms": {
+      "Heb 9:22": [
+        "σχεδὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἱματεκχυσία",
+    "transliteration": "haimatekchysia",
+    "default_english": "shedding of blood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:22"
+    ],
+    "source_forms": {
+      "Heb 9:22": [
+        "αἱματεκχυσίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμφανίζω",
+    "transliteration": "emphanizō",
+    "default_english": "make visible",
+    "alternatives": [],
+    "reason": "Passive: appear.",
+    "source_examples": [
+      "Heb 9:24"
+    ],
+    "source_forms": {
+      "Heb 9:24": [
+        "ἐμφανισθῆναι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλλότριος",
+    "transliteration": "allotrios",
+    "default_english": "belonging to another",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:25"
+    ],
+    "source_forms": {
+      "Heb 9:25": [
+        "ἀλλοτρίῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συντέλεια",
+    "transliteration": "synteleia",
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:26"
+    ],
+    "source_forms": {
+      "Heb 9:26": [
+        "συντελείᾳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπόκειμαι",
+    "transliteration": "apokeimai",
+    "default_english": "be appointed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 9:27"
+    ],
+    "source_forms": {
+      "Heb 9:27": [
+        "ἀπόκειται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσφορά",
+    "transliteration": "prosphora",
+    "default_english": "offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:5",
+      "Heb 10:10",
+      "Heb 10:14",
+      "Heb 10:18"
+    ],
+    "source_forms": {
+      "Heb 10:5": [
+        "προσφορὰν"
+      ],
+      "Heb 10:10": [
+        "προσφορᾶς"
+      ],
+      "Heb 10:14": [
+        "προσφορᾷ"
+      ],
+      "Heb 10:18": [
+        "προσφορὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁλοκαύτωμα",
+    "transliteration": "holokautōma",
+    "default_english": "burnt offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:6",
+      "Heb 10:8"
+    ],
+    "source_forms": {
+      "Heb 10:6": [
+        "ὁλοκαυτώματα"
+      ],
+      "Heb 10:8": [
+        "ὁλοκαυτώματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεφαλίς",
+    "transliteration": "kephalis",
+    "default_english": "scroll",
+    "alternatives": [],
+    "reason": "Literally “little head”, the end of the roll.",
+    "source_examples": [
+      "Heb 10:7"
+    ],
+    "source_forms": {
+      "Heb 10:7": [
+        "κεφαλίδι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναιρέω",
+    "transliteration": "anaireō",
+    "default_english": "take away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:9"
+    ],
+    "source_forms": {
+      "Heb 10:9": [
+        "ἀναιρεῖ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιαιρέω",
+    "transliteration": "periaireō",
+    "default_english": "take away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:11"
+    ],
+    "source_forms": {
+      "Heb 10:11": [
+        "περιελεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφαιρέω",
+    "transliteration": "aphaireō",
+    "default_english": "take away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:4"
+    ],
+    "source_forms": {
+      "Heb 10:4": [
+        "ἀφαιρεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκδέχομαι",
+    "transliteration": "ekdechomai",
+    "default_english": "wait",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:13"
+    ],
+    "source_forms": {
+      "Heb 10:13": [
+        "ἐκδεχόμενος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόσφατος",
+    "transliteration": "prosphatos",
+    "default_english": "new",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:20"
+    ],
+    "source_forms": {
+      "Heb 10:20": [
+        "πρόσφατον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκλινής",
+    "transliteration": "aklinēs",
+    "default_english": "without wavering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:23"
+    ],
+    "source_forms": {
+      "Heb 10:23": [
+        "ἀκλινῆ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παροξυσμός",
+    "transliteration": "paroxysmos",
+    "default_english": "stirring up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:24"
+    ],
+    "source_forms": {
+      "Heb 10:24": [
+        "παροξυσμὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπισυναγωγή",
+    "transliteration": "episynagōgē",
+    "default_english": "meeting together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:25"
+    ],
+    "source_forms": {
+      "Heb 10:25": [
+        "ἐπισυναγωγὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔθος",
+    "transliteration": "ethos",
+    "default_english": "habit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:25"
+    ],
+    "source_forms": {
+      "Heb 10:25": [
+        "ἔθος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑκουσίως",
+    "transliteration": "hekousiōs",
+    "default_english": "deliberately",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:26"
+    ],
+    "source_forms": {
+      "Heb 10:26": [
+        "Ἑκουσίως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκδοχή",
+    "transliteration": "ekdochē",
+    "default_english": "expectation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:27"
+    ],
+    "source_forms": {
+      "Heb 10:27": [
+        "ἐκδοχὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπεναντίος",
+    "transliteration": "hypenantios",
+    "default_english": "adversary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:27"
+    ],
+    "source_forms": {
+      "Heb 10:27": [
+        "ὑπεναντίους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φοβερός",
+    "transliteration": "phoberos",
+    "default_english": "fearful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:27",
+      "Heb 10:31"
+    ],
+    "source_forms": {
+      "Heb 10:27": [
+        "φοβερὰ"
+      ],
+      "Heb 10:31": [
+        "φοβερὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χείρων",
+    "transliteration": "cheirōn",
+    "default_english": "worse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:29"
+    ],
+    "source_forms": {
+      "Heb 10:29": [
+        "χείρονος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τιμωρία",
+    "transliteration": "timōria",
+    "default_english": "punishment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:29"
+    ],
+    "source_forms": {
+      "Heb 10:29": [
+        "τιμωρίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταπατέω",
+    "transliteration": "katapateō",
+    "default_english": "trample underfoot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:29"
+    ],
+    "source_forms": {
+      "Heb 10:29": [
+        "καταπατήσας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνυβρίζω",
+    "transliteration": "enybrizō",
+    "default_english": "insult",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:29"
+    ],
+    "source_forms": {
+      "Heb 10:29": [
+        "ἐνυβρίσας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀξιόω",
+    "transliteration": "axioō",
+    "default_english": "count worthy",
+    "alternatives": [],
+    "reason": "Passive with a genitive: deserve.",
+    "source_examples": [
+      "Heb 10:29"
+    ],
+    "source_forms": {
+      "Heb 10:29": [
+        "ἀξιωθήσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναμιμνῄσκω",
+    "transliteration": "anamimnēskō",
+    "default_english": "remember",
+    "alternatives": [],
+    "reason": "Middle: remember.",
+    "source_examples": [
+      "Heb 10:32"
+    ],
+    "source_forms": {
+      "Heb 10:32": [
+        "Ἀναμιμνῄσκεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄθλησις",
+    "transliteration": "athlēsis",
+    "default_english": "struggle",
+    "alternatives": [],
+    "reason": "Literally a contest of athletes.",
+    "source_examples": [
+      "Heb 10:32"
+    ],
+    "source_forms": {
+      "Heb 10:32": [
+        "ἄθλησιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεατρίζω",
+    "transliteration": "theatrizō",
+    "default_english": "make a public spectacle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:33"
+    ],
+    "source_forms": {
+      "Heb 10:33": [
+        "θεατριζόμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοινωνός",
+    "transliteration": "koinōnos",
+    "default_english": "sharer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:33"
+    ],
+    "source_forms": {
+      "Heb 10:33": [
+        "κοινωνοὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁρπαγή",
+    "transliteration": "harpagē",
+    "default_english": "seizure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:34"
+    ],
+    "source_forms": {
+      "Heb 10:34": [
+        "ἁρπαγὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕπαρξις",
+    "transliteration": "hyparxis",
+    "default_english": "possession",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:34"
+    ],
+    "source_forms": {
+      "Heb 10:34": [
+        "ὕπαρξιν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσδέχομαι",
+    "transliteration": "prosdechomai",
+    "default_english": "accept",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:34"
+    ],
+    "source_forms": {
+      "Heb 10:34": [
+        "προσεδέξασθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποβάλλω",
+    "transliteration": "apoballō",
+    "default_english": "throw away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:35"
+    ],
+    "source_forms": {
+      "Heb 10:35": [
+        "ἀποβάλητε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρονίζω",
+    "transliteration": "chronizō",
+    "default_english": "delay",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:37"
+    ],
+    "source_forms": {
+      "Heb 10:37": [
+        "χρονίσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποστολή",
+    "transliteration": "hypostolē",
+    "default_english": "drawing back",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:39"
+    ],
+    "source_forms": {
+      "Heb 10:39": [
+        "ὑποστολῆς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἥκω",
+    "transliteration": "hēkō",
+    "default_english": "have come",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:7",
+      "Heb 10:9"
+    ],
+    "source_forms": {
+      "Heb 10:7": [
+        "ἥκω"
+      ],
+      "Heb 10:9": [
+        "ἥκω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάμνησις",
+    "transliteration": "anamnēsis",
+    "default_english": "reminder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:3"
+    ],
+    "source_forms": {
+      "Heb 10:3": [
+        "ἀνάμνησις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παύω",
+    "transliteration": "pauō",
+    "default_english": "stop",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:2"
+    ],
+    "source_forms": {
+      "Heb 10:2": [
+        "ἐπαύσαντο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνώτερον",
+    "transliteration": "anōteron",
+    "default_english": "above",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:8"
+    ],
+    "source_forms": {
+      "Heb 10:8": [
+        "ἀνώτερον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λούω",
+    "transliteration": "louō",
+    "default_english": "wash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Heb 10:22"
+    ],
+    "source_forms": {
+      "Heb 10:22": [
+        "λελουσμένοι"
+      ]
+    },
+    "status": "draft"
   }
 ]
