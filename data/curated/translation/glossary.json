@@ -1431,12 +1431,18 @@
       {
         "english": "for the sake of",
         "condition": "When the accusative functions as a preposition and follows its complement."
+      },
+      {
+        "english": "because of",
+        "condition": "When the genitive τούτου or οὗ comes before χάριν and the phrase gives the reason (τούτου χάριν)."
       }
     ],
     "reason": "Distinguish grace from an expression of gratitude.",
     "source_examples": [
       "1Co 10:30",
-      "1Tim 5:14"
+      "1Tim 5:14",
+      "Eph 3:1",
+      "Eph 3:14"
     ],
     "source_forms": {
       "1Co 10:30": [
@@ -1444,6 +1450,12 @@
       ],
       "1Tim 5:14": [
         "χαριν"
+      ],
+      "Eph 3:1": [
+        "χάριν"
+      ],
+      "Eph 3:14": [
+        "χάριν"
       ]
     }
   },
@@ -8388,13 +8400,18 @@
       {
         "english": "lay hold of",
         "condition": "When the object is a goal that a person pursues, or the person whom Christ has taken hold of."
+      },
+      {
+        "english": "grasp",
+        "condition": "When the object is something understood with the mind (Ephesians 3:18)."
       }
     ],
     "reason": "Keep the accusation as stated in the passage.",
     "source_examples": [
       "Jn 8:3-4",
       "Php 3:12",
-      "Php 3:13"
+      "Php 3:13",
+      "Eph 3:18"
     ],
     "source_forms": {
       "Jn 8:3-4": [
@@ -8407,6 +8424,9 @@
       ],
       "Php 3:13": [
         "κατειληφέναι"
+      ],
+      "Eph 3:18": [
+        "καταλαβέσθαι"
       ]
     }
   },
@@ -10809,15 +10829,23 @@
       {
         "english": "arise",
         "condition": "When the form has an intransitive sense, as with a prophet."
+      },
+      {
+        "english": "wake up",
+        "condition": "When the command is addressed to a person who is asleep (Ephesians 5:14)."
       }
     ],
     "reason": "God raises Jesus in Peter's speech.",
     "source_examples": [
-      "Ac 5:30"
+      "Ac 5:30",
+      "Eph 5:14"
     ],
     "source_forms": {
       "Ac 5:30": [
         "ἤγειρεν"
+      ],
+      "Eph 5:14": [
+        "Ἔγειρε"
       ]
     }
   },
@@ -26238,6 +26266,1606 @@
     "source_forms": {
       "Gal 6:17": [
         "στίγματα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρραβών",
+    "transliteration": "arrabōn",
+    "default_english": "down payment",
+    "alternatives": [],
+    "reason": "A first payment that guarantees the full payment.",
+    "source_examples": [
+      "Eph 1:14"
+    ],
+    "source_forms": {
+      "Eph 1:14": [
+        "ἀρραβὼν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνεξιχνίαστος",
+    "transliteration": "anexichniastos",
+    "default_english": "unsearchable",
+    "alternatives": [],
+    "reason": "Literally “that cannot be tracked”.",
+    "source_examples": [
+      "Eph 3:8"
+    ],
+    "source_forms": {
+      "Eph 3:8": [
+        "ἀνεξιχνίαστον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατριά",
+    "transliteration": "patria",
+    "default_english": "family",
+    "alternatives": [],
+    "reason": "A group descended from one father.",
+    "source_examples": [
+      "Eph 3:15"
+    ],
+    "source_forms": {
+      "Eph 3:15": [
+        "πατριὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπουράνιος",
+    "transliteration": "epouranios",
+    "default_english": "heavenly",
+    "alternatives": [
+      {
+        "english": "heavenly places",
+        "condition": "For the neuter plural substantive ἐν τοῖς ἐπουρανίοις."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:3",
+      "Eph 1:20"
+    ],
+    "source_forms": {
+      "Eph 1:3": [
+        "ἐπουρανίοις"
+      ],
+      "Eph 1:20": [
+        "ἐπουρανίοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προορίζω",
+    "transliteration": "proorizō",
+    "default_english": "predestine",
+    "alternatives": [],
+    "reason": "To decide beforehand.",
+    "source_examples": [
+      "Eph 1:5",
+      "Eph 1:11"
+    ],
+    "source_forms": {
+      "Eph 1:5": [
+        "προορίσας"
+      ],
+      "Eph 1:11": [
+        "προορισθέντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκλέγομαι",
+    "transliteration": "eklegomai",
+    "default_english": "choose",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:4"
+    ],
+    "source_forms": {
+      "Eph 1:4": [
+        "ἐξελέξατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαλλοτριόω",
+    "transliteration": "apallotrioō",
+    "default_english": "alienate",
+    "alternatives": [],
+    "reason": "Passive: be alienated, be shut out.",
+    "source_examples": [
+      "Eph 2:12",
+      "Eph 4:18"
+    ],
+    "source_forms": {
+      "Eph 2:12": [
+        "ἀπηλλοτριωμένοι"
+      ],
+      "Eph 4:18": [
+        "ἀπηλλοτριωμένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολιτεία",
+    "transliteration": "politeia",
+    "default_english": "citizenship",
+    "alternatives": [],
+    "reason": "The rights of a member of a state.",
+    "source_examples": [
+      "Eph 2:12"
+    ],
+    "source_forms": {
+      "Eph 2:12": [
+        "πολιτείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπολίτης",
+    "transliteration": "sympolitēs",
+    "default_english": "fellow citizen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:19"
+    ],
+    "source_forms": {
+      "Eph 2:19": [
+        "συμπολῖται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεσότοιχον",
+    "transliteration": "mesotoichon",
+    "default_english": "dividing wall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:14"
+    ],
+    "source_forms": {
+      "Eph 2:14": [
+        "μεσότοιχον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φραγμός",
+    "transliteration": "phragmos",
+    "default_english": "fence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:14"
+    ],
+    "source_forms": {
+      "Eph 2:14": [
+        "φραγμοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσαγωγή",
+    "transliteration": "prosagōgē",
+    "default_english": "access",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:18",
+      "Eph 3:12"
+    ],
+    "source_forms": {
+      "Eph 2:18": [
+        "προσαγωγὴν"
+      ],
+      "Eph 3:12": [
+        "προσαγωγὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατοικητήριον",
+    "transliteration": "katoikētērion",
+    "default_english": "dwelling place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:22"
+    ],
+    "source_forms": {
+      "Eph 2:22": [
+        "κατοικητήριον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναρμολογέω",
+    "transliteration": "synarmologeō",
+    "default_english": "fit together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:21",
+      "Eph 4:16"
+    ],
+    "source_forms": {
+      "Eph 2:21": [
+        "συναρμολογουμένη"
+      ],
+      "Eph 4:16": [
+        "συναρμολογούμενον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύσσωμος",
+    "transliteration": "syssōmos",
+    "default_english": "member of the same body",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:6"
+    ],
+    "source_forms": {
+      "Eph 3:6": [
+        "σύσσωμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμμέτοχος",
+    "transliteration": "symmetochos",
+    "default_english": "sharer together",
+    "alternatives": [
+      {
+        "english": "sharer",
+        "condition": "When the word stands alone with a dative of persons (be sharers with them)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:6",
+      "Eph 5:7"
+    ],
+    "source_forms": {
+      "Eph 3:6": [
+        "συμμέτοχα"
+      ],
+      "Eph 5:7": [
+        "συμμέτοχοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολυποίκιλος",
+    "transliteration": "polypoikilos",
+    "default_english": "many-sided",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:10"
+    ],
+    "source_forms": {
+      "Eph 3:10": [
+        "πολυποίκιλος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πεποίθησις",
+    "transliteration": "pepoithēsis",
+    "default_english": "confidence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:12"
+    ],
+    "source_forms": {
+      "Eph 3:12": [
+        "πεποιθήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑνότης",
+    "transliteration": "henotēs",
+    "default_english": "unity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:3",
+      "Eph 4:13"
+    ],
+    "source_forms": {
+      "Eph 4:3": [
+        "ἑνότητα"
+      ],
+      "Eph 4:13": [
+        "ἑνότητα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰχμαλωσία",
+    "transliteration": "aichmalōsia",
+    "default_english": "captivity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:8"
+    ],
+    "source_forms": {
+      "Eph 4:8": [
+        "αἰχμαλωσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰχμαλωτεύω",
+    "transliteration": "aichmalōteuō",
+    "default_english": "lead captive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:8"
+    ],
+    "source_forms": {
+      "Eph 4:8": [
+        "ᾐχμαλώτευσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταρτισμός",
+    "transliteration": "katartismos",
+    "default_english": "equipping",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:12"
+    ],
+    "source_forms": {
+      "Eph 4:12": [
+        "καταρτισμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλυδωνίζομαι",
+    "transliteration": "klydōnizomai",
+    "default_english": "be tossed by waves",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:14"
+    ],
+    "source_forms": {
+      "Eph 4:14": [
+        "κλυδωνιζόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυβεία",
+    "transliteration": "kybeia",
+    "default_english": "trickery",
+    "alternatives": [],
+    "reason": "Literally dice-playing.",
+    "source_examples": [
+      "Eph 4:14"
+    ],
+    "source_forms": {
+      "Eph 4:14": [
+        "κυβείᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πανουργία",
+    "transliteration": "panourgia",
+    "default_english": "craftiness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:14"
+    ],
+    "source_forms": {
+      "Eph 4:14": [
+        "πανουργίᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεθοδεία",
+    "transliteration": "methodeia",
+    "default_english": "scheming",
+    "alternatives": [
+      {
+        "english": "scheme",
+        "condition": "For the plural (the schemes of the devil)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:14",
+      "Eph 6:11"
+    ],
+    "source_forms": {
+      "Eph 4:14": [
+        "μεθοδείαν"
+      ],
+      "Eph 6:11": [
+        "μεθοδείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁφή",
+    "transliteration": "haphē",
+    "default_english": "joint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:16"
+    ],
+    "source_forms": {
+      "Eph 4:16": [
+        "ἁφῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαλγέω",
+    "transliteration": "apalgeō",
+    "default_english": "become callous",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:19"
+    ],
+    "source_forms": {
+      "Eph 4:19": [
+        "ἀπηλγηκότες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πικρία",
+    "transliteration": "pikria",
+    "default_english": "bitterness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:31"
+    ],
+    "source_forms": {
+      "Eph 4:31": [
+        "πικρία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κραυγή",
+    "transliteration": "kraugē",
+    "default_english": "shouting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:31"
+    ],
+    "source_forms": {
+      "Eph 4:31": [
+        "κραυγὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐωδία",
+    "transliteration": "euōdia",
+    "default_english": "fragrance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:2"
+    ],
+    "source_forms": {
+      "Eph 5:2": [
+        "εὐωδίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰσχρότης",
+    "transliteration": "aischrotēs",
+    "default_english": "shameful conduct",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:4"
+    ],
+    "source_forms": {
+      "Eph 5:4": [
+        "αἰσχρότης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μωρολογία",
+    "transliteration": "mōrologia",
+    "default_english": "foolish talk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:4"
+    ],
+    "source_forms": {
+      "Eph 5:4": [
+        "μωρολογία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐτραπελία",
+    "transliteration": "eutrapelia",
+    "default_english": "coarse joking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:4"
+    ],
+    "source_forms": {
+      "Eph 5:4": [
+        "εὐτραπελία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄκαρπος",
+    "transliteration": "akarpos",
+    "default_english": "unfruitful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:11"
+    ],
+    "source_forms": {
+      "Eph 5:11": [
+        "ἀκάρποις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκοινωνέω",
+    "transliteration": "synkoinōneō",
+    "default_english": "take part in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:11"
+    ],
+    "source_forms": {
+      "Eph 5:11": [
+        "συγκοινωνεῖτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιφαύσκω",
+    "transliteration": "epiphauskō",
+    "default_english": "shine on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:14"
+    ],
+    "source_forms": {
+      "Eph 5:14": [
+        "ἐπιφαύσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄσοφος",
+    "transliteration": "asophos",
+    "default_english": "unwise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:15"
+    ],
+    "source_forms": {
+      "Eph 5:15": [
+        "ἄσοφοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεθύσκω",
+    "transliteration": "methyskō",
+    "default_english": "get drunk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:18"
+    ],
+    "source_forms": {
+      "Eph 5:18": [
+        "μεθύσκεσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψαλμός",
+    "transliteration": "psalmos",
+    "default_english": "psalm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:19"
+    ],
+    "source_forms": {
+      "Eph 5:19": [
+        "ψαλμοῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕμνος",
+    "transliteration": "hymnos",
+    "default_english": "hymn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:19"
+    ],
+    "source_forms": {
+      "Eph 5:19": [
+        "ὕμνοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ᾠδή",
+    "transliteration": "ōdē",
+    "default_english": "song",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:19"
+    ],
+    "source_forms": {
+      "Eph 5:19": [
+        "ᾠδαῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψάλλω",
+    "transliteration": "psallō",
+    "default_english": "make music",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:19"
+    ],
+    "source_forms": {
+      "Eph 5:19": [
+        "ψάλλοντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥυτίς",
+    "transliteration": "rhytis",
+    "default_english": "wrinkle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:27"
+    ],
+    "source_forms": {
+      "Eph 5:27": [
+        "ῥυτίδα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λουτρόν",
+    "transliteration": "loutron",
+    "default_english": "washing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:26"
+    ],
+    "source_forms": {
+      "Eph 5:26": [
+        "λουτρῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θάλπω",
+    "transliteration": "thalpō",
+    "default_english": "cherish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:29"
+    ],
+    "source_forms": {
+      "Eph 5:29": [
+        "θάλπει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσκολλάω",
+    "transliteration": "proskollaō",
+    "default_english": "be joined",
+    "alternatives": [],
+    "reason": "Passive: be joined closely.",
+    "source_examples": [
+      "Eph 5:31"
+    ],
+    "source_forms": {
+      "Eph 5:31": [
+        "προσκολληθήσεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὔνοια",
+    "transliteration": "eunoia",
+    "default_english": "good will",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:7"
+    ],
+    "source_forms": {
+      "Eph 6:7": [
+        "εὐνοίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πανοπλία",
+    "transliteration": "panoplia",
+    "default_english": "full armor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:11",
+      "Eph 6:13"
+    ],
+    "source_forms": {
+      "Eph 6:11": [
+        "πανοπλίαν"
+      ],
+      "Eph 6:13": [
+        "πανοπλίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάλη",
+    "transliteration": "palē",
+    "default_english": "struggle",
+    "alternatives": [],
+    "reason": "Literally a wrestling match.",
+    "source_examples": [
+      "Eph 6:12"
+    ],
+    "source_forms": {
+      "Eph 6:12": [
+        "πάλη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοσμοκράτωρ",
+    "transliteration": "kosmokratōr",
+    "default_english": "world ruler",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:12"
+    ],
+    "source_forms": {
+      "Eph 6:12": [
+        "κοσμοκράτορας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιζώννυμι",
+    "transliteration": "perizōnnymi",
+    "default_english": "gird",
+    "alternatives": [],
+    "reason": "Middle: gird oneself.",
+    "source_examples": [
+      "Eph 6:14"
+    ],
+    "source_forms": {
+      "Eph 6:14": [
+        "περιζωσάμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποδέω",
+    "transliteration": "hypodeō",
+    "default_english": "put shoes on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:15"
+    ],
+    "source_forms": {
+      "Eph 6:15": [
+        "ὑποδησάμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑτοιμασία",
+    "transliteration": "hetoimasia",
+    "default_english": "readiness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:15"
+    ],
+    "source_forms": {
+      "Eph 6:15": [
+        "ἑτοιμασίᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θυρεός",
+    "transliteration": "thyreos",
+    "default_english": "shield",
+    "alternatives": [],
+    "reason": "A large shield.",
+    "source_examples": [
+      "Eph 6:16"
+    ],
+    "source_forms": {
+      "Eph 6:16": [
+        "θυρεὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βέλος",
+    "transliteration": "belos",
+    "default_english": "arrow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:16"
+    ],
+    "source_forms": {
+      "Eph 6:16": [
+        "βέλη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρεσβεύω",
+    "transliteration": "presbeuō",
+    "default_english": "be an ambassador",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:20"
+    ],
+    "source_forms": {
+      "Eph 6:20": [
+        "πρεσβεύω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἅλυσις",
+    "transliteration": "halysis",
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:20"
+    ],
+    "source_forms": {
+      "Eph 6:20": [
+        "ἁλύσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγρυπνέω",
+    "transliteration": "agrypneō",
+    "default_english": "keep awake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:18"
+    ],
+    "source_forms": {
+      "Eph 6:18": [
+        "ἀγρυπνοῦντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσκαρτέρησις",
+    "transliteration": "proskarterēsis",
+    "default_english": "perseverance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:18"
+    ],
+    "source_forms": {
+      "Eph 6:18": [
+        "προσκαρτερήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαριτόω",
+    "transliteration": "charitoō",
+    "default_english": "grace",
+    "alternatives": [],
+    "reason": "To show grace to someone.",
+    "source_examples": [
+      "Eph 1:6"
+    ],
+    "source_forms": {
+      "Eph 1:6": [
+        "ἐχαρίτωσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κληρόω",
+    "transliteration": "klēroō",
+    "default_english": "make an inheritance",
+    "alternatives": [],
+    "reason": "Passive: be made an inheritance, or obtain an inheritance.",
+    "source_examples": [
+      "Eph 1:11"
+    ],
+    "source_forms": {
+      "Eph 1:11": [
+        "ἐκληρώθημεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προελπίζω",
+    "transliteration": "proelpizō",
+    "default_english": "be the first to hope",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:12"
+    ],
+    "source_forms": {
+      "Eph 1:12": [
+        "προηλπικότας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰσχύς",
+    "transliteration": "ischys",
+    "default_english": "strength",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:19",
+      "Eph 6:10"
+    ],
+    "source_forms": {
+      "Eph 1:19": [
+        "ἰσχύος"
+      ],
+      "Eph 6:10": [
+        "ἰσχύος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερβάλλω",
+    "transliteration": "hyperballō",
+    "default_english": "surpass",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:19",
+      "Eph 2:7",
+      "Eph 3:19"
+    ],
+    "source_forms": {
+      "Eph 1:19": [
+        "ὑπερβάλλον"
+      ],
+      "Eph 2:7": [
+        "ὑπερβάλλον"
+      ],
+      "Eph 3:19": [
+        "ὑπερβάλλουσαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέγεθος",
+    "transliteration": "megethos",
+    "default_english": "greatness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:19"
+    ],
+    "source_forms": {
+      "Eph 1:19": [
+        "μέγεθος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συζωοποιέω",
+    "transliteration": "syzōopoieō",
+    "default_english": "make alive together with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:5"
+    ],
+    "source_forms": {
+      "Eph 2:5": [
+        "συνεζωοποίησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκαθίζω",
+    "transliteration": "synkathizō",
+    "default_english": "seat with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:6"
+    ],
+    "source_forms": {
+      "Eph 2:6": [
+        "συνεκάθισεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποίημα",
+    "transliteration": "poiēma",
+    "default_english": "workmanship",
+    "alternatives": [],
+    "reason": "What has been made.",
+    "source_examples": [
+      "Eph 2:10"
+    ],
+    "source_forms": {
+      "Eph 2:10": [
+        "ποίημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προετοιμάζω",
+    "transliteration": "proetoimazō",
+    "default_english": "prepare beforehand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:10"
+    ],
+    "source_forms": {
+      "Eph 2:10": [
+        "προητοίμασεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χειροποίητος",
+    "transliteration": "cheiropoiētos",
+    "default_english": "made by hands",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:11"
+    ],
+    "source_forms": {
+      "Eph 2:11": [
+        "χειροποιήτου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄθεος",
+    "transliteration": "atheos",
+    "default_english": "without God",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:12"
+    ],
+    "source_forms": {
+      "Eph 2:12": [
+        "ἄθεοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνοικοδομέω",
+    "transliteration": "synoikodomeō",
+    "default_english": "build together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 2:22"
+    ],
+    "source_forms": {
+      "Eph 2:22": [
+        "συνοικοδομεῖσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φωτίζω",
+    "transliteration": "phōtizō",
+    "default_english": "enlighten",
+    "alternatives": [
+      {
+        "english": "bring to light",
+        "condition": "When the object is a plan or a truth that is made known to people."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:18",
+      "Eph 3:9"
+    ],
+    "source_forms": {
+      "Eph 1:18": [
+        "πεφωτισμένους"
+      ],
+      "Eph 3:9": [
+        "φωτίσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπεράνω",
+    "transliteration": "hyperanō",
+    "default_english": "far above",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 1:21",
+      "Eph 4:10"
+    ],
+    "source_forms": {
+      "Eph 1:21": [
+        "ὑπεράνω"
+      ],
+      "Eph 4:10": [
+        "ὑπεράνω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγινώσκω",
+    "transliteration": "anaginōskō",
+    "default_english": "read",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:4"
+    ],
+    "source_forms": {
+      "Eph 3:4": [
+        "ἀναγινώσκοντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νοέω",
+    "transliteration": "noeō",
+    "default_english": "perceive",
+    "alternatives": [],
+    "reason": "To grasp with the mind.",
+    "source_examples": [
+      "Eph 3:4"
+    ],
+    "source_forms": {
+      "Eph 3:4": [
+        "νοῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κραταιόω",
+    "transliteration": "krataioō",
+    "default_english": "strengthen",
+    "alternatives": [],
+    "reason": "Passive: be strengthened.",
+    "source_examples": [
+      "Eph 3:16"
+    ],
+    "source_forms": {
+      "Eph 3:16": [
+        "κραταιωθῆναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥιζόω",
+    "transliteration": "rhizoō",
+    "default_english": "root",
+    "alternatives": [],
+    "reason": "Passive: be rooted.",
+    "source_examples": [
+      "Eph 3:17"
+    ],
+    "source_forms": {
+      "Eph 3:17": [
+        "ἐρριζωμένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεμελιόω",
+    "transliteration": "themelioō",
+    "default_english": "establish",
+    "alternatives": [],
+    "reason": "Literally lay a foundation.",
+    "source_examples": [
+      "Eph 3:17"
+    ],
+    "source_forms": {
+      "Eph 3:17": [
+        "τεθεμελιωμένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερεκπερισσοῦ",
+    "transliteration": "hyperekperissou",
+    "default_english": "far more abundantly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 3:20"
+    ],
+    "source_forms": {
+      "Eph 3:20": [
+        "ὑπερεκπερισσοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀξίως",
+    "transliteration": "axiōs",
+    "default_english": "worthily",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:1"
+    ],
+    "source_forms": {
+      "Eph 4:1": [
+        "ἀξίως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατώτερος",
+    "transliteration": "katōteros",
+    "default_english": "lower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:9"
+    ],
+    "source_forms": {
+      "Eph 4:9": [
+        "κατώτερα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ματαιότης",
+    "transliteration": "mataiotēs",
+    "default_english": "futility",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:17"
+    ],
+    "source_forms": {
+      "Eph 4:17": [
+        "ματαιότητι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκοτόω",
+    "transliteration": "skotoō",
+    "default_english": "darken",
+    "alternatives": [],
+    "reason": "Passive: be darkened.",
+    "source_examples": [
+      "Eph 4:18"
+    ],
+    "source_forms": {
+      "Eph 4:18": [
+        "ἐσκοτωμένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιφέρω",
+    "transliteration": "peripherō",
+    "default_english": "carry around",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:14"
+    ],
+    "source_forms": {
+      "Eph 4:14": [
+        "περιφερόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὔξησις",
+    "transliteration": "auxēsis",
+    "default_english": "growth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 4:16"
+    ],
+    "source_forms": {
+      "Eph 4:16": [
+        "αὔξησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰσχρός",
+    "transliteration": "aischros",
+    "default_english": "shameful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:12"
+    ],
+    "source_forms": {
+      "Eph 5:12": [
+        "αἰσχρόν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κρυφῇ",
+    "transliteration": "kryphē",
+    "default_english": "in secret",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:12"
+    ],
+    "source_forms": {
+      "Eph 5:12": [
+        "κρυφῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκριβῶς",
+    "transliteration": "akribōs",
+    "default_english": "carefully",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:15"
+    ],
+    "source_forms": {
+      "Eph 5:15": [
+        "ἀκριβῶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔνδοξος",
+    "transliteration": "endoxos",
+    "default_english": "glorious",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 5:27"
+    ],
+    "source_forms": {
+      "Eph 5:27": [
+        "ἔνδοξον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνδυναμόω",
+    "transliteration": "endynamoō",
+    "default_english": "strengthen",
+    "alternatives": [],
+    "reason": "Passive: be strengthened.",
+    "source_examples": [
+      "Eph 6:10"
+    ],
+    "source_forms": {
+      "Eph 6:10": [
+        "ἐνδυναμοῦσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπειλή",
+    "transliteration": "apeilē",
+    "default_english": "threatening",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:9"
+    ],
+    "source_forms": {
+      "Eph 6:9": [
+        "ἀπειλήν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναλαμβάνω",
+    "transliteration": "analambanō",
+    "default_english": "take up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:13",
+      "Eph 6:16"
+    ],
+    "source_forms": {
+      "Eph 6:13": [
+        "ἀναλάβετε"
+      ],
+      "Eph 6:16": [
+        "ἀναλαβόντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄνοιξις",
+    "transliteration": "anoixis",
+    "default_english": "opening",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Eph 6:19"
+    ],
+    "source_forms": {
+      "Eph 6:19": [
+        "ἀνοίξει"
       ]
     }
   }
