@@ -2571,6 +2571,10 @@
       {
         "english": "do",
         "condition": "When the object names good or evil as conduct."
+      },
+      {
+        "english": "commit",
+        "condition": "When the object is sin (ἁμαρτίαν ἐργάζεσθαι)."
       }
     ],
     "reason": "Use a direct verb for doing work.",
@@ -2578,7 +2582,8 @@
       "2Th 3:10-12",
       "Col 3:23",
       "Ro 2:10",
-      "Ro 13:10"
+      "Ro 13:10",
+      "Jam 2:9"
     ],
     "source_forms": {
       "2Th 3:10-12": [
@@ -2592,6 +2597,9 @@
       ],
       "Ro 13:10": [
         "ἐργάζεται"
+      ],
+      "Jam 2:9": [
+        "ἐργάζεσθε"
       ]
     }
   },
@@ -6641,11 +6649,15 @@
     "alternatives": [],
     "reason": "Keep the distinction from gossip and meddling.",
     "source_examples": [
-      "1Tim 5:13"
+      "1Tim 5:13",
+      "Jam 2:20"
     ],
     "source_forms": {
       "1Tim 5:13": [
         "αργαι"
+      ],
+      "Jam 2:20": [
+        "ἀργή"
       ]
     }
   },
@@ -7099,14 +7111,23 @@
     "lemma": "βούλομαι",
     "transliteration": "boulomai",
     "default_english": "want",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "will",
+        "condition": "When the subject is God and the verb names God's purpose."
+      }
+    ],
     "reason": "Preserve the intention attributed to the subject.",
     "source_examples": [
-      "Ac 5:28"
+      "Ac 5:28",
+      "Jam 1:18"
     ],
     "source_forms": {
       "Ac 5:28": [
         "βουλεσθε"
+      ],
+      "Jam 1:18": [
+        "βουληθεὶς"
       ]
     }
   },
@@ -8277,16 +8298,29 @@
       {
         "english": "catch",
         "condition": "When the person is caught in an act."
+      },
+      {
+        "english": "lay hold of",
+        "condition": "When the object is a goal that a person pursues, or the person whom Christ has taken hold of."
       }
     ],
     "reason": "Keep the accusation as stated in the passage.",
     "source_examples": [
-      "Jn 8:3-4"
+      "Jn 8:3-4",
+      "Php 3:12",
+      "Php 3:13"
     ],
     "source_forms": {
       "Jn 8:3-4": [
         "καταληφθεισαν",
         "κατεληφθη"
+      ],
+      "Php 3:12": [
+        "καταλάβω",
+        "κατελήμφθην"
+      ],
+      "Php 3:13": [
+        "κατειληφέναι"
       ]
     }
   },
@@ -8584,12 +8618,17 @@
       {
         "english": "be confident",
         "condition": "For the perfect active πέποιθα with ἐν or ἐπί."
+      },
+      {
+        "english": "obey",
+        "condition": "For the middle or passive with a dative of the one who is obeyed."
       }
     ],
     "reason": "Preserve the speaker's degree of certainty.",
     "source_examples": [
       "Ro 14:14",
-      "2Th 3:4"
+      "2Th 3:4",
+      "Jam 3:3"
     ],
     "source_forms": {
       "Ro 14:14": [
@@ -8597,6 +8636,9 @@
       ],
       "2Th 3:4": [
         "πεποίθαμεν"
+      ],
+      "Jam 3:3": [
+        "πείθεσθαι"
       ]
     }
   },
@@ -8658,11 +8700,17 @@
     "lemma": "ἐλάχιστος",
     "transliteration": "elachistos",
     "default_english": "least",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "very small",
+        "condition": "When it describes size, not rank."
+      }
+    ],
     "reason": "Preserve the comparison among people or among commandments.",
     "source_examples": [
       "Mt 25:40",
-      "Mt 5:19"
+      "Mt 5:19",
+      "Jam 3:4"
     ],
     "source_forms": {
       "Mt 25:40": [
@@ -8670,6 +8718,9 @@
       ],
       "Mt 5:19": [
         "ελαχιστων"
+      ],
+      "Jam 3:4": [
+        "ἐλαχίστου"
       ]
     }
   },
@@ -9153,14 +9204,23 @@
     "lemma": "πλοῖον",
     "transliteration": "ploion",
     "default_english": "boat",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ship",
+        "condition": "When the vessel is large and sails the sea."
+      }
+    ],
     "reason": "The boat is the means of travel to the deserted place.",
     "source_examples": [
-      "Mk 6:32"
+      "Mk 6:32",
+      "Jam 3:4"
     ],
     "source_forms": {
       "Mk 6:32": [
         "πλοίῳ"
+      ],
+      "Jam 3:4": [
+        "πλοῖα"
       ]
     }
   },
@@ -9297,13 +9357,22 @@
     "lemma": "ἔνοχος",
     "transliteration": "enochos",
     "default_english": "liable",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "guilty",
+        "condition": "When the genitive names the commands or the law that was broken."
+      }
+    ],
     "reason": "It describes the person's relation to the judgment that follows murder.",
     "source_examples": [
-      "Mt 5:21"
+      "Mt 5:21",
+      "Jam 2:10"
     ],
     "source_forms": {
       "Mt 5:21": [
+        "ἔνοχος"
+      ],
+      "Jam 2:10": [
         "ἔνοχος"
       ]
     }
@@ -9679,12 +9748,17 @@
       {
         "english": "lead astray",
         "condition": "When the verb is active and the subject causes someone else to stray."
+      },
+      {
+        "english": "be led astray",
+        "condition": "For the passive in warnings (μὴ πλανᾶσθε)."
       }
     ],
     "reason": "The form describes the sheep that did not stray.",
     "source_examples": [
       "Mt 18:13",
-      "2Tim 3:13"
+      "2Tim 3:13",
+      "Jam 1:16"
     ],
     "source_forms": {
       "Mt 18:13": [
@@ -9693,6 +9767,9 @@
       "2Tim 3:13": [
         "πλανῶντες",
         "πλανώμενοι"
+      ],
+      "Jam 1:16": [
+        "πλανᾶσθε"
       ]
     }
   },
@@ -9976,13 +10053,22 @@
     "lemma": "πλῆθος",
     "transliteration": "plēthos",
     "default_english": "crowd",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "multitude",
+        "condition": "When it means a large number of things, not a crowd of people."
+      }
+    ],
     "reason": "The crowd follows Jesus from Galilee.",
     "source_examples": [
-      "Mk 3:7"
+      "Mk 3:7",
+      "Jam 5:20"
     ],
     "source_forms": {
       "Mk 3:7": [
+        "πλῆθος"
+      ],
+      "Jam 5:20": [
         "πλῆθος"
       ]
     }
@@ -11708,13 +11794,18 @@
       {
         "english": "count",
         "condition": "When the object is a wrong or an evil done to someone, and the sense is to hold it against that person."
+      },
+      {
+        "english": "count",
+        "condition": "When faith is counted as righteousness (Genesis 15:6 quoted)."
       }
     ],
     "reason": "The person considers something unclean. The object is evil. The expression can describe holding a wrong against someone.",
     "source_examples": [
       "Ro 14:14",
       "1Co 13:5",
-      "Php 4:8"
+      "Php 4:8",
+      "Jam 2:23"
     ],
     "source_forms": {
       "Ro 14:14": [
@@ -11725,6 +11816,9 @@
       ],
       "Php 4:8": [
         "λογίζεσθε"
+      ],
+      "Jam 2:23": [
+        "ἐλογίσθη"
       ]
     }
   },
@@ -13401,13 +13495,22 @@
     "lemma": "ζῆλος",
     "transliteration": "zēlos",
     "default_english": "jealousy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "zeal",
+        "condition": "When it is eagerness for God or for the law, not jealousy of a person."
+      }
+    ],
     "reason": "Jealousy is listed among the works of the flesh.",
     "source_examples": [
-      "Gal 5:20"
+      "Gal 5:20",
+      "Php 3:6"
     ],
     "source_forms": {
       "Gal 5:20": [
+        "ζῆλος"
+      ],
+      "Php 3:6": [
         "ζῆλος"
       ]
     }
@@ -13532,11 +13635,15 @@
     "alternatives": [],
     "reason": "The image describes conduct directed by the Spirit.",
     "source_examples": [
-      "Gal 5:25"
+      "Gal 5:25",
+      "Php 3:16"
     ],
     "source_forms": {
       "Gal 5:25": [
         "στοιχῶμεν"
+      ],
+      "Php 3:16": [
+        "στοιχεῖν"
       ]
     }
   },
@@ -13609,14 +13716,23 @@
     "lemma": "ἀναπληρόω",
     "transliteration": "anaplēroō",
     "default_english": "fulfill",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fill up",
+        "condition": "When the object is a lack (ὑστέρημα) that is made good."
+      }
+    ],
     "reason": "Carrying one another's burdens fulfills the law of Christ.",
     "source_examples": [
-      "Gal 6:2"
+      "Gal 6:2",
+      "Php 2:30"
     ],
     "source_forms": {
       "Gal 6:2": [
         "ἀναπληρώσετε"
+      ],
+      "Php 2:30": [
+        "ἀναπληρώσῃ"
       ]
     }
   },
@@ -13954,14 +14070,23 @@
     "lemma": "παρουσία",
     "transliteration": "parousia",
     "default_english": "coming",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "presence",
+        "condition": "When it is contrasted with ἀπουσία (absence)."
+      }
+    ],
     "reason": "The Lord's coming sets the limit for the period of waiting.",
     "source_examples": [
-      "Jam 5:7"
+      "Jam 5:7",
+      "Php 2:12"
     ],
     "source_forms": {
       "Jam 5:7": [
         "παρουσίας"
+      ],
+      "Php 2:12": [
+        "παρουσίᾳ"
       ]
     }
   },
@@ -13986,14 +14111,23 @@
     "lemma": "μεριμνάω",
     "transliteration": "merimnaō",
     "default_english": "be anxious",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "care about",
+        "condition": "When the object is the welfare of other people (τὰ περὶ ὑμῶν)."
+      }
+    ],
     "reason": "Anxiety is contrasted with prayer in every circumstance.",
     "source_examples": [
-      "Php 4:6"
+      "Php 4:6",
+      "Php 2:20"
     ],
     "source_forms": {
       "Php 4:6": [
         "μεριμνᾶτε"
+      ],
+      "Php 2:20": [
+        "μεριμνήσει"
       ]
     }
   },
@@ -15399,15 +15533,23 @@
       {
         "english": "be fined",
         "condition": "When the passive makes the person who owes the fine its subject."
+      },
+      {
+        "english": "suffer the loss of",
+        "condition": "For the passive with the thing lost as object, when no fine is meant."
       }
     ],
     "reason": "The legal passive requires payment. The amount is set in the following clause.",
     "source_examples": [
-      "Swete 2 21:22"
+      "Swete 2 21:22",
+      "Php 3:8"
     ],
     "source_forms": {
       "Swete 2 21:22": [
         "ζημιωθήσεται"
+      ],
+      "Php 3:8": [
+        "ἐζημιώθην"
       ]
     },
     "status": "draft"
@@ -17911,11 +18053,15 @@
     "alternatives": [],
     "reason": "Keep the image; the first part of a harvest given to God.",
     "source_examples": [
-      "2Th 2:13"
+      "2Th 2:13",
+      "Jam 1:18"
     ],
     "source_forms": {
       "2Th 2:13": [
         "ἀπαρχὴν"
+      ],
+      "Jam 1:18": [
+        "ἀπαρχήν"
       ]
     }
   },
@@ -18017,14 +18163,22 @@
       {
         "english": "desire",
         "condition": "When it is the wish of people for something good."
+      },
+      {
+        "english": "good will",
+        "condition": "When it names the motive of people toward others (διʼ εὐδοκίαν)."
       }
     ],
     "reason": "What pleases someone.",
     "source_examples": [
-      "2Th 1:11"
+      "2Th 1:11",
+      "Php 1:15"
     ],
     "source_forms": {
       "2Th 1:11": [
+        "εὐδοκίαν"
+      ],
+      "Php 1:15": [
         "εὐδοκίαν"
       ]
     }
@@ -20020,11 +20174,15 @@
     "alternatives": [],
     "reason": "What God created; not limited to animals.",
     "source_examples": [
-      "1Tim 4:4"
+      "1Tim 4:4",
+      "Jam 1:18"
     ],
     "source_forms": {
       "1Tim 4:4": [
         "κτίσμα"
+      ],
+      "Jam 1:18": [
+        "κτισμάτων"
       ]
     }
   },
@@ -20669,11 +20827,18 @@
     "lemma": "χαρίζομαι",
     "transliteration": "charizomai",
     "default_english": "forgive",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grant",
+        "condition": "When the object is a gift or a privilege, not a debt or a wrong."
+      }
+    ],
     "reason": "Related to χάρις; the context here is forgiving.",
     "source_examples": [
       "Col 2:13",
-      "Col 3:13"
+      "Col 3:13",
+      "Php 1:29",
+      "Php 2:9"
     ],
     "source_forms": {
       "Col 2:13": [
@@ -20681,6 +20846,12 @@
       ],
       "Col 3:13": [
         "χαριζόμενοι",
+        "ἐχαρίσατο"
+      ],
+      "Php 1:29": [
+        "ἐχαρίσθη"
+      ],
+      "Php 2:9": [
         "ἐχαρίσατο"
       ]
     }
@@ -20867,6 +21038,1289 @@
     "source_forms": {
       "Col 4:13": [
         "πόνον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μνεία",
+    "transliteration": "mneia",
+    "default_english": "remembrance",
+    "alternatives": [],
+    "reason": "Calling someone to mind, often in prayer.",
+    "source_examples": [
+      "Php 1:3"
+    ],
+    "source_forms": {
+      "Php 1:3": [
+        "μνείᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιτελέω",
+    "transliteration": "epiteleō",
+    "default_english": "bring to completion",
+    "alternatives": [],
+    "reason": "Keep distinct from τελέω (complete).",
+    "source_examples": [
+      "Php 1:6"
+    ],
+    "source_forms": {
+      "Php 1:6": [
+        "ἐπιτελέσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπολογία",
+    "transliteration": "apologia",
+    "default_english": "defense",
+    "alternatives": [],
+    "reason": "A spoken defense, as in court.",
+    "source_examples": [
+      "Php 1:7",
+      "Php 1:16"
+    ],
+    "source_forms": {
+      "Php 1:7": [
+        "ἀπολογίᾳ"
+      ],
+      "Php 1:16": [
+        "ἀπολογίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βεβαίωσις",
+    "transliteration": "bebaiōsis",
+    "default_english": "confirmation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 1:7"
+    ],
+    "source_forms": {
+      "Php 1:7": [
+        "βεβαιώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκοινωνός",
+    "transliteration": "synkoinōnos",
+    "default_english": "sharer",
+    "alternatives": [],
+    "reason": "Related to κοινωνία (fellowship).",
+    "source_examples": [
+      "Php 1:7"
+    ],
+    "source_forms": {
+      "Php 1:7": [
+        "συγκοινωνούς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιποθέω",
+    "transliteration": "epipotheō",
+    "default_english": "long for",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 1:8",
+      "Php 2:26",
+      "Jam 4:5"
+    ],
+    "source_forms": {
+      "Php 1:8": [
+        "ἐπιποθῶ"
+      ],
+      "Php 2:26": [
+        "ἐπιποθῶν"
+      ],
+      "Jam 4:5": [
+        "ἐπιποθεῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἴσθησις",
+    "transliteration": "aisthēsis",
+    "default_english": "discernment",
+    "alternatives": [],
+    "reason": "Moral perception.",
+    "source_examples": [
+      "Php 1:9"
+    ],
+    "source_forms": {
+      "Php 1:9": [
+        "αἰσθήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰλικρινής",
+    "transliteration": "eilikrinēs",
+    "default_english": "genuine",
+    "alternatives": [],
+    "reason": "Without mixture; sincere.",
+    "source_examples": [
+      "Php 1:10"
+    ],
+    "source_forms": {
+      "Php 1:10": [
+        "εἰλικρινεῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πραιτώριον",
+    "transliteration": "praitōrion",
+    "default_english": "praetorium",
+    "alternatives": [],
+    "reason": "A Latin loanword; a note gives the two possible meanings.",
+    "source_examples": [
+      "Php 1:13"
+    ],
+    "source_forms": {
+      "Php 1:13": [
+        "πραιτωρίῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιχορηγία",
+    "transliteration": "epichorēgia",
+    "default_english": "supply",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 1:19"
+    ],
+    "source_forms": {
+      "Php 1:19": [
+        "ἐπιχορηγίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκαραδοκία",
+    "transliteration": "apokaradokia",
+    "default_english": "eager expectation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 1:20"
+    ],
+    "source_forms": {
+      "Php 1:20": [
+        "ἀποκαραδοκίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεγαλύνω",
+    "transliteration": "megalynō",
+    "default_english": "magnify",
+    "alternatives": [],
+    "reason": "To make great in the view of others.",
+    "source_examples": [
+      "Php 1:20"
+    ],
+    "source_forms": {
+      "Php 1:20": [
+        "μεγαλυνθήσεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κέρδος",
+    "transliteration": "kerdos",
+    "default_english": "gain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 1:21",
+      "Php 3:7"
+    ],
+    "source_forms": {
+      "Php 1:21": [
+        "κέρδος"
+      ],
+      "Php 3:7": [
+        "κέρδη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναλύω",
+    "transliteration": "analyō",
+    "default_english": "depart",
+    "alternatives": [],
+    "reason": "Used of death here; related to ἀνάλυσις (departure).",
+    "source_examples": [
+      "Php 1:23"
+    ],
+    "source_forms": {
+      "Php 1:23": [
+        "ἀναλῦσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καύχημα",
+    "transliteration": "kauchēma",
+    "default_english": "boasting",
+    "alternatives": [
+      {
+        "english": "boast",
+        "condition": "When εἰς καύχημα names a ground for boasting (a thing that one can boast about)."
+      }
+    ],
+    "reason": "What a person boasts about or the act of boasting.",
+    "source_examples": [
+      "Php 1:26",
+      "Php 2:16"
+    ],
+    "source_forms": {
+      "Php 1:26": [
+        "καύχημα"
+      ],
+      "Php 2:16": [
+        "καύχημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολιτεύομαι",
+    "transliteration": "politeuomai",
+    "default_english": "live as citizens",
+    "alternatives": [],
+    "reason": "Keep the image of citizenship.",
+    "source_examples": [
+      "Php 1:27"
+    ],
+    "source_forms": {
+      "Php 1:27": [
+        "πολιτεύεσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συναθλέω",
+    "transliteration": "synathleō",
+    "default_english": "struggle together",
+    "alternatives": [],
+    "reason": "Keep the athletic image.",
+    "source_examples": [
+      "Php 1:27",
+      "Php 4:3"
+    ],
+    "source_forms": {
+      "Php 1:27": [
+        "συναθλοῦντες"
+      ],
+      "Php 4:3": [
+        "συνήθλησάν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔνδειξις",
+    "transliteration": "endeixis",
+    "default_english": "evidence",
+    "alternatives": [],
+    "reason": "A sign that shows something.",
+    "source_examples": [
+      "Php 1:28"
+    ],
+    "source_forms": {
+      "Php 1:28": [
+        "ἔνδειξις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραμύθιον",
+    "transliteration": "paramythion",
+    "default_english": "consolation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:1"
+    ],
+    "source_forms": {
+      "Php 2:1": [
+        "παραμύθιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κενοδοξία",
+    "transliteration": "kenodoxia",
+    "default_english": "empty glory",
+    "alternatives": [],
+    "reason": "Related to κενόδοξος (conceited).",
+    "source_examples": [
+      "Php 2:3"
+    ],
+    "source_forms": {
+      "Php 2:3": [
+        "κενοδοξίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μορφή",
+    "transliteration": "morphē",
+    "default_english": "form",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:6",
+      "Php 2:7"
+    ],
+    "source_forms": {
+      "Php 2:6": [
+        "μορφῇ"
+      ],
+      "Php 2:7": [
+        "μορφὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁρπαγμός",
+    "transliteration": "harpagmos",
+    "default_english": "thing to be grasped",
+    "alternatives": [],
+    "reason": "Related to ἁρπάζω (snatch); a note records the two meanings.",
+    "source_examples": [
+      "Php 2:6"
+    ],
+    "source_forms": {
+      "Php 2:6": [
+        "ἁρπαγμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κενόω",
+    "transliteration": "kenoō",
+    "default_english": "empty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:7"
+    ],
+    "source_forms": {
+      "Php 2:7": [
+        "ἐκένωσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμοίωμα",
+    "transliteration": "homoiōma",
+    "default_english": "likeness",
+    "alternatives": [],
+    "reason": "Keep distinct from ὁμοίωσις (likeness, Jam 3:9) only in a note when needed.",
+    "source_examples": [
+      "Php 2:7"
+    ],
+    "source_forms": {
+      "Php 2:7": [
+        "ὁμοιώματι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σχῆμα",
+    "transliteration": "schēma",
+    "default_english": "appearance",
+    "alternatives": [],
+    "reason": "Outward form.",
+    "source_examples": [
+      "Php 2:7"
+    ],
+    "source_forms": {
+      "Php 2:7": [
+        "σχήματι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερυψόω",
+    "transliteration": "hyperypsoō",
+    "default_english": "highly exalt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:9"
+    ],
+    "source_forms": {
+      "Php 2:9": [
+        "ὑπερύψωσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξομολογέω",
+    "transliteration": "exomologeō",
+    "default_english": "confess",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:11",
+      "Jam 5:16"
+    ],
+    "source_forms": {
+      "Php 2:11": [
+        "ἐξομολογήσηται"
+      ],
+      "Jam 5:16": [
+        "ἐξομολογεῖσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γογγυσμός",
+    "transliteration": "gongysmos",
+    "default_english": "grumbling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 2:14"
+    ],
+    "source_forms": {
+      "Php 2:14": [
+        "γογγυσμῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκέραιος",
+    "transliteration": "akeraios",
+    "default_english": "innocent",
+    "alternatives": [],
+    "reason": "Unmixed; without harm.",
+    "source_examples": [
+      "Php 2:15"
+    ],
+    "source_forms": {
+      "Php 2:15": [
+        "ἀκέραιοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φωστήρ",
+    "transliteration": "phōstēr",
+    "default_english": "light",
+    "alternatives": [],
+    "reason": "A light in the sky; a note keeps the image.",
+    "source_examples": [
+      "Php 2:15"
+    ],
+    "source_forms": {
+      "Php 2:15": [
+        "φωστῆρες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δοκιμή",
+    "transliteration": "dokimē",
+    "default_english": "proven character",
+    "alternatives": [],
+    "reason": "Related to δόκιμος (approved).",
+    "source_examples": [
+      "Php 2:22"
+    ],
+    "source_forms": {
+      "Php 2:22": [
+        "δοκιμὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συστρατιώτης",
+    "transliteration": "systratiōtēs",
+    "default_english": "fellow soldier",
+    "alternatives": [],
+    "reason": "Keep the military image.",
+    "source_examples": [
+      "Php 2:25"
+    ],
+    "source_forms": {
+      "Php 2:25": [
+        "συστρατιώτην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατατομή",
+    "transliteration": "katatomē",
+    "default_english": "mutilation",
+    "alternatives": [],
+    "reason": "A play on περιτομή (circumcision).",
+    "source_examples": [
+      "Php 3:2"
+    ],
+    "source_forms": {
+      "Php 3:2": [
+        "κατατομήν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζημία",
+    "transliteration": "zēmia",
+    "default_english": "loss",
+    "alternatives": [],
+    "reason": "Related to ζημιόω.",
+    "source_examples": [
+      "Php 3:7",
+      "Php 3:8"
+    ],
+    "source_forms": {
+      "Php 3:7": [
+        "ζημίαν"
+      ],
+      "Php 3:8": [
+        "ζημίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκύβαλον",
+    "transliteration": "skybalon",
+    "default_english": "dung",
+    "alternatives": [],
+    "reason": "A strong word for refuse.",
+    "source_examples": [
+      "Php 3:8"
+    ],
+    "source_forms": {
+      "Php 3:8": [
+        "σκύβαλα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξανάστασις",
+    "transliteration": "exanastasis",
+    "default_english": "resurrection",
+    "alternatives": [],
+    "reason": "Keep distinct from ἀνάστασις only in a note when needed.",
+    "source_examples": [
+      "Php 3:11"
+    ],
+    "source_forms": {
+      "Php 3:11": [
+        "ἐξανάστασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βραβεῖον",
+    "transliteration": "brabeion",
+    "default_english": "prize",
+    "alternatives": [],
+    "reason": "The prize of a race.",
+    "source_examples": [
+      "Php 3:14"
+    ],
+    "source_forms": {
+      "Php 3:14": [
+        "βραβεῖον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολίτευμα",
+    "transliteration": "politeuma",
+    "default_english": "citizenship",
+    "alternatives": [],
+    "reason": "Related to πολιτεύομαι.",
+    "source_examples": [
+      "Php 3:20"
+    ],
+    "source_forms": {
+      "Php 3:20": [
+        "πολίτευμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετασχηματίζω",
+    "transliteration": "metaschēmatizō",
+    "default_english": "transform",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 3:21"
+    ],
+    "source_forms": {
+      "Php 3:21": [
+        "μετασχηματίσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταπείνωσις",
+    "transliteration": "tapeinōsis",
+    "default_english": "lowliness",
+    "alternatives": [],
+    "reason": "Related to ταπεινός (lowly).",
+    "source_examples": [
+      "Php 3:21",
+      "Jam 1:10"
+    ],
+    "source_forms": {
+      "Php 3:21": [
+        "ταπεινώσεως"
+      ],
+      "Jam 1:10": [
+        "ταπεινώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μυέω",
+    "transliteration": "myeō",
+    "default_english": "initiate",
+    "alternatives": [],
+    "reason": "A word of the mystery rites; a note gives the meaning.",
+    "source_examples": [
+      "Php 4:12"
+    ],
+    "source_forms": {
+      "Php 4:12": [
+        "μεμύημαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀσμή",
+    "transliteration": "osmē",
+    "default_english": "aroma",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Php 4:18"
+    ],
+    "source_forms": {
+      "Php 4:18": [
+        "ὀσμὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διασπορά",
+    "transliteration": "diaspora",
+    "default_english": "dispersion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 1:1"
+    ],
+    "source_forms": {
+      "Jam 1:1": [
+        "διασπορᾷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δοκίμιον",
+    "transliteration": "dokimion",
+    "default_english": "proving",
+    "alternatives": [],
+    "reason": "The testing that shows what is genuine.",
+    "source_examples": [
+      "Jam 1:3"
+    ],
+    "source_forms": {
+      "Jam 1:3": [
+        "δοκίμιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁλόκληρος",
+    "transliteration": "holoklēros",
+    "default_english": "whole",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 1:4"
+    ],
+    "source_forms": {
+      "Jam 1:4": [
+        "ὁλόκληροι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δίψυχος",
+    "transliteration": "dipsychos",
+    "default_english": "double-souled",
+    "alternatives": [],
+    "reason": "Keep the image; a note gives the meaning.",
+    "source_examples": [
+      "Jam 1:8",
+      "Jam 4:8"
+    ],
+    "source_forms": {
+      "Jam 1:8": [
+        "δίψυχος"
+      ],
+      "Jam 4:8": [
+        "δίψυχοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκατάστατος",
+    "transliteration": "akatastatos",
+    "default_english": "restless",
+    "alternatives": [],
+    "reason": "Unstable.",
+    "source_examples": [
+      "Jam 1:8",
+      "Jam 3:8"
+    ],
+    "source_forms": {
+      "Jam 1:8": [
+        "ἀκατάστατος"
+      ],
+      "Jam 3:8": [
+        "ἀκατάστατον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δελεάζω",
+    "transliteration": "deleazō",
+    "default_english": "entice",
+    "alternatives": [],
+    "reason": "To lure with bait.",
+    "source_examples": [
+      "Jam 1:14"
+    ],
+    "source_forms": {
+      "Jam 1:14": [
+        "δελεαζόμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκυέω",
+    "transliteration": "apokyeō",
+    "default_english": "bring forth",
+    "alternatives": [],
+    "reason": "To give birth; used of sin (verse 15) and of God (verse 18).",
+    "source_examples": [
+      "Jam 1:15",
+      "Jam 1:18"
+    ],
+    "source_forms": {
+      "Jam 1:15": [
+        "ἀποκύει"
+      ],
+      "Jam 1:18": [
+        "ἀπεκύησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσωπολημπτέω",
+    "transliteration": "prosōpolēmpteō",
+    "default_english": "show favoritism",
+    "alternatives": [],
+    "reason": "Related to προσωπολημψία (favoritism).",
+    "source_examples": [
+      "Jam 2:9"
+    ],
+    "source_forms": {
+      "Jam 2:9": [
+        "προσωπολημπτεῖτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραβάτης",
+    "transliteration": "parabatēs",
+    "default_english": "transgressor",
+    "alternatives": [],
+    "reason": "Related to παράβασις (transgression).",
+    "source_examples": [
+      "Jam 2:9",
+      "Jam 2:11"
+    ],
+    "source_forms": {
+      "Jam 2:9": [
+        "παραβάται"
+      ],
+      "Jam 2:11": [
+        "παραβάτης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πταίω",
+    "transliteration": "ptaiō",
+    "default_english": "stumble",
+    "alternatives": [],
+    "reason": "Keep the image of tripping.",
+    "source_examples": [
+      "Jam 2:10",
+      "Jam 3:2"
+    ],
+    "source_forms": {
+      "Jam 2:10": [
+        "πταίσῃ"
+      ],
+      "Jam 3:2": [
+        "πταίομεν",
+        "πταίει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνέλεος",
+    "transliteration": "aneleos",
+    "default_english": "without mercy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 2:13"
+    ],
+    "source_forms": {
+      "Jam 2:13": [
+        "ἀνέλεος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατακαυχάομαι",
+    "transliteration": "katakauchaomai",
+    "default_english": "boast against",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 2:13",
+      "Jam 3:14"
+    ],
+    "source_forms": {
+      "Jam 2:13": [
+        "κατακαυχᾶται"
+      ],
+      "Jam 3:14": [
+        "κατακαυχᾶσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄφελος",
+    "transliteration": "ophelos",
+    "default_english": "benefit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 2:14",
+      "Jam 2:16"
+    ],
+    "source_forms": {
+      "Jam 2:14": [
+        "ὄφελος"
+      ],
+      "Jam 2:16": [
+        "ὄφελος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρίσσω",
+    "transliteration": "phrissō",
+    "default_english": "shudder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 2:19"
+    ],
+    "source_forms": {
+      "Jam 2:19": [
+        "φρίσσουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνεργέω",
+    "transliteration": "synergeō",
+    "default_english": "work together",
+    "alternatives": [],
+    "reason": "Related to συνεργός (fellow worker).",
+    "source_examples": [
+      "Jam 2:22"
+    ],
+    "source_forms": {
+      "Jam 2:22": [
+        "συνήργει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαλινός",
+    "transliteration": "chalinos",
+    "default_english": "bit",
+    "alternatives": [],
+    "reason": "The bit of a horse's bridle.",
+    "source_examples": [
+      "Jam 3:3"
+    ],
+    "source_forms": {
+      "Jam 3:3": [
+        "χαλινοὺς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πηδάλιον",
+    "transliteration": "pēdalion",
+    "default_english": "rudder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 3:4"
+    ],
+    "source_forms": {
+      "Jam 3:4": [
+        "πηδαλίου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δαμάζω",
+    "transliteration": "damazō",
+    "default_english": "tame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 3:7",
+      "Jam 3:8"
+    ],
+    "source_forms": {
+      "Jam 3:7": [
+        "δαμάζεται",
+        "δεδάμασται"
+      ],
+      "Jam 3:8": [
+        "δαμάσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιστήμων",
+    "transliteration": "epistēmōn",
+    "default_english": "knowledgeable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 3:13"
+    ],
+    "source_forms": {
+      "Jam 3:13": [
+        "ἐπιστήμων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δαιμονιώδης",
+    "transliteration": "daimoniōdēs",
+    "default_english": "demonic",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 3:15"
+    ],
+    "source_forms": {
+      "Jam 3:15": [
+        "δαιμονιώδης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκαταστασία",
+    "transliteration": "akatastasia",
+    "default_english": "disorder",
+    "alternatives": [],
+    "reason": "Related to ἀκατάστατος (restless).",
+    "source_examples": [
+      "Jam 3:16"
+    ],
+    "source_forms": {
+      "Jam 3:16": [
+        "ἀκαταστασία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐπειθής",
+    "transliteration": "eupeithēs",
+    "default_english": "open to persuasion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 3:17"
+    ],
+    "source_forms": {
+      "Jam 3:17": [
+        "εὐπειθής"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδιάκριτος",
+    "transliteration": "adiakritos",
+    "default_english": "impartial",
+    "alternatives": [],
+    "reason": "Related to διακρίνω (distinguish).",
+    "source_examples": [
+      "Jam 3:17"
+    ],
+    "source_forms": {
+      "Jam 3:17": [
+        "ἀδιάκριτος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἡδονή",
+    "transliteration": "hēdonē",
+    "default_english": "pleasure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 4:1",
+      "Jam 4:3"
+    ],
+    "source_forms": {
+      "Jam 4:1": [
+        "ἡδονῶν"
+      ],
+      "Jam 4:3": [
+        "ἡδοναῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μοιχαλίς",
+    "transliteration": "moichalis",
+    "default_english": "adulteress",
+    "alternatives": [],
+    "reason": "Related to μοιχεύω.",
+    "source_examples": [
+      "Jam 4:4"
+    ],
+    "source_forms": {
+      "Jam 4:4": [
+        "μοιχαλίδες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλία",
+    "transliteration": "philia",
+    "default_english": "friendship",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 4:4"
+    ],
+    "source_forms": {
+      "Jam 4:4": [
+        "φιλία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταλαιπωρέω",
+    "transliteration": "talaipōreō",
+    "default_english": "be miserable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 4:9"
+    ],
+    "source_forms": {
+      "Jam 4:9": [
+        "ταλαιπωρήσατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατήφεια",
+    "transliteration": "katēpheia",
+    "default_english": "gloom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 4:9"
+    ],
+    "source_forms": {
+      "Jam 4:9": [
+        "κατήφειαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στενάζω",
+    "transliteration": "stenazō",
+    "default_english": "groan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 5:9"
+    ],
+    "source_forms": {
+      "Jam 5:9": [
+        "στενάζετε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κακοπαθία",
+    "transliteration": "kakopathia",
+    "default_english": "suffering hardship",
+    "alternatives": [],
+    "reason": "Related to κακοπαθέω (suffer hardship).",
+    "source_examples": [
+      "Jam 5:10"
+    ],
+    "source_forms": {
+      "Jam 5:10": [
+        "κακοπαθίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολύσπλαγχνος",
+    "transliteration": "polysplanchnos",
+    "default_english": "very tender-hearted",
+    "alternatives": [],
+    "reason": "Literally “with many inner organs”; related to σπλάγχνον.",
+    "source_examples": [
+      "Jam 5:11"
+    ],
+    "source_forms": {
+      "Jam 5:11": [
+        "πολύσπλαγχνός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐχή",
+    "transliteration": "euchē",
+    "default_english": "prayer",
+    "alternatives": [],
+    "reason": "Keep distinct from προσευχή only in a note when needed.",
+    "source_examples": [
+      "Jam 5:15"
+    ],
+    "source_forms": {
+      "Jam 5:15": [
+        "εὐχὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμοιοπαθής",
+    "transliteration": "homoiopathēs",
+    "default_english": "with the same nature",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jam 5:17"
+    ],
+    "source_forms": {
+      "Jam 5:17": [
+        "ὁμοιοπαθὴς"
       ]
     }
   }
