@@ -1443,6 +1443,10 @@
       {
         "english": "because of",
         "condition": "When the genitive τούτου or οὗ comes before χάριν and the phrase gives the reason (τούτου χάριν)."
+      },
+      {
+        "english": "gift",
+        "condition": "For a gift of money given as an act of grace (1 Corinthians 16:3)."
       }
     ],
     "reason": "Distinguish grace from an expression of gratitude.",
@@ -1450,7 +1454,8 @@
       "1Co 10:30",
       "1Tim 5:14",
       "Eph 3:1",
-      "Eph 3:14"
+      "Eph 3:14",
+      "1Co 16:3"
     ],
     "source_forms": {
       "1Co 10:30": [
@@ -1463,6 +1468,9 @@
         "χάριν"
       ],
       "Eph 3:14": [
+        "χάριν"
+      ],
+      "1Co 16:3": [
         "χάριν"
       ]
     }
@@ -2713,15 +2721,23 @@
       {
         "english": "give rest",
         "condition": "When someone provides rest to another person."
+      },
+      {
+        "english": "refresh",
+        "condition": "When the object is a person’s spirit (1 Corinthians 16:18)."
       }
     ],
     "reason": "Preserve who rests and who provides it.",
     "source_examples": [
-      "Mk 6:31"
+      "Mk 6:31",
+      "1Co 16:18"
     ],
     "source_forms": {
       "Mk 6:31": [
         "αναπαυσασθε"
+      ],
+      "1Co 16:18": [
+        "ἀνέπαυσαν"
       ]
     }
   },
@@ -2759,14 +2775,23 @@
     "lemma": "σάββατον",
     "transliteration": "sabbaton",
     "default_english": "Sabbath",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "week",
+        "condition": "In κατὰ μίαν σαββάτου, “on the first [day] of the week” (1 Corinthians 16:2)."
+      }
+    ],
     "reason": "Use the same spelling as for the Hebrew term for the day of rest.",
     "source_examples": [
-      "Mk 3:2-4"
+      "Mk 3:2-4",
+      "1Co 16:2"
     ],
     "source_forms": {
       "Mk 3:2-4": [
         "σαββασιν"
+      ],
+      "1Co 16:2": [
+        "σαββάτου"
       ]
     }
   },
@@ -5827,12 +5852,17 @@
       {
         "english": "convict",
         "condition": "When the context is a judgment that proves guilt."
+      },
+      {
+        "english": "convict",
+        "condition": "When a person is shown to be guilty by what is said (1 Corinthians 14:24)."
       }
     ],
     "reason": "Keep the corrective action explicit.",
     "source_examples": [
       "Mt 18:15",
-      "Jud 1:15"
+      "Jud 1:15",
+      "1Co 14:24"
     ],
     "source_forms": {
       "Mt 18:15": [
@@ -5840,6 +5870,9 @@
       ],
       "Jud 1:15": [
         "ἐλέγξαι"
+      ],
+      "1Co 14:24": [
+        "ἐλέγχεται"
       ]
     }
   },
@@ -7662,14 +7695,23 @@
     "lemma": "ἄξιος",
     "transliteration": "axios",
     "default_english": "worthy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fitting",
+        "condition": "In ἄξιον ᾖ with an infinitive: it is fitting (1 Corinthians 16:4)."
+      }
+    ],
     "reason": "Preserve the stated relation to the person speaking.",
     "source_examples": [
-      "Mt 10:37"
+      "Mt 10:37",
+      "1Co 16:4"
     ],
     "source_forms": {
       "Mt 10:37": [
         "αξιοσ"
+      ],
+      "1Co 16:4": [
+        "ἄξιον"
       ]
     }
   },
@@ -8052,12 +8094,17 @@
       {
         "english": "for",
         "condition": "When the relation of exchange is clear."
+      },
+      {
+        "english": "in place of",
+        "condition": "When one thing serves as a substitute for another (1 Corinthians 11:15)."
       }
     ],
     "reason": "Preserve the correspondence in the rule.",
     "source_examples": [
       "Swete 2 21:23",
-      "Mt 5:38"
+      "Mt 5:38",
+      "1Co 11:15"
     ],
     "source_forms": {
       "Swete 2 21:23": [
@@ -8065,6 +8112,9 @@
       ],
       "Mt 5:38": [
         "αντι"
+      ],
+      "1Co 11:15": [
+        "ἀντὶ"
       ]
     }
   },
@@ -9019,15 +9069,23 @@
       {
         "english": "without clothing",
         "condition": "When the emphasis is on the need for clothing."
+      },
+      {
+        "english": "bare",
+        "condition": "For a seed without the form that it will have later (1 Corinthians 15:37)."
       }
     ],
     "reason": "Keep the condition of the person receiving clothing explicit.",
     "source_examples": [
-      "Mt 25:36"
+      "Mt 25:36",
+      "1Co 15:37"
     ],
     "source_forms": {
       "Mt 25:36": [
         "γυμνοσ"
+      ],
+      "1Co 15:37": [
+        "γυμνὸν"
       ]
     }
   },
@@ -9696,19 +9754,23 @@
     "alternatives": [
       {
         "english": "guilty",
-        "condition": "When the genitive names the commands or the law that was broken."
+        "condition": "When the genitive names the commands or the law that was broken, or when it names what is sinned against (the body and the blood of the Lord, 1 Corinthians 11:27)."
       }
     ],
     "reason": "It describes the person's relation to the judgment that follows murder.",
     "source_examples": [
       "Mt 5:21",
-      "Jam 2:10"
+      "Jam 2:10",
+      "1Co 11:27"
     ],
     "source_forms": {
       "Mt 5:21": [
         "ἔνοχος"
       ],
       "Jam 2:10": [
+        "ἔνοχος"
+      ],
+      "1Co 11:27": [
         "ἔνοχος"
       ]
     }
@@ -10624,14 +10686,27 @@
     "lemma": "παραδίδωμι",
     "transliteration": "paradidōmi",
     "default_english": "hand over",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hand on",
+        "condition": "When the object is a teaching or a tradition that is passed to others (1 Corinthians 11:23, 15:3)."
+      }
+    ],
     "reason": "The master delivers the slave into the custody of the torturers.",
     "source_examples": [
-      "Mt 18:34"
+      "Mt 18:34",
+      "1Co 11:23",
+      "1Co 15:3"
     ],
     "source_forms": {
       "Mt 18:34": [
         "παρέδωκεν"
+      ],
+      "1Co 11:23": [
+        "παρέδωκα"
+      ],
+      "1Co 15:3": [
+        "Παρέδωκα"
       ]
     }
   },
@@ -10873,12 +10948,18 @@
     "lemma": "ἐπιγινώσκω",
     "transliteration": "epiginōskō",
     "default_english": "recognize",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "know fully",
+        "condition": "In contrast to γινώσκω ἐκ μέρους (“know in part”) (1 Corinthians 13:12)."
+      }
+    ],
     "reason": "The crowd recognizes those they see leaving. The verb leaves its object unstated.",
     "source_examples": [
       "Mk 6:33",
       "1Tim 4:3",
-      "Col 1:6"
+      "Col 1:6",
+      "1Co 13:12"
     ],
     "source_forms": {
       "Mk 6:33": [
@@ -10889,6 +10970,10 @@
       ],
       "Col 1:6": [
         "ἐπέγνωτε"
+      ],
+      "1Co 13:12": [
+        "ἐπιγνώσομαι",
+        "ἐπεγνώσθην"
       ]
     }
   },
@@ -11092,12 +11177,17 @@
       {
         "english": "ask for",
         "condition": "When the object is God whom people do not seek (Isaiah 65:1 quoted, Romans 10:20)."
+      },
+      {
+        "english": "ask",
+        "condition": "When a person asks someone for information or teaching (1 Corinthians 14:35)."
       }
     ],
     "reason": "The high priest questions the men before the council.",
     "source_examples": [
       "Ac 5:27",
-      "Ro 10:20"
+      "Ro 10:20",
+      "1Co 14:35"
     ],
     "source_forms": {
       "Ac 5:27": [
@@ -11105,6 +11195,9 @@
       ],
       "Ro 10:20": [
         "ἐπερωτῶσιν"
+      ],
+      "1Co 14:35": [
+        "ἐπερωτάτωσαν"
       ]
     }
   },
@@ -11993,6 +12086,10 @@
       {
         "english": "be severed from",
         "condition": "For the passive with ἀπό and a person or the law (Romans 7:2, 7:6)."
+      },
+      {
+        "english": "bring to an end",
+        "condition": "When the object is a gift or a stage of life that ends because what is complete has come (1 Corinthians 13:8, 13:10, 13:11)."
       }
     ],
     "reason": "The question asks if human unfaithfulness can cancel God's faithfulness.",
@@ -12005,7 +12102,10 @@
       "Ro 7:6",
       "1Co 1:28",
       "1Co 2:6",
-      "1Co 6:13"
+      "1Co 6:13",
+      "1Co 13:8",
+      "1Co 13:10",
+      "1Co 13:11"
     ],
     "source_forms": {
       "Ro 3:3": [
@@ -12034,6 +12134,16 @@
       ],
       "1Co 6:13": [
         "καταργήσει"
+      ],
+      "1Co 13:8": [
+        "καταργηθήσονται",
+        "καταργηθήσεται"
+      ],
+      "1Co 13:10": [
+        "καταργηθήσεται"
+      ],
+      "1Co 13:11": [
+        "κατήργηκα"
       ]
     }
   },
@@ -12265,11 +12375,15 @@
     "alternatives": [],
     "reason": "The passive describes how the authorities were placed by God.",
     "source_examples": [
-      "Ro 13:1"
+      "Ro 13:1",
+      "1Co 16:15"
     ],
     "source_forms": {
       "Ro 13:1": [
         "τεταγμέναι"
+      ],
+      "1Co 16:15": [
+        "ἔταξαν"
       ]
     }
   },
@@ -14626,12 +14740,17 @@
       {
         "english": "fill up",
         "condition": "When the object is a lack (ὑστέρημα) that is made good."
+      },
+      {
+        "english": "fill",
+        "condition": "With τόπον: to occupy a place (1 Corinthians 14:16)."
       }
     ],
     "reason": "Carrying one another's burdens fulfills the law of Christ.",
     "source_examples": [
       "Gal 6:2",
-      "Php 2:30"
+      "Php 2:30",
+      "1Co 14:16"
     ],
     "source_forms": {
       "Gal 6:2": [
@@ -14639,6 +14758,9 @@
       ],
       "Php 2:30": [
         "ἀναπληρώσῃ"
+      ],
+      "1Co 14:16": [
+        "ἀναπληρῶν"
       ]
     }
   },
@@ -15046,13 +15168,21 @@
     "alternatives": [
       {
         "english": "care about",
-        "condition": "When the object is the welfare of other people (τὰ περὶ ὑμῶν)."
+        "condition": "When the object is the welfare of other people (τὰ περὶ ὑμῶν), or the [things] of the Lord or of the world that a person gives attention to (1 Corinthians 7:32-34)."
+      },
+      {
+        "english": "care for",
+        "condition": "With ὑπέρ and a person: to care for others (1 Corinthians 12:25)."
       }
     ],
     "reason": "Anxiety is contrasted with prayer in every circumstance.",
     "source_examples": [
       "Php 4:6",
-      "Php 2:20"
+      "Php 2:20",
+      "1Co 7:32",
+      "1Co 7:33",
+      "1Co 7:34",
+      "1Co 12:25"
     ],
     "source_forms": {
       "Php 4:6": [
@@ -15060,6 +15190,18 @@
       ],
       "Php 2:20": [
         "μεριμνήσει"
+      ],
+      "1Co 7:32": [
+        "μεριμνᾷ"
+      ],
+      "1Co 7:33": [
+        "μεριμνᾷ"
+      ],
+      "1Co 7:34": [
+        "μεριμνᾷ"
+      ],
+      "1Co 12:25": [
+        "μεριμνῶσι"
       ]
     }
   },
@@ -16806,14 +16948,23 @@
     "lemma": "ἐπιβάλλω",
     "transliteration": "epiballo",
     "default_english": "impose",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "put on",
+        "condition": "When the object is a noose or a yoke that is put on a person (1 Corinthians 7:35)."
+      }
+    ],
     "reason": "The woman’s husband sets the amount to be paid.",
     "source_examples": [
-      "Swete 2 21:22"
+      "Swete 2 21:22",
+      "1Co 7:35"
     ],
     "source_forms": {
       "Swete 2 21:22": [
         "ἐπιβάλῃ"
+      ],
+      "1Co 7:35": [
+        "ἐπιβάλω"
       ]
     },
     "status": "draft"
@@ -17231,7 +17382,7 @@
     "alternatives": [
       {
         "english": "sharing",
-        "condition": "When it is material generosity to others (Hebrews 13:16)."
+        "condition": "When it is material generosity to others (Hebrews 13:16), or a sharing in the blood and the body of Christ in the cup and the bread (1 Corinthians 10:16)."
       },
       {
         "english": "contribution",
@@ -17242,7 +17393,8 @@
     "source_examples": [
       "Phm 1:6",
       "Heb 13:16",
-      "Ro 15:26"
+      "Ro 15:26",
+      "1Co 10:16"
     ],
     "source_forms": {
       "Phm 1:6": [
@@ -17253,6 +17405,9 @@
       ],
       "Ro 15:26": [
         "κοινωνίαν"
+      ],
+      "1Co 10:16": [
+        "κοινωνία"
       ]
     }
   },
@@ -17376,6 +17531,10 @@
       {
         "english": "ruler",
         "condition": "When paired with ἐξουσία (singular or plural) as human or spiritual powers."
+      },
+      {
+        "english": "rule",
+        "condition": "When it names a ruling power next to ἐξουσία and δύναμις (1 Corinthians 15:24)."
       }
     ],
     "reason": "Keep the time sense distinct from the sense of rule.",
@@ -17384,7 +17543,8 @@
       "Jud 1:6",
       "Tit 3:1",
       "Col 2:10",
-      "Col 2:15"
+      "Col 2:15",
+      "1Co 15:24"
     ],
     "source_forms": {
       "2Jn 1:5": [
@@ -17401,6 +17561,9 @@
       ],
       "Col 2:15": [
         "ἀρχὰς"
+      ],
+      "1Co 15:24": [
+        "ἀρχὴν"
       ]
     }
   },
@@ -22667,19 +22830,27 @@
     "alternatives": [
       {
         "english": "boast",
-        "condition": "When εἰς καύχημα names a ground for boasting (a thing that one can boast about)."
+        "condition": "When it names a ground for boasting: a thing that a person can boast about (εἰς καύχημα; 1 Corinthians 9:15-16)."
       }
     ],
     "reason": "What a person boasts about or the act of boasting.",
     "source_examples": [
       "Php 1:26",
-      "Php 2:16"
+      "Php 2:16",
+      "1Co 9:15",
+      "1Co 9:16"
     ],
     "source_forms": {
       "Php 1:26": [
         "καύχημα"
       ],
       "Php 2:16": [
+        "καύχημα"
+      ],
+      "1Co 9:15": [
+        "καύχημά"
+      ],
+      "1Co 9:16": [
         "καύχημα"
       ]
     }
@@ -24419,14 +24590,23 @@
     "lemma": "χρηστός",
     "transliteration": "chrēstos",
     "default_english": "kind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "good",
+        "condition": "When it describes character or morals as good (1 Corinthians 15:33)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Pe 2:3"
+      "1Pe 2:3",
+      "1Co 15:33"
     ],
     "source_forms": {
       "1Pe 2:3": [
         "χρηστὸς"
+      ],
+      "1Co 15:33": [
+        "χρηστὰ"
       ]
     }
   },
@@ -26563,14 +26743,23 @@
     "lemma": "ζῳοποιέω",
     "transliteration": "zōopoieō",
     "default_english": "give life",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "life-giving",
+        "condition": "For the participle used as an adjective (1 Corinthians 15:45)."
+      }
+    ],
     "reason": "Passive: be made alive.",
     "source_examples": [
-      "Gal 3:21"
+      "Gal 3:21",
+      "1Co 15:45"
     ],
     "source_forms": {
       "Gal 3:21": [
         "ζῳοποιῆσαι"
+      ],
+      "1Co 15:45": [
+        "ζῳοποιοῦν"
       ]
     }
   },
@@ -28287,11 +28476,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Eph 5:19"
+      "Eph 5:19",
+      "1Co 14:15"
     ],
     "source_forms": {
       "Eph 5:19": [
         "ψάλλοντες"
+      ],
+      "1Co 14:15": [
+        "ψαλῶ"
       ]
     }
   },
@@ -28911,14 +29104,23 @@
     "lemma": "κραταιόω",
     "transliteration": "krataioō",
     "default_english": "strengthen",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be strong",
+        "condition": "For the passive imperative (1 Corinthians 16:13)."
+      }
+    ],
     "reason": "Passive: be strengthened.",
     "source_examples": [
-      "Eph 3:16"
+      "Eph 3:16",
+      "1Co 16:13"
     ],
     "source_forms": {
       "Eph 3:16": [
         "κραταιωθῆναι"
+      ],
+      "1Co 16:13": [
+        "κραταιοῦσθε"
       ]
     }
   },
@@ -30263,14 +30465,23 @@
     "lemma": "συγκεράννυμι",
     "transliteration": "synkerannymi",
     "default_english": "unite",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "compose",
+        "condition": "When God puts the parts of the body together (1 Corinthians 12:24)."
+      }
+    ],
     "reason": "Literally mix together.",
     "source_examples": [
-      "Heb 4:2"
+      "Heb 4:2",
+      "1Co 12:24"
     ],
     "source_forms": {
       "Heb 4:2": [
         "συγκεκερασμένους"
+      ],
+      "1Co 12:24": [
+        "συνεκέρασεν"
       ]
     }
   },
@@ -32239,13 +32450,22 @@
     "lemma": "ἐφάπαξ",
     "transliteration": "ephapax",
     "default_english": "once for all",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "at one time",
+        "condition": "When it means on a single occasion with many people present (1 Corinthians 15:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 7:27"
+      "Heb 7:27",
+      "1Co 15:6"
     ],
     "source_forms": {
       "Heb 7:27": [
+        "ἐφάπαξ"
+      ],
+      "1Co 15:6": [
         "ἐφάπαξ"
       ]
     }
@@ -33934,11 +34154,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 10:2"
+      "Heb 10:2",
+      "1Co 13:8"
     ],
     "source_forms": {
       "Heb 10:2": [
         "ἐπαύσαντο"
+      ],
+      "1Co 13:8": [
+        "παύσονται"
       ]
     }
   },
@@ -34348,11 +34572,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 11:29"
+      "Heb 11:29",
+      "1Co 15:54"
     ],
     "source_forms": {
       "Heb 11:29": [
         "κατεπόθησαν"
+      ],
+      "1Co 15:54": [
+        "Κατεπόθη"
       ]
     }
   },
@@ -36065,14 +36293,23 @@
     "lemma": "δειπνέω",
     "transliteration": "deipneō",
     "default_english": "eat dinner",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "have supper",
+        "condition": "In the account of the Lord’s supper, in agreement with δεῖπνον (“supper”) (1 Corinthians 11:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Re 3:20"
+      "Re 3:20",
+      "1Co 11:25"
     ],
     "source_forms": {
       "Re 3:20": [
         "δειπνήσω"
+      ],
+      "1Co 11:25": [
+        "δειπνῆσαι"
       ]
     }
   },
@@ -37339,11 +37576,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Re 9:2"
+      "Re 9:2",
+      "1Co 14:9"
     ],
     "source_forms": {
       "Re 9:2": [
         "ἀὴρ"
+      ],
+      "1Co 14:9": [
+        "ἀέρα"
       ]
     }
   },
@@ -38612,14 +38853,23 @@
     "lemma": "στάδιον",
     "transliteration": "stadion",
     "default_english": "stadion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stadium",
+        "condition": "When it is the course for a race, not a unit of distance (1 Corinthians 9:24)."
+      }
+    ],
     "reason": "A unit of distance of about 185 meters; plural stadia.",
     "source_examples": [
-      "Re 14:20"
+      "Re 14:20",
+      "1Co 9:24"
     ],
     "source_forms": {
       "Re 14:20": [
         "σταδίων"
+      ],
+      "1Co 9:24": [
+        "σταδίῳ"
       ]
     }
   },
@@ -40762,14 +41012,31 @@
     "lemma": "γένος",
     "transliteration": "genos",
     "default_english": "offspring",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "kind",
+        "condition": "For a class or variety of things, such as kinds of tongues or sounds (1 Corinthians 12:10, 12:28, 14:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Re 22:16"
+      "Re 22:16",
+      "1Co 12:10",
+      "1Co 12:28",
+      "1Co 14:10"
     ],
     "source_forms": {
       "Re 22:16": [
         "γένος"
+      ],
+      "1Co 12:10": [
+        "γένη"
+      ],
+      "1Co 12:28": [
+        "γένη"
+      ],
+      "1Co 14:10": [
+        "γένη"
       ]
     }
   },
@@ -43170,14 +43437,23 @@
     "lemma": "φθόγγος",
     "transliteration": "phthongos",
     "default_english": "voice",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sound",
+        "condition": "For the sound of a musical instrument (1 Corinthians 14:7)."
+      }
+    ],
     "reason": "A sound or a voice that is heard.",
     "source_examples": [
-      "Ro 10:18"
+      "Ro 10:18",
+      "1Co 14:7"
     ],
     "source_forms": {
       "Ro 10:18": [
         "φθόγγος"
+      ],
+      "1Co 14:7": [
+        "φθόγγοις"
       ]
     }
   },
@@ -45104,8 +45380,7 @@
       "1Co 7:5": [
         "ἀποστερεῖτε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45178,8 +45453,7 @@
       "1Co 7:4": [
         "ἐξουσιάζει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45195,8 +45469,7 @@
       "1Co 7:5": [
         "συμφώνου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45212,8 +45485,7 @@
       "1Co 7:5": [
         "σχολάσητε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45229,8 +45501,7 @@
       "1Co 7:5": [
         "ἀκρασίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45246,8 +45517,7 @@
       "1Co 7:6": [
         "συγγνώμην"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45275,8 +45545,7 @@
       "1Co 7:34": [
         "ἄγαμος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45296,8 +45565,7 @@
       "1Co 9:25": [
         "ἐγκρατεύεται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45313,8 +45581,7 @@
       "1Co 7:9": [
         "πυροῦσθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45330,8 +45597,7 @@
       "1Co 7:18": [
         "ἐπισπάσθω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45347,8 +45613,7 @@
       "1Co 7:19": [
         "τήρησις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45364,8 +45629,7 @@
       "1Co 7:22": [
         "ἀπελεύθερος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45381,8 +45645,7 @@
       "1Co 7:27": [
         "λύσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45398,8 +45661,7 @@
       "1Co 7:29": [
         "συνεσταλμένος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45419,8 +45681,7 @@
       "1Co 9:18": [
         "καταχρήσασθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45436,8 +45697,7 @@
       "1Co 7:31": [
         "παράγει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45453,8 +45713,7 @@
       "1Co 7:32": [
         "ἀμερίμνους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45470,8 +45729,7 @@
       "1Co 7:35": [
         "σύμφορον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45487,8 +45745,7 @@
       "1Co 7:35": [
         "βρόχον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45504,8 +45761,7 @@
       "1Co 7:35": [
         "εὔσχημον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45521,8 +45777,7 @@
       "1Co 7:35": [
         "εὐπάρεδρον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45538,8 +45793,7 @@
       "1Co 7:35": [
         "ἀπερισπάστως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45555,8 +45809,7 @@
       "1Co 7:36": [
         "ἀσχημονεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45572,8 +45825,7 @@
       "1Co 7:36": [
         "ὑπέρακμος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45589,8 +45841,7 @@
       "1Co 7:37": [
         "ἑδραῖος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45611,8 +45862,7 @@
       "1Co 7:38": [
         "γαμίζων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45637,8 +45887,7 @@
       "1Co 11:16": [
         "συνήθειαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45654,8 +45903,7 @@
       "1Co 8:10": [
         "εἰδωλείῳ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45671,8 +45919,7 @@
       "1Co 8:10": [
         "κατακείμενον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45688,8 +45935,7 @@
       "1Co 8:12": [
         "τύπτοντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45705,8 +45951,7 @@
       "1Co 8:13": [
         "κρέα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45722,8 +45967,7 @@
       "1Co 9:5": [
         "περιάγειν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45739,8 +45983,7 @@
       "1Co 9:7": [
         "ἀμπελῶνα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45757,8 +46000,7 @@
         "ποίμνην",
         "ποίμνης"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45774,8 +46016,7 @@
       "1Co 9:9": [
         "κημώσεις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45792,8 +46033,7 @@
         "βοῦν",
         "βοῶν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45810,14 +46050,13 @@
         "ἀροτριῶν",
         "ἀροτριᾶν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "στέγω",
     "transliteration": "stegō",
-    "default_english": "endure",
+    "default_english": "bear",
     "alternatives": [],
     "reason": "",
     "source_examples": [
@@ -45827,8 +46066,7 @@
       "1Co 9:12": [
         "στέγομεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45844,8 +46082,7 @@
       "1Co 9:12": [
         "ἐγκοπὴν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45861,8 +46098,7 @@
       "1Co 9:13": [
         "παρεδρεύοντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45878,8 +46114,7 @@
       "1Co 9:13": [
         "συμμερίζονται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45895,8 +46130,7 @@
       "1Co 9:17": [
         "ἑκὼν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45912,8 +46146,7 @@
       "1Co 9:17": [
         "ἄκων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45929,8 +46162,7 @@
       "1Co 9:18": [
         "ἀδάπανον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45946,8 +46178,7 @@
       "1Co 9:21": [
         "ἔννομος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45963,8 +46194,7 @@
       "1Co 9:26": [
         "ἀδήλως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45980,8 +46210,7 @@
       "1Co 9:26": [
         "πυκτεύω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -45997,8 +46226,7 @@
       "1Co 9:26": [
         "δέρων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46014,8 +46242,7 @@
       "1Co 9:27": [
         "ὑπωπιάζω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46031,8 +46258,7 @@
       "1Co 9:27": [
         "δουλαγωγῶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46049,8 +46275,7 @@
         "πέτρας",
         "πέτρα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46066,8 +46291,7 @@
       "1Co 10:5": [
         "κατεστρώθησαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46083,8 +46307,7 @@
       "1Co 10:6": [
         "ἐπιθυμητὰς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46100,8 +46323,7 @@
       "1Co 10:7": [
         "παίζειν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46117,8 +46339,7 @@
       "1Co 10:9": [
         "ἐκπειράζωμεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46134,8 +46355,7 @@
       "1Co 10:10": [
         "γογγύζετε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46151,8 +46371,7 @@
       "1Co 10:10": [
         "ὀλοθρευτοῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46168,8 +46387,7 @@
       "1Co 10:11": [
         "τυπικῶς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46185,8 +46403,7 @@
       "1Co 10:11": [
         "κατήντηκεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46202,8 +46419,7 @@
       "1Co 10:13": [
         "ἀνθρώπινος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46219,8 +46435,7 @@
       "1Co 10:13": [
         "ἐάσει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46236,8 +46451,7 @@
       "1Co 10:13": [
         "ὑπενεγκεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46257,8 +46471,7 @@
       "1Co 11:24": [
         "ἔκλασεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46274,8 +46487,7 @@
       "1Co 10:20": [
         "θύουσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46295,8 +46507,7 @@
       "1Co 11:13": [
         "ἀκατακάλυπτον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46316,8 +46527,7 @@
       "1Co 11:6": [
         "ξυρᾶσθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46334,8 +46544,7 @@
         "κειράσθω",
         "κείρασθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46356,8 +46565,7 @@
       "1Co 11:7": [
         "κατακαλύπτεσθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46377,8 +46585,7 @@
       "1Co 11:15": [
         "κομᾷ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46394,8 +46601,7 @@
       "1Co 11:15": [
         "κόμη"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46411,8 +46617,7 @@
       "1Co 11:16": [
         "φιλόνεικος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46428,8 +46633,7 @@
       "1Co 11:17": [
         "ἧσσον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46449,8 +46653,7 @@
       "1Co 11:26": [
         "ὁσάκις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46466,8 +46669,7 @@
       "1Co 11:27": [
         "ἀναξίως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -46482,6 +46684,1311 @@
     "source_forms": {
       "1Co 11:30": [
         "ἄρρωστοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄφωνος",
+    "transliteration": "aphōnos",
+    "default_english": "mute",
+    "alternatives": [
+      {
+        "english": "without meaning",
+        "condition": "When it describes a sound or a language that carries no meaning (1 Corinthians 14:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:2",
+      "1Co 14:10"
+    ],
+    "source_forms": {
+      "1Co 12:2": [
+        "ἄφωνα"
+      ],
+      "1Co 14:10": [
+        "ἄφωνον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπάγω",
+    "transliteration": "apagō",
+    "default_english": "lead away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:2"
+    ],
+    "source_forms": {
+      "1Co 12:2": [
+        "ἀπαγόμενοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαίρεσις",
+    "transliteration": "diairesis",
+    "default_english": "variety",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:4",
+      "1Co 12:5",
+      "1Co 12:6"
+    ],
+    "source_forms": {
+      "1Co 12:4": [
+        "Διαιρέσεις"
+      ],
+      "1Co 12:5": [
+        "διαιρέσεις"
+      ],
+      "1Co 12:6": [
+        "διαιρέσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαιρέω",
+    "transliteration": "diaireō",
+    "default_english": "distribute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:11"
+    ],
+    "source_forms": {
+      "1Co 12:11": [
+        "διαιροῦν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνέργημα",
+    "transliteration": "energēma",
+    "default_english": "working",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:6",
+      "1Co 12:10"
+    ],
+    "source_forms": {
+      "1Co 12:6": [
+        "ἐνεργημάτων"
+      ],
+      "1Co 12:10": [
+        "ἐνεργήματα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φανέρωσις",
+    "transliteration": "phanerōsis",
+    "default_english": "manifestation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:7"
+    ],
+    "source_forms": {
+      "1Co 12:7": [
+        "φανέρωσις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑρμηνεία",
+    "transliteration": "hermēneia",
+    "default_english": "interpretation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:10",
+      "1Co 14:26"
+    ],
+    "source_forms": {
+      "1Co 12:10": [
+        "ἑρμηνεία"
+      ],
+      "1Co 14:26": [
+        "ἑρμηνείαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄσφρησις",
+    "transliteration": "osphrēsis",
+    "default_english": "sense of smell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:17"
+    ],
+    "source_forms": {
+      "1Co 12:17": [
+        "ὄσφρησις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀτιμότερος",
+    "transliteration": "atimoteros",
+    "default_english": "less honorable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:23"
+    ],
+    "source_forms": {
+      "1Co 12:23": [
+        "ἀτιμότερα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσχήμων",
+    "transliteration": "aschēmōn",
+    "default_english": "unpresentable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:23"
+    ],
+    "source_forms": {
+      "1Co 12:23": [
+        "ἀσχήμονα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐσχημοσύνη",
+    "transliteration": "euschēmosynē",
+    "default_english": "propriety",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:23"
+    ],
+    "source_forms": {
+      "1Co 12:23": [
+        "εὐσχημοσύνην"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐσχήμων",
+    "transliteration": "euschēmōn",
+    "default_english": "presentable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:24"
+    ],
+    "source_forms": {
+      "1Co 12:24": [
+        "εὐσχήμονα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιτίθημι",
+    "transliteration": "peritithēmi",
+    "default_english": "bestow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:23"
+    ],
+    "source_forms": {
+      "1Co 12:23": [
+        "περιτίθεμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγχαίρω",
+    "transliteration": "synchairō",
+    "default_english": "rejoice with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:26",
+      "1Co 13:6"
+    ],
+    "source_forms": {
+      "1Co 12:26": [
+        "συγχαίρει"
+      ],
+      "1Co 13:6": [
+        "συγχαίρει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντίλημψις",
+    "transliteration": "antilēmpsis",
+    "default_english": "help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:28"
+    ],
+    "source_forms": {
+      "1Co 12:28": [
+        "ἀντιλήμψεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυβέρνησις",
+    "transliteration": "kybernēsis",
+    "default_english": "guidance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 12:28"
+    ],
+    "source_forms": {
+      "1Co 12:28": [
+        "κυβερνήσεις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἴνιγμα",
+    "transliteration": "ainigma",
+    "default_english": "riddle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 13:12"
+    ],
+    "source_forms": {
+      "1Co 13:12": [
+        "αἰνίγματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραμυθία",
+    "transliteration": "paramythia",
+    "default_english": "consolation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:3"
+    ],
+    "source_forms": {
+      "1Co 14:3": [
+        "παραμυθίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄψυχος",
+    "transliteration": "apsychos",
+    "default_english": "lifeless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:7"
+    ],
+    "source_forms": {
+      "1Co 14:7": [
+        "ἄψυχα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐλός",
+    "transliteration": "aulos",
+    "default_english": "flute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:7"
+    ],
+    "source_forms": {
+      "1Co 14:7": [
+        "αὐλὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐλέω",
+    "transliteration": "auleō",
+    "default_english": "play the flute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:7"
+    ],
+    "source_forms": {
+      "1Co 14:7": [
+        "αὐλούμενον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄδηλος",
+    "transliteration": "adēlos",
+    "default_english": "unclear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:8"
+    ],
+    "source_forms": {
+      "1Co 14:8": [
+        "ἄδηλον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρασκευάζω",
+    "transliteration": "paraskeuazō",
+    "default_english": "prepare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:8"
+    ],
+    "source_forms": {
+      "1Co 14:8": [
+        "παρασκευάσεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὔσημος",
+    "transliteration": "eusēmos",
+    "default_english": "clear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:9"
+    ],
+    "source_forms": {
+      "1Co 14:9": [
+        "εὔσημον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰδιώτης",
+    "transliteration": "idiōtēs",
+    "default_english": "outsider",
+    "alternatives": [],
+    "reason": "A person who is not instructed in the matter.",
+    "source_examples": [
+      "1Co 14:16",
+      "1Co 14:23",
+      "1Co 14:24"
+    ],
+    "source_forms": {
+      "1Co 14:16": [
+        "ἰδιώτου"
+      ],
+      "1Co 14:23": [
+        "ἰδιῶται"
+      ],
+      "1Co 14:24": [
+        "ἰδιώτης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρήν",
+    "transliteration": "phrēn",
+    "default_english": "thinking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:20"
+    ],
+    "source_forms": {
+      "1Co 14:20": [
+        "φρεσίν",
+        "φρεσὶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νηπιάζω",
+    "transliteration": "nēpiazō",
+    "default_english": "be an infant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:20"
+    ],
+    "source_forms": {
+      "1Co 14:20": [
+        "νηπιάζετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑτερόγλωσσος",
+    "transliteration": "heteroglōssos",
+    "default_english": "people of other tongues",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:21"
+    ],
+    "source_forms": {
+      "1Co 14:21": [
+        "ἑτερογλώσσοις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σημεῖον",
+    "transliteration": "sēmeion",
+    "default_english": "sign",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:22"
+    ],
+    "source_forms": {
+      "1Co 14:22": [
+        "σημεῖόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαίνομαι",
+    "transliteration": "mainomai",
+    "default_english": "be insane",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:23"
+    ],
+    "source_forms": {
+      "1Co 14:23": [
+        "μαίνεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄντως",
+    "transliteration": "ontōs",
+    "default_english": "truly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:25"
+    ],
+    "source_forms": {
+      "1Co 14:25": [
+        "Ὄντως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διερμηνευτής",
+    "transliteration": "diermēneutēs",
+    "default_english": "interpreter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:28"
+    ],
+    "source_forms": {
+      "1Co 14:28": [
+        "διερμηνευτής"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σιγάω",
+    "transliteration": "sigaō",
+    "default_english": "be silent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:28",
+      "1Co 14:30",
+      "1Co 14:34"
+    ],
+    "source_forms": {
+      "1Co 14:28": [
+        "σιγάτω"
+      ],
+      "1Co 14:30": [
+        "σιγάτω"
+      ],
+      "1Co 14:34": [
+        "σιγάτωσαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔκτρωμα",
+    "transliteration": "ektrōma",
+    "default_english": "one born at the wrong time",
+    "alternatives": [],
+    "reason": "A child born dead or too early.",
+    "source_examples": [
+      "1Co 15:8"
+    ],
+    "source_forms": {
+      "1Co 15:8": [
+        "ἐκτρώματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱκανός",
+    "transliteration": "hikanos",
+    "default_english": "fit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:9"
+    ],
+    "source_forms": {
+      "1Co 15:9": [
+        "ἱκανὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κενός",
+    "transliteration": "kenos",
+    "default_english": "empty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:10",
+      "1Co 15:14",
+      "1Co 15:58"
+    ],
+    "source_forms": {
+      "1Co 15:10": [
+        "κενὴ"
+      ],
+      "1Co 15:14": [
+        "κενὴ",
+        "κενὸν"
+      ],
+      "1Co 15:58": [
+        "κενὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψευδόμαρτυς",
+    "transliteration": "pseudomartys",
+    "default_english": "false witness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:15"
+    ],
+    "source_forms": {
+      "1Co 15:15": [
+        "ψευδομάρτυρες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τάγμα",
+    "transliteration": "tagma",
+    "default_english": "order",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:23"
+    ],
+    "source_forms": {
+      "1Co 15:23": [
+        "τάγματι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κινδυνεύω",
+    "transliteration": "kindyneuō",
+    "default_english": "be in danger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:30"
+    ],
+    "source_forms": {
+      "1Co 15:30": [
+        "κινδυνεύομεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νή",
+    "transliteration": "nē",
+    "default_english": "by",
+    "alternatives": [],
+    "reason": "A particle of oath: “[I affirm it] by”.",
+    "source_examples": [
+      "1Co 15:31"
+    ],
+    "source_forms": {
+      "1Co 15:31": [
+        "νὴ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θηριομαχέω",
+    "transliteration": "thēriomacheō",
+    "default_english": "fight with wild beasts",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:32"
+    ],
+    "source_forms": {
+      "1Co 15:32": [
+        "ἐθηριομάχησα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἦθος",
+    "transliteration": "ēthos",
+    "default_english": "character",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:33"
+    ],
+    "source_forms": {
+      "1Co 15:33": [
+        "ἤθη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμιλία",
+    "transliteration": "homilia",
+    "default_english": "company",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:33"
+    ],
+    "source_forms": {
+      "1Co 15:33": [
+        "ὁμιλίαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκνήφω",
+    "transliteration": "eknēphō",
+    "default_english": "become sober",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:34"
+    ],
+    "source_forms": {
+      "1Co 15:34": [
+        "ἐκνήψατε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόκκος",
+    "transliteration": "kokkos",
+    "default_english": "grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:37"
+    ],
+    "source_forms": {
+      "1Co 15:37": [
+        "κόκκον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτηνόν",
+    "transliteration": "ptēnon",
+    "default_english": "bird",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:39"
+    ],
+    "source_forms": {
+      "1Co 15:39": [
+        "πτηνῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰχθύς",
+    "transliteration": "ichthys",
+    "default_english": "fish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:39"
+    ],
+    "source_forms": {
+      "1Co 15:39": [
+        "ἰχθύων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίγειος",
+    "transliteration": "epigeios",
+    "default_english": "earthly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:40"
+    ],
+    "source_forms": {
+      "1Co 15:40": [
+        "ἐπίγεια",
+        "ἐπιγείων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἥλιος",
+    "transliteration": "hēlios",
+    "default_english": "sun",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:41"
+    ],
+    "source_forms": {
+      "1Co 15:41": [
+        "ἡλίου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαφέρω",
+    "transliteration": "diapherō",
+    "default_english": "differ",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:41"
+    ],
+    "source_forms": {
+      "1Co 15:41": [
+        "διαφέρει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χοϊκός",
+    "transliteration": "choikos",
+    "default_english": "made of dust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:47",
+      "1Co 15:48",
+      "1Co 15:49"
+    ],
+    "source_forms": {
+      "1Co 15:47": [
+        "χοϊκός"
+      ],
+      "1Co 15:48": [
+        "χοϊκοί",
+        "χοϊκός"
+      ],
+      "1Co 15:49": [
+        "χοϊκοῦ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φορέω",
+    "transliteration": "phoreō",
+    "default_english": "bear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:49"
+    ],
+    "source_forms": {
+      "1Co 15:49": [
+        "φορέσομεν",
+        "ἐφορέσαμεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλλάσσω",
+    "transliteration": "allassō",
+    "default_english": "change",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:51",
+      "1Co 15:52"
+    ],
+    "source_forms": {
+      "1Co 15:51": [
+        "ἀλλαγησόμεθα"
+      ],
+      "1Co 15:52": [
+        "ἀλλαγησόμεθα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄτομος",
+    "transliteration": "atomos",
+    "default_english": "moment",
+    "alternatives": [],
+    "reason": "In ἐν ἀτόμῳ: in an instant that cannot be divided.",
+    "source_examples": [
+      "1Co 15:52"
+    ],
+    "source_forms": {
+      "1Co 15:52": [
+        "ἀτόμῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥιπή",
+    "transliteration": "rhipē",
+    "default_english": "blink",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:52"
+    ],
+    "source_forms": {
+      "1Co 15:52": [
+        "ῥιπῇ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νῖκος",
+    "transliteration": "nikos",
+    "default_english": "victory",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:54",
+      "1Co 15:55",
+      "1Co 15:57"
+    ],
+    "source_forms": {
+      "1Co 15:54": [
+        "νῖκος"
+      ],
+      "1Co 15:55": [
+        "νῖκος"
+      ],
+      "1Co 15:57": [
+        "νῖκος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμετακίνητος",
+    "transliteration": "ametakinētos",
+    "default_english": "immovable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:58"
+    ],
+    "source_forms": {
+      "1Co 15:58": [
+        "ἀμετακίνητοι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λογεία",
+    "transliteration": "logeia",
+    "default_english": "collection",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:1",
+      "1Co 16:2"
+    ],
+    "source_forms": {
+      "1Co 16:1": [
+        "λογείας"
+      ],
+      "1Co 16:2": [
+        "λογεῖαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποφέρω",
+    "transliteration": "apopherō",
+    "default_english": "carry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:3"
+    ],
+    "source_forms": {
+      "1Co 16:3": [
+        "ἀπενεγκεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραχειμάζω",
+    "transliteration": "paracheimazō",
+    "default_english": "spend the winter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:6"
+    ],
+    "source_forms": {
+      "1Co 16:6": [
+        "παραχειμάσω"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάροδος",
+    "transliteration": "parodos",
+    "default_english": "passing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:7"
+    ],
+    "source_forms": {
+      "1Co 16:7": [
+        "παρόδῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πεντηκοστή",
+    "transliteration": "pentēkostē",
+    "default_english": "Pentecost",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:8"
+    ],
+    "source_forms": {
+      "1Co 16:8": [
+        "πεντηκοστῆς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφόβως",
+    "transliteration": "aphobōs",
+    "default_english": "without fear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:10"
+    ],
+    "source_forms": {
+      "1Co 16:10": [
+        "ἀφόβως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐκαιρέω",
+    "transliteration": "eukaireō",
+    "default_english": "have opportunity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:12"
+    ],
+    "source_forms": {
+      "1Co 16:12": [
+        "εὐκαιρήσῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνδρίζομαι",
+    "transliteration": "andrizomai",
+    "default_english": "act like men",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:13"
+    ],
+    "source_forms": {
+      "1Co 16:13": [
+        "ἀνδρίζεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑστέρημα",
+    "transliteration": "hysterēma",
+    "default_english": "lack",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:17"
+    ],
+    "source_forms": {
+      "1Co 16:17": [
+        "ὑστέρημα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσπασμός",
+    "transliteration": "aspasmos",
+    "default_english": "greeting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:21"
+    ],
+    "source_forms": {
+      "1Co 16:21": [
+        "ἀσπασμὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δικαίως",
+    "transliteration": "dikaiōs",
+    "default_english": "as is right",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:34"
+    ],
+    "source_forms": {
+      "1Co 15:34": [
+        "δικαίως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θάπτω",
+    "transliteration": "thaptō",
+    "default_english": "bury",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 15:4"
+    ],
+    "source_forms": {
+      "1Co 15:4": [
+        "ἐτάφη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στήκω",
+    "transliteration": "stēkō",
+    "default_english": "stand firm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Co 16:13"
+    ],
+    "source_forms": {
+      "1Co 16:13": [
+        "στήκετε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δύναμις",
+    "transliteration": "dynamis",
+    "default_english": "power",
+    "alternatives": [
+      {
+        "english": "meaning",
+        "condition": "For the meaning of a word or a sound (1 Corinthians 14:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "1Co 14:11",
+      "1Co 15:24",
+      "1Co 15:43",
+      "1Co 15:56"
+    ],
+    "source_forms": {
+      "1Co 14:11": [
+        "δύναμιν"
+      ],
+      "1Co 15:24": [
+        "δύναμιν"
+      ],
+      "1Co 15:43": [
+        "δυνάμει"
+      ],
+      "1Co 15:56": [
+        "δύναμις"
       ]
     },
     "status": "draft"
