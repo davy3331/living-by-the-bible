@@ -1559,6 +1559,10 @@
       {
         "english": "from [your] soul",
         "condition": "For ἐκ ψυχῆς when it depicts the inward source of willing action. Bracket a possessive supplied in English."
+      },
+      {
+        "english": "soul",
+        "condition": "When the word names the inner person that is saved, purified, or attacked by desires (1 Peter)."
       }
     ],
     "reason": "Distinguish life from the person or soul as the context requires.",
@@ -1568,7 +1572,11 @@
       "Swete 2 21:23",
       "Ac 3:23",
       "Col 3:23",
-      "Eph 6:6"
+      "Eph 6:6",
+      "1Pe 1:9",
+      "1Pe 1:22",
+      "1Pe 2:11",
+      "1Pe 2:25"
     ],
     "source_forms": {
       "Mk 3:4": [
@@ -1588,6 +1596,18 @@
       ],
       "Eph 6:6": [
         "ἐκ ψυχῆς"
+      ],
+      "1Pe 1:9": [
+        "ψυχῶν"
+      ],
+      "1Pe 1:22": [
+        "ψυχὰς"
+      ],
+      "1Pe 2:11": [
+        "ψυχῆς"
+      ],
+      "1Pe 2:25": [
+        "ψυχῶν"
       ]
     }
   },
@@ -3012,15 +3032,23 @@
       {
         "english": "foreigner",
         "condition": "When origin in another place is explicit."
+      },
+      {
+        "english": "strange",
+        "condition": "When it describes an unexpected thing, not a person."
       }
     ],
     "reason": "Do not assign an origin when a person is simply unknown.",
     "source_examples": [
-      "Mt 25:35"
+      "Mt 25:35",
+      "1Pe 4:12"
     ],
     "source_forms": {
       "Mt 25:35": [
         "ξενοσ"
+      ],
+      "1Pe 4:12": [
+        "ξένου"
       ]
     }
   },
@@ -7455,14 +7483,23 @@
     "lemma": "κόσμος",
     "transliteration": "kosmos",
     "default_english": "world",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "adornment",
+        "condition": "When it refers to what decorates a person."
+      }
+    ],
     "reason": "Keep the scope of the image as stated.",
     "source_examples": [
-      "Jn 8:12"
+      "Jn 8:12",
+      "1Pe 3:3"
     ],
     "source_forms": {
       "Jn 8:12": [
         "κοσμου"
+      ],
+      "1Pe 3:3": [
+        "κόσμος"
       ]
     }
   },
@@ -8091,7 +8128,7 @@
       },
       {
         "english": "perish",
-        "condition": "For the middle voice with persons as subject, of final ruin."
+        "condition": "For the middle voice with persons as subject, of final ruin; also when a thing perishes (gold, 1 Peter 1:7)."
       }
     ],
     "reason": "Preserve the contrast with saving and finding.",
@@ -8099,7 +8136,8 @@
       "Ro 14:15",
       "Lu 19:10",
       "Mt 10:39",
-      "2Th 2:10"
+      "2Th 2:10",
+      "1Pe 1:7"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -8113,6 +8151,9 @@
       ],
       "2Th 2:10": [
         "ἀπολλυμένοις"
+      ],
+      "1Pe 1:7": [
+        "ἀπολλυμένου"
       ]
     }
   },
@@ -8146,7 +8187,8 @@
     "reason": "Keep the effect on the people in the passage explicit.",
     "source_examples": [
       "Ro 14:15",
-      "Mt 18:31"
+      "Mt 18:31",
+      "1Pe 1:6"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -8154,6 +8196,9 @@
       ],
       "Mt 18:31": [
         "ελυπηθησαν"
+      ],
+      "1Pe 1:6": [
+        "λυπηθέντες"
       ]
     }
   },
@@ -8182,11 +8227,17 @@
     "lemma": "ἄδικος",
     "transliteration": "adikos",
     "default_english": "unjust",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "unrighteous",
+        "condition": "When it is paired with δίκαιος (righteous) as its opposite."
+      }
+    ],
     "reason": "Keep the contrast with righteousness and justice.",
     "source_examples": [
       "Ro 3:5",
-      "Mt 5:45"
+      "Mt 5:45",
+      "1Pe 3:18"
     ],
     "source_forms": {
       "Ro 3:5": [
@@ -8194,6 +8245,9 @@
       ],
       "Mt 5:45": [
         "αδικουσ"
+      ],
+      "1Pe 3:18": [
+        "ἀδίκων"
       ]
     }
   },
@@ -8593,15 +8647,23 @@
       {
         "english": "matter",
         "condition": "When the text concerns a disputed matter established by witnesses."
+      },
+      {
+        "english": "word",
+        "condition": "When it is the word of the Lord or the message of the gospel."
       }
     ],
     "reason": "Keep the relation to witness testimony.",
     "source_examples": [
-      "Mt 18:16"
+      "Mt 18:16",
+      "1Pe 1:25"
     ],
     "source_forms": {
       "Mt 18:16": [
         "ρημα"
+      ],
+      "1Pe 1:25": [
+        "ῥῆμα"
       ]
     }
   },
@@ -9859,14 +9921,27 @@
     "lemma": "ἔθνος",
     "transliteration": "ethnos",
     "default_english": "nation",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Gentiles",
+        "condition": "When the plural refers to the peoples who are not Israel, in contrast to the people of God."
+      }
+    ],
     "reason": "All nations are gathered before the Son of Man.",
     "source_examples": [
-      "Mt 25:32"
+      "Mt 25:32",
+      "1Pe 2:12",
+      "1Pe 4:3"
     ],
     "source_forms": {
       "Mt 25:32": [
         "ἔθνη"
+      ],
+      "1Pe 2:12": [
+        "ἔθνεσιν"
+      ],
+      "1Pe 4:3": [
+        "ἐθνῶν"
       ]
     }
   },
@@ -11404,14 +11479,23 @@
     "lemma": "ἀπιστέω",
     "transliteration": "apisteō",
     "default_english": "be unfaithful",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "not believe",
+        "condition": "When it is contrasted with πιστεύω (believe)."
+      }
+    ],
     "reason": "Paul contrasts what some did with God's faithfulness.",
     "source_examples": [
-      "Ro 3:3"
+      "Ro 3:3",
+      "1Pe 2:7"
     ],
     "source_forms": {
       "Ro 3:3": [
         "ἠπίστησάν"
+      ],
+      "1Pe 2:7": [
+        "ἀπιστοῦσιν"
       ]
     }
   },
@@ -13792,11 +13876,15 @@
     "alternatives": [],
     "reason": "Bending down to look into the law contrasts with hearing and forgetting.",
     "source_examples": [
-      "Jam 1:25"
+      "Jam 1:25",
+      "1Pe 1:12"
     ],
     "source_forms": {
       "Jam 1:25": [
         "παρακύψας"
+      ],
+      "1Pe 1:12": [
+        "παρακύψαι"
       ]
     }
   },
@@ -15593,14 +15681,23 @@
     "lemma": "οἰκέτης",
     "transliteration": "oiketes",
     "default_english": "male slave",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "household slave",
+        "condition": "When the plural addresses the slaves of a household in instructions to believers."
+      }
+    ],
     "reason": "The man in this household role is sent away free after the injury.",
     "source_examples": [
-      "Swete 2 21:26"
+      "Swete 2 21:26",
+      "1Pe 2:18"
     ],
     "source_forms": {
       "Swete 2 21:26": [
         "οἰκέτου"
+      ],
+      "1Pe 2:18": [
+        "οἰκέται"
       ]
     },
     "status": "draft"
@@ -18372,14 +18469,23 @@
     "lemma": "φανερόω",
     "transliteration": "phaneroō",
     "default_english": "make visible",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "appear",
+        "condition": "For the passive when Christ comes into view at his coming."
+      }
+    ],
     "reason": "To bring into view; keep distinct from ἀποκαλύπτω (reveal).",
     "source_examples": [
-      "2Tim 1:10"
+      "2Tim 1:10",
+      "1Pe 5:4"
     ],
     "source_forms": {
       "2Tim 1:10": [
         "φανερωθεῖσαν"
+      ],
+      "1Pe 5:4": [
+        "φανερωθέντος"
       ]
     }
   },
@@ -19070,11 +19176,15 @@
     "alternatives": [],
     "reason": "Related to ἁγνός (pure).",
     "source_examples": [
-      "1Jn 3:3"
+      "1Jn 3:3",
+      "1Pe 1:22"
     ],
     "source_forms": {
       "1Jn 3:3": [
         "ἁγνίζει"
+      ],
+      "1Pe 1:22": [
+        "ἡγνικότες"
       ]
     }
   },
@@ -19931,13 +20041,22 @@
     "lemma": "ἐπισκοπή",
     "transliteration": "episkopē",
     "default_english": "office of overseer",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "visitation",
+        "condition": "In “the day of visitation”, when God comes to act."
+      }
+    ],
     "reason": "Related to ἐπίσκοπος (overseer).",
     "source_examples": [
-      "1Tim 3:1"
+      "1Tim 3:1",
+      "1Pe 2:12"
     ],
     "source_forms": {
       "1Tim 3:1": [
+        "ἐπισκοπῆς"
+      ],
+      "1Pe 2:12": [
         "ἐπισκοπῆς"
       ]
     }
@@ -22321,6 +22440,1694 @@
     "source_forms": {
       "Jam 5:17": [
         "ὁμοιοπαθὴς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρεπίδημος",
+    "transliteration": "parepidēmos",
+    "default_english": "temporary resident",
+    "alternatives": [],
+    "reason": "A foreigner who stays in a place for a time; keep distinct from πάροικος (foreigner).",
+    "source_examples": [
+      "1Pe 1:1",
+      "1Pe 2:11"
+    ],
+    "source_forms": {
+      "1Pe 1:1": [
+        "παρεπιδήμοις"
+      ],
+      "1Pe 2:11": [
+        "παρεπιδήμους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάροικος",
+    "transliteration": "paroikos",
+    "default_english": "foreigner",
+    "alternatives": [],
+    "reason": "A person who lives in a land that is not his own.",
+    "source_examples": [
+      "1Pe 2:11"
+    ],
+    "source_forms": {
+      "1Pe 2:11": [
+        "παροίκους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παροικία",
+    "transliteration": "paroikia",
+    "default_english": "stay as foreigners",
+    "alternatives": [],
+    "reason": "Related to πάροικος.",
+    "source_examples": [
+      "1Pe 1:17"
+    ],
+    "source_forms": {
+      "1Pe 1:17": [
+        "παροικίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόγνωσις",
+    "transliteration": "prognōsis",
+    "default_english": "foreknowledge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:2"
+    ],
+    "source_forms": {
+      "1Pe 1:2": [
+        "πρόγνωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προγινώσκω",
+    "transliteration": "proginōskō",
+    "default_english": "foreknow",
+    "alternatives": [],
+    "reason": "Related to πρόγνωσις.",
+    "source_examples": [
+      "1Pe 1:20"
+    ],
+    "source_forms": {
+      "1Pe 1:20": [
+        "προεγνωσμένου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥαντισμός",
+    "transliteration": "rhantismos",
+    "default_english": "sprinkling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:2"
+    ],
+    "source_forms": {
+      "1Pe 1:2": [
+        "ῥαντισμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πληθύνω",
+    "transliteration": "plēthynō",
+    "default_english": "multiply",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:2"
+    ],
+    "source_forms": {
+      "1Pe 1:2": [
+        "πληθυνθείη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγεννάω",
+    "transliteration": "anagennaō",
+    "default_english": "cause to be born again",
+    "alternatives": [],
+    "reason": "Passive: be born again.",
+    "source_examples": [
+      "1Pe 1:3",
+      "1Pe 1:23"
+    ],
+    "source_forms": {
+      "1Pe 1:3": [
+        "ἀναγεννήσας"
+      ],
+      "1Pe 1:23": [
+        "ἀναγεγεννημένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμάραντος",
+    "transliteration": "amarantos",
+    "default_english": "unfading",
+    "alternatives": [],
+    "reason": "Related to ἀμαράντινος (unfading).",
+    "source_examples": [
+      "1Pe 1:4"
+    ],
+    "source_forms": {
+      "1Pe 1:4": [
+        "ἀμάραντον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμαράντινος",
+    "transliteration": "amarantinos",
+    "default_english": "unfading",
+    "alternatives": [],
+    "reason": "Related to ἀμάραντος.",
+    "source_examples": [
+      "1Pe 5:4"
+    ],
+    "source_forms": {
+      "1Pe 5:4": [
+        "ἀμαράντινον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγαλλιάω",
+    "transliteration": "agalliaō",
+    "default_english": "rejoice greatly",
+    "alternatives": [],
+    "reason": "Keep distinct from χαίρω (rejoice).",
+    "source_examples": [
+      "1Pe 1:6",
+      "1Pe 1:8",
+      "1Pe 4:13"
+    ],
+    "source_forms": {
+      "1Pe 1:6": [
+        "ἀγαλλιᾶσθε"
+      ],
+      "1Pe 1:8": [
+        "ἀγαλλιᾶσθε"
+      ],
+      "1Pe 4:13": [
+        "ἀγαλλιώμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολύτιμος",
+    "transliteration": "polytimos",
+    "default_english": "very precious",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:7"
+    ],
+    "source_forms": {
+      "1Pe 1:7": [
+        "πολυτιμότερον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρυσίον",
+    "transliteration": "chrysion",
+    "default_english": "gold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:7",
+      "1Pe 1:18",
+      "1Pe 3:3"
+    ],
+    "source_forms": {
+      "1Pe 1:7": [
+        "χρυσίου"
+      ],
+      "1Pe 1:18": [
+        "χρυσίῳ"
+      ],
+      "1Pe 3:3": [
+        "χρυσίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνεκλάλητος",
+    "transliteration": "aneklalētos",
+    "default_english": "that cannot be expressed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:8"
+    ],
+    "source_forms": {
+      "1Pe 1:8": [
+        "ἀνεκλαλήτῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκζητέω",
+    "transliteration": "ekzēteō",
+    "default_english": "search out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:10"
+    ],
+    "source_forms": {
+      "1Pe 1:10": [
+        "ἐξεζήτησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξεραυνάω",
+    "transliteration": "exeraunaō",
+    "default_english": "inquire carefully",
+    "alternatives": [],
+    "reason": "Related to ἐραυνάω (search).",
+    "source_examples": [
+      "1Pe 1:10"
+    ],
+    "source_forms": {
+      "1Pe 1:10": [
+        "ἐξηραύνησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προμαρτύρομαι",
+    "transliteration": "promartyromai",
+    "default_english": "testify beforehand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:11"
+    ],
+    "source_forms": {
+      "1Pe 1:11": [
+        "προμαρτυρόμενον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐαγγελίζω",
+    "transliteration": "euangelizō",
+    "default_english": "proclaim the good news",
+    "alternatives": [],
+    "reason": "Related to εὐαγγέλιον (gospel).",
+    "source_examples": [
+      "1Pe 1:12",
+      "1Pe 1:25",
+      "1Pe 4:6"
+    ],
+    "source_forms": {
+      "1Pe 1:12": [
+        "εὐαγγελισαμένων"
+      ],
+      "1Pe 1:25": [
+        "εὐαγγελισθὲν"
+      ],
+      "1Pe 4:6": [
+        "εὐηγγελίσθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναζώννυμι",
+    "transliteration": "anazōnnymi",
+    "default_english": "gird up",
+    "alternatives": [],
+    "reason": "Keep the image of tying up a robe.",
+    "source_examples": [
+      "1Pe 1:13"
+    ],
+    "source_forms": {
+      "1Pe 1:13": [
+        "ἀναζωσάμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀσφῦς",
+    "transliteration": "osphys",
+    "default_english": "loins",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:13"
+    ],
+    "source_forms": {
+      "1Pe 1:13": [
+        "ὀσφύας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπακοή",
+    "transliteration": "hypakoē",
+    "default_english": "obedience",
+    "alternatives": [],
+    "reason": "Related to ὑπακούω (obey).",
+    "source_examples": [
+      "1Pe 1:2",
+      "1Pe 1:14",
+      "1Pe 1:22"
+    ],
+    "source_forms": {
+      "1Pe 1:2": [
+        "ὑπακοὴν"
+      ],
+      "1Pe 1:14": [
+        "ὑπακοῆς"
+      ],
+      "1Pe 1:22": [
+        "ὑπακοῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συσχηματίζω",
+    "transliteration": "syschēmatizō",
+    "default_english": "conform",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:14"
+    ],
+    "source_forms": {
+      "1Pe 1:14": [
+        "συσχηματιζόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄγνοια",
+    "transliteration": "agnoia",
+    "default_english": "ignorance",
+    "alternatives": [],
+    "reason": "Keep distinct from ἀγνωσία (ignorance, 2:15) only in a note when needed.",
+    "source_examples": [
+      "1Pe 1:14"
+    ],
+    "source_forms": {
+      "1Pe 1:14": [
+        "ἀγνοίᾳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπροσωπολήμπτως",
+    "transliteration": "aprosōpolēmptōs",
+    "default_english": "without favoritism",
+    "alternatives": [],
+    "reason": "Related to προσωπολημψία (favoritism).",
+    "source_examples": [
+      "1Pe 1:17"
+    ],
+    "source_forms": {
+      "1Pe 1:17": [
+        "ἀπροσωπολήμπτως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φθαρτός",
+    "transliteration": "phthartos",
+    "default_english": "perishable",
+    "alternatives": [],
+    "reason": "Opposite of ἄφθαρτος (incorruptible).",
+    "source_examples": [
+      "1Pe 1:18",
+      "1Pe 1:23"
+    ],
+    "source_forms": {
+      "1Pe 1:18": [
+        "φθαρτοῖς"
+      ],
+      "1Pe 1:23": [
+        "φθαρτῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάταιος",
+    "transliteration": "mataios",
+    "default_english": "futile",
+    "alternatives": [],
+    "reason": "Related to ματαιολογία (futile talk).",
+    "source_examples": [
+      "1Pe 1:18"
+    ],
+    "source_forms": {
+      "1Pe 1:18": [
+        "ματαίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατροπαράδοτος",
+    "transliteration": "patroparadotos",
+    "default_english": "handed down from fathers",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:18"
+    ],
+    "source_forms": {
+      "1Pe 1:18": [
+        "πατροπαραδότου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τίμιος",
+    "transliteration": "timios",
+    "default_english": "precious",
+    "alternatives": [],
+    "reason": "Related to τιμή (honor).",
+    "source_examples": [
+      "1Pe 1:19"
+    ],
+    "source_forms": {
+      "1Pe 1:19": [
+        "τιμίῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμνός",
+    "transliteration": "amnos",
+    "default_english": "lamb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:19"
+    ],
+    "source_forms": {
+      "1Pe 1:19": [
+        "ἀμνοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτενῶς",
+    "transliteration": "ektenōs",
+    "default_english": "earnestly",
+    "alternatives": [],
+    "reason": "Related to ἐκτενής (earnest).",
+    "source_examples": [
+      "1Pe 1:22"
+    ],
+    "source_forms": {
+      "1Pe 1:22": [
+        "ἐκτενῶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτενής",
+    "transliteration": "ektenēs",
+    "default_english": "earnest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:8"
+    ],
+    "source_forms": {
+      "1Pe 4:8": [
+        "ἐκτενῆ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπορά",
+    "transliteration": "spora",
+    "default_english": "seed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 1:23"
+    ],
+    "source_forms": {
+      "1Pe 1:23": [
+        "σπορᾶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δόλος",
+    "transliteration": "dolos",
+    "default_english": "deceit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:1",
+      "1Pe 2:22",
+      "1Pe 3:10"
+    ],
+    "source_forms": {
+      "1Pe 2:1": [
+        "δόλον"
+      ],
+      "1Pe 2:22": [
+        "δόλος"
+      ],
+      "1Pe 3:10": [
+        "δόλον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταλαλιά",
+    "transliteration": "katalalia",
+    "default_english": "slander",
+    "alternatives": [],
+    "reason": "Related to καταλαλέω (speak against).",
+    "source_examples": [
+      "1Pe 2:1"
+    ],
+    "source_forms": {
+      "1Pe 2:1": [
+        "καταλαλιάς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρτιγέννητος",
+    "transliteration": "artigennētos",
+    "default_english": "newborn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:2"
+    ],
+    "source_forms": {
+      "1Pe 2:2": [
+        "ἀρτιγέννητα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βρέφος",
+    "transliteration": "brephos",
+    "default_english": "baby",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:2"
+    ],
+    "source_forms": {
+      "1Pe 2:2": [
+        "βρέφη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λογικός",
+    "transliteration": "logikos",
+    "default_english": "spiritual",
+    "alternatives": [],
+    "reason": "A note gives the other meaning “belonging to the word”.",
+    "source_examples": [
+      "1Pe 2:2"
+    ],
+    "source_forms": {
+      "1Pe 2:2": [
+        "λογικὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄδολος",
+    "transliteration": "adolos",
+    "default_english": "without deceit",
+    "alternatives": [],
+    "reason": "Opposite of δόλος (deceit).",
+    "source_examples": [
+      "1Pe 2:2"
+    ],
+    "source_forms": {
+      "1Pe 2:2": [
+        "ἄδολον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γάλα",
+    "transliteration": "gala",
+    "default_english": "milk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:2"
+    ],
+    "source_forms": {
+      "1Pe 2:2": [
+        "γάλα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρηστός",
+    "transliteration": "chrēstos",
+    "default_english": "kind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:3"
+    ],
+    "source_forms": {
+      "1Pe 2:3": [
+        "χρηστὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποδοκιμάζω",
+    "transliteration": "apodokimazō",
+    "default_english": "reject",
+    "alternatives": [],
+    "reason": "After testing; related to δοκιμάζω (test).",
+    "source_examples": [
+      "1Pe 2:4",
+      "1Pe 2:7"
+    ],
+    "source_forms": {
+      "1Pe 2:4": [
+        "ἀποδεδοκιμασμένον"
+      ],
+      "1Pe 2:7": [
+        "ἀπεδοκίμασαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔντιμος",
+    "transliteration": "entimos",
+    "default_english": "precious",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:4",
+      "1Pe 2:6"
+    ],
+    "source_forms": {
+      "1Pe 2:4": [
+        "ἔντιμον"
+      ],
+      "1Pe 2:6": [
+        "ἔντιμον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱεράτευμα",
+    "transliteration": "hierateuma",
+    "default_english": "priesthood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:5",
+      "1Pe 2:9"
+    ],
+    "source_forms": {
+      "1Pe 2:5": [
+        "ἱεράτευμα"
+      ],
+      "1Pe 2:9": [
+        "ἱεράτευμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐπρόσδεκτος",
+    "transliteration": "euprosdektos",
+    "default_english": "acceptable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:5"
+    ],
+    "source_forms": {
+      "1Pe 2:5": [
+        "εὐπροσδέκτους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκρογωνιαῖος",
+    "transliteration": "akrogōniaios",
+    "default_english": "cornerstone",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:6"
+    ],
+    "source_forms": {
+      "1Pe 2:6": [
+        "ἀκρογωνιαῖον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταισχύνω",
+    "transliteration": "kataischynō",
+    "default_english": "put to shame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:6",
+      "1Pe 3:16"
+    ],
+    "source_forms": {
+      "1Pe 2:6": [
+        "καταισχυνθῇ"
+      ],
+      "1Pe 3:16": [
+        "καταισχυνθῶσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπειθέω",
+    "transliteration": "apeitheō",
+    "default_english": "disobey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:8",
+      "1Pe 3:1",
+      "1Pe 3:20",
+      "1Pe 4:17"
+    ],
+    "source_forms": {
+      "1Pe 2:8": [
+        "ἀπειθοῦντες"
+      ],
+      "1Pe 3:1": [
+        "ἀπειθοῦσιν"
+      ],
+      "1Pe 3:20": [
+        "ἀπειθήσασίν"
+      ],
+      "1Pe 4:17": [
+        "ἀπειθούντων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βασίλειος",
+    "transliteration": "basileios",
+    "default_english": "royal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:9"
+    ],
+    "source_forms": {
+      "1Pe 2:9": [
+        "βασίλειον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιποίησις",
+    "transliteration": "peripoiēsis",
+    "default_english": "possession",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:9"
+    ],
+    "source_forms": {
+      "1Pe 2:9": [
+        "περιποίησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαγγέλλω",
+    "transliteration": "exangellō",
+    "default_english": "proclaim",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:9"
+    ],
+    "source_forms": {
+      "1Pe 2:9": [
+        "ἐξαγγείλητε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θαυμαστός",
+    "transliteration": "thaumastos",
+    "default_english": "marvelous",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:9"
+    ],
+    "source_forms": {
+      "1Pe 2:9": [
+        "θαυμαστὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σαρκικός",
+    "transliteration": "sarkikos",
+    "default_english": "of the flesh",
+    "alternatives": [],
+    "reason": "Related to σάρξ (flesh).",
+    "source_examples": [
+      "1Pe 2:11"
+    ],
+    "source_forms": {
+      "1Pe 2:11": [
+        "σαρκικῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στρατεύομαι",
+    "transliteration": "strateuomai",
+    "default_english": "serve as soldiers",
+    "alternatives": [],
+    "reason": "Keep the military image.",
+    "source_examples": [
+      "1Pe 2:11"
+    ],
+    "source_forms": {
+      "1Pe 2:11": [
+        "στρατεύονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κακοποιός",
+    "transliteration": "kakopoios",
+    "default_english": "evildoer",
+    "alternatives": [],
+    "reason": "Related to κακοποιέω.",
+    "source_examples": [
+      "1Pe 2:12",
+      "1Pe 2:14",
+      "1Pe 4:15"
+    ],
+    "source_forms": {
+      "1Pe 2:12": [
+        "κακοποιῶν"
+      ],
+      "1Pe 2:14": [
+        "κακοποιῶν"
+      ],
+      "1Pe 4:15": [
+        "κακοποιὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐποπτεύω",
+    "transliteration": "epopteuō",
+    "default_english": "observe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:12",
+      "1Pe 3:2"
+    ],
+    "source_forms": {
+      "1Pe 2:12": [
+        "ἐποπτεύοντες"
+      ],
+      "1Pe 3:2": [
+        "ἐποπτεύσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἡγεμών",
+    "transliteration": "hēgemōn",
+    "default_english": "governor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:14"
+    ],
+    "source_forms": {
+      "1Pe 2:14": [
+        "ἡγεμόσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγαθοποιός",
+    "transliteration": "agathopoios",
+    "default_english": "one who does good",
+    "alternatives": [],
+    "reason": "Related to ἀγαθοποιέω (do good).",
+    "source_examples": [
+      "1Pe 2:14"
+    ],
+    "source_forms": {
+      "1Pe 2:14": [
+        "ἀγαθοποιῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγνωσία",
+    "transliteration": "agnōsia",
+    "default_english": "ignorance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:15"
+    ],
+    "source_forms": {
+      "1Pe 2:15": [
+        "ἀγνωσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄφρων",
+    "transliteration": "aphrōn",
+    "default_english": "foolish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:15"
+    ],
+    "source_forms": {
+      "1Pe 2:15": [
+        "ἀφρόνων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπικάλυμμα",
+    "transliteration": "epikalymma",
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:16"
+    ],
+    "source_forms": {
+      "1Pe 2:16": [
+        "ἐπικάλυμμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀδελφότης",
+    "transliteration": "adelphotēs",
+    "default_english": "brotherhood",
+    "alternatives": [],
+    "reason": "The community of believers; a note when needed.",
+    "source_examples": [
+      "1Pe 2:17",
+      "1Pe 5:9"
+    ],
+    "source_forms": {
+      "1Pe 2:17": [
+        "ἀδελφότητα"
+      ],
+      "1Pe 5:9": [
+        "ἀδελφότητι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκολιός",
+    "transliteration": "skolios",
+    "default_english": "crooked",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:18"
+    ],
+    "source_forms": {
+      "1Pe 2:18": [
+        "σκολιοῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλέος",
+    "transliteration": "kleos",
+    "default_english": "credit",
+    "alternatives": [],
+    "reason": "Good reputation.",
+    "source_examples": [
+      "1Pe 2:20"
+    ],
+    "source_forms": {
+      "1Pe 2:20": [
+        "κλέος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κολαφίζω",
+    "transliteration": "kolaphizō",
+    "default_english": "beat",
+    "alternatives": [],
+    "reason": "To strike with the fist.",
+    "source_examples": [
+      "1Pe 2:20"
+    ],
+    "source_forms": {
+      "1Pe 2:20": [
+        "κολαφιζόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπογραμμός",
+    "transliteration": "hypogrammos",
+    "default_english": "pattern",
+    "alternatives": [],
+    "reason": "A model of letters to copy; a note keeps the image.",
+    "source_examples": [
+      "1Pe 2:21"
+    ],
+    "source_forms": {
+      "1Pe 2:21": [
+        "ὑπογραμμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἴχνος",
+    "transliteration": "ichnos",
+    "default_english": "footstep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:21"
+    ],
+    "source_forms": {
+      "1Pe 2:21": [
+        "ἴχνεσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λοιδορέω",
+    "transliteration": "loidoreō",
+    "default_english": "revile",
+    "alternatives": [],
+    "reason": "Related to λοιδορία (insult).",
+    "source_examples": [
+      "1Pe 2:23"
+    ],
+    "source_forms": {
+      "1Pe 2:23": [
+        "λοιδορούμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπειλέω",
+    "transliteration": "apeileō",
+    "default_english": "threaten",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 2:23"
+    ],
+    "source_forms": {
+      "1Pe 2:23": [
+        "ἠπείλει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμπλοκή",
+    "transliteration": "emplokē",
+    "default_english": "braiding",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:3"
+    ],
+    "source_forms": {
+      "1Pe 3:3": [
+        "ἐμπλοκῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολυτελής",
+    "transliteration": "polytelēs",
+    "default_english": "very precious",
+    "alternatives": [],
+    "reason": "Of great cost.",
+    "source_examples": [
+      "1Pe 3:4"
+    ],
+    "source_forms": {
+      "1Pe 3:4": [
+        "πολυτελές"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτόησις",
+    "transliteration": "ptoēsis",
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:6"
+    ],
+    "source_forms": {
+      "1Pe 3:6": [
+        "πτόησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνοικέω",
+    "transliteration": "synoikeō",
+    "default_english": "live together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:7"
+    ],
+    "source_forms": {
+      "1Pe 3:7": [
+        "συνοικοῦντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκληρονόμος",
+    "transliteration": "synklēronomos",
+    "default_english": "co-heir",
+    "alternatives": [],
+    "reason": "Related to κληρονόμος (heir).",
+    "source_examples": [
+      "1Pe 3:7"
+    ],
+    "source_forms": {
+      "1Pe 3:7": [
+        "συγκληρονόμοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμόφρων",
+    "transliteration": "homophrōn",
+    "default_english": "of one mind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:8"
+    ],
+    "source_forms": {
+      "1Pe 3:8": [
+        "ὁμόφρονες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὔσπλαγχνος",
+    "transliteration": "eusplanchnos",
+    "default_english": "tender-hearted",
+    "alternatives": [],
+    "reason": "Related to σπλάγχνον (inner organs).",
+    "source_examples": [
+      "1Pe 3:8"
+    ],
+    "source_forms": {
+      "1Pe 3:8": [
+        "εὔσπλαγχνοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐλογία",
+    "transliteration": "eulogia",
+    "default_english": "blessing",
+    "alternatives": [],
+    "reason": "Related to εὐλογέω (bless).",
+    "source_examples": [
+      "1Pe 3:9"
+    ],
+    "source_forms": {
+      "1Pe 3:9": [
+        "εὐλογίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζηλωτής",
+    "transliteration": "zēlōtēs",
+    "default_english": "zealous",
+    "alternatives": [],
+    "reason": "Related to ζῆλος.",
+    "source_examples": [
+      "1Pe 3:13"
+    ],
+    "source_forms": {
+      "1Pe 3:13": [
+        "ζηλωταὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κιβωτός",
+    "transliteration": "kibōtos",
+    "default_english": "ark",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:20"
+    ],
+    "source_forms": {
+      "1Pe 3:20": [
+        "κιβωτοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντίτυπος",
+    "transliteration": "antitypos",
+    "default_english": "antitype",
+    "alternatives": [],
+    "reason": "What corresponds to a type; a note gives the meaning.",
+    "source_examples": [
+      "1Pe 3:21"
+    ],
+    "source_forms": {
+      "1Pe 3:21": [
+        "ἀντίτυπον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βάπτισμα",
+    "transliteration": "baptisma",
+    "default_english": "baptism",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 3:21"
+    ],
+    "source_forms": {
+      "1Pe 3:21": [
+        "βάπτισμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπερώτημα",
+    "transliteration": "eperōtēma",
+    "default_english": "appeal",
+    "alternatives": [],
+    "reason": "A note gives the other meaning “pledge”.",
+    "source_examples": [
+      "1Pe 3:21"
+    ],
+    "source_forms": {
+      "1Pe 3:21": [
+        "ἐπερώτημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔννοια",
+    "transliteration": "ennoia",
+    "default_english": "way of thinking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:1"
+    ],
+    "source_forms": {
+      "1Pe 4:1": [
+        "ἔννοιαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁπλίζω",
+    "transliteration": "hoplizō",
+    "default_english": "arm",
+    "alternatives": [],
+    "reason": "Keep the military image.",
+    "source_examples": [
+      "1Pe 4:1"
+    ],
+    "source_forms": {
+      "1Pe 4:1": [
+        "ὁπλίσασθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰνοφλυγία",
+    "transliteration": "oinophlygia",
+    "default_english": "drunkenness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:3"
+    ],
+    "source_forms": {
+      "1Pe 4:3": [
+        "οἰνοφλυγίαις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ξενίζω",
+    "transliteration": "xenizō",
+    "default_english": "be surprised",
+    "alternatives": [],
+    "reason": "Passive: find something strange.",
+    "source_examples": [
+      "1Pe 4:4",
+      "1Pe 4:12"
+    ],
+    "source_forms": {
+      "1Pe 4:4": [
+        "ξενίζονται"
+      ],
+      "1Pe 4:12": [
+        "ξενίζεσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσωτία",
+    "transliteration": "asōtia",
+    "default_english": "wild living",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:4"
+    ],
+    "source_forms": {
+      "1Pe 4:4": [
+        "ἀσωτίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πύρωσις",
+    "transliteration": "pyrōsis",
+    "default_english": "burning",
+    "alternatives": [],
+    "reason": "A note gives the image of testing in fire.",
+    "source_examples": [
+      "1Pe 4:12"
+    ],
+    "source_forms": {
+      "1Pe 4:12": [
+        "πυρώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλλοτριεπίσκοπος",
+    "transliteration": "allotriepiskopos",
+    "default_english": "meddler in the affairs of others",
+    "alternatives": [],
+    "reason": "A rare word; a note records the uncertainty.",
+    "source_examples": [
+      "1Pe 4:15"
+    ],
+    "source_forms": {
+      "1Pe 4:15": [
+        "ἀλλοτριεπίσκοπος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Χριστιανός",
+    "transliteration": "Christianos",
+    "default_english": "Christian",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:16"
+    ],
+    "source_forms": {
+      "1Pe 4:16": [
+        "Χριστιανός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κτίστης",
+    "transliteration": "ktistēs",
+    "default_english": "Creator",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 4:19"
+    ],
+    "source_forms": {
+      "1Pe 4:19": [
+        "κτίστῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπρεσβύτερος",
+    "transliteration": "sympresbyteros",
+    "default_english": "fellow elder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 5:1"
+    ],
+    "source_forms": {
+      "1Pe 5:1": [
+        "συμπρεσβύτερος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποιμαίνω",
+    "transliteration": "poimainō",
+    "default_english": "shepherd",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "1Pe 5:2"
+    ],
+    "source_forms": {
+      "1Pe 5:2": [
+        "ποιμάνατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποίμνιον",
+    "transliteration": "poimnion",
+    "default_english": "flock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 5:2",
+      "1Pe 5:3"
+    ],
+    "source_forms": {
+      "1Pe 5:2": [
+        "ποίμνιον"
+      ],
+      "1Pe 5:3": [
+        "ποιμνίου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατακυριεύω",
+    "transliteration": "katakyrieuō",
+    "default_english": "rule over",
+    "alternatives": [],
+    "reason": "With force or harshness.",
+    "source_examples": [
+      "1Pe 5:3"
+    ],
+    "source_forms": {
+      "1Pe 5:3": [
+        "κατακυριεύοντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρχιποίμην",
+    "transliteration": "archipoimēn",
+    "default_english": "chief shepherd",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 5:4"
+    ],
+    "source_forms": {
+      "1Pe 5:4": [
+        "ἀρχιποίμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μέριμνα",
+    "transliteration": "merimna",
+    "default_english": "anxiety",
+    "alternatives": [],
+    "reason": "Related to μεριμνάω (be anxious).",
+    "source_examples": [
+      "1Pe 5:7"
+    ],
+    "source_forms": {
+      "1Pe 5:7": [
+        "μέριμναν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντίδικος",
+    "transliteration": "antidikos",
+    "default_english": "adversary",
+    "alternatives": [],
+    "reason": "An opponent in a lawsuit.",
+    "source_examples": [
+      "1Pe 5:8"
+    ],
+    "source_forms": {
+      "1Pe 5:8": [
+        "ἀντίδικος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σθενόω",
+    "transliteration": "sthenoō",
+    "default_english": "make strong",
+    "alternatives": [],
+    "reason": "Keep distinct from στηρίζω (strengthen).",
+    "source_examples": [
+      "1Pe 5:10"
+    ],
+    "source_forms": {
+      "1Pe 5:10": [
+        "σθενώσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φίλημα",
+    "transliteration": "philēma",
+    "default_english": "kiss",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Pe 5:14"
+    ],
+    "source_forms": {
+      "1Pe 5:14": [
+        "φιλήματι"
       ]
     }
   }
