@@ -2327,7 +2327,10 @@
       "Mt 18:28",
       "Ro 13:8",
       "Jn 13:14",
-      "Ro 15:1"
+      "Ro 15:1",
+      "1Jn 2:6",
+      "1Jn 3:16",
+      "1Jn 4:11"
     ],
     "source_forms": {
       "Mt 18:28": [
@@ -2341,6 +2344,15 @@
       ],
       "Ro 15:1": [
         "Ὀφείλομεν"
+      ],
+      "1Jn 2:6": [
+        "ὀφείλει"
+      ],
+      "1Jn 3:16": [
+        "ὀφείλομεν"
+      ],
+      "1Jn 4:11": [
+        "ὀφείλομεν"
       ]
     }
   },
@@ -6764,11 +6776,15 @@
     "alternatives": [],
     "reason": "Preserve who repays and the relation to a prior act.",
     "source_examples": [
-      "Ro 12:19"
+      "Ro 12:19",
+      "2Th 1:6"
     ],
     "source_forms": {
       "Ro 12:19": [
         "ανταποδωσω"
+      ],
+      "2Th 1:6": [
+        "ἀνταποδοῦναι"
       ]
     }
   },
@@ -7965,15 +7981,23 @@
       {
         "english": "set aside",
         "condition": "When the object is a commandment."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the object is works or a structure that is undone (1 John 3:8)."
       }
     ],
     "reason": "Preserve the force of the action on a command.",
     "source_examples": [
-      "Mt 5:19"
+      "Mt 5:19",
+      "1Jn 3:8"
     ],
     "source_forms": {
       "Mt 5:19": [
         "λυσηι"
+      ],
+      "1Jn 3:8": [
+        "λύσῃ"
       ]
     }
   },
@@ -8006,13 +8030,18 @@
       {
         "english": "be lost",
         "condition": "When a form describes the state of being lost."
+      },
+      {
+        "english": "perish",
+        "condition": "For the middle voice with persons as subject, of final ruin."
       }
     ],
     "reason": "Preserve the contrast with saving and finding.",
     "source_examples": [
       "Ro 14:15",
       "Lu 19:10",
-      "Mt 10:39"
+      "Mt 10:39",
+      "2Th 2:10"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -8023,6 +8052,9 @@
       ],
       "Mt 10:39": [
         "απολεσει"
+      ],
+      "2Th 2:10": [
+        "ἀπολλυμένοις"
       ]
     }
   },
@@ -8511,15 +8543,23 @@
       {
         "english": "be convinced",
         "condition": "For the form expressing the speaker's conviction."
+      },
+      {
+        "english": "be confident",
+        "condition": "For the perfect active πέποιθα with ἐν or ἐπί."
       }
     ],
     "reason": "Preserve the speaker's degree of certainty.",
     "source_examples": [
-      "Ro 14:14"
+      "Ro 14:14",
+      "2Th 3:4"
     ],
     "source_forms": {
       "Ro 14:14": [
         "πεπεισμαι"
+      ],
+      "2Th 3:4": [
+        "πεποίθαμεν"
       ]
     }
   },
@@ -9510,12 +9550,20 @@
     "alternatives": [],
     "reason": "Public acknowledgment of Jesus is matched by his acknowledgment before the Father.",
     "source_examples": [
-      "Mt 10:32"
+      "Mt 10:32",
+      "1Jn 1:9",
+      "1Jn 4:2"
     ],
     "source_forms": {
       "Mt 10:32": [
         "ὁμολογήσει",
         "ὁμολογήσω"
+      ],
+      "1Jn 1:9": [
+        "ὁμολογῶμεν"
+      ],
+      "1Jn 4:2": [
+        "ὁμολογεῖ"
       ]
     }
   },
@@ -11240,14 +11288,27 @@
     "lemma": "καταργέω",
     "transliteration": "katargeō",
     "default_english": "cancel",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bring to nothing",
+        "condition": "When the object is a person or a power that is defeated, such as death."
+      }
+    ],
     "reason": "The question asks if human unfaithfulness can cancel God's faithfulness.",
     "source_examples": [
-      "Ro 3:3"
+      "Ro 3:3",
+      "2Th 2:8",
+      "2Tim 1:10"
     ],
     "source_forms": {
       "Ro 3:3": [
         "καταργήσει"
+      ],
+      "2Th 2:8": [
+        "καταργήσει"
+      ],
+      "2Tim 1:10": [
+        "καταργήσαντος"
       ]
     }
   },
@@ -12822,10 +12883,14 @@
     "alternatives": [],
     "reason": "The inner organs are pictured as the place of compassion.",
     "source_examples": [
-      "Col 3:12"
+      "Col 3:12",
+      "1Jn 3:17"
     ],
     "source_forms": {
       "Col 3:12": [
+        "σπλάγχνα"
+      ],
+      "1Jn 3:17": [
         "σπλάγχνα"
       ]
     }
@@ -15443,11 +15508,15 @@
     "alternatives": [],
     "reason": "The reciprocal action is between the two men.",
     "source_examples": [
-      "Swete 2 21:22"
+      "Swete 2 21:22",
+      "2Tim 2:24"
     ],
     "source_forms": {
       "Swete 2 21:22": [
         "μάχωνται"
+      ],
+      "2Tim 2:24": [
+        "μάχεσθαι"
       ]
     },
     "status": "draft"
@@ -16310,10 +16379,19 @@
     "alternatives": [],
     "reason": "A person who opposes Christ.",
     "source_examples": [
-      "2Jn 1:7"
+      "2Jn 1:7",
+      "1Jn 2:18",
+      "1Jn 2:22"
     ],
     "source_forms": {
       "2Jn 1:7": [
+        "ἀντίχριστος"
+      ],
+      "1Jn 2:18": [
+        "ἀντίχριστος",
+        "ἀντίχριστοι"
+      ],
+      "1Jn 2:22": [
         "ἀντίχριστος"
       ]
     }
@@ -17521,6 +17599,1402 @@
     "source_forms": {
       "1Th 2:2": [
         "ἀγῶνι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διωγμός",
+    "transliteration": "diōgmos",
+    "default_english": "persecution",
+    "alternatives": [],
+    "reason": "Hostile pursuit of believers; related to διώκω.",
+    "source_examples": [
+      "2Th 1:4",
+      "2Tim 3:11"
+    ],
+    "source_forms": {
+      "2Th 1:4": [
+        "διωγμοῖς"
+      ],
+      "2Tim 3:11": [
+        "διωγμοῖς",
+        "διωγμοὺς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκάλυψις",
+    "transliteration": "apokalypsis",
+    "default_english": "revelation",
+    "alternatives": [],
+    "reason": "The act of revealing; related to ἀποκαλύπτω.",
+    "source_examples": [
+      "2Th 1:7"
+    ],
+    "source_forms": {
+      "2Th 1:7": [
+        "ἀποκαλύψει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκαλύπτω",
+    "transliteration": "apokalyptō",
+    "default_english": "reveal",
+    "alternatives": [],
+    "reason": "To make known what was hidden.",
+    "source_examples": [
+      "2Th 2:3",
+      "2Th 2:6",
+      "2Th 2:8"
+    ],
+    "source_forms": {
+      "2Th 2:3": [
+        "ἀποκαλυφθῇ"
+      ],
+      "2Th 2:6": [
+        "ἀποκαλυφθῆναι"
+      ],
+      "2Th 2:8": [
+        "ἀποκαλυφθήσεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄλεθρος",
+    "transliteration": "olethros",
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "The same English as ἀπώλεια; both name ruin.",
+    "source_examples": [
+      "2Th 1:9"
+    ],
+    "source_forms": {
+      "2Th 1:9": [
+        "ὄλεθρον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαρτύριον",
+    "transliteration": "martyrion",
+    "default_english": "testimony",
+    "alternatives": [],
+    "reason": "The same English as μαρτυρία.",
+    "source_examples": [
+      "2Th 1:10",
+      "2Tim 1:8"
+    ],
+    "source_forms": {
+      "2Th 1:10": [
+        "μαρτύριον"
+      ],
+      "2Tim 1:8": [
+        "μαρτύριον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλάνη",
+    "transliteration": "planē",
+    "default_english": "error",
+    "alternatives": [],
+    "reason": "Wandering from the truth; related to πλανάω.",
+    "source_examples": [
+      "2Th 2:11"
+    ],
+    "source_forms": {
+      "2Th 2:11": [
+        "πλάνης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράκλησις",
+    "transliteration": "paraklēsis",
+    "default_english": "encouragement",
+    "alternatives": [],
+    "reason": "Related to παρακαλέω (alternative “encourage”).",
+    "source_examples": [
+      "2Th 2:16"
+    ],
+    "source_forms": {
+      "2Th 2:16": [
+        "παράκλησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαρχή",
+    "transliteration": "aparchē",
+    "default_english": "firstfruits",
+    "alternatives": [],
+    "reason": "Keep the image; the first part of a harvest given to God.",
+    "source_examples": [
+      "2Th 2:13"
+    ],
+    "source_forms": {
+      "2Th 2:13": [
+        "ἀπαρχὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀτακτέω",
+    "transliteration": "atakteō",
+    "default_english": "be disorderly",
+    "alternatives": [],
+    "reason": "Related to ἀτάκτως (in a disorderly way).",
+    "source_examples": [
+      "2Th 3:7"
+    ],
+    "source_forms": {
+      "2Th 3:7": [
+        "ἠτακτήσαμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατευθύνω",
+    "transliteration": "kateuthynō",
+    "default_english": "make straight",
+    "alternatives": [
+      {
+        "english": "guide straight",
+        "condition": "When the object is the hearts and the goal follows with εἰς."
+      }
+    ],
+    "reason": "To make a way or a direction straight.",
+    "source_examples": [
+      "2Th 3:5"
+    ],
+    "source_forms": {
+      "2Th 3:5": [
+        "κατευθύναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄτοπος",
+    "transliteration": "atopos",
+    "default_english": "improper",
+    "alternatives": [],
+    "reason": "Literally “out of place”.",
+    "source_examples": [
+      "2Th 3:2"
+    ],
+    "source_forms": {
+      "2Th 3:2": [
+        "ἀτόπων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστασία",
+    "transliteration": "apostasia",
+    "default_english": "rebellion",
+    "alternatives": [],
+    "reason": "A revolt or falling away.",
+    "source_examples": [
+      "2Th 2:3"
+    ],
+    "source_forms": {
+      "2Th 2:3": [
+        "ἀποστασία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνέχομαι",
+    "transliteration": "anechomai",
+    "default_english": "bear",
+    "alternatives": [],
+    "reason": "To bear with or tolerate.",
+    "source_examples": [
+      "2Th 1:4",
+      "2Tim 4:3"
+    ],
+    "source_forms": {
+      "2Th 1:4": [
+        "ἀνέχεσθε"
+      ],
+      "2Tim 4:3": [
+        "ἀνέξονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐδοκία",
+    "transliteration": "eudokia",
+    "default_english": "good pleasure",
+    "alternatives": [
+      {
+        "english": "desire",
+        "condition": "When it is the wish of people for something good."
+      }
+    ],
+    "reason": "What pleases someone.",
+    "source_examples": [
+      "2Th 1:11"
+    ],
+    "source_forms": {
+      "2Th 1:11": [
+        "εὐδοκίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρόθεσις",
+    "transliteration": "prothesis",
+    "default_english": "purpose",
+    "alternatives": [],
+    "reason": "A plan or intention.",
+    "source_examples": [
+      "2Tim 1:9",
+      "2Tim 3:10"
+    ],
+    "source_forms": {
+      "2Tim 1:9": [
+        "πρόθεσιν"
+      ],
+      "2Tim 3:10": [
+        "προθέσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφθαρσία",
+    "transliteration": "aphtharsia",
+    "default_english": "incorruption",
+    "alternatives": [],
+    "reason": "The opposite of φθορά (corruption).",
+    "source_examples": [
+      "2Tim 1:10"
+    ],
+    "source_forms": {
+      "2Tim 1:10": [
+        "ἀφθαρσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κῆρυξ",
+    "transliteration": "kēryx",
+    "default_english": "proclaimer",
+    "alternatives": [],
+    "reason": "One who proclaims; related to κηρύσσω (proclaim).",
+    "source_examples": [
+      "2Tim 1:11"
+    ],
+    "source_forms": {
+      "2Tim 1:11": [
+        "κῆρυξ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κήρυγμα",
+    "transliteration": "kērygma",
+    "default_english": "proclamation",
+    "alternatives": [],
+    "reason": "What is proclaimed; related to κηρύσσω.",
+    "source_examples": [
+      "2Tim 4:17"
+    ],
+    "source_forms": {
+      "2Tim 4:17": [
+        "κήρυγμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραθήκη",
+    "transliteration": "parathēkē",
+    "default_english": "deposit",
+    "alternatives": [],
+    "reason": "Something entrusted to another for safekeeping.",
+    "source_examples": [
+      "2Tim 1:12",
+      "2Tim 1:14"
+    ],
+    "source_forms": {
+      "2Tim 1:12": [
+        "παραθήκην"
+      ],
+      "2Tim 1:14": [
+        "παραθήκην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σωφρονισμός",
+    "transliteration": "sōphronismos",
+    "default_english": "sound judgment",
+    "alternatives": [],
+    "reason": "Related to σώφρων (sensible).",
+    "source_examples": [
+      "2Tim 1:7"
+    ],
+    "source_forms": {
+      "2Tim 1:7": [
+        "σωφρονισμοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δειλία",
+    "transliteration": "deilia",
+    "default_english": "cowardice",
+    "alternatives": [],
+    "reason": "Fear that makes a person fail to act.",
+    "source_examples": [
+      "2Tim 1:7"
+    ],
+    "source_forms": {
+      "2Tim 1:7": [
+        "δειλίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κακοπαθέω",
+    "transliteration": "kakopatheō",
+    "default_english": "suffer hardship",
+    "alternatives": [],
+    "reason": "To endure trouble.",
+    "source_examples": [
+      "2Tim 2:9",
+      "2Tim 4:5"
+    ],
+    "source_forms": {
+      "2Tim 2:9": [
+        "κακοπαθῶ"
+      ],
+      "2Tim 4:5": [
+        "κακοπάθησον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκακοπαθέω",
+    "transliteration": "synkakopatheō",
+    "default_english": "suffer hardship with",
+    "alternatives": [],
+    "reason": "The prefix σύν adds “with”; the partner is supplied in brackets when the text does not name it.",
+    "source_examples": [
+      "2Tim 1:8",
+      "2Tim 2:3"
+    ],
+    "source_forms": {
+      "2Tim 1:8": [
+        "συγκακοπάθησον"
+      ],
+      "2Tim 2:3": [
+        "συγκακοπάθησον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαισχύνομαι",
+    "transliteration": "epaischynomai",
+    "default_english": "be ashamed",
+    "alternatives": [],
+    "reason": "To be ashamed of someone or something.",
+    "source_examples": [
+      "2Tim 1:8",
+      "2Tim 1:12",
+      "2Tim 1:16"
+    ],
+    "source_forms": {
+      "2Tim 1:8": [
+        "ἐπαισχυνθῇς"
+      ],
+      "2Tim 1:12": [
+        "ἐπαισχύνομαι"
+      ],
+      "2Tim 1:16": [
+        "ἐπαισχύνθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φανερόω",
+    "transliteration": "phaneroō",
+    "default_english": "make visible",
+    "alternatives": [],
+    "reason": "To bring into view; keep distinct from ἀποκαλύπτω (reveal).",
+    "source_examples": [
+      "2Tim 1:10"
+    ],
+    "source_forms": {
+      "2Tim 1:10": [
+        "φανερωθεῖσαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνυπόκριτος",
+    "transliteration": "anypokritos",
+    "default_english": "sincere",
+    "alternatives": [],
+    "reason": "Without pretense.",
+    "source_examples": [
+      "2Tim 1:5"
+    ],
+    "source_forms": {
+      "2Tim 1:5": [
+        "ἀνυποκρίτου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λατρεύω",
+    "transliteration": "latreuō",
+    "default_english": "serve",
+    "alternatives": [],
+    "reason": "Service given to God in worship.",
+    "source_examples": [
+      "2Tim 1:3"
+    ],
+    "source_forms": {
+      "2Tim 1:3": [
+        "λατρεύω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπομένω",
+    "transliteration": "hypomenō",
+    "default_english": "endure",
+    "alternatives": [],
+    "reason": "Related to ὑπομονή (endurance).",
+    "source_examples": [
+      "2Tim 2:10",
+      "2Tim 2:12"
+    ],
+    "source_forms": {
+      "2Tim 2:10": [
+        "ὑπομένω"
+      ],
+      "2Tim 2:12": [
+        "ὑπομένομεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάστασις",
+    "transliteration": "anastasis",
+    "default_english": "resurrection",
+    "alternatives": [],
+    "reason": "Rising from the dead.",
+    "source_examples": [
+      "2Tim 2:18"
+    ],
+    "source_forms": {
+      "2Tim 2:18": [
+        "ἀνάστασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζήτησις",
+    "transliteration": "zētēsis",
+    "default_english": "controversy",
+    "alternatives": [],
+    "reason": "A disputed question; Titus 3:9 uses the plural “controversies”.",
+    "source_examples": [
+      "2Tim 2:23"
+    ],
+    "source_forms": {
+      "2Tim 2:23": [
+        "ζητήσεις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάχη",
+    "transliteration": "machē",
+    "default_english": "quarrel",
+    "alternatives": [],
+    "reason": "A fight in words.",
+    "source_examples": [
+      "2Tim 2:23"
+    ],
+    "source_forms": {
+      "2Tim 2:23": [
+        "μάχας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁγιάζω",
+    "transliteration": "hagiazō",
+    "default_english": "sanctify",
+    "alternatives": [],
+    "reason": "To make holy; related to ἁγιασμός (sanctification).",
+    "source_examples": [
+      "2Tim 2:21"
+    ],
+    "source_forms": {
+      "2Tim 2:21": [
+        "ἡγιασμένον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰών",
+    "transliteration": "aiōn",
+    "default_english": "age",
+    "alternatives": [],
+    "reason": "A long period of time; “to the ages of the ages” is kept literally.",
+    "source_examples": [
+      "2Tim 4:10",
+      "2Tim 4:18"
+    ],
+    "source_forms": {
+      "2Tim 4:10": [
+        "αἰῶνα"
+      ],
+      "2Tim 4:18": [
+        "αἰῶνας",
+        "αἰώνων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διακονία",
+    "transliteration": "diakonia",
+    "default_english": "service",
+    "alternatives": [],
+    "reason": "Related to διάκονος (servant).",
+    "source_examples": [
+      "2Tim 4:5",
+      "2Tim 4:11"
+    ],
+    "source_forms": {
+      "2Tim 4:5": [
+        "διακονίαν"
+      ],
+      "2Tim 4:11": [
+        "διακονίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκαταλείπω",
+    "transliteration": "enkataleipō",
+    "default_english": "abandon",
+    "alternatives": [],
+    "reason": "To leave someone without help.",
+    "source_examples": [
+      "2Tim 4:10",
+      "2Tim 4:16"
+    ],
+    "source_forms": {
+      "2Tim 4:10": [
+        "ἐγκατέλιπεν"
+      ],
+      "2Tim 4:16": [
+        "ἐγκατέλιπον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐαγγελιστής",
+    "transliteration": "euangelistēs",
+    "default_english": "evangelist",
+    "alternatives": [],
+    "reason": "One who proclaims the gospel.",
+    "source_examples": [
+      "2Tim 4:5"
+    ],
+    "source_forms": {
+      "2Tim 4:5": [
+        "εὐαγγελιστοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπουδάζω",
+    "transliteration": "spoudazō",
+    "default_english": "make every effort",
+    "alternatives": [],
+    "reason": "To act with eagerness.",
+    "source_examples": [
+      "2Tim 2:15",
+      "2Tim 4:9",
+      "2Tim 4:21"
+    ],
+    "source_forms": {
+      "2Tim 2:15": [
+        "σπούδασον"
+      ],
+      "2Tim 4:9": [
+        "Σπούδασον"
+      ],
+      "2Tim 4:21": [
+        "Σπούδασον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπέρμα",
+    "transliteration": "sperma",
+    "default_english": "seed",
+    "alternatives": [],
+    "reason": "Keep the image; a note says when it means descendants.",
+    "source_examples": [
+      "2Tim 2:8"
+    ],
+    "source_forms": {
+      "2Tim 2:8": [
+        "σπέρματος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγωνίζομαι",
+    "transliteration": "agōnizomai",
+    "default_english": "struggle",
+    "alternatives": [],
+    "reason": "Verb related to ἀγών (struggle).",
+    "source_examples": [
+      "2Tim 4:7"
+    ],
+    "source_forms": {
+      "2Tim 4:7": [
+        "ἠγώνισμαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στέφανος",
+    "transliteration": "stephanos",
+    "default_english": "crown",
+    "alternatives": [],
+    "reason": "A wreath given to a winner.",
+    "source_examples": [
+      "2Tim 4:8"
+    ],
+    "source_forms": {
+      "2Tim 4:8": [
+        "στέφανος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στεφανόω",
+    "transliteration": "stephanoō",
+    "default_english": "crown",
+    "alternatives": [],
+    "reason": "To give the winner's wreath.",
+    "source_examples": [
+      "2Tim 2:5"
+    ],
+    "source_forms": {
+      "2Tim 2:5": [
+        "στεφανοῦται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βλάσφημος",
+    "transliteration": "blasphēmos",
+    "default_english": "abusive",
+    "alternatives": [],
+    "reason": "Abusive in speech. “Slanderers” is kept for διάβολοι.",
+    "source_examples": [
+      "2Tim 3:2"
+    ],
+    "source_forms": {
+      "2Tim 3:2": [
+        "βλάσφημοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλαζών",
+    "transliteration": "alazōn",
+    "default_english": "arrogant",
+    "alternatives": [],
+    "reason": "Related to ἀλαζονεία (arrogance).",
+    "source_examples": [
+      "2Tim 3:2"
+    ],
+    "source_forms": {
+      "2Tim 3:2": [
+        "ἀλαζόνες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερήφανος",
+    "transliteration": "hyperēphanos",
+    "default_english": "proud",
+    "alternatives": [],
+    "reason": "Thinking oneself above others.",
+    "source_examples": [
+      "2Tim 3:2"
+    ],
+    "source_forms": {
+      "2Tim 3:2": [
+        "ὑπερήφανοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παιδεύω",
+    "transliteration": "paideuō",
+    "default_english": "train",
+    "alternatives": [],
+    "reason": "Related to παιδεία (training).",
+    "source_examples": [
+      "2Tim 2:25"
+    ],
+    "source_forms": {
+      "2Tim 2:25": [
+        "παιδεύοντα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάλυσις",
+    "transliteration": "analysis",
+    "default_english": "departure",
+    "alternatives": [],
+    "reason": "A loosing, as of a ship; here it refers to death. The same English as ἔξοδος.",
+    "source_examples": [
+      "2Tim 4:6"
+    ],
+    "source_forms": {
+      "2Tim 4:6": [
+        "ἀναλύσεώς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπένδω",
+    "transliteration": "spendō",
+    "default_english": "pour out as a drink offering",
+    "alternatives": [],
+    "reason": "Keep the image of the offering.",
+    "source_examples": [
+      "2Tim 4:6"
+    ],
+    "source_forms": {
+      "2Tim 4:6": [
+        "σπένδομαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μένω",
+    "transliteration": "menō",
+    "default_english": "remain",
+    "alternatives": [],
+    "reason": "To stay or continue; used as in 2 John.",
+    "source_examples": [
+      "1Jn 2:6",
+      "1Jn 2:10",
+      "1Jn 2:24",
+      "1Jn 3:24",
+      "1Jn 4:16"
+    ],
+    "source_forms": {
+      "1Jn 2:6": [
+        "μένειν"
+      ],
+      "1Jn 2:10": [
+        "μένει"
+      ],
+      "1Jn 2:24": [
+        "μενέτω",
+        "μείνῃ",
+        "μενεῖτε"
+      ],
+      "1Jn 3:24": [
+        "μένει"
+      ],
+      "1Jn 4:16": [
+        "μένων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τεκνίον",
+    "transliteration": "teknion",
+    "default_english": "little child",
+    "alternatives": [],
+    "reason": "Diminutive of τέκνον (child); keep distinct from παιδίον (child).",
+    "source_examples": [
+      "1Jn 2:1",
+      "1Jn 2:12",
+      "1Jn 5:21"
+    ],
+    "source_forms": {
+      "1Jn 2:1": [
+        "Τεκνία"
+      ],
+      "1Jn 2:12": [
+        "τεκνία"
+      ],
+      "1Jn 5:21": [
+        "Τεκνία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱλασμός",
+    "transliteration": "hilasmos",
+    "default_english": "atoning sacrifice",
+    "alternatives": [],
+    "reason": "A note gives the two readings (propitiation, expiation).",
+    "source_examples": [
+      "1Jn 2:2",
+      "1Jn 4:10"
+    ],
+    "source_forms": {
+      "1Jn 2:2": [
+        "ἱλασμός"
+      ],
+      "1Jn 4:10": [
+        "ἱλασμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράκλητος",
+    "transliteration": "paraklētos",
+    "default_english": "advocate",
+    "alternatives": [],
+    "reason": "One called to stand beside another and speak for him. Check the condition again in the Gospel of John.",
+    "source_examples": [
+      "1Jn 2:1"
+    ],
+    "source_forms": {
+      "1Jn 2:1": [
+        "παράκλητον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρῖσμα",
+    "transliteration": "chrisma",
+    "default_english": "anointing",
+    "alternatives": [],
+    "reason": "Related to χρίω (anoint) and Χριστός.",
+    "source_examples": [
+      "1Jn 2:20",
+      "1Jn 2:27"
+    ],
+    "source_forms": {
+      "1Jn 2:20": [
+        "χρῖσμα"
+      ],
+      "1Jn 2:27": [
+        "χρῖσμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νίκη",
+    "transliteration": "nikē",
+    "default_english": "victory",
+    "alternatives": [],
+    "reason": "Related to νικάω (overcome).",
+    "source_examples": [
+      "1Jn 5:4"
+    ],
+    "source_forms": {
+      "1Jn 5:4": [
+        "νίκη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεάομαι",
+    "transliteration": "theaomai",
+    "default_english": "look at",
+    "alternatives": [],
+    "reason": "To see with attention.",
+    "source_examples": [
+      "1Jn 1:1",
+      "1Jn 4:12",
+      "1Jn 4:14"
+    ],
+    "source_forms": {
+      "1Jn 1:1": [
+        "ἐθεασάμεθα"
+      ],
+      "1Jn 4:12": [
+        "τεθέαται"
+      ],
+      "1Jn 4:14": [
+        "τεθεάμεθα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀληθινός",
+    "transliteration": "alēthinos",
+    "default_english": "true",
+    "alternatives": [],
+    "reason": "The same English as ἀληθής; it can stress what is real or genuine.",
+    "source_examples": [
+      "1Jn 2:8",
+      "1Jn 5:20"
+    ],
+    "source_forms": {
+      "1Jn 2:8": [
+        "ἀληθινὸν"
+      ],
+      "1Jn 5:20": [
+        "ἀληθινόν",
+        "ἀληθινῷ",
+        "ἀληθινὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μονογενής",
+    "transliteration": "monogenēs",
+    "default_english": "only",
+    "alternatives": [],
+    "reason": "The one and unique son or child.",
+    "source_examples": [
+      "1Jn 4:9"
+    ],
+    "source_forms": {
+      "1Jn 4:9": [
+        "μονογενῆ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγγελία",
+    "transliteration": "angelia",
+    "default_english": "message",
+    "alternatives": [],
+    "reason": "What is announced.",
+    "source_examples": [
+      "1Jn 1:5",
+      "1Jn 3:11"
+    ],
+    "source_forms": {
+      "1Jn 1:5": [
+        "ἀγγελία"
+      ],
+      "1Jn 3:11": [
+        "ἀγγελία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγγέλλω",
+    "transliteration": "anangellō",
+    "default_english": "announce",
+    "alternatives": [],
+    "reason": "Keep distinct from ἀπαγγέλλω (report).",
+    "source_examples": [
+      "1Jn 1:5"
+    ],
+    "source_forms": {
+      "1Jn 1:5": [
+        "ἀναγγέλλομεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τηρέω",
+    "transliteration": "tēreō",
+    "default_english": "keep",
+    "alternatives": [],
+    "reason": "To keep a commandment or to keep a person safe.",
+    "source_examples": [
+      "1Jn 2:3",
+      "1Jn 5:18"
+    ],
+    "source_forms": {
+      "1Jn 2:3": [
+        "τηρῶμεν"
+      ],
+      "1Jn 5:18": [
+        "τηρεῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φυλάσσω",
+    "transliteration": "phylassō",
+    "default_english": "guard",
+    "alternatives": [],
+    "reason": "To protect or watch over; reflexive “guard oneself”.",
+    "source_examples": [
+      "1Jn 5:21"
+    ],
+    "source_forms": {
+      "1Jn 5:21": [
+        "φυλάξατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθαρίζω",
+    "transliteration": "katharizō",
+    "default_english": "cleanse",
+    "alternatives": [],
+    "reason": "Related to καθαρός (clean).",
+    "source_examples": [
+      "1Jn 1:7",
+      "1Jn 1:9"
+    ],
+    "source_forms": {
+      "1Jn 1:7": [
+        "καθαρίζει"
+      ],
+      "1Jn 1:9": [
+        "καθαρίσῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁγνίζω",
+    "transliteration": "hagnizō",
+    "default_english": "purify",
+    "alternatives": [],
+    "reason": "Related to ἁγνός (pure).",
+    "source_examples": [
+      "1Jn 3:3"
+    ],
+    "source_forms": {
+      "1Jn 3:3": [
+        "ἁγνίζει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψευδοπροφήτης",
+    "transliteration": "pseudoprophētēs",
+    "default_english": "false prophet",
+    "alternatives": [],
+    "reason": "One who speaks falsely in the name of God.",
+    "source_examples": [
+      "1Jn 4:1"
+    ],
+    "source_forms": {
+      "1Jn 4:1": [
+        "ψευδοπροφῆται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόλασις",
+    "transliteration": "kolasis",
+    "default_english": "punishment",
+    "alternatives": [],
+    "reason": "Penalty.",
+    "source_examples": [
+      "1Jn 4:18"
+    ],
+    "source_forms": {
+      "1Jn 4:18": [
+        "κόλασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνθρωποκτόνος",
+    "transliteration": "anthrōpoktonos",
+    "default_english": "murderer",
+    "alternatives": [],
+    "reason": "One who kills a human being.",
+    "source_examples": [
+      "1Jn 3:15"
+    ],
+    "source_forms": {
+      "1Jn 3:15": [
+        "ἀνθρωποκτόνος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σφάζω",
+    "transliteration": "sphazō",
+    "default_english": "slaughter",
+    "alternatives": [],
+    "reason": "To kill violently, as an animal for sacrifice.",
+    "source_examples": [
+      "1Jn 3:12"
+    ],
+    "source_forms": {
+      "1Jn 3:12": [
+        "ἔσφαξεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταγινώσκω",
+    "transliteration": "kataginōskō",
+    "default_english": "condemn",
+    "alternatives": [],
+    "reason": "To judge against someone.",
+    "source_examples": [
+      "1Jn 3:20",
+      "1Jn 3:21"
+    ],
+    "source_forms": {
+      "1Jn 3:20": [
+        "καταγινώσκῃ"
+      ],
+      "1Jn 3:21": [
+        "καταγινώσκῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰτέω",
+    "transliteration": "aiteō",
+    "default_english": "ask",
+    "alternatives": [],
+    "reason": "To ask for something.",
+    "source_examples": [
+      "1Jn 3:22",
+      "1Jn 5:16"
+    ],
+    "source_forms": {
+      "1Jn 3:22": [
+        "αἰτῶμεν"
+      ],
+      "1Jn 5:16": [
+        "αἰτήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐρωτάω",
+    "transliteration": "erōtaō",
+    "default_english": "ask",
+    "alternatives": [
+      {
+        "english": "make a request",
+        "condition": "When it stands next to αἰτέω and the two verbs must be kept distinct (1 John 5:16)."
+      }
+    ],
+    "reason": "To ask a question or to request.",
+    "source_examples": [
+      "1Jn 5:16"
+    ],
+    "source_forms": {
+      "1Jn 5:16": [
+        "ἐρωτήσῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γεννάω",
+    "transliteration": "gennaō",
+    "default_english": "beget",
+    "alternatives": [
+      {
+        "english": "be born",
+        "condition": "For the passive."
+      }
+    ],
+    "reason": "Keep the image of birth; the passive “be born from God” is kept.",
+    "source_examples": [
+      "1Jn 2:29",
+      "1Jn 5:1"
+    ],
+    "source_forms": {
+      "1Jn 2:29": [
+        "γεγέννηται"
+      ],
+      "1Jn 5:1": [
+        "γεννήσαντα",
+        "γεγεννημένον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φανερός",
+    "transliteration": "phaneros",
+    "default_english": "evident",
+    "alternatives": [],
+    "reason": "Related to φανερόω (make visible).",
+    "source_examples": [
+      "1Jn 3:10"
+    ],
+    "source_forms": {
+      "1Jn 3:10": [
+        "φανερά"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαγγέλλομαι",
+    "transliteration": "epangellomai",
+    "default_english": "promise",
+    "alternatives": [],
+    "reason": "Verb related to ἐπαγγελία (promise).",
+    "source_examples": [
+      "1Jn 2:25"
+    ],
+    "source_forms": {
+      "1Jn 2:25": [
+        "ἐπηγγείλατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρεστός",
+    "transliteration": "arestos",
+    "default_english": "pleasing",
+    "alternatives": [],
+    "reason": "Related to ἀρέσκω (please).",
+    "source_examples": [
+      "1Jn 3:22"
+    ],
+    "source_forms": {
+      "1Jn 3:22": [
+        "ἀρεστὰ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βίος",
+    "transliteration": "bios",
+    "default_english": "life",
+    "alternatives": [
+      {
+        "english": "goods",
+        "condition": "When it refers to the possessions that support life (1 John 3:17)."
+      }
+    ],
+    "reason": "The course or means of life. ζωή is also “life”.",
+    "source_examples": [
+      "1Jn 2:16",
+      "1Jn 3:17"
+    ],
+    "source_forms": {
+      "1Jn 2:16": [
+        "βίου"
+      ],
+      "1Jn 3:17": [
+        "βίον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διάνοια",
+    "transliteration": "dianoia",
+    "default_english": "insight",
+    "alternatives": [],
+    "reason": "The power to understand. Keep distinct from σύνεσις (understanding) and νοῦς (mind).",
+    "source_examples": [
+      "1Jn 5:20"
+    ],
+    "source_forms": {
+      "1Jn 5:20": [
+        "διάνοιαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τελειόω",
+    "transliteration": "teleioō",
+    "default_english": "make complete",
+    "alternatives": [],
+    "reason": "Related to τέλειος (complete).",
+    "source_examples": [
+      "1Jn 2:5",
+      "1Jn 4:12",
+      "1Jn 4:18"
+    ],
+    "source_forms": {
+      "1Jn 2:5": [
+        "τετελείωται"
+      ],
+      "1Jn 4:12": [
+        "τετελειωμένη"
+      ],
+      "1Jn 4:18": [
+        "τετελείωται"
       ]
     }
   }
