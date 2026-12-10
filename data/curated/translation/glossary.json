@@ -1152,7 +1152,10 @@
     "reason": "Use the covenant term unless a distinct legal sense is in view.",
     "source_examples": [
       "Lu 22:20",
-      "Heb 9:16-17"
+      "Heb 9:16-17",
+      "Gal 3:15",
+      "Gal 3:17",
+      "Gal 4:24"
     ],
     "status": "draft",
     "source_forms": {
@@ -1161,6 +1164,15 @@
       ],
       "Heb 9:16-17": [
         "διαθηκη"
+      ],
+      "Gal 3:15": [
+        "διαθήκην"
+      ],
+      "Gal 3:17": [
+        "διαθήκην"
+      ],
+      "Gal 4:24": [
+        "διαθῆκαι"
       ]
     }
   },
@@ -2669,15 +2681,23 @@
       {
         "english": "wilderness",
         "condition": "When used as a noun for a region."
+      },
+      {
+        "english": "deserted [woman]",
+        "condition": "For the feminine substantive in Isaiah 54:1, a woman without a husband."
       }
     ],
     "reason": "Do not add a climate or terrain if the text only indicates isolation.",
     "source_examples": [
-      "Mk 6:31-32"
+      "Mk 6:31-32",
+      "Gal 4:27"
     ],
     "source_forms": {
       "Mk 6:31-32": [
         "ερημον"
+      ],
+      "Gal 4:27": [
+        "ἐρήμου"
       ]
     }
   },
@@ -4198,11 +4218,19 @@
     "alternatives": [],
     "reason": "Keep the act of speaking proudly explicit.",
     "source_examples": [
-      "Jam 4:16"
+      "Jam 4:16",
+      "Gal 6:13",
+      "Gal 6:14"
     ],
     "source_forms": {
       "Jam 4:16": [
         "καυχασθε"
+      ],
+      "Gal 6:13": [
+        "καυχήσωνται"
+      ],
+      "Gal 6:14": [
+        "καυχᾶσθαι"
       ]
     }
   },
@@ -6937,7 +6965,8 @@
     "reason": "Keep the object of service clear.",
     "source_examples": [
       "Col 3:24",
-      "Ro 14:18"
+      "Ro 14:18",
+      "Gal 4:25"
     ],
     "source_forms": {
       "Col 3:24": [
@@ -6945,6 +6974,9 @@
       ],
       "Ro 14:18": [
         "δουλευων"
+      ],
+      "Gal 4:25": [
+        "δουλεύει"
       ]
     }
   },
@@ -10813,11 +10845,15 @@
     "alternatives": [],
     "reason": "Peter describes Jesus being hung on a tree.",
     "source_examples": [
-      "Ac 5:30"
+      "Ac 5:30",
+      "Gal 3:13"
     ],
     "source_forms": {
       "Ac 5:30": [
         "κρεμάσαντες"
+      ],
+      "Gal 3:13": [
+        "κρεμάμενος"
       ]
     }
   },
@@ -11533,13 +11569,18 @@
       {
         "english": "bring to nothing",
         "condition": "When the object is a person or a power that is defeated, such as death."
+      },
+      {
+        "english": "be severed from",
+        "condition": "For the passive with ἀπό and a person."
       }
     ],
     "reason": "The question asks if human unfaithfulness can cancel God's faithfulness.",
     "source_examples": [
       "Ro 3:3",
       "2Th 2:8",
-      "2Tim 1:10"
+      "2Tim 1:10",
+      "Gal 5:4"
     ],
     "source_forms": {
       "Ro 3:3": [
@@ -11550,6 +11591,9 @@
       ],
       "2Tim 1:10": [
         "καταργήσαντος"
+      ],
+      "Gal 5:4": [
+        "κατηργήθητε"
       ]
     }
   },
@@ -11577,11 +11621,15 @@
     "alternatives": [],
     "reason": "The hypothetical argument asks whether unrighteousness shows God's righteousness.",
     "source_examples": [
-      "Ro 3:5"
+      "Ro 3:5",
+      "Gal 2:18"
     ],
     "source_forms": {
       "Ro 3:5": [
         "συνίστησιν"
+      ],
+      "Gal 2:18": [
+        "συνιστάνω"
       ]
     }
   },
@@ -11679,14 +11727,23 @@
     "lemma": "συναπάγω",
     "transliteration": "synapagō",
     "default_english": "associate with",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be carried away",
+        "condition": "For the passive with a dative of what draws a person along (hypocrisy, error)."
+      }
+    ],
     "reason": "Paul directs the readers toward the lowly in contrast with high things.",
     "source_examples": [
-      "Ro 12:16"
+      "Ro 12:16",
+      "Gal 2:13"
     ],
     "source_forms": {
       "Ro 12:16": [
         "συναπαγόμενοι"
+      ],
+      "Gal 2:13": [
+        "συναπήχθη"
       ]
     }
   },
@@ -11808,6 +11865,10 @@
       {
         "english": "fullness",
         "condition": "When it names the complete measure of God or of deity that dwells in Christ."
+      },
+      {
+        "english": "fullness",
+        "condition": "In “the fullness of the time”, the completion of a period."
       }
     ],
     "reason": "Paul names love as fulfillment of the law. The expression encompasses what fills the earth along with the earth itself.",
@@ -11815,7 +11876,8 @@
       "Ro 13:10",
       "1Co 10:26",
       "Col 1:19",
-      "Col 2:9"
+      "Col 2:9",
+      "Gal 4:4"
     ],
     "source_forms": {
       "Ro 13:10": [
@@ -11828,6 +11890,9 @@
         "πλήρωμα"
       ],
       "Col 2:9": [
+        "πλήρωμα"
+      ],
+      "Gal 4:4": [
         "πλήρωμα"
       ]
     }
@@ -12015,12 +12080,17 @@
       {
         "english": "strong",
         "condition": "When the passage contrasts people who are strong with people who are weak."
+      },
+      {
+        "english": "possible",
+        "condition": "For the neuter in impersonal phrases (εἰ δυνατόν)."
       }
     ],
     "reason": "The same term describes the able king and the strong members of the community.",
     "source_examples": [
       "Lu 14:31",
-      "Ro 15:1"
+      "Ro 15:1",
+      "Gal 4:15"
     ],
     "source_forms": {
       "Lu 14:31": [
@@ -12028,6 +12098,9 @@
       ],
       "Ro 15:1": [
         "δυνατοὶ"
+      ],
+      "Gal 4:15": [
+        "δυνατὸν"
       ]
     }
   },
@@ -12424,15 +12497,28 @@
       {
         "english": "envy",
         "condition": "When the object is another person or the context describes jealousy."
+      },
+      {
+        "english": "be zealous for",
+        "condition": "When the object is a person whose favor is sought, or the passive “be sought zealously”."
       }
     ],
     "reason": "The object here is the greater gifts.",
     "source_examples": [
-      "1Co 12:31"
+      "1Co 12:31",
+      "Gal 4:17",
+      "Gal 4:18"
     ],
     "source_forms": {
       "1Co 12:31": [
         "ζηλοῦτε"
+      ],
+      "Gal 4:17": [
+        "ζηλοῦσιν",
+        "ζηλοῦτε"
+      ],
+      "Gal 4:18": [
+        "ζηλοῦσθαι"
       ]
     }
   },
@@ -12700,11 +12786,15 @@
     "alternatives": [],
     "reason": "The elders are described as laboring in the word and teaching.",
     "source_examples": [
-      "1Tim 5:17"
+      "1Tim 5:17",
+      "Gal 4:11"
     ],
     "source_forms": {
       "1Tim 5:17": [
         "κοπιῶντες"
+      ],
+      "Gal 4:11": [
+        "κεκοπίακα"
       ]
     }
   },
@@ -12761,13 +12851,22 @@
     "lemma": "δωρεάν",
     "transliteration": "dōrean",
     "default_english": "without payment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "for nothing",
+        "condition": "When it means without result or without cause, not without payment."
+      }
+    ],
     "reason": "The writers deny eating others' bread without payment.",
     "source_examples": [
-      "2Th 3:8"
+      "2Th 3:8",
+      "Gal 2:21"
     ],
     "source_forms": {
       "2Th 3:8": [
+        "δωρεὰν"
+      ],
+      "Gal 2:21": [
         "δωρεὰν"
       ]
     }
@@ -14376,14 +14475,23 @@
     "lemma": "γράμμα",
     "transliteration": "gramma",
     "default_english": "writing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "letter",
+        "condition": "When it means letters of the alphabet (the size of handwriting)."
+      }
+    ],
     "reason": "The plural names the written material known from infancy.",
     "source_examples": [
-      "2Tim 3:15"
+      "2Tim 3:15",
+      "Gal 6:11"
     ],
     "source_forms": {
       "2Tim 3:15": [
         "γράμματα"
+      ],
+      "Gal 6:11": [
+        "γράμμασιν"
       ]
     }
   },
@@ -15741,14 +15849,27 @@
     "lemma": "ἐξαποστέλλω",
     "transliteration": "exapostello",
     "default_english": "send away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "send out",
+        "condition": "When God sends his Son or his Spirit on a mission."
+      }
+    ],
     "reason": "The owner is to send the injured slave away free.",
     "source_examples": [
-      "Swete 2 21:26"
+      "Swete 2 21:26",
+      "Gal 4:4",
+      "Gal 4:6"
     ],
     "source_forms": {
       "Swete 2 21:26": [
         "ἐξαποστελεῖ"
+      ],
+      "Gal 4:4": [
+        "ἐξαπέστειλεν"
+      ],
+      "Gal 4:6": [
+        "ἐξαπέστειλεν"
       ]
     },
     "status": "draft"
@@ -17734,11 +17855,17 @@
     "lemma": "κόπος",
     "transliteration": "kopos",
     "default_english": "labor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "trouble",
+        "condition": "In κόπους παρέχειν (cause trouble)."
+      }
+    ],
     "reason": "Related to κοπιάω (labor).",
     "source_examples": [
       "1Th 1:3",
-      "1Th 2:9"
+      "1Th 2:9",
+      "Gal 6:17"
     ],
     "source_forms": {
       "1Th 1:3": [
@@ -17746,6 +17873,9 @@
       ],
       "1Th 2:9": [
         "κόπον"
+      ],
+      "Gal 6:17": [
+        "κόπους"
       ]
     }
   },
@@ -19261,7 +19391,8 @@
     "reason": "To judge against someone.",
     "source_examples": [
       "1Jn 3:20",
-      "1Jn 3:21"
+      "1Jn 3:21",
+      "Gal 2:11"
     ],
     "source_forms": {
       "1Jn 3:20": [
@@ -19269,6 +19400,9 @@
       ],
       "1Jn 3:21": [
         "καταγινώσκῃ"
+      ],
+      "Gal 2:11": [
+        "κατεγνωσμένος"
       ]
     }
   },
@@ -19322,12 +19456,17 @@
       {
         "english": "be born",
         "condition": "For the passive."
+      },
+      {
+        "english": "bear children",
+        "condition": "For the active when the subject is a woman (or a covenant pictured as a mother)."
       }
     ],
     "reason": "Keep the image of birth; the passive “be born from God” is kept.",
     "source_examples": [
       "1Jn 2:29",
-      "1Jn 5:1"
+      "1Jn 5:1",
+      "Gal 4:24"
     ],
     "source_forms": {
       "1Jn 2:29": [
@@ -19336,6 +19475,9 @@
       "1Jn 5:1": [
         "γεννήσαντα",
         "γεγεννημένον"
+      ],
+      "Gal 4:24": [
+        "γεννῶσα"
       ]
     }
   },
@@ -21096,14 +21238,27 @@
     "lemma": "ἐξαγοράζω",
     "transliteration": "exagorazō",
     "default_english": "buy up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "redeem",
+        "condition": "When the object is persons set free from the curse or the law."
+      }
+    ],
     "reason": "Keep the image.",
     "source_examples": [
-      "Col 4:5"
+      "Col 4:5",
+      "Gal 3:13",
+      "Gal 4:5"
     ],
     "source_forms": {
       "Col 4:5": [
         "ἐξαγοραζόμενοι"
+      ],
+      "Gal 3:13": [
+        "ἐξηγόρασεν"
+      ],
+      "Gal 4:5": [
+        "ἐξαγοράσῃ"
       ]
     }
   },
@@ -24128,6 +24283,1961 @@
     "source_forms": {
       "1Pe 5:14": [
         "φιλήματι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαιρέω",
+    "transliteration": "exaireō",
+    "default_english": "rescue",
+    "alternatives": [],
+    "reason": "To take out of danger.",
+    "source_examples": [
+      "Gal 1:4"
+    ],
+    "source_forms": {
+      "Gal 1:4": [
+        "ἐξέληται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνίστημι",
+    "transliteration": "enistēmi",
+    "default_english": "be present",
+    "alternatives": [],
+    "reason": "The perfect participle means “present”.",
+    "source_examples": [
+      "Gal 1:4"
+    ],
+    "source_forms": {
+      "Gal 1:4": [
+        "ἐνεστῶτος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θαυμάζω",
+    "transliteration": "thaumazō",
+    "default_english": "be amazed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:6"
+    ],
+    "source_forms": {
+      "Gal 1:6": [
+        "Θαυμάζω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετατίθημι",
+    "transliteration": "metatithēmi",
+    "default_english": "turn away",
+    "alternatives": [],
+    "reason": "Here passive or middle: be turned away, desert.",
+    "source_examples": [
+      "Gal 1:6"
+    ],
+    "source_forms": {
+      "Gal 1:6": [
+        "μετατίθεσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταράσσω",
+    "transliteration": "tarassō",
+    "default_english": "trouble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:7",
+      "Gal 5:10"
+    ],
+    "source_forms": {
+      "Gal 1:7": [
+        "ταράσσοντες"
+      ],
+      "Gal 5:10": [
+        "ταράσσων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεταστρέφω",
+    "transliteration": "metastrephō",
+    "default_english": "distort",
+    "alternatives": [],
+    "reason": "To turn into something different.",
+    "source_examples": [
+      "Gal 1:7"
+    ],
+    "source_forms": {
+      "Gal 1:7": [
+        "μεταστρέψαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάθεμα",
+    "transliteration": "anathema",
+    "default_english": "accursed",
+    "alternatives": [],
+    "reason": "Given over to the curse of God; a note explains it.",
+    "source_examples": [
+      "Gal 1:8",
+      "Gal 1:9"
+    ],
+    "source_forms": {
+      "Gal 1:8": [
+        "ἀνάθεμα"
+      ],
+      "Gal 1:9": [
+        "ἀνάθεμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ἰουδαϊσμός",
+    "transliteration": "Ioudaismos",
+    "default_english": "Judaism",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:13",
+      "Gal 1:14"
+    ],
+    "source_forms": {
+      "Gal 1:13": [
+        "Ἰουδαϊσμῷ"
+      ],
+      "Gal 1:14": [
+        "Ἰουδαϊσμῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερβολή",
+    "transliteration": "hyperbolē",
+    "default_english": "excess",
+    "alternatives": [
+      {
+        "english": "beyond measure",
+        "condition": "In the phrase καθʼ ὑπερβολήν."
+      }
+    ],
+    "reason": "An extraordinary degree.",
+    "source_examples": [
+      "Gal 1:13"
+    ],
+    "source_forms": {
+      "Gal 1:13": [
+        "ὑπερβολὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορθέω",
+    "transliteration": "portheō",
+    "default_english": "destroy",
+    "alternatives": [],
+    "reason": "To ravage; the imperfect can describe repeated attempts (“tried to destroy”).",
+    "source_examples": [
+      "Gal 1:13",
+      "Gal 1:23"
+    ],
+    "source_forms": {
+      "Gal 1:13": [
+        "ἐπόρθουν"
+      ],
+      "Gal 1:23": [
+        "ἐπόρθει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προκόπτω",
+    "transliteration": "prokoptō",
+    "default_english": "advance",
+    "alternatives": [],
+    "reason": "Related to προκοπή (progress).",
+    "source_examples": [
+      "Gal 1:14"
+    ],
+    "source_forms": {
+      "Gal 1:14": [
+        "προέκοπτον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνηλικιώτης",
+    "transliteration": "synēlikiōtēs",
+    "default_english": "person of the same age",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:14"
+    ],
+    "source_forms": {
+      "Gal 1:14": [
+        "συνηλικιώτας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατρικός",
+    "transliteration": "patrikos",
+    "default_english": "of [the] fathers",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:14"
+    ],
+    "source_forms": {
+      "Gal 1:14": [
+        "πατρικῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐδοκέω",
+    "transliteration": "eudokeō",
+    "default_english": "be pleased",
+    "alternatives": [],
+    "reason": "Related to εὐδοκία (good pleasure).",
+    "source_examples": [
+      "Gal 1:15"
+    ],
+    "source_forms": {
+      "Gal 1:15": [
+        "εὐδόκησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοιλία",
+    "transliteration": "koilia",
+    "default_english": "womb",
+    "alternatives": [],
+    "reason": "The belly; here the womb of a mother.",
+    "source_examples": [
+      "Gal 1:15"
+    ],
+    "source_forms": {
+      "Gal 1:15": [
+        "κοιλίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσανατίθημι",
+    "transliteration": "prosanatithēmi",
+    "default_english": "consult",
+    "alternatives": [
+      {
+        "english": "add",
+        "condition": "When people add something to a message (Galatians 2:6)."
+      }
+    ],
+    "reason": "Also “add” (2:6).",
+    "source_examples": [
+      "Gal 1:16",
+      "Gal 2:6"
+    ],
+    "source_forms": {
+      "Gal 1:16": [
+        "προσανεθέμην"
+      ],
+      "Gal 2:6": [
+        "προσανέθεντο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱστορέω",
+    "transliteration": "historeō",
+    "default_english": "get to know",
+    "alternatives": [],
+    "reason": "To visit someone in order to know him.",
+    "source_examples": [
+      "Gal 1:18"
+    ],
+    "source_forms": {
+      "Gal 1:18": [
+        "ἱστορῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλίμα",
+    "transliteration": "klima",
+    "default_english": "region",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 1:21"
+    ],
+    "source_forms": {
+      "Gal 1:21": [
+        "κλίματα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγνοέω",
+    "transliteration": "agnoeō",
+    "default_english": "not know",
+    "alternatives": [
+      {
+        "english": "be unknown",
+        "condition": "For the passive."
+      }
+    ],
+    "reason": "To lack knowledge of something or someone.",
+    "source_examples": [
+      "Gal 1:22"
+    ],
+    "source_forms": {
+      "Gal 1:22": [
+        "ἀγνοούμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπαραλαμβάνω",
+    "transliteration": "symparalambanō",
+    "default_english": "take along",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:1"
+    ],
+    "source_forms": {
+      "Gal 2:1": [
+        "συμπαραλαβὼν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνατίθημι",
+    "transliteration": "anatithēmi",
+    "default_english": "lay before",
+    "alternatives": [],
+    "reason": "To set out a matter for others to consider.",
+    "source_examples": [
+      "Gal 2:2"
+    ],
+    "source_forms": {
+      "Gal 2:2": [
+        "ἀνεθέμην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρείσακτος",
+    "transliteration": "pareisaktos",
+    "default_english": "secretly brought in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:4"
+    ],
+    "source_forms": {
+      "Gal 2:4": [
+        "παρεισάκτους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψευδάδελφος",
+    "transliteration": "pseudadelphos",
+    "default_english": "false brother",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:4"
+    ],
+    "source_forms": {
+      "Gal 2:4": [
+        "ψευδαδέλφους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρεισέρχομαι",
+    "transliteration": "pareiserchomai",
+    "default_english": "slip in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:4"
+    ],
+    "source_forms": {
+      "Gal 2:4": [
+        "παρεισῆλθον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασκοπέω",
+    "transliteration": "kataskopeō",
+    "default_english": "spy on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:4"
+    ],
+    "source_forms": {
+      "Gal 2:4": [
+        "κατασκοπῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταδουλόω",
+    "transliteration": "katadouloō",
+    "default_english": "enslave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:4"
+    ],
+    "source_forms": {
+      "Gal 2:4": [
+        "καταδουλώσουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἴκω",
+    "transliteration": "eikō",
+    "default_english": "yield",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:5"
+    ],
+    "source_forms": {
+      "Gal 2:5": [
+        "εἴξαμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαμένω",
+    "transliteration": "diamenō",
+    "default_english": "remain",
+    "alternatives": [],
+    "reason": "Keep distinct from μένω only in a note when needed.",
+    "source_examples": [
+      "Gal 2:5"
+    ],
+    "source_forms": {
+      "Gal 2:5": [
+        "διαμείνῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστολή",
+    "transliteration": "apostolē",
+    "default_english": "apostleship",
+    "alternatives": [],
+    "reason": "Related to ἀπόστολος (apostle).",
+    "source_examples": [
+      "Gal 2:8"
+    ],
+    "source_forms": {
+      "Gal 2:8": [
+        "ἀποστολὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνεργέω",
+    "transliteration": "energeō",
+    "default_english": "work",
+    "alternatives": [],
+    "reason": "To be at work; related to ἐνέργεια (working).",
+    "source_examples": [
+      "Gal 2:8",
+      "Gal 3:5",
+      "Gal 5:6"
+    ],
+    "source_forms": {
+      "Gal 2:8": [
+        "ἐνεργήσας",
+        "ἐνήργησεν"
+      ],
+      "Gal 3:5": [
+        "ἐνεργῶν"
+      ],
+      "Gal 5:6": [
+        "ἐνεργουμένη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στῦλος",
+    "transliteration": "stylos",
+    "default_english": "pillar",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Gal 2:9"
+    ],
+    "source_forms": {
+      "Gal 2:9": [
+        "στῦλοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μνημονεύω",
+    "transliteration": "mnēmoneuō",
+    "default_english": "remember",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:10"
+    ],
+    "source_forms": {
+      "Gal 2:10": [
+        "μνημονεύωμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνεσθίω",
+    "transliteration": "synesthiō",
+    "default_english": "eat with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:12"
+    ],
+    "source_forms": {
+      "Gal 2:12": [
+        "συνήσθιεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποστέλλω",
+    "transliteration": "hypostellō",
+    "default_english": "draw back",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:12"
+    ],
+    "source_forms": {
+      "Gal 2:12": [
+        "ὑπέστελλεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνυποκρίνομαι",
+    "transliteration": "synypokrinomai",
+    "default_english": "join in hypocrisy",
+    "alternatives": [],
+    "reason": "Related to ὑπόκρισις.",
+    "source_examples": [
+      "Gal 2:13"
+    ],
+    "source_forms": {
+      "Gal 2:13": [
+        "συνυπεκρίθησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀρθοποδέω",
+    "transliteration": "orthopodeō",
+    "default_english": "walk straight",
+    "alternatives": [],
+    "reason": "Keep the image; a note gives the meaning.",
+    "source_examples": [
+      "Gal 2:14"
+    ],
+    "source_forms": {
+      "Gal 2:14": [
+        "ὀρθοποδοῦσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγκάζω",
+    "transliteration": "anankazō",
+    "default_english": "compel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:3",
+      "Gal 2:14",
+      "Gal 6:12"
+    ],
+    "source_forms": {
+      "Gal 2:3": [
+        "ἠναγκάσθη"
+      ],
+      "Gal 2:14": [
+        "ἀναγκάζεις"
+      ],
+      "Gal 6:12": [
+        "ἀναγκάζουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ἰουδαΐζω",
+    "transliteration": "Ioudaizō",
+    "default_english": "live like Jews",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:14"
+    ],
+    "source_forms": {
+      "Gal 2:14": [
+        "Ἰουδαΐζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συσταυρόω",
+    "transliteration": "systauroō",
+    "default_english": "crucify with",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 2:19"
+    ],
+    "source_forms": {
+      "Gal 2:19": [
+        "συνεσταύρωμαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνόητος",
+    "transliteration": "anoētos",
+    "default_english": "foolish",
+    "alternatives": [],
+    "reason": "Lacking understanding.",
+    "source_examples": [
+      "Gal 3:1",
+      "Gal 3:3"
+    ],
+    "source_forms": {
+      "Gal 3:1": [
+        "ἀνόητοι"
+      ],
+      "Gal 3:3": [
+        "ἀνόητοί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βασκαίνω",
+    "transliteration": "baskainō",
+    "default_english": "bewitch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:1"
+    ],
+    "source_forms": {
+      "Gal 3:1": [
+        "ἐβάσκανεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προγράφω",
+    "transliteration": "prographō",
+    "default_english": "publicly portray",
+    "alternatives": [],
+    "reason": "A note keeps the image of a public notice.",
+    "source_examples": [
+      "Gal 3:1"
+    ],
+    "source_forms": {
+      "Gal 3:1": [
+        "προεγράφη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκοή",
+    "transliteration": "akoē",
+    "default_english": "hearing",
+    "alternatives": [],
+    "reason": "A note gives the other meaning “message”.",
+    "source_examples": [
+      "Gal 3:2",
+      "Gal 3:5"
+    ],
+    "source_forms": {
+      "Gal 3:2": [
+        "ἀκοῆς"
+      ],
+      "Gal 3:5": [
+        "ἀκοῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰκῇ",
+    "transliteration": "eikē",
+    "default_english": "in vain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:4",
+      "Gal 4:11"
+    ],
+    "source_forms": {
+      "Gal 3:4": [
+        "εἰκῇ"
+      ],
+      "Gal 4:11": [
+        "εἰκῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιχορηγέω",
+    "transliteration": "epichorēgeō",
+    "default_english": "supply",
+    "alternatives": [],
+    "reason": "Related to ἐπιχορηγία (supply).",
+    "source_examples": [
+      "Gal 3:5"
+    ],
+    "source_forms": {
+      "Gal 3:5": [
+        "ἐπιχορηγῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προοράω",
+    "transliteration": "prooraō",
+    "default_english": "foresee",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:8"
+    ],
+    "source_forms": {
+      "Gal 3:8": [
+        "προϊδοῦσα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προευαγγελίζομαι",
+    "transliteration": "proeuangelizomai",
+    "default_english": "proclaim the good news beforehand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:8"
+    ],
+    "source_forms": {
+      "Gal 3:8": [
+        "προευηγγελίσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνευλογέω",
+    "transliteration": "eneulogeō",
+    "default_english": "bless",
+    "alternatives": [],
+    "reason": "Passive: be blessed.",
+    "source_examples": [
+      "Gal 3:8"
+    ],
+    "source_forms": {
+      "Gal 3:8": [
+        "Ἐνευλογηθήσονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατάρα",
+    "transliteration": "katara",
+    "default_english": "curse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:10",
+      "Gal 3:13"
+    ],
+    "source_forms": {
+      "Gal 3:10": [
+        "κατάραν"
+      ],
+      "Gal 3:13": [
+        "κατάρας",
+        "κατάρα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπικατάρατος",
+    "transliteration": "epikataratos",
+    "default_english": "cursed",
+    "alternatives": [],
+    "reason": "Related to κατάρα.",
+    "source_examples": [
+      "Gal 3:10",
+      "Gal 3:13"
+    ],
+    "source_forms": {
+      "Gal 3:10": [
+        "Ἐπικατάρατος"
+      ],
+      "Gal 3:13": [
+        "Ἐπικατάρατος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμμένω",
+    "transliteration": "emmenō",
+    "default_english": "remain in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:10"
+    ],
+    "source_forms": {
+      "Gal 3:10": [
+        "ἐμμένει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δῆλος",
+    "transliteration": "dēlos",
+    "default_english": "evident",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:11"
+    ],
+    "source_forms": {
+      "Gal 3:11": [
+        "δῆλον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυρόω",
+    "transliteration": "kyroō",
+    "default_english": "ratify",
+    "alternatives": [],
+    "reason": "Related to προκυρόω (ratify previously).",
+    "source_examples": [
+      "Gal 3:15"
+    ],
+    "source_forms": {
+      "Gal 3:15": [
+        "κεκυρωμένην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιδιατάσσομαι",
+    "transliteration": "epidiatassomai",
+    "default_english": "add to",
+    "alternatives": [],
+    "reason": "To add provisions to a will or covenant.",
+    "source_examples": [
+      "Gal 3:15"
+    ],
+    "source_forms": {
+      "Gal 3:15": [
+        "ἐπιδιατάσσεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προκυρόω",
+    "transliteration": "prokyroō",
+    "default_english": "ratify previously",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:17"
+    ],
+    "source_forms": {
+      "Gal 3:17": [
+        "προκεκυρωμένην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκυρόω",
+    "transliteration": "akyroō",
+    "default_english": "make void",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:17"
+    ],
+    "source_forms": {
+      "Gal 3:17": [
+        "ἀκυροῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προστίθημι",
+    "transliteration": "prostithēmi",
+    "default_english": "add",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:19"
+    ],
+    "source_forms": {
+      "Gal 3:19": [
+        "προσετέθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διατάσσω",
+    "transliteration": "diatassō",
+    "default_english": "put in order",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:19"
+    ],
+    "source_forms": {
+      "Gal 3:19": [
+        "διαταγεὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζῳοποιέω",
+    "transliteration": "zōopoieō",
+    "default_english": "give life",
+    "alternatives": [],
+    "reason": "Passive: be made alive.",
+    "source_examples": [
+      "Gal 3:21"
+    ],
+    "source_forms": {
+      "Gal 3:21": [
+        "ζῳοποιῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκλείω",
+    "transliteration": "synkleiō",
+    "default_english": "shut up",
+    "alternatives": [],
+    "reason": "Keep the image of a prison.",
+    "source_examples": [
+      "Gal 3:22",
+      "Gal 3:23"
+    ],
+    "source_forms": {
+      "Gal 3:22": [
+        "συνέκλεισεν"
+      ],
+      "Gal 3:23": [
+        "συγκλειόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παιδαγωγός",
+    "transliteration": "paidagōgos",
+    "default_english": "guardian",
+    "alternatives": [],
+    "reason": "A slave who watched over a child; a note explains it.",
+    "source_examples": [
+      "Gal 3:24",
+      "Gal 3:25"
+    ],
+    "source_forms": {
+      "Gal 3:24": [
+        "παιδαγωγὸς"
+      ],
+      "Gal 3:25": [
+        "παιδαγωγόν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαπτίζω",
+    "transliteration": "baptizō",
+    "default_english": "baptize",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:27"
+    ],
+    "source_forms": {
+      "Gal 3:27": [
+        "ἐβαπτίσθητε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄρσην",
+    "transliteration": "arsēn",
+    "default_english": "male",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:28"
+    ],
+    "source_forms": {
+      "Gal 3:28": [
+        "ἄρσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θῆλυς",
+    "transliteration": "thēlys",
+    "default_english": "female",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 3:28"
+    ],
+    "source_forms": {
+      "Gal 3:28": [
+        "θῆλυ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νήπιος",
+    "transliteration": "nēpios",
+    "default_english": "child",
+    "alternatives": [],
+    "reason": "A small child, not yet of age.",
+    "source_examples": [
+      "Gal 4:1",
+      "Gal 4:3"
+    ],
+    "source_forms": {
+      "Gal 4:1": [
+        "νήπιός"
+      ],
+      "Gal 4:3": [
+        "νήπιοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπίτροπος",
+    "transliteration": "epitropos",
+    "default_english": "trustee",
+    "alternatives": [],
+    "reason": "Keep distinct from παιδαγωγός (guardian).",
+    "source_examples": [
+      "Gal 4:2"
+    ],
+    "source_forms": {
+      "Gal 4:2": [
+        "ἐπιτρόπους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προθεσμία",
+    "transliteration": "prothesmia",
+    "default_english": "time set",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:2"
+    ],
+    "source_forms": {
+      "Gal 4:2": [
+        "προθεσμίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δουλόω",
+    "transliteration": "douloō",
+    "default_english": "enslave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:3"
+    ],
+    "source_forms": {
+      "Gal 4:3": [
+        "δεδουλωμένοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "υἱοθεσία",
+    "transliteration": "huiothesia",
+    "default_english": "adoption as sons",
+    "alternatives": [],
+    "reason": "A note on generic persons when needed.",
+    "source_examples": [
+      "Gal 4:5"
+    ],
+    "source_forms": {
+      "Gal 4:5": [
+        "υἱοθεσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κράζω",
+    "transliteration": "krazō",
+    "default_english": "cry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:6"
+    ],
+    "source_forms": {
+      "Gal 4:6": [
+        "κρᾶζον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Αββα",
+    "transliteration": "Abba",
+    "default_english": "Abba",
+    "alternatives": [],
+    "reason": "An Aramaic word for “father”; a note explains it.",
+    "source_examples": [
+      "Gal 4:6"
+    ],
+    "source_forms": {
+      "Gal 4:6": [
+        "Αββα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκπτύω",
+    "transliteration": "ekptyō",
+    "default_english": "spit out",
+    "alternatives": [],
+    "reason": "A note gives the meaning.",
+    "source_examples": [
+      "Gal 4:14"
+    ],
+    "source_forms": {
+      "Gal 4:14": [
+        "ἐξεπτύσατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μακαρισμός",
+    "transliteration": "makarismos",
+    "default_english": "blessedness",
+    "alternatives": [],
+    "reason": "Related to μακάριος (blessed).",
+    "source_examples": [
+      "Gal 4:15"
+    ],
+    "source_forms": {
+      "Gal 4:15": [
+        "μακαρισμὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξορύσσω",
+    "transliteration": "exoryssō",
+    "default_english": "dig out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:15"
+    ],
+    "source_forms": {
+      "Gal 4:15": [
+        "ἐξορύξαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀληθεύω",
+    "transliteration": "alētheuō",
+    "default_english": "speak the truth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:16"
+    ],
+    "source_forms": {
+      "Gal 4:16": [
+        "ἀληθεύων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκκλείω",
+    "transliteration": "ekkleiō",
+    "default_english": "shut out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:17"
+    ],
+    "source_forms": {
+      "Gal 4:17": [
+        "ἐκκλεῖσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὠδίνω",
+    "transliteration": "ōdinō",
+    "default_english": "be in the pain of childbirth",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Gal 4:19",
+      "Gal 4:27"
+    ],
+    "source_forms": {
+      "Gal 4:19": [
+        "ὠδίνω"
+      ],
+      "Gal 4:27": [
+        "ὠδίνουσα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μορφόω",
+    "transliteration": "morphoō",
+    "default_english": "form",
+    "alternatives": [],
+    "reason": "Related to μορφή (form).",
+    "source_examples": [
+      "Gal 4:19"
+    ],
+    "source_forms": {
+      "Gal 4:19": [
+        "μορφωθῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπορέω",
+    "transliteration": "aporeō",
+    "default_english": "be perplexed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:20"
+    ],
+    "source_forms": {
+      "Gal 4:20": [
+        "ἀποροῦμαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παιδίσκη",
+    "transliteration": "paidiskē",
+    "default_english": "female slave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:22",
+      "Gal 4:30",
+      "Gal 4:31"
+    ],
+    "source_forms": {
+      "Gal 4:22": [
+        "παιδίσκης"
+      ],
+      "Gal 4:30": [
+        "παιδίσκην"
+      ],
+      "Gal 4:31": [
+        "παιδίσκης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλληγορέω",
+    "transliteration": "allēgoreō",
+    "default_english": "speak allegorically",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:24"
+    ],
+    "source_forms": {
+      "Gal 4:24": [
+        "ἀλληγορούμενα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δουλεία",
+    "transliteration": "douleia",
+    "default_english": "slavery",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:24",
+      "Gal 5:1"
+    ],
+    "source_forms": {
+      "Gal 4:24": [
+        "δουλείαν"
+      ],
+      "Gal 5:1": [
+        "δουλείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συστοιχέω",
+    "transliteration": "systoicheō",
+    "default_english": "correspond",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:25"
+    ],
+    "source_forms": {
+      "Gal 4:25": [
+        "συστοιχεῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στεῖρα",
+    "transliteration": "steira",
+    "default_english": "barren [woman]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 4:27"
+    ],
+    "source_forms": {
+      "Gal 4:27": [
+        "στεῖρα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐφραίνω",
+    "transliteration": "euphrainō",
+    "default_english": "rejoice",
+    "alternatives": [],
+    "reason": "Passive imperative here; keep distinct from χαίρω only in a note when needed.",
+    "source_examples": [
+      "Gal 4:27"
+    ],
+    "source_forms": {
+      "Gal 4:27": [
+        "Εὐφράνθητι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐλευθερόω",
+    "transliteration": "eleutheroō",
+    "default_english": "set free",
+    "alternatives": [],
+    "reason": "Related to ἐλευθερία (freedom).",
+    "source_examples": [
+      "Gal 5:1"
+    ],
+    "source_forms": {
+      "Gal 5:1": [
+        "ἠλευθέρωσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνέχω",
+    "transliteration": "enechō",
+    "default_english": "be held",
+    "alternatives": [],
+    "reason": "Passive: be held by, be subject to.",
+    "source_examples": [
+      "Gal 5:1"
+    ],
+    "source_forms": {
+      "Gal 5:1": [
+        "ἐνέχεσθε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιτέμνω",
+    "transliteration": "peritemnō",
+    "default_english": "circumcise",
+    "alternatives": [],
+    "reason": "Related to περιτομή (circumcision).",
+    "source_examples": [
+      "Gal 2:3",
+      "Gal 5:2",
+      "Gal 5:3",
+      "Gal 6:12",
+      "Gal 6:13"
+    ],
+    "source_forms": {
+      "Gal 2:3": [
+        "περιτμηθῆναι"
+      ],
+      "Gal 5:2": [
+        "περιτέμνησθε"
+      ],
+      "Gal 5:3": [
+        "περιτεμνομένῳ"
+      ],
+      "Gal 6:12": [
+        "περιτέμνεσθαι"
+      ],
+      "Gal 6:13": [
+        "περιτεμνόμενοι",
+        "περιτέμνεσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὠφελέω",
+    "transliteration": "ōpheleō",
+    "default_english": "benefit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:2"
+    ],
+    "source_forms": {
+      "Gal 5:2": [
+        "ὠφελήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαρτύρομαι",
+    "transliteration": "martyromai",
+    "default_english": "testify",
+    "alternatives": [],
+    "reason": "Related to μαρτυρέω (testify).",
+    "source_examples": [
+      "Gal 5:3"
+    ],
+    "source_forms": {
+      "Gal 5:3": [
+        "μαρτύρομαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκπίπτω",
+    "transliteration": "ekpiptō",
+    "default_english": "fall away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:4"
+    ],
+    "source_forms": {
+      "Gal 5:4": [
+        "ἐξεπέσατε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπεκδέχομαι",
+    "transliteration": "apekdechomai",
+    "default_english": "eagerly await",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:5"
+    ],
+    "source_forms": {
+      "Gal 5:5": [
+        "ἀπεκδεχόμεθα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκόπτω",
+    "transliteration": "enkoptō",
+    "default_english": "hinder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:7"
+    ],
+    "source_forms": {
+      "Gal 5:7": [
+        "ἐνέκοψεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πεισμονή",
+    "transliteration": "peismonē",
+    "default_english": "persuasion",
+    "alternatives": [],
+    "reason": "Related to πείθω (persuade).",
+    "source_examples": [
+      "Gal 5:8"
+    ],
+    "source_forms": {
+      "Gal 5:8": [
+        "πεισμονὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζύμη",
+    "transliteration": "zymē",
+    "default_english": "leaven",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Gal 5:9"
+    ],
+    "source_forms": {
+      "Gal 5:9": [
+        "ζύμη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ζυμόω",
+    "transliteration": "zymoō",
+    "default_english": "leaven",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:9"
+    ],
+    "source_forms": {
+      "Gal 5:9": [
+        "ζυμοῖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φύραμα",
+    "transliteration": "phyrama",
+    "default_english": "lump",
+    "alternatives": [],
+    "reason": "A lump of dough.",
+    "source_examples": [
+      "Gal 5:9"
+    ],
+    "source_forms": {
+      "Gal 5:9": [
+        "φύραμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκόπτω",
+    "transliteration": "apokoptō",
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "A note gives the other meaning.",
+    "source_examples": [
+      "Gal 5:12"
+    ],
+    "source_forms": {
+      "Gal 5:12": [
+        "ἀποκόψονται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναστατόω",
+    "transliteration": "anastatoō",
+    "default_english": "upset",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:12"
+    ],
+    "source_forms": {
+      "Gal 5:12": [
+        "ἀναστατοῦντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφορμή",
+    "transliteration": "aphormē",
+    "default_english": "opportunity",
+    "alternatives": [],
+    "reason": "A base for an attack; a note keeps the image.",
+    "source_examples": [
+      "Gal 5:13"
+    ],
+    "source_forms": {
+      "Gal 5:13": [
+        "ἀφορμὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δάκνω",
+    "transliteration": "daknō",
+    "default_english": "bite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:15"
+    ],
+    "source_forms": {
+      "Gal 5:15": [
+        "δάκνετε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατεσθίω",
+    "transliteration": "katesthiō",
+    "default_english": "devour",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:15"
+    ],
+    "source_forms": {
+      "Gal 5:15": [
+        "κατεσθίετε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναλίσκω",
+    "transliteration": "analiskō",
+    "default_english": "consume",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 5:15"
+    ],
+    "source_forms": {
+      "Gal 5:15": [
+        "ἀναλωθῆτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρεναπατάω",
+    "transliteration": "phrenapataō",
+    "default_english": "deceive",
+    "alternatives": [],
+    "reason": "To deceive the mind.",
+    "source_examples": [
+      "Gal 6:3"
+    ],
+    "source_forms": {
+      "Gal 6:3": [
+        "φρεναπατᾷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φορτίον",
+    "transliteration": "phortion",
+    "default_english": "load",
+    "alternatives": [],
+    "reason": "Keep distinct from βάρος (burden, Galatians 6:2).",
+    "source_examples": [
+      "Gal 6:5"
+    ],
+    "source_forms": {
+      "Gal 6:5": [
+        "φορτίον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατηχέω",
+    "transliteration": "katēcheō",
+    "default_english": "teach",
+    "alternatives": [],
+    "reason": "To instruct by word of mouth.",
+    "source_examples": [
+      "Gal 6:6"
+    ],
+    "source_forms": {
+      "Gal 6:6": [
+        "κατηχούμενος",
+        "κατηχοῦντι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μυκτηρίζω",
+    "transliteration": "myktērizō",
+    "default_english": "mock",
+    "alternatives": [],
+    "reason": "Literally “turn up the nose at”.",
+    "source_examples": [
+      "Gal 6:7"
+    ],
+    "source_forms": {
+      "Gal 6:7": [
+        "μυκτηρίζεται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπείρω",
+    "transliteration": "speirō",
+    "default_english": "sow",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Gal 6:7",
+      "Gal 6:8"
+    ],
+    "source_forms": {
+      "Gal 6:7": [
+        "σπείρῃ"
+      ],
+      "Gal 6:8": [
+        "σπείρων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θερίζω",
+    "transliteration": "therizō",
+    "default_english": "reap",
+    "alternatives": [],
+    "reason": "Keep the image.",
+    "source_examples": [
+      "Gal 6:7",
+      "Gal 6:8",
+      "Gal 6:9"
+    ],
+    "source_forms": {
+      "Gal 6:7": [
+        "θερίσει"
+      ],
+      "Gal 6:8": [
+        "θερίσει"
+      ],
+      "Gal 6:9": [
+        "θερίσομεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκλύω",
+    "transliteration": "eklyō",
+    "default_english": "give up",
+    "alternatives": [],
+    "reason": "Passive: become weary, give up.",
+    "source_examples": [
+      "Gal 6:9"
+    ],
+    "source_forms": {
+      "Gal 6:9": [
+        "ἐκλυόμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πηλίκος",
+    "transliteration": "pēlikos",
+    "default_english": "how large",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 6:11"
+    ],
+    "source_forms": {
+      "Gal 6:11": [
+        "πηλίκοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐπροσωπέω",
+    "transliteration": "euprosōpeō",
+    "default_english": "make a good showing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gal 6:12"
+    ],
+    "source_forms": {
+      "Gal 6:12": [
+        "εὐπροσωπῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κανών",
+    "transliteration": "kanōn",
+    "default_english": "rule",
+    "alternatives": [],
+    "reason": "A standard for conduct.",
+    "source_examples": [
+      "Gal 6:16"
+    ],
+    "source_forms": {
+      "Gal 6:16": [
+        "κανόνι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στίγμα",
+    "transliteration": "stigma",
+    "default_english": "mark",
+    "alternatives": [],
+    "reason": "A brand; a note explains it.",
+    "source_examples": [
+      "Gal 6:17"
+    ],
+    "source_forms": {
+      "Gal 6:17": [
+        "στίγματα"
       ]
     }
   }
