@@ -4,7 +4,9 @@
 
 **P1 status (2026-12-10, round 8).** All 409 pilot source groups have a `reviewed` record; each batch passed a final independent review. The round-trip test is done: meaning changed in 3.9 % of verses through Chinese and 2.4 % through Spanish. The reading shows the project translation. Measured cost: about 103,000 input tokens (97 % cached), 817 output tokens, and 0.31 session-minutes per verse for translation, review, and fix. See the [pilot report](translation-pilot-report.md). The estimates in section 3 were made before this measurement.
 
-**Status:** P0 and P1 approved by the owner (round 6, 2026-12-09). P2 and P3 are decided after the measured P1 cost.
+**P2 status (2026-12-10, round 9).** P2 and P3 are approved by the owner. Claude Code translates and agy reviews (Codex is not used, north star version 1.8). Batches P2-01 (Philemon, Jude, 2 John, 3 John, Titus; 124 groups) and P2-02 (2 Peter, 1 Thessalonians; 150 groups) are `reviewed`: each passed an agy review after one fix round and a fresh agy fix review. New Testament records: 610 of 7,939 SBLGNT groups (336 from the pilot, 274 from P2). Section 7 gives the measured cost and the estimate in 5-hour quota windows.
+
+**Status:** P0 and P1 approved by the owner (round 6, 2026-12-09). P2 and P3 approved by the owner (round 9, 2026-12-10).
 **Anchor:** `bible-north-star.md` version 1.6, section 5 ("English reading layer"), NS-1, NS-2, NS-3, NS-8, section 8 (language standard).
 
 ## 1. Owner direction (2026-12-09)
@@ -72,3 +74,26 @@ All numbers in this table except the verse counts are estimates, not measurement
 ## 6. Owner decision on generic persons (round 7)
 
 - Wording for generic persons: **literal** (owner, 2026-12-09). The translation keeps the grammatical form of the original (for example "brothers", "man") and does not use inclusive wording (for example "brothers and sisters", "person") as a replacement. A `generic person` translation note marks each place where the original refers to all people. Rules: `docs/translation-style.md`.
+
+## 7. P2 and P3 with Claude Code: measured cost and estimate (round 9)
+
+Workflow per batch: Claude Code drafts from the original and saves the drafts, then generates the reference text (WEB Catholic and BSB) and compares; it adds glossary entries and names; `check-data` must pass; two to three fresh agy sessions review the batch in parts; Claude Code checks each finding against the original and fixes it; a fresh agy session checks the fixes.
+
+Measured in the round-9 Claude Code session (usage fields of the session log; one session, model claude-opus-5-5):
+
+| Work | Groups | Output tokens | Cache-read input tokens | Cache-write input tokens |
+| --- | --- | --- | --- | --- |
+| P2-02 (drafts, comparison, glossary, records, fixes after the review) | 150 | about 42,000 | about 4.0 million | about 90,000 |
+| Whole round-9 session (setup of the batch tools, P2-01, P2-02, contract, documents) | 274 | about 102,000 | about 8.8 million | about 248,000 |
+
+The agy reviews (P2-01: 2 parts and 1 fix review; P2-02: 2 parts and 1 fix review) use the agy quota, not the Claude Code quota.
+
+Size of a 5-hour window. The provider does not publish the window size in tokens. The project logs show one earlier Claude Code session (round 1) that used about 200,000 output tokens and about 24.7 million cache-read tokens in about 3 hours without reaching a limit. This estimate uses that session as the lower bound of one window. With the measured rate (about 280 output tokens and 27,000 cache-read tokens per group in a long session, plus round overhead for the handoff, tests and documents), one window holds about 550 to 800 New Testament groups. Old Testament groups are about 1.3 times more expensive (longer verses, TAHOT word data, Hebrew glossary entries with Strong numbers), so one window holds about 420 to 620 groups.
+
+| Phase | Groups still without a record | Windows (estimate) |
+| --- | --- | --- |
+| P2 New Testament (SBLGNT) | 7,329 | about 11 (range 9 to 14) |
+| P3 Old Testament and deuterocanon (TAHOT, Swete deuterocanon, Greek additions) | about 27,750 | about 55 (range 45 to 66) |
+| **Total** | about 35,100 | **about 65 (range 55 to 80)** |
+
+These numbers are estimates from a lower bound, not measurements of the window. If a window is larger than the lower bound, fewer windows are needed. The next rounds record the groups completed per window and correct this table. The agy reviews need about 3 calls per 150 groups (about 150 calls for P2 and about 560 calls for P3) on the agy quota. A human sample check (section 3) is not included.

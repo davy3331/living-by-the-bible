@@ -91,5 +91,5 @@ Claude Code checked samples of the `changed` items against the original (Swete E
 
 ## 7. Open items
 
-1. The owner decides P2 and P3 with sections 4 and 5.
+1. Decided (round 9): the owner approved P2 and P3. Claude Code translates and agy reviews. The cost with this setup and the estimate in 5-hour windows are in [the plan, section 7](english-translation-plan.md).
 2. Optional: review the term candidates from section 6 and add glossary notes where a plainer English term keeps the meaning of the original.

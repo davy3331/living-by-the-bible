@@ -1,4 +1,4 @@
-"""Check that the committed P1 pilot records cover the pilot list exactly."""
+"""Check that the committed records cover the P1 pilot list and stay inside the approved phases."""
 
 import json
 from pathlib import Path
@@ -7,6 +7,9 @@ import unittest
 from livingbible.translation import load_records
 
 ROOT = Path(__file__).resolve().parents[1]
+# P1 pilot list plus P2 (owner approval, round 9): records outside the pilot list must be SBLGNT.
+# Add "tahot" and "swete" here when P3 records start.
+PHASE_SOURCES = {"sblgnt"}
 KEY = ("source_id", "source_path", "source_book", "source_chapter", "source_verse", "source_occurrence")
 
 
@@ -20,7 +23,8 @@ class PilotCompletenessTests(unittest.TestCase):
             self.assertNotIn(key, found, f"Duplicate record for {key}.")
             found[key] = record["content_hash"]
         self.assertEqual(sorted(set(expected) - set(found)), [], "Pilot groups without a record.")
-        self.assertEqual(sorted(set(found) - set(expected)), [], "Records outside the pilot list.")
+        outside = sorted(key for key in set(found) - set(expected) if key[0] not in PHASE_SOURCES)
+        self.assertEqual(outside, [], "Records outside the pilot list and outside an approved phase.")
         self.assertEqual({key: found[key] for key in expected}, expected)
 
 
