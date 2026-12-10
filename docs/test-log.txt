@@ -1,4 +1,4 @@
-Git commit: 4d3f713e243b236487a54ec699f9bc77a0af2ba8
+Git commit: bdef358d133354be1c84e7a2800807357850fef2
 sources.lock.json SHA-256: 94ffb7ddcaeb8a8bb91a48d6baaee6cc859e4672fd6b1a24891d9675f87f73a4
 Python version: 3.12.3
 SQLite version: 3.45.1
@@ -247,6 +247,6 @@ test_occurrence_index_matches_repeated_labels_in_the_full_import (test_translati
 test_each_pilot_group_has_one_record_with_the_pilot_hash (test_translation_pilot.PilotCompletenessTests.test_each_pilot_group_has_one_record_with_the_pilot_hash) ... ok
 
 ----------------------------------------------------------------------
-Ran 242 tests in 179.073s
+Ran 242 tests in 166.601s
 
 OK
