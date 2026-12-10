@@ -2037,11 +2037,17 @@
     "lemma": "συνείδησις",
     "transliteration": "syneidesis",
     "default_english": "conscience",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "consciousness",
+        "condition": "When it is awareness of sins, not the moral faculty (Hebrews 10:2)."
+      }
+    ],
     "reason": "Use one word for the repeated term in the food and authority passages.",
     "source_examples": [
       "1Co 10:25-29",
-      "Ro 13:5"
+      "Ro 13:5",
+      "Heb 10:2"
     ],
     "source_forms": {
       "1Co 10:25-29": [
@@ -2049,6 +2055,9 @@
       ],
       "Ro 13:5": [
         "συνειδησιν"
+      ],
+      "Heb 10:2": [
+        "συνείδησιν"
       ]
     }
   },
@@ -13799,7 +13808,7 @@
     "alternatives": [
       {
         "english": "zeal",
-        "condition": "When it is eagerness for God or for the law, not jealousy of a person."
+        "condition": "When it is eagerness for God or for the law, or the eager force of fire or judgment (Hebrews 10:27); not jealousy of a person."
       }
     ],
     "reason": "Jealousy is listed among the works of the flesh.",
@@ -27728,17 +27737,26 @@
     "lemma": "ὑπεράνω",
     "transliteration": "hyperanō",
     "default_english": "far above",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "above",
+        "condition": "For a physical position directly over an object (Hebrews 9:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Eph 1:21",
-      "Eph 4:10"
+      "Eph 4:10",
+      "Heb 9:5"
     ],
     "source_forms": {
       "Eph 1:21": [
         "ὑπεράνω"
       ],
       "Eph 4:10": [
+        "ὑπεράνω"
+      ],
+      "Heb 9:5": [
         "ὑπεράνω"
       ]
     }
@@ -28236,14 +28254,23 @@
     "lemma": "διάφορος",
     "transliteration": "diaphoros",
     "default_english": "excellent",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "various",
+        "condition": "For the positive degree with a plural noun (Hebrews 9:10). The default “excellent” is for the comparative."
+      }
+    ],
     "reason": "Comparative: more excellent.",
     "source_examples": [
-      "Heb 1:4"
+      "Heb 1:4",
+      "Heb 9:10"
     ],
     "source_forms": {
       "Heb 1:4": [
         "διαφορώτερον"
+      ],
+      "Heb 9:10": [
+        "διαφόροις"
       ]
     }
   },
@@ -28370,14 +28397,24 @@
     "lemma": "παλαιόω",
     "transliteration": "palaioō",
     "default_english": "grow old",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make old",
+        "condition": "For the active voice with an object (Hebrews 8:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 1:11"
+      "Heb 1:11",
+      "Heb 8:13"
     ],
     "source_forms": {
       "Heb 1:11": [
         "παλαιωθήσονται"
+      ],
+      "Heb 8:13": [
+        "πεπαλαίωκεν",
+        "παλαιούμενον"
       ]
     }
   },
@@ -28528,8 +28565,7 @@
       "Heb 10:35": [
         "μισθαποδοσίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -28821,8 +28857,7 @@
       "Heb 9:6": [
         "κατεσκευασμένων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -29130,8 +29165,7 @@
       "Heb 9:23": [
         "ὑποδείγματα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -30352,14 +30386,27 @@
     "lemma": "διηνεκής",
     "transliteration": "diēnekēs",
     "default_english": "continual",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "for all time",
+        "condition": "In εἰς τὸ διηνεκές when it describes the lasting effect of one act (Hebrews 10:12, 10:14)."
+      }
+    ],
     "reason": "In εἰς τὸ διηνεκές: continually.",
     "source_examples": [
-      "Heb 7:3"
+      "Heb 7:3",
+      "Heb 10:12",
+      "Heb 10:14"
     ],
     "source_forms": {
       "Heb 7:3": [
         "διηνεκές"
+      ],
+      "Heb 10:12": [
+        "διηνεκὲς"
+      ],
+      "Heb 10:14": [
+        "διηνεκὲς"
       ]
     }
   },
@@ -30548,15 +30595,23 @@
     "alternatives": [
       {
         "english": "receive the law",
-        "condition": "For the passive (Hebrews 7:11)."
+        "condition": "For the passive when persons are the subject (Hebrews 7:11)."
+      },
+      {
+        "english": "be given as law",
+        "condition": "For the passive when a covenant or a law is the subject (Hebrews 8:6)."
       }
     ],
     "reason": "Passive: receive the law.",
     "source_examples": [
-      "Heb 7:11"
+      "Heb 7:11",
+      "Heb 8:6"
     ],
     "source_forms": {
       "Heb 7:11": [
+        "νενομοθέτηται"
+      ],
+      "Heb 8:6": [
         "νενομοθέτηται"
       ]
     }
@@ -31009,8 +31064,7 @@
       "Heb 8:1": [
         "Κεφάλαιον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31034,8 +31088,7 @@
       "Heb 9:2": [
         "σκηνὴ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31051,8 +31104,7 @@
       "Heb 8:2": [
         "ἔπηξεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31068,8 +31120,7 @@
       "Heb 8:3": [
         "ἀναγκαῖον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31085,8 +31136,7 @@
       "Heb 8:5": [
         "κεχρημάτισται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31106,8 +31156,7 @@
       "Heb 9:21": [
         "λειτουργίας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31123,8 +31172,7 @@
       "Heb 8:6": [
         "τέτυχεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31140,8 +31188,7 @@
       "Heb 8:8": [
         "μεμφόμενος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31157,8 +31204,7 @@
       "Heb 8:8": [
         "συντελέσω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31186,8 +31232,7 @@
       "Heb 10:16": [
         "διαθήσομαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31207,8 +31252,7 @@
       "Heb 10:16": [
         "ἐπιγράψω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31224,8 +31268,7 @@
       "Heb 8:11": [
         "πολίτην"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31241,8 +31284,7 @@
       "Heb 8:12": [
         "ἵλεως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31258,8 +31300,7 @@
       "Heb 8:13": [
         "γηράσκον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31275,8 +31316,7 @@
       "Heb 8:13": [
         "ἀφανισμοῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31296,8 +31336,7 @@
       "Heb 9:10": [
         "δικαιώματα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31317,8 +31356,7 @@
       "Heb 9:6": [
         "λατρείας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31334,8 +31372,7 @@
       "Heb 9:1": [
         "κοσμικόν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31351,8 +31388,7 @@
       "Heb 9:4": [
         "θυμιατήριον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31368,8 +31404,7 @@
       "Heb 9:4": [
         "περικεκαλυμμένην"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31385,8 +31420,7 @@
       "Heb 9:4": [
         "στάμνος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31402,8 +31436,7 @@
       "Heb 9:4": [
         "μάννα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31419,8 +31452,7 @@
       "Heb 9:4": [
         "βλαστήσασα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31436,8 +31468,7 @@
       "Heb 9:4": [
         "πλάκες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31453,8 +31484,7 @@
       "Heb 9:5": [
         "Χερουβὶν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31470,8 +31500,7 @@
       "Heb 9:5": [
         "κατασκιάζοντα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31487,8 +31516,7 @@
       "Heb 9:5": [
         "ἱλαστήριον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31516,8 +31544,7 @@
       "Heb 10:3": [
         "ἐνιαυτόν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31533,8 +31560,7 @@
       "Heb 9:7": [
         "ἀγνοημάτων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31550,8 +31576,7 @@
       "Heb 9:8": [
         "δηλοῦντος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31567,8 +31592,7 @@
       "Heb 9:8": [
         "στάσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31584,8 +31608,7 @@
       "Heb 9:10": [
         "πόμασιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31601,8 +31624,7 @@
       "Heb 9:10": [
         "διορθώσεως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31618,8 +31640,7 @@
       "Heb 9:10": [
         "ἐπικείμενα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31643,8 +31664,7 @@
       "Heb 10:4": [
         "τράγων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31664,8 +31684,7 @@
       "Heb 9:19": [
         "μόσχων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31681,8 +31700,7 @@
       "Heb 9:12": [
         "λύτρωσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31702,8 +31720,7 @@
       "Heb 10:4": [
         "ταύρων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31719,8 +31736,7 @@
       "Heb 9:13": [
         "σποδὸς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31736,8 +31752,7 @@
       "Heb 9:13": [
         "δαμάλεως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31765,8 +31780,7 @@
       "Heb 10:22": [
         "ῥεραντισμένοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31782,8 +31796,7 @@
       "Heb 9:13": [
         "κεκοινωμένους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31799,8 +31812,7 @@
       "Heb 9:13": [
         "καθαρότητα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31820,8 +31832,7 @@
       "Heb 10:20": [
         "ἐνεκαίνισεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31837,8 +31848,7 @@
       "Heb 9:19": [
         "ἐρίου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31854,8 +31864,7 @@
       "Heb 9:19": [
         "κοκκίνου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31871,8 +31880,7 @@
       "Heb 9:19": [
         "ὑσσώπου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31888,8 +31896,7 @@
       "Heb 9:22": [
         "σχεδὸν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31905,15 +31912,19 @@
       "Heb 9:22": [
         "αἱματεκχυσίας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "ἐμφανίζω",
     "transliteration": "emphanizō",
     "default_english": "make visible",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "appear",
+        "condition": "For the passive with a person as subject (Hebrews 9:24)."
+      }
+    ],
     "reason": "Passive: appear.",
     "source_examples": [
       "Heb 9:24"
@@ -31922,8 +31933,7 @@
       "Heb 9:24": [
         "ἐμφανισθῆναι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31939,8 +31949,7 @@
       "Heb 9:25": [
         "ἀλλοτρίῳ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31956,8 +31965,7 @@
       "Heb 9:26": [
         "συντελείᾳ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -31973,8 +31981,7 @@
       "Heb 9:27": [
         "ἀπόκειται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32002,8 +32009,7 @@
       "Heb 10:18": [
         "προσφορὰ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32023,8 +32029,7 @@
       "Heb 10:8": [
         "ὁλοκαυτώματα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32040,8 +32045,7 @@
       "Heb 10:7": [
         "κεφαλίδι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32057,8 +32061,7 @@
       "Heb 10:9": [
         "ἀναιρεῖ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32074,8 +32077,7 @@
       "Heb 10:11": [
         "περιελεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32091,8 +32093,7 @@
       "Heb 10:4": [
         "ἀφαιρεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32108,8 +32109,7 @@
       "Heb 10:13": [
         "ἐκδεχόμενος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32125,8 +32125,7 @@
       "Heb 10:20": [
         "πρόσφατον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32142,8 +32141,7 @@
       "Heb 10:23": [
         "ἀκλινῆ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32159,8 +32157,7 @@
       "Heb 10:24": [
         "παροξυσμὸν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32176,8 +32173,7 @@
       "Heb 10:25": [
         "ἐπισυναγωγὴν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32193,8 +32189,7 @@
       "Heb 10:25": [
         "ἔθος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32210,8 +32205,7 @@
       "Heb 10:26": [
         "Ἑκουσίως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32227,8 +32221,7 @@
       "Heb 10:27": [
         "ἐκδοχὴ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32244,8 +32237,7 @@
       "Heb 10:27": [
         "ὑπεναντίους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32265,8 +32257,7 @@
       "Heb 10:31": [
         "φοβερὸν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32282,8 +32273,7 @@
       "Heb 10:29": [
         "χείρονος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32299,8 +32289,7 @@
       "Heb 10:29": [
         "τιμωρίας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32316,8 +32305,7 @@
       "Heb 10:29": [
         "καταπατήσας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32333,15 +32321,19 @@
       "Heb 10:29": [
         "ἐνυβρίσας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "ἀξιόω",
     "transliteration": "axioō",
     "default_english": "count worthy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "deserve",
+        "condition": "For the passive when the genitive object is a punishment (Hebrews 10:29)."
+      }
+    ],
     "reason": "Passive with a genitive: deserve.",
     "source_examples": [
       "Heb 10:29"
@@ -32350,8 +32342,7 @@
       "Heb 10:29": [
         "ἀξιωθήσεται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32367,8 +32358,7 @@
       "Heb 10:32": [
         "Ἀναμιμνῄσκεσθε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32384,8 +32374,7 @@
       "Heb 10:32": [
         "ἄθλησιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32401,8 +32390,7 @@
       "Heb 10:33": [
         "θεατριζόμενοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32418,8 +32406,7 @@
       "Heb 10:33": [
         "κοινωνοὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32435,8 +32422,7 @@
       "Heb 10:34": [
         "ἁρπαγὴν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32452,8 +32438,7 @@
       "Heb 10:34": [
         "ὕπαρξιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32469,8 +32454,7 @@
       "Heb 10:34": [
         "προσεδέξασθε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32486,8 +32470,7 @@
       "Heb 10:35": [
         "ἀποβάλητε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32503,8 +32486,7 @@
       "Heb 10:37": [
         "χρονίσει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32520,19 +32502,24 @@
       "Heb 10:39": [
         "ὑποστολῆς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "ἥκω",
     "transliteration": "hēkō",
     "default_english": "have come",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "come",
+        "condition": "For the future tense (Hebrews 10:37)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Heb 10:7",
-      "Heb 10:9"
+      "Heb 10:9",
+      "Heb 10:37"
     ],
     "source_forms": {
       "Heb 10:7": [
@@ -32540,9 +32527,11 @@
       ],
       "Heb 10:9": [
         "ἥκω"
+      ],
+      "Heb 10:37": [
+        "ἥξει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32558,8 +32547,7 @@
       "Heb 10:3": [
         "ἀνάμνησις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32575,8 +32563,7 @@
       "Heb 10:2": [
         "ἐπαύσαντο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32592,8 +32579,7 @@
       "Heb 10:8": [
         "ἀνώτερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -32609,7 +32595,6 @@
       "Heb 10:22": [
         "λελουσμένοι"
       ]
-    },
-    "status": "draft"
+    }
   }
 ]
