@@ -3,6 +3,2416 @@
     "source_id": "sblgnt",
     "source_path": "data/sblgnt/xml/Mark.xml",
     "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d697af0942b1c6d8a776a069aaaf1e4721f8a30dc9bfa33f7545d6e8a79d6e30",
+    "english": "[The] beginning of the gospel of Jesus Christ.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb add \"the Son of God\" (υἱοῦ θεοῦ); the SBLGNT text omits this phrase."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b6f9e99365501338a669be8cb208e704a906e272c2708e82c2f4bc97ba52a9a1",
+    "english": "Just as it is written in Isaiah the prophet: \"Look, I am sending my messenger before your face, who will prepare your way;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"before your face\" means ahead of you."
+      },
+      {
+        "kind": "term exception",
+        "text": "κατασκευάζω translated as \"prepare\" rather than \"build\" because the object is a way being made ready."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"in the prophets\" and adds \"before you\" (ἔμπροσθέν σου); the SBLGNT text has \"in Isaiah the prophet\" and omits \"before you\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "931da51f53b317f62caa25ceae8b0d4699c371242046e118aa6d328f375c434d",
+    "english": "a voice of [one] crying out in the wilderness: 'Prepare the way of the Lord, make his paths straight.'\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "Preparing the way and making paths straight is an image of preparing people to receive the Lord."
+      },
+      {
+        "kind": "term exception",
+        "text": "ποιέω translated as \"make\" rather than \"do\" with a double accusative (\"make ... straight\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4bff43314cc34f87ec1e93c18531e33c02e2c79e2c9f3d89dac28e250ead0d47",
+    "english": "John the [one] baptizing appeared in the wilderness, proclaiming a baptism of repentance for forgiveness of sins.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c omits the article before \"baptizing\" and adds \"and\" (καί) before \"proclaiming\"; the SBLGNT text has ὁ βαπτίζων and no καί."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b1fa5ba5cc63936093fa29019d32366d84e1ddb81e747e65dee78dcf0c3c426a",
+    "english": "And all the Judean region and all the inhabitants of Jerusalem were going out to him, and they were being baptized by him in the Jordan River, confessing their sins.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural forms (\"the inhabitants of Jerusalem\" and \"confessing\") refer to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8ec05949fd4ee0e93a74893c74e770b4079c3aacb3ca3d8b2493850b4ce140f8",
+    "english": "And John was clothed in camel's hair and a leather belt around his loins, and eating locusts and wild honey.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4d3ec0b6c6cc4a97905af5b446feb73a1f438728fee7a09e03347f2c7b2c5856",
+    "english": "And he was proclaiming, saying, \"The [one] stronger than I is coming after me, the strap of whose sandals I am not fit to stoop down [and] untie;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "Stooping to untie someone's sandal strap was the task of a lowly servant, expressing deep unworthiness."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "42ad9a2de832c868203a0359f497cbf045a30e202c10d3d95c77d71752c58844",
+    "english": "I baptized you with water, but he will baptize you with [the] Holy Spirit.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"in water\" (reflecting ἐν ὕδατι); the SBLGNT text has the dative ὕδατι without ἐν."
+      },
+      {
+        "kind": "hard reading",
+        "text": "The preposition ἐν with a dative (ἐν πνεύματι ἁγίῳ) can be read as locative (\"in\") or instrumental (\"with\").",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "cd2b4be6456670068af291959e5af66b8d2ac69b433d2ed57f8c62bdfbff4f27",
+    "english": "And it happened in those days [that] Jesus came from Nazareth of Galilee and was baptized in the Jordan by John.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1b8f8ab45ded7b194442e37888bf1d1e26c9d6c08cafe3c08464bbaf36cc4d2a",
+    "english": "And immediately, going up out of the water, he saw the heavens being torn open and the Spirit like a dove coming down into him;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "καταβαίνω translated as \"come down\" rather than \"go down\" for the Spirit descending from heaven."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"from the water\" (ἀπὸ τοῦ ὕδατος) and \"on him\" (ἐπʼ αὐτόν); the SBLGNT text has ἐκ τοῦ ὕδατος and εἰς αὐτόν."
+      },
+      {
+        "kind": "hard reading",
+        "text": "The preposition εἰς (εἰς αὐτόν) in Mark can mean \"into\" or \"onto/on\".",
+        "reference_edition": "bsb"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a3a1cce27f84897158ae593c4e37ef98fd0c86e9f25119fce41116b8e0651451",
+    "english": "and a voice came out of the heavens, \"You are my beloved Son; in you I am pleased.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"in whom\" (ἐν ᾧ); the SBLGNT text has ἐν σοί (\"in you\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c2011b6387882bb5a6d3252a297c12d604b9b81b2ed03032e7535b927256ad14",
+    "english": "And immediately the Spirit drove him out into the wilderness.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "fdcddf46bc232c2d18c1de9bdadec82a60776b898364a39e7c21fce154c11422",
+    "english": "And he was in the wilderness 40 days, being tempted by Satan, and he was with the wild animals, and the angels were serving him.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb include \"there\" (ἐκεῖ); the SBLGNT text omits ἐκεῖ."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d0205568931282ef3d1d320c4dcc7a1591094d5c9afb99e6b670111c1fda33c8",
+    "english": "And after John was handed over, Jesus came into Galilee, proclaiming the gospel of God",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"of God's Kingdom\" (τῆς βασιλείας τοῦ θεοῦ); the SBLGNT text has τοῦ θεοῦ (\"of God\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "08b3eb5d293e5a67faff6874fb86e5afbc27eb126f29e9533510d1a294ef0b57",
+    "english": "and saying, \"The time has been fulfilled, and the kingdom of God has drawn near; repent and believe in the gospel.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "beb36c6fcb7786e9d366dc65d5c0248a2b0fb57a098f2122505dde3a3ab0b5b7",
+    "english": "And passing along the Sea of Galilee, he saw Simon and Andrew the brother of Simon casting [a net] in the sea, for they were fishermen;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d37bcb332795aef18263b7964a5518054859b8d9755118ff28bd1b917fcc7f98",
+    "english": "and Jesus said to them, \"Come after me, and I will make you become fishermen of people.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"fishermen of people\" is an image of gathering people as disciples, just as fishermen catch fish."
+      },
+      {
+        "kind": "term exception",
+        "text": "ποιέω translated as \"make\" rather than \"do\" with an infinitive complement."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "850e7ecab43168a10828c0862faba9de595cfbfd4e38e96ca8ebcb0a15d9c2f9",
+    "english": "And immediately, leaving the nets, they followed him.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"their nets\" (reflecting τὰ δίκτυα αὐτῶν); the SBLGNT text has τὰ δίκτυα (\"the nets\") without αὐτῶν."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bd553d85d85c75e3c6a7b4588adbbf8e9684e029d697e6e9f348c09ff7559730",
+    "english": "And going forward a little, he saw James the [son] of Zebedee and John his brother, and them in the boat mending the nets,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"from there\" (ἐκεῖθεν); the SBLGNT text omits ἐκεῖθεν."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "11db2e7b799a82081ee400d7a2bb228942bd17579a0b4140cce93de4dca71539",
+    "english": "and immediately he called them. And leaving their father Zebedee in the boat with the hired [men], they went away after him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e2a18abae32d71afea8f0b67b5f1b3393609f537213c8ea093d0977b5aedb381",
+    "english": "And they went into Capernaum. And immediately on the Sabbath he was teaching in the synagogue.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb add \"entered\" (εἰσελθών); the SBLGNT text reads ἐδίδασκεν εἰς τὴν συναγωγήν without εἰσελθών."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b9f1c251ca1075b40681f3aa05ed7753112cf94ab742d7216c02af9046aa6cac",
+    "english": "And they were astounded at his teaching, for he was teaching them as [one] having authority, and not as the scribes.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a0525e8f6d4f27b46d5709acdd2524bb079be299e4bb82bc52bf083bd1253100",
+    "english": "And immediately there was in their synagogue a man with an unclean spirit, and he cried out,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "29e3bd6cfbd8ba3150312188f79b3fb958b53113a03115270149b3de268d6bea",
+    "english": "saying, \"What [is there] to us and to you, Jesus [the] Nazarene? Have you come to destroy us? I know you, who you are: the Holy [One] of God.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"What [is there] to us and to you?\" is an expression meaning \"What do we have in common?\" or \"Why are you interfering with us?\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"Ha!\" (Ἔα); the SBLGNT text omits Ἔα."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4abbbd6b3919747434b0e358d2cc6e82efeb1ca1b5a9aa59d54928818a7ae6ba",
+    "english": "And Jesus rebuked him, saying, \"Be muzzled, and come out of him.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"Be muzzled\" means be silent."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0b19f326f76cdd47955e4f6d1e156d50408f0d1231ab4a26e541194a3b9c96f5",
+    "english": "And the unclean spirit, convulsing him and crying out with a loud voice, came out of him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d246d4fb567a6dc75412d22ba864f59e0c2285323e0b2f62008f59d32ac3b8be",
+    "english": "And all were astonished, so that they debated with one another, saying, \"What is this? A new teaching; with authority he commands even the unclean spirits, and they obey him.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural forms (\"all\" and \"saying\") refer to people in the synagogue regardless of sex."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"What can this new doctrine be? For...\" (τίς ἡ διδαχὴ ἡ καινὴ αὕτη ὅτι); the SBLGNT text has διδαχὴ καινή· κατʼ ἐξουσίαν (\"A new teaching; with authority...\")."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "bsb attaches κατʼ ἐξουσίαν (\"with authority\") to \"A new teaching\"; the SBLGNT punctuation places the raised dot after διδαχὴ καινή, attaching κατʼ ἐξουσίαν to \"he commands\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "28",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "06481f838a0c431b0eca734a3f96f5cbcb24557c50215e63c2c6acaf5486892d",
+    "english": "And the report about him immediately went out everywhere into the whole surrounding region of Galilee.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb omit πανταχοῦ (\"everywhere\"); the SBLGNT text includes πανταχοῦ."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "29",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bff070bb0a6e74212abc117e66c9d7742572c143b8b04d15472438a21e04ea9b",
+    "english": "And immediately, coming out of the synagogue, they came into the house of Simon and Andrew with James and John.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "30",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e7a8840fb1b5c408c7b2b5af9e4080faba0c2bb665ee4f6744dc02a0f13576cd",
+    "english": "Now Simon's mother-in-law was lying down, having a fever, and immediately they told him about her.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "λέγω translated as \"tell\" rather than \"say\" when reporting information about someone to a recipient."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "31",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "45fb1649ffeaa99cd8f33faa298ed4a23229ba767e81e240b2a0c92249548b7f",
+    "english": "And coming near, he raised her, taking hold of [her] hand; and the fever left her, and she was serving them.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"immediately\" (εὐθέως); the SBLGNT text omits εὐθέως."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "32",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "67accfee9a975e3959df7c8e47956ac73e6d961a927343d1eb16814cc64977b7",
+    "english": "Now when it became evening, when the sun set, they were bringing to him all the [ones] who were sick and the [ones] being demon-possessed;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural substantival participles (\"the [ones] who were sick\" and \"the [ones] being demon-possessed\") refer to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "33",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0a886491ae184f757fcf7bbc795adf73f8333a55026ef9544609276b906b2a24",
+    "english": "and the whole city was gathered together at the door.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "34",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5d840b7be12138ad22df1c0d1e1d56522e011b3981908101ca80425890f6d809",
+    "english": "And he healed many [who were] sick with various diseases, and he cast out many demons, and he was not allowing the demons to speak, because they knew him.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"many\" refers to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "35",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e8c2a9950fc4502753b81b611dd8e5ae8b343ceae497ecf73577b888015d5c6f",
+    "english": "And very early in the morning, while [it was] still dark, getting up, he went out and went away to a deserted place, and there he was praying.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "36",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "46c83cf4fdaa7af0a8c5fe51852cbeee0ab6064852713a25f2ea908a107c3af3",
+    "english": "And Simon and the [ones] with him searched closely for him,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "37",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "6e8d2f332b18733ffd49c019f18efb7427283e6f54079b9fc15af6a80bfdb5c4",
+    "english": "and they found him and said to him, \"All are seeking you.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"All\" refers to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "38",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "79c5634e35eda3072306d9d6750bbf9696da6c53911643cdbe090f0f24c208c0",
+    "english": "And he said to them, \"Let us go elsewhere, into the neighboring towns, so that I may proclaim there also, for I came out for this [purpose].\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "39",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a19bff1454032a69c67251ebf8f1fc1b0f3c98c7cceb596b813331ed2939a551",
+    "english": "And he went proclaiming in their synagogues throughout all Galilee and casting out the demons.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "40",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "52d157ed8cc3087b5e0929894de076f674d47fa9859e4eb1697f829a7af5faac",
+    "english": "And a leper came to him, imploring him and kneeling down, saying to him, \"If you are willing, you are able to cleanse me.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"to him, and\" (αὐτὸν καί) after \"kneeling down\"; the SBLGNT text omits αὐτὸν καί."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "41",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8a45117e96666f733670a499b2a102daae86658d6c774b8b931de0344f4d71ef",
+    "english": "And becoming angry, stretching out [his] hand, he touched him and said to him, \"I am willing; be cleansed.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb read \"moved with compassion\" (σπλαγχνισθείς); the SBLGNT text has ὀργισθείς (\"becoming angry\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "42",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8631b77896b5a6912def352948cbbb8d933bb4c180aaebd9f0adcde80b4b2087",
+    "english": "And immediately the leprosy went away from him, and he was cleansed.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"When he had said this\" (εἰπόντος αὐτοῦ); the SBLGNT text omits εἰπόντος αὐτοῦ."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "43",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "38a69dd6859940b81637859f7cf88ff57a6a37f63162b2ad5b11a49846b7dc83",
+    "english": "And sternly warning him, he immediately sent him away,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "44",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "78ea137fb6ea3c78c360cbaa9cca15429039c3f521c1084626812cfceb3236f5",
+    "english": "and said to him, \"See [that] you say nothing to anyone, but go, show yourself to the priest, and offer for your purification what Moses commanded, for a testimony to them.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "1",
+    "source_verse": "45",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "fcea809a04006aa9d549828f2a780ddb91bfa49b18fe9e33cb0557b4ac2ac2cd",
+    "english": "But he, going out, began to proclaim much and to spread the word, so that he was no longer able to enter openly into a city, but he was outside in deserted places; and they were coming to him from everywhere.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "The noun λόγος can mean \"word\" (the spoken message) or \"matter\" (the event or affair).",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "68721824cd795158803d63e38123c2c82cc30ed5db182e0b31d1f759b308537e",
+    "english": "And when he entered Capernaum again after [some] days, it was heard that he was at home.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0207158f0789be36d186448f8e940557419742503f55c973ba266508b5cf52ac",
+    "english": "And many [people] were gathered, so that not even the [space] near the door had room [for them] any longer, and he was speaking the word to them.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"many [people]\" translates a masculine plural form referring to people in general."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"Immediately\" (following εὐθέως); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e65addb1de4aa00a5a7c22133e88485780c86414fd03aee86cb6d713b5848735",
+    "english": "And they came, bringing to him a paralyzed [man] carried by four [people].",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7cb93d2f0ed7f9c98ff0c4bc1593004aa00dcc74f32bb1f7928330b36834d6dc",
+    "english": "And not being able to bring [him] to him because of the crowd, they uncovered the roof where he was, and after digging out [an opening], they let down the mat where the paralyzed [man] was lying.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb read \"come near\" and \"get to\" (following προσεγγίσαι); the SBLGNT text has προσενέγκαι (\"bring [him] to\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c749ec0e90f5ecfafb3198379660e900abaa40c5d8337a13f020dbeda5d9ad80",
+    "english": "And when Jesus saw their faith, he said to the paralyzed [man], \"Child, your sins are forgiven.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e032a59c1b3f74d4362c6706d0df916fff3b6816e1f9832898e59edac3cd60aa",
+    "english": "Now some of the scribes were sitting there and reasoning in their hearts,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1060e01e724229eb11a3b4f4f8e04398d4eb9df740913b9edb4f92664ad62f48",
+    "english": "\"Why does this [man] speak in this way? He blasphemes. Who can forgive sins except one, God?\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "βλασφημέω translated as \"blaspheme\" because it is used absolutely here for blasphemy against God, whereas the glossary alternative specifies an explicit object."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"speak blasphemies\" (following λαλεῖ βλασφημίας); the SBLGNT text has the finite verb βλασφημεῖ (\"he blasphemes\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "919993ffdf4dbd0795cff0e357abf25efb6708a0e7af3ab7b7a59155f90428e3",
+    "english": "And immediately Jesus, knowing in his spirit that they were reasoning in this way within themselves, said to them, \"Why are you reasoning these [things] in your hearts?",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "076d2a45af00e4eba9a54b19acf0a72daa50345b375c47a44cbcb47d99006479",
+    "english": "Which is easier, to say to the paralyzed [man], 'Your sins are forgiven,' or to say, 'Get up and pick up your mat and walk'?",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "04fefa7bbb9978cbd63e961367d8fc210ef147a934374b9bc7a58169836c3240",
+    "english": "But so that you may know that the Son of Man has authority on earth to forgive sins\"—he said to the paralyzed [man],",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c962625ab68d0ce264113503e903ac0bac99424b714830ef480ec047daaef1e7",
+    "english": "\"I say to you, get up, pick up your mat, and go to your house.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "69871f7145f2b2950a5c1cd2c6541d6d7ea2554ca3c7508772473ec586e2782b",
+    "english": "And he got up, and immediately, having picked up the mat, he went out before all [of them], so that all [of them] were amazed and glorified God, saying, \"We have never seen [anything] like this.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"all [of them]\" translates masculine plural forms referring to people in general."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἐγείρω translated as \"get up\" in the passive indicative for a person standing up, whereas the glossary alternative specifies the imperative."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "34340174c610fefe401d827ec8e54e81cf5975ee91092e360598488182df226d",
+    "english": "And he went out again beside the sea; and all the crowd was coming to him, and he was teaching them.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a5584ecc611244276185f902135ec5bb9d04d0f885a3dc3898d2b2d2279c4429",
+    "english": "And as he passed by, he saw Levi the [son] of Alphaeus sitting at the tax office, and he said to him, \"Follow me.\" And standing up, he followed him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "92d60ab3eaf0f89625d0e8e76a756da0daac063db5adffe42a88e7296c50ac00",
+    "english": "And it happened that he was reclining [at table] in his house, and many tax collectors and sinners were reclining with Jesus and his disciples, for there were many, and they were following him.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"sinners\" and \"many\" translate masculine plural forms referring to people in general."
+      },
+      {
+        "kind": "hard reading",
+        "text": "αὐτοῦ (\"his\") in ἐν τῇ οἰκίᾳ αὐτοῦ is grammatically ambiguous between Levi (the preceding subject in Mk 2:14) and Jesus (the pronoun αὐτόν in the same clause); keeping \"his\" preserves the ambiguity.",
+        "reference_edition": "bsb"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "949150894d270da9c49c53c2527808b705d367b94b748a7c1f5bc1c5a1a08f31",
+    "english": "And the scribes of the Pharisees, when they saw that he was eating with the sinners and tax collectors, were saying to his disciples, \"Why does he eat with the tax collectors and sinners?\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"sinners\" translates a masculine plural form referring to people in general."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"the scribes and the Pharisees\" and \"eats and drinks\" (following καὶ οἱ Φαρισαῖοι and καὶ πίνει); the SBLGNT text has τῶν Φαρισαίων (\"of the Pharisees\") and omits \"and drinks\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "93a454d8491f269855676b9630dcc66244aba966e6a2ceb8284ef2a93b45f6b0",
+    "english": "And when Jesus heard [this], he said to them, \"The healthy [ones] do not have need of a physician, but the [ones] who are sick; I did not come to call righteous [people], but sinners.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"The healthy [ones]\", \"the [ones] who are sick\", \"righteous [people]\", and \"sinners\" translate masculine plural forms referring to people in general."
+      },
+      {
+        "kind": "original image",
+        "text": "the image of healthy people and sick people needing a physician illustrates the righteous and sinners needing Jesus's call."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"to repentance\" (following εἰς μετάνοιαν); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "49ed54915c9b5b6414ed6978d381fabbc027761b44f813fba9be5daf9c560553",
+    "english": "And the disciples of John and the Pharisees were fasting. And they came and said to him, \"Why do the disciples of John and the disciples of the Pharisees fast, but your disciples do not fast?\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c52dbe5c05b31332b6dd5445fab7d035f53824c65dfc2d87aa1586191e5416ee",
+    "english": "And Jesus said to them, \"Can the sons of the bridal chamber fast while the bridegroom is with them? As long as they have the bridegroom with them, they cannot fast;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"sons of the bridal chamber\" is a Semitic idiom for wedding guests or attendants of the bridegroom."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "008e475a0fd2c156410ac6c5fa15bb6c415b55b717827f95393a70bbd32e41fd",
+    "english": "but days will come when the bridegroom is taken away from them, and then they will fast in that day.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "44413b6bf7ba67907b2d666e7723e51e7ed8fc48511bd9492c053ef67f675b6f",
+    "english": "No one sews a patch of unshrunk cloth on an old garment; and if not, the patch pulls away from it, the new from the old, and a worse tear happens.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"No one\" translates a masculine singular form referring to people in general."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "45fe5f17ace160bc06cd0af010ee3e0901a5b431a2b6169838d818ead9f55221",
+    "english": "And no one puts new wine into old wineskins; and if not, the wine will burst the wineskins, and the wine is destroyed, and the wineskins [as well]. But [one puts] new wine into new wineskins.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"no one\" translates a masculine singular form referring to people in general."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"the new wine\" and \"the wine pours out, and the skins will be destroyed\" (following ὁ οἶνος ὁ νέος and ἐκχεῖται ... ἀπολοῦνται); the SBLGNT text has \"the wine\" and \"the wine is destroyed, and the wineskins\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ca5069a25da75c7f7e0e24109e37a9ac2180989576027d0ef0c600ec1d1d24b4",
+    "english": "And it happened that he was passing through the grainfields on the Sabbath, and his disciples began to make a way, plucking the heads of grain.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"make a way\" may mean making a path through the field or simply traveling along."
+      },
+      {
+        "kind": "term exception",
+        "text": "ποιέω translated as \"make\" in the expression ὁδὸν ποιεῖν rather than the default \"do\"."
+      },
+      {
+        "kind": "hard reading",
+        "text": "ὁδὸν ποιεῖν literally means \"to make a way\" or \"to make a path\" but can also be an idiom for \"to travel along\" (as in eng-web-c and bsb).",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "67ffedae1861d18337ffff1937953eddb10fd3f927d2226585342d271f189155",
+    "english": "And the Pharisees were saying to him, \"Look, why are they doing on the Sabbath what is not permitted?\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "95c7264707d0d82f8866f5e5ae8e00373a960b167e63878753007b3b07d7768c",
+    "english": "And he said to them, \"Have you never read what David did when he had need and was hungry, he and the [ones] with him?",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "2",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bcfeb2e594cee7de69dda89bb367b2af518db3f58ec53865b26f2e63d27c7133",
+    "english": "How he entered the house of God in the time of Abiathar [the] high priest, and ate the bread of the presentation, which it is not permitted to eat except for the priests, and gave [it] also to the [ones] who were with him?\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
     "source_chapter": "2",
     "source_verse": "27",
     "source_occurrence": 1,
@@ -296,6 +2706,965 @@
     "translator": {
       "agent": "Codex (gpt-6.2-sol), S14 B1",
       "date": "2026-12-09"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e26b69cd639c82c0a1b2f5bd1793fd429876defc0dd79e3210c59bb3288f7b97",
+    "english": "and from Jerusalem and from Idumea and [from] beyond the Jordan and [from] around Tyre and Sidon, a great crowd, hearing all the [things] that he was doing, came to him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "51e044554016261e661df7711432d666f817ce6898fec7144488d3598ee09d9e",
+    "english": "And he said to his disciples that a small boat should stay ready for him because of the crowd, so that they would not press upon him;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4f2b1767a3553ccb83f59191a7c0e3cb01f4f204a0c4f64aa67bac6b88576705",
+    "english": "for he healed many [people], so that as many [people] as had afflictions were falling upon him in order to touch him.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"many [people]\" and \"as many [people] as\" translate masculine plural forms referring to people in general."
+      },
+      {
+        "kind": "original image",
+        "text": "\"afflictions\" translates μάστιξ (\"whip\" or \"scourge\"), used metaphorically for painful diseases."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9f79422ba67c6f56a577353e447c31acd354f8328fb95088e3e13e1906536223",
+    "english": "And the unclean spirits, whenever they saw him, were falling down before him and crying out, saying, \"You are the Son of God.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ce9fc3f4711258c215a3c54023f6648d65a2af024160d30d9f32092ddd61a0f8",
+    "english": "And he strictly warned them that they should not make him evident.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ποιέω translated as \"make\" with a predicate adjective (φανερὸν ποιέω) rather than the default \"do\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "dee78bef7004203855c52a58150e7b05fccfafbf6e88482571cf6ef3571283a7",
+    "english": "And he went up on the mountain and called to himself the [ones] whom he himself wanted, and they went to him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "31392a86706ae4a9ed6a56ee90327b46d9206cf6062ef387334844793463cc9a",
+    "english": "And he appointed 12, so that they might be with him, and so that he might send them out to proclaim",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "bsb adds \"whom He designated as apostles\" (following οὓς καὶ ἀποστόλους ὠνόμασεν); the SBLGNT text omits this clause."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b4183e1ef5ba7e736e5c21e4b8a757ed3d0a4f4161c10fdc586cf63417993960",
+    "english": "and to have authority to cast out the demons;",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"to heal sicknesses and\" (following θεραπεύειν τὰς νόσους καί); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "54c27676db7edc679e0eba2cf515329b32d33b05cf1229d69764a7189a2e1328",
+    "english": "and he appointed the 12, and he gave the name Peter to Simon,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c omits \"and he appointed the 12, and\"; the SBLGNT text includes καὶ ἐποίησεν τοὺς δώδεκα, καί."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5a479c928c753e15872f518019c0d795e8b4ed7b8c8ec0802b3040a4a225e857",
+    "english": "and James the [son] of Zebedee and John the brother of James (and he gave them the names Boanerges, which is \"Sons of Thunder\"),",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4d6528c52eb9127a6f67213dab2765ceb696ee1a24b43bc0878e09dbb03f1ee3",
+    "english": "and Andrew and Philip and Bartholomew and Matthew and Thomas and James the [son] of Alphaeus and Thaddaeus and Simon the Cananaean",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"Cananaean\" transliterates an Aramaic title meaning \"zealous\" or \"Zealot\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ecff242408fbd6b050d0a0714f9c3f93d69b89aaf13c7fe68558efe183ca78ca",
+    "english": "and Judas Iscariot, who also handed him over.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c places \"Then he came into a house\" (Καὶ ἔρχεται εἰς οἶκον) at the end of Mk 3:19; the SBLGNT text places it at the start of Mk 3:20."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ad516de27d755d560ede6abe07d9e0a2c5400a3eb71f61dc23d624c2d152ae9a",
+    "english": "And he came into a house; and the crowd came together again, so that they were not able even to eat bread.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c places \"Then he came into a house\" (Καὶ ἔρχεται εἰς οἶκον) in Mk 3:19 rather than at the start of Mk 3:20."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bfbc6b03ebe4c40eb052c2bd491377984ead56e6860a8a1c2151e69d42b974bc",
+    "english": "And when his [own people] heard [this], they went out to seize him, for they were saying that he was out of his mind.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"his [own people]\" translates a masculine plural phrase referring to a group that includes both men and women (compare Mk 3:31)."
+      },
+      {
+        "kind": "original image",
+        "text": "\"out of his mind\" translates ἐξίστημι, literally \"stand outside [oneself]\"."
+      },
+      {
+        "kind": "hard reading",
+        "text": "οἱ παρʼ αὐτοῦ literally means \"those from beside him\" and can refer to his family (as in bsb) or his associates or friends (as in eng-web-c).",
+        "reference_edition": "bsb"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f5f97e983bf01ad4d5e317a868569588442df499b2b311787ea99c9ea6f5680a",
+    "english": "And the scribes who had come down from Jerusalem were saying that he had Beelzebul, and that by the ruler of the demons he cast out the demons.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c and bsb punctuate the two ὅτι clauses as direct quotations; the SBLGNT text leaves the second clause lowercase (ἐν), marking indirect speech."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7f5404b8db858ddc8e6fd03bb773c0e62dfe20d5f6448123d74605471fd11505",
+    "english": "And having called them to himself, he was saying to them in parables, \"How can Satan cast out Satan?",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bb7217a7c78be707f76e8fc516e3977ec008c4437844c1c1d864737fc2098c16",
+    "english": "And if a kingdom is divided against itself, that kingdom cannot stand;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "220ea0d881e445c984c84b31b92d7873e6caa81bb17d333150f28520a1e29d05",
+    "english": "and if a house is divided against itself, that house will not be able to stand;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "cc04432ff135875eb2291d67e11cec47b33e8521259874b55a3c4315594c542b",
+    "english": "and if Satan has risen against himself and is divided, he cannot stand, but has an end.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ἀνίστημι translated as \"rise\" for rising up in opposition rather than the default \"raise up\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c8100ec95c16869a09ec43e424941906579d245fd47eb49b700cd5b8c6b518d1",
+    "english": "But no one can enter the house of the strong [man] and plunder his goods unless he first binds the strong [man], and then he will plunder his house.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"no one ... he\" translates a masculine singular form referring to people in general."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "28",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f0bc667c50f1f4eed7572303b11ac7c794a9b28468babbec0d7e2529795a40a6",
+    "english": "Truly I say to you that all [things] will be forgiven to the sons of men, the sinful acts and the blasphemies, whatever they may blaspheme;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"the sons of men\" translates a masculine plural phrase referring to people in general."
+      },
+      {
+        "kind": "original image",
+        "text": "\"sons of men\" is a Semitic idiom meaning human beings."
+      },
+      {
+        "kind": "term exception",
+        "text": "βλασφημία and βλασφημέω translated as \"blasphemy\" and \"blaspheme\" because the context contrasts forgivable blasphemy with blasphemy against the Holy Spirit in Mk 3:29."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "29",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "aaf63c0b67aac444d84dd3fa10d99d93ff284c1f671de239c540cad1fd5ef5a5",
+    "english": "but whoever blasphemes against the Holy Spirit does not have forgiveness forever, but is guilty of an eternal sinful act.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"whoever\" translates a masculine singular relative pronoun referring to people in general."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἔνοχος translated as \"guilty\" with a genitive naming the sinful act itself rather than the default \"liable\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"eternal condemnation\" (following αἰωνίου κρίσεως); the SBLGNT text has αἰωνίου ἁμαρτήματος (\"eternal sinful act\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "30",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "2ed7a7aeab60837fe8df9d5380f1565a169122703f7f56aa84cf0476eee8520b",
+    "english": "Because they were saying, \"He has an unclean spirit.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "31",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9d47099d4556a74fd0292bf9d4571b94b389779ac61c4e558e3c101fb72cf554",
+    "english": "And his mother and his brothers came, and standing outside, they sent [word] to him, calling him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "32",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "2aae9a6e2203afc5c3faea4df4457eb40ba11b5fe1275a5ddc2ca3ca1486a5d7",
+    "english": "And a crowd was sitting around him, and they said to him, \"Look, your mother and your brothers are outside looking for you.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"and your sisters\" (following καὶ αἱ ἀδελφαί σου); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "33",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bddb08a5f4bda69588dfb5d0885651c0d2684f35dd7ba570c64d2ef91cd0ab9f",
+    "english": "And answering them, he said, \"Who is my mother or my brothers?\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb read \"and\" (following καί); the SBLGNT text has ἤ (\"or\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "34",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c484fcadcd2cdb98ac9c631aa3140d561e72be8b1ba0c2130465f906a3b4fc5c",
+    "english": "And looking around at the [ones] sitting in a circle around him, he said, \"Look, my mother and my brothers;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"the [ones] sitting\" translates a substantival masculine plural participle referring to people in general."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Mark.xml",
+    "source_book": "Mk",
+    "source_chapter": "3",
+    "source_verse": "35",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "92cf30e2d02df85584e252fa0ec4cd41e1158ad8c81666b7cd6269345a2a99bf",
+    "english": "for whoever does the will of God, this [one] is my brother and sister and mother.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"whoever ... this [one]\" translates masculine singular forms referring to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-31; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
     },
     "review_status": "reviewed",
     "label": "AI INFERENCE",
