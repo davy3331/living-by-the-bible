@@ -26472,7 +26472,7 @@
     "source_occurrence": 1,
     "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
     "content_hash": "b00ee64b7a67a19c539f3d3024e29e08dcdd308c4b7bbf07e5edd7e43f4e2ad1",
-    "english": "and I fell to the ground and heard a voice saying to me, 'Saul, Saul, why do you persecute me?'",
+    "english": "and I fell to the ground and heard a voice saying to me, 'Saul, Saul, why are you persecuting me?'",
     "notes": [],
     "references_compared": [
       {
@@ -26502,7 +26502,7 @@
     "source_occurrence": 1,
     "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
     "content_hash": "f2a61c6821f1c795e4ea88b577b050a3cfc0dff4780fae192cf4ef8ec751b6ee",
-    "english": "And I answered, 'Who are you, Lord?' And he said to me, 'I am Jesus the Nazarene, whom you persecute.'",
+    "english": "And I answered, 'Who are you, Lord?' And he said to me, 'I am Jesus the Nazarene, whom you are persecuting.'",
     "notes": [],
     "references_compared": [
       {
@@ -28369,6 +28369,5241 @@
     ],
     "translator": {
       "agent": "agy (gemini-4-neon-medium), S15 P2-29; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "275de19a51858ef55db6fae9cc391af78ac807224ebcaac75dcec51333113161",
+    "english": "Now after five days, the high priest Ananias went down with some elders and a certain orator, Tertullus, who brought charges to the governor against Paul.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bfd8376447ea70cb7fdb3bf49fa435684e00b6f9e984f6e49596d1ded51dc26a",
+    "english": "And when he was called, Tertullus began to accuse [him], saying, \"Obtaining much peace through you, and [with] reforms happening for this nation through your provision,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"prosperity\" (reflecting κατορθωμάτων); the SBLGNT text has διορθωμάτων (\"reforms\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "35026afc0709124009289e37aac99e5848e42c570c71290000582df420811bc4",
+    "english": "in every way and everywhere we welcome [this], most excellent Felix, with all thanksgiving.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f578fe3c085d2f124d21a4ec2bce84c3396d0e894eca2561fe1a3b7949d60597",
+    "english": "But so that I may not hinder you further, I implore you to hear us briefly in your considerateness.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0b4c5bb5645118a79f6c3a0db1cea646ed0143f77e3c2861356abdbf03521285",
+    "english": "For having found this man [to be] a plague, and stirring up dissensions among all the Jews throughout the inhabited world, and a ringleader of the faction of the Nazarenes,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"a plague\" pictures a troublemaker who spreads harm and disorder."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "bsb reads singular \"dissension\" (reflecting στάσιν); the SBLGNT text has plural στάσεις (\"dissensions\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ce5e56ec63e61d996a7b52c3c973130e5caf296bc728839e5a7e84c7a8b6aa0f",
+    "english": "who also tried to profane the temple, whom we also seized,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b6838d23e36de67ab64aaeaf47cba01789705f82ddad7a158449b1e451eb02e0",
+    "english": "from whom you yourself will be able, by examining [him], to find out about all these [things] of which we accuse him.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "cf0ae09097e6f17185ab498f0e2b662185154b6957316e0f12cd1a90d9f922aa",
+    "english": "And the Jews also joined in the attack, asserting [that] these [things] were so.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7d40e932239ebf3dfbbb8940a40917d060f2ce53c8099661dd2eac8476217afc",
+    "english": "And Paul answered, when the governor nodded to him to speak, \"Knowing [that] for many years you have been a judge for this nation, I cheerfully make a defense for the [things] about myself,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "654c4163f7c8bfac1fa2356d59888656ecd1ece227a83c88e252cc97f025a03f",
+    "english": "since you are able to find out that it has not been more than 12 days for me since I went up to Jerusalem to worship,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "2a0ada5cdec5d0b8aa96e547ffde1473330b7a4d5f27f1a5d5f5dbf2e4fda5e3",
+    "english": "and neither in the temple did they find me reasoning with anyone or causing a commotion of a crowd, nor in the synagogues, nor throughout the city,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f125edbd04b11e68797d797b1e030627e7a8e456323d877cc91811206e0183b0",
+    "english": "nor are they able to prove to you [the things] about which they now accuse me.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4a3b5f36638e89f0761ccb44ef3d49c12bdd582d2a4bb28cfe22d6711f365352",
+    "english": "But I acknowledge this to you, that according to the Way, which they call a faction, so I serve the ancestral God, believing all the [things] according to the Law and the [things] written in the prophets,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "266db6102823280f4dbc4000896095c29509e463208a8bc981f0f3eabace7b7e",
+    "english": "having hope in God, which these [men] themselves also await, [that] there is going to be a resurrection both of [the] righteous and of [the] unrighteous;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"[the] righteous\" and \"[the] unrighteous\" are masculine plurals referring to people regardless of sex."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"of the dead\" (reflecting νεκρῶν); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "941470e11083bfe0249f11995dab7d55aef53ada5a05ed9e3fff0987a0802fd7",
+    "english": "in this I myself also strive to have a conscience free from offense toward God and people at all times.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "da7ff6a28a21f88e1a400306e55bab76f69d9058b9c894b8ed33d55476bffba8",
+    "english": "Now after several years I came to give alms to my nation, and offerings,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7fa1087216749aadd544cdb32ce5da5f3e72ec325c96631a8aed601612b0fb0a",
+    "english": "during which they found me purified in the temple, not with a crowd nor with an uproar,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c and bsb move \"some Jews from Asia\" (τινὲς δὲ ἀπὸ τῆς Ἀσίας Ἰουδαῖοι) from the start of Ac 24:19 into Ac 24:18; the SBLGNT text places it in Ac 24:19."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "aea46684da2800f63e832d85e124a2cde79da6b6f48a56b479d0579bc9463f6b",
+    "english": "but [there were] some Jews from Asia, who ought to be present before you and to accuse [me] if they had anything against me,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c and bsb place \"some Jews from Asia\" (τινὲς δὲ ἀπὸ τῆς Ἀσίας Ἰουδαῖοι) in Ac 24:18; the SBLGNT text begins Ac 24:19 with this phrase."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "6c0e444d5cc5750affebb8642bc4ad78c8040a8a977967c07c90cdd244a1a503",
+    "english": "or let these [men] themselves say what unjust deed they found when I stood before the Sanhedrin,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb add \"in me\" (reflecting ἐν ἐμοί); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "fd00c5559beb3ff309dc8309e4988afd784fe17ec5fabc6fde1031a268bae4ed",
+    "english": "except about this one utterance that I cried out while standing among them, 'About [the] resurrection of [the] dead I am being judged today before you.'\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"[the] dead\" is a masculine plural referring to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "625cde1a201d0ce7c3e02de82ad605c147f852a87f6e833e7fe1db76098cda40",
+    "english": "Now Felix adjourned them, knowing more accurately the [things] about the Way, saying, \"When Lysias the commander comes down, I will decide the [matters] concerning you,\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "281401fbaa8331b6868a552ecd6fd99d25f0769d57f266ea74594031d01342d6",
+    "english": "having directed the centurion [that] he be kept [in custody] and have relief, and to forbid none of his own [people] from serving him.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"or to visit him\" (reflecting ἢ προσέρχεσθαι); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "fdb34229af60f2c5530dd4bf1563c9d58d70aabf2fdb3ac44804e053f4762c70",
+    "english": "Now after some days, Felix, having arrived with Drusilla his own wife, who was a Jewish [woman], sent for Paul and heard him about faith in Christ Jesus.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "05133cea0ac1686bb65226bafa029d4e6dd9f3d41f97d95bb1b5c4759e4d02ad",
+    "english": "And as he reasoned about righteousness and self-control and the coming judgment, Felix, becoming terrified, answered, \"Go away for the present, and when I find a time, I will call for you,\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0c61142da9568d6dd5862f9fca0a5a40d7bb1127c3fd277964e6cba1a754fafe",
+    "english": "at the same time also hoping that money would be given to him by Paul; therefore he also sent for him more often and talked with him.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"that he might release him\" (reflecting ὅπως λύσῃ αὐτόν); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "24",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e065fac1bc1d398cdc04bc06b93eaad85c6d43d87d3bfe606ede7e64102d236c",
+    "english": "Now when two years were fulfilled, Felix received Porcius Festus [as] a successor; and wanting to grant a favor to the Jews, Felix left Paul bound.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "429bbcf0e355d5d39f49ee7c98a19bbd3ff1069b841d388ef690f2ebf977007d",
+    "english": "So Festus, having arrived in the province, after three days went up to Jerusalem from Caesarea,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "47ce3d93bbb0a7b91b9df3891f62e27d9583e8dbff845a2e0cb81f3161f542b7",
+    "english": "and the chief priests and the leading [men] of the Jews brought charges to him against Paul, and they were urging him,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads singular \"the high priest\" (reflecting ὁ ἀρχιερεύς); the SBLGNT text has plural οἱ ἀρχιερεῖς (\"the chief priests\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "de8442cef4faac3881c8b38f2e49ae1bd1561cb14bde6b5ba25b772aed5a50e2",
+    "english": "asking for a favor against him, that he would send for him [to come] to Jerusalem, making an ambush to kill him along the road.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e387a1d8100103ac0cc4955d3f16fbf7f605bbabfd0154923eed24d4c979f703",
+    "english": "So Festus answered [that] Paul was being kept in Caesarea, and [that] he himself was about to depart soon.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "bsb renders Ac 25:4 as direct speech continuing into Ac 25:5; the SBLGNT text uses indirect discourse in Ac 25:4 and begins direct speech at Ac 25:5."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a8409af9aef212c758f85bf8cbeb25f045c72d229de385b6d45fe934a72f15c7",
+    "english": "\"Therefore,\" he says, \"let the powerful [men] among you go down with [me], and if there is anything improper in the man, let them accuse him.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "81f2766e2a7cfb2c41101ad480ef365a7496c4e68d1de69e1fe885230fede37e",
+    "english": "And having stayed among them not more than eight or 10 days, having gone down to Caesarea, on the next [day], having sat on the judgment seat, he ordered Paul to be brought.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"more than ten days\" (reflecting πλείους ἢ δέκα); the SBLGNT text has οὐ πλείους ὀκτὼ ἢ δέκα (\"not more than eight or 10 days\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "be16fcac4332b163b74d1af5ee0504df2e86ed87e7891bbfe7fec255d342bd35",
+    "english": "And when he arrived, the Jews who had come down from Jerusalem stood around him, bringing many and heavy charges which they were not able to prove,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"heavy\" means serious or grave."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0133523a69c1154713c29bbfb8b18f977d16c056783f7a1fecb5b0c8df244cdc",
+    "english": "while Paul was making [his] defense, \"Neither against the Law of the Jews, nor against the temple, nor against Caesar have I sinned in anything.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"he\" (reflecting αὐτοῦ); the SBLGNT text has τοῦ Παύλου (\"Paul\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5f431fd22c166621ea1331d49d09fc6a9620b9fa56c3d715a867d59874e15556",
+    "english": "But Festus, wanting to grant a favor to the Jews, answered Paul and said, \"Do you want to go up to Jerusalem and be judged there about these [things] before me?\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "242e29b13e8405d4926a26bc7c5144b0078b0206657290d88a8ba8f3dd14f51e",
+    "english": "And Paul said, \"I am standing before the judgment seat of Caesar, where I must be judged. I have done no wrong to [the] Jews, as you yourself also recognize very well.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e019ed09160e31037998cfbfdb6d4f63f9e5cca76d599296807f860dd2500a73",
+    "english": "Therefore, if I am doing wrong and have done anything worthy of death, I do not refuse to die; but if there is nothing [to the things] of which these [men] accuse me, no one is able to hand me over to them; I appeal to Caesar.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"For\" (reflecting γάρ); the SBLGNT text has οὖν (\"Therefore\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b3088014cf31a021dc9227d5d768db30615fdca65f648a5ac3f6131b8756605e",
+    "english": "Then Festus, having conferred with the council, answered, \"You have appealed to Caesar; to Caesar you will go.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "851a3f4c415f4b83135a56fb1bb43c7a89052297f4d4fadd9298cb0403749f95",
+    "english": "Now when some days had passed, Agrippa the king and Bernice arrived in Caesarea to greet Festus.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "Greek uses the aorist participle ἀσπασάμενοι, which can express either purpose (\"to greet\") or subsequent action (\"and greeted\").",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b246d623c02241098434535a4adec0f53d0cf51e1350a61c889dd4e81ad5a6b1",
+    "english": "And as they were staying there several days, Festus laid before the king the [matters] concerning Paul, saying, \"There is a certain man left behind by Felix [as] a prisoner,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8c894af1971e57a67870b98179a70784f455390b6d9cfa7da9126f366f282533",
+    "english": "about whom, when I arrived in Jerusalem, the chief priests and the elders of the Jews brought charges, asking for a condemnation against him;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0caccefcff967588064caa1e9681c7d6f35b2446150fd5b8441a0d54d8416c65",
+    "english": "to whom I answered that it is not [the] custom for Romans to hand over any man before the one being accused has the accusers face to face and receives a place of defense about the charge.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"any man\" and \"the one being accused\" refer to any accused person regardless of sex."
+      },
+      {
+        "kind": "original image",
+        "text": "\"a place of defense\" means an opportunity to make a defense."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"to destruction\" (reflecting εἰς ἀπώλειαν); the SBLGNT text omits it."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "04fbf4ef7e2c1f4dc4614c1fe99310749212c094ef163904476cd8eb153c20b1",
+    "english": "Therefore, when they had come together here, making no delay, on the next [day], having sat on the judgment seat, I ordered the man to be brought;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e90f7245882b8230a42dd6a85c9cfc5f0439caf54419b97c7608a2f427106034",
+    "english": "about whom, when the accusers stood up, they brought no charge of the evil [things] that I was suspecting,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c omits \"evil\" (following manuscripts without πονηρῶν); the SBLGNT text includes πονηρῶν."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d1d4da3ebf17d8f7a85d179c60241fb81641d922666687fbc30b5b3069963eff",
+    "english": "but they had certain questions against him about their own religion, and about a certain Jesus who had died, whom Paul was asserting to be alive.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "70435e6a61e24ad5f56c84be46c9630721b84ebb894cf509da8a686955ea1dcc",
+    "english": "And being perplexed [about] the controversy concerning these [things], I asked whether he wished to go to Jerusalem and be judged there about these [things].",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "Greek ζήτησις can mean either \"controversy\" (glossary default) or \"investigation\" (how to inquire into these matters).",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5ab9fcabb34937a6fb3eb3c74510d9d9cc8111ec3e84460b93ab2057bf1f4872",
+    "english": "But when Paul appealed to be kept for the decision of Augustus, I ordered him to be kept until I should send him up to Caesar.\"",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"Augustus\" (Greek Σεβαστός) is the imperial title of the Roman emperor."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f8f4061de7ad2176926467b522bdcdfb62b0516043d103ac2010a7e2544f3b83",
+    "english": "And Agrippa [said] to Festus, \"I myself also was wishing to hear the man.\" \"Tomorrow,\" he says, \"you will hear him.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "6197e948b86965f968fa4a1318598d7b605c6a1fae36603d33824ba88f60cb32",
+    "english": "So on the next [day], when Agrippa and Bernice came with much pomp and entered into the audience hall both with commanders and [with] the prominent men of the city, and when Festus ordered [it], Paul was brought [in].",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5eb0975bdeacb3dde686f45a999b74e5661c959df718f0b425505db5669a73e6",
+    "english": "And Festus says, \"King Agrippa and all [you] men who are present with us, you see this [man], about whom the whole crowd of the Jews pleaded with me both in Jerusalem and here, shouting [that] he must not live any longer.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8570e285b55789ef91ba3fd58c3d974eb03e3f29899ab416f4aab889eabc4ae6",
+    "english": "But I found [that] he had done nothing worthy of death, and since this [man] himself appealed to Augustus, I decided to send [him].",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "13f07aec13756021f96703378a0bd8564f97e0ffbcd81d4f633725de91e01341",
+    "english": "About him I do not have anything certain to write to [my] lord; therefore I brought him out before you, and especially before you, King Agrippa, so that, after the examination happens, I may have something to write;",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"[my] lord\" (τῷ κυρίῳ) refers to the Roman emperor."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "25",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ed27e21c2fb6d66132502ff4c43eb650fa4079bfd54db5c6dac840ed57d0b1d2",
+    "english": "for it seems unreasonable to me, in sending a prisoner, not also to make known the charges against him.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b28678b648286b00ed93b1383e5e173a3830d33e1bb348cbee59afda952e2876",
+    "english": "Now Agrippa said to Paul, \"It is permitted to you to speak on your own behalf.\" Then Paul, having stretched out his hand, made a defense:",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7e8c5e9ba63d19ed1cb393999b96dbd4e0b1933fe795a273e6300f65ea8b1f4d",
+    "english": "\"Concerning all [the things] of which charges are brought against me by Jews, King Agrippa, I have considered myself blessed, being about to make a defense before you today,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "77cec52799d62616c12732039cb064aae12fbd9f4b573674080fcc9da29531cc",
+    "english": "especially [since] you are an expert in all the customs and questions among Jews; therefore I beg [you] to hear me patiently.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "21903b704e041a8c71d4e05fce034c80b208b564aa1381a4c53abe7bf335c6ee",
+    "english": "So then, all Jews know my way of life from [my] youth, which was from [the] beginning in my nation and in Jerusalem,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e5b8d97780cacfd3099262c68679b5219432f69d41d6f95dafe024fa362d1024",
+    "english": "knowing me beforehand from the first, if they are willing to testify, that according to the strictest faction of our religion I lived [as] a Pharisee.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8b9187f83d748619953b7f07dca0ffb5151e451429e38a37556250e4b02668f1",
+    "english": "And now I stand being judged for [the] hope of the promise made by God to our fathers,",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"made\" instead of \"become\" because it is used passively with ἐπαγγελία (\"promise\") for a promise given by God."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5b265b8185371bcfd0a9ccb2e3eaada53a2aefbfb00e5dd0df9fec5151d49d03",
+    "english": "to which our 12-tribe [people], serving in earnestness night and day, hopes to come. Concerning this hope charges are brought against me by Jews, King.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"King Agrippa\"; the SBLGNT text has βασιλεῦ (\"King\") without Ἀγρίππα."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f02404ff8d26d54fcdf85a3b3af8058fbb8f85dab32c0c1931a3936ea2b1f60c",
+    "english": "Why is it judged unbelievable among you if God raises dead [people]?",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"dead [people]\" translates the masculine plural νεκρούς referring to all people."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "401ea467abcd1b51f9e275c576143438ec2907688c1901d6d26527c4976c5e0f",
+    "english": "I myself, then, thought to myself [that] it was necessary to do many [things] opposed to the name of Jesus the Nazarene;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4ab6cf80a10b2dbd7ef7546c58f985e28b897f7c89e4009bac109665668f5eaa",
+    "english": "which I also did in Jerusalem. And I locked up many of the saints in prisons, having received the authority from the chief priests, and when they were being killed, I cast a stone [against them].",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"saints\" translates the masculine plural ἁγίων referring to believers of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "\"cast a stone [against them]\" refers to casting a voting pebble to approve a sentence of death."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a43d7a42444710ac09a3aaf66fc706953f6a15f205e28fb6a5817e5bbeb854c4",
+    "english": "And throughout all the synagogues, often punishing them, I was forcing [them] to blaspheme; and being exceedingly enraged against them, I persecuted [them] even to the cities outside.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c and bsb read the imperfect ἠνάγκαζον conatively (\"tried to make\"), while the Greek imperfect also permits a progressive or iterative sense (\"was forcing\").",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "term exception",
+        "text": "βλασφημέω translated as \"blaspheme\" instead of \"slander\" because the implied object is Christ or God."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "654077a4d571fee5932dec2a8f5f88a7f423ec8c611af0e93ab0837012a37fd6",
+    "english": "In these [matters], while going to Damascus with authority and the commission of the chief priests,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7c6e7d94a8d1f18bf83d6ba98373bcf4e840d01c6f44fdeb51d3b49208b1591b",
+    "english": "at midday along the road I saw, King, a light from heaven, beyond the brightness of the sun, shining around me and those going with me.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b92f6435d38df4c74bd6c2f8fb14e72aa02b5c5c188dde32af48babfe1503499",
+    "english": "And when we had all fallen down to the ground, I heard a voice saying to me in the Hebrew language, 'Saul, Saul, why are you persecuting me? [It is] hard for you to kick against goads.'",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"to kick against goads\" is an image of an ox kicking against a pointed driving stick, meaning it is futile and painful to resist God's direction."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "264f85b13eae83b32a253fd1168accb661246934567b295dd679de1ce49f76de",
+    "english": "And I said, 'Who are you, Lord?' And the Lord said, 'I am Jesus, whom you are persecuting.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"He said\"; the SBLGNT text has ὁ δὲ κύριος εἶπεν (\"And the Lord said\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "51707bd8c30c975896441232872932bf6eab94b67f1ed0e6bc1cdbd5ae52a3bd",
+    "english": "But rise up and stand on your feet; for to this [end] I have appeared to you, to appoint you [as] a servant and a witness both of [the things in] which you saw me and of [the things in] which I will appear to you,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c omits \"me\"; the SBLGNT text has ὧν τε εἶδές με (\"of [the things in] which you saw me\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ebcff1a9a299fa03b686111f2f93762179be4670c17747eac8b97cd313a2498d",
+    "english": "rescuing you from the people and from the Gentiles, to whom I am sending you,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "75b6342b028676f82f2c46094cd03ed079b6e8c882e152316e4070b3e9fd9869",
+    "english": "to open their eyes, so that [they] may turn from darkness to light and from the authority of Satan to God, so that they may receive forgiveness of sins and a lot among the [ones] sanctified by faith in me.'",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"the [ones] sanctified\" translates the masculine plural participle τοῖς ἡγιασμένοις referring to believers of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "\"open their eyes\" and \"from darkness to light\" depict coming to spiritual understanding and salvation."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "83e684e7e7fd9e8fe09f49722c804a06c0251077014496c5f66f78394369ed2b",
+    "english": "Therefore, King Agrippa, I did not become disobedient to the heavenly vision,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e1940deecfbccfe400b26eb8bf3c0667c29878599064994239d06687df2b77ba",
+    "english": "but to those in Damascus first, and in Jerusalem, and [throughout] all the region of Judea, and to the Gentiles, I was declaring [that they should] repent and turn to God, doing works worthy of repentance.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"those in Damascus\" translates the masculine plural article τοῖς referring to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "575260a1fab06015043e36e2d7fabf4d50078bf993823ea686fb50f0b25eccde",
+    "english": "Because of these [things], Jews, having seized me in the temple, were trying to kill [me].",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ee034f3bc9c92863cd668b48f07a89146e72c508d1185a5836de1b0e39919f18",
+    "english": "Having obtained, therefore, the help that [is] from God, until this day I stand testifying both to small and to great [people], saying nothing outside of [the things] which both the prophets and Moses spoke [were] about to happen:",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"small and ... great [people]\" translates the masculine singular adjectives μικρῷ and μεγάλῳ referring to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "41bd2956ee946afaa55d0facc9e3701c60d8bdc7a62625f07bbe5e91df788fd4",
+    "english": "whether the Christ [is] to suffer, [and] whether, first from [the] resurrection of [the] dead, he is about to declare light both to the people and to the Gentiles.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"[the] dead\" translates the masculine plural νεκρῶν referring to all people."
+      },
+      {
+        "kind": "hard reading",
+        "text": "bsb reads \"that the Christ would suffer\" (and eng-web-c \"how the Christ must suffer\"), since Greek εἰ can introduce a declarative clause (\"that\") as well as an indirect question (\"whether\"), and παθητός denotes being subject to or destined for suffering.",
+        "reference_edition": "bsb"
+      },
+      {
+        "kind": "original image",
+        "text": "\"light\" depicts spiritual illumination and salvation."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d52e9a5f16ff249fc5eaa9797a1e9207abc1d65cd8e5ca33b72513ef1ab8963b",
+    "english": "Now as he was making a defense of these [things], Festus said with a loud voice, \"You are insane, Paul; the many writings are turning you to insanity.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"the many writings\" refers by metonymy to extensive study or learning."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "2ca751331d04c9493db39e4a818c0a4065ce4a07b2dc1d889757d557a7ff9993",
+    "english": "But Paul says, \"I am not insane, most excellent Festus, but I speak out statements of truth and good sense.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"he\"; the SBLGNT text has ὁ δὲ Παῦλος (\"But Paul\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "95827bf3d28df69dbe3bc43f112d6dbcb172e22c435184e29547b3d0cc965160",
+    "english": "For the king knows about these [things], to whom I also speak, speaking boldly; for I am convinced [that] none of these [things] is hidden from him, for this has not been done in a corner.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"in a corner\" means in secret or out of public view."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "828b08377c837ce3422a0c47292423d4270e7a823d48e5b37c3a7dc62695afe5",
+    "english": "Do you believe the prophets, King Agrippa? I know that you believe.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "28",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9ae43aba74808835c153acd00063106c801ef18c3c7336d8de79ff37299d4db2",
+    "english": "And Agrippa [said] to Paul, \"In a short [time] you are persuading me to make a Christian [of me].\"",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c reads \"with a little persuasion\" (taking ἐν ὀλίγῳ as degree or effort), while the elliptical Greek phrase also permits a temporal sense (\"in a short [time]\").",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "term exception",
+        "text": "ποιέω translated as \"make\" instead of \"do\" because it takes a predicate accusative (\"make a Christian [of me]\")."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "bsb reads \"to become a Christian\" (following γενέσθαι); the SBLGNT text has ποιῆσαι (\"to make\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "29",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "3f19db8e157f5efa1c20df6bb84d3e7ac7a1786cfa11f2fed6888b00a362c6c6",
+    "english": "And Paul [said], \"I would pray to God [that], both in a short [time] and in a great [time], not only you, but also all those hearing me today, might become such as I also am, except for these bonds.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"all those hearing me\" translates the masculine plural participle τοὺς ἀκούοντάς referring to people of any sex."
+      },
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c reads \"whether with little or with much\" (degree), while the elliptical Greek phrases ἐν ὀλίγῳ and ἐν μεγάλῳ also permit a temporal sense (\"in a short [time] and in a great [time]\").",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"with much\" (following ἐν πολλῷ); the SBLGNT text has ἐν μεγάλῳ (\"in a great [time]\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "30",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "064e3c2211afd06b6d5f8dd500b3de8249a04e7f1abb2f149e873686c99d6a02",
+    "english": "And the king rose up, and the governor, and Bernice, and those sitting with them;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"those sitting with them\" translates the masculine plural participle οἱ συγκαθήμενοι referring to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "31",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "017a68e4f9934ee7456f9703d4b723f03b4b37c03a15445742b904b80c526a45",
+    "english": "and having withdrawn, they were speaking to one another, saying, \"This man is doing nothing worthy of death or of bonds.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "26",
+    "source_verse": "32",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "31842eda7df9ef3348557440532059637f74271214c80ca9685617cd670902ee",
+    "english": "Now Agrippa said to Festus, \"This man could have been released if he had not appealed to Caesar.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a5fa211cc9a395d1db0ea3db6329f4c9826ef5bbc7de439d8371f9ef1f17930a",
+    "english": "Now when it was decided that we should sail away to Italy, they handed over both Paul and some other prisoners to a centurion by name Julius, of the Augustan cohort.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4787495ef95ec35aa9b805cea4956411526c1eeadb8aa2380b420c9a789bc5c9",
+    "english": "And having boarded an Adramyttian ship about to sail to the places along Asia, we set sail, Aristarchus, a Macedonian from Thessalonica, being with us.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9e135317bd8fb0fce4ae315fed0975ffcdb39e4798e0ab608cb2b7c976ffc5f1",
+    "english": "And on the next [day] we landed at Sidon; and Julius, having treated Paul kindly, permitted [him] to go to [his] friends to receive care.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "95ddfdc626c189bcd6d5e6086a6afa994e766237d85d56b41ab5b570978e2520",
+    "english": "And having set sail from there, we sailed under the shelter of Cyprus because the winds were contrary;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "cbf2bcaa15de54cf0c1d409688a37680da29979abe2aae9e4f44ae3823bbb3d1",
+    "english": "and having sailed across the open sea along Cilicia and Pamphylia, we came down to Myra of Lycia.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a926cabae27f2addcb2a9478f5dd097f6586a64af7504dff63c8a5f0a60e69d2",
+    "english": "And there, the centurion, having found an Alexandrian ship sailing to Italy, put us on board it.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "aa042f7c407eb7a8c8b56cdcfbf9f345d2b09c52222a4aff1e7c31d6e5a92cbe",
+    "english": "And sailing slowly for many days and having come with difficulty near Cnidus, the wind not permitting us [to go further], we sailed under the shelter of Crete off Salmone,",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"come\" instead of \"become\" because it denotes reaching a location near Cnidus."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "57c5551fcc6fca457fb5bc90d44b48b9c32e9ff2e0d5a361a79d83a8f505754a",
+    "english": "and sailing along it with difficulty, we came to a certain place called Fair Havens, near which was [the] city [of] Lasea.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"Fair Havens\" translates the Greek place name Καλοὺς Λιμένας (literally \"Good Harbors\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1f0be536a6fe9fa38b50899559e8a46cb0af2f4e11fddc550971df94a4bee97d",
+    "english": "Now when a long time had passed and the voyage was already dangerous because even the Fast had already gone by, Paul was advising [them],",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"the Fast\" refers to the Jewish Day of Atonement in autumn, marking the end of the safe sailing season."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "bd1bf0809d44446b6acc0ca1b044d6f24e198be526686842821cd0ed2b70852e",
+    "english": "saying to them, \"Men, I see that the voyage is about to be with damage and much loss, not only of the load and of the ship, but also of our lives.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f365c013fcfcb6f95a68383fdc123d5c4473ec4721d2f77c5b41784bd4182778",
+    "english": "But the centurion was persuaded by the ship captain and the shipowner more than by the [things] said by Paul.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c7391ae89f5fcbf9e3c560031d6bbd7361399d7b4e794378cd255087c9298d12",
+    "english": "And the harbor being unsuitable for spending the winter, the majority formed a plan to set sail from there, if somehow, having come to Phoenix, they might be able to spend the winter [there], a harbor of Crete facing toward [the] southwest and toward [the] northwest.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"southwest\" and \"northwest\" translate the Greek wind names λίψ and χῶρος used as compass directions."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "53afcc7d7b60a0c106b778978e35d5dd3ab251a7d8f193d97df56deb8513957a",
+    "english": "Now when a south [wind] blew gently, thinking [that they] had obtained [their] purpose, having weighed [anchor], they were sailing close along Crete.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "203794f6748dba5207eb7a3d101f89f5278eb514d71a63cbbc9f9812a0fc7604",
+    "english": "But after not much [time], a tempestuous wind, the one called Eurakylon, swept down from it;",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"Euroclydon\" (following Εὐροκλύδων); the SBLGNT text has Εὐρακύλων (\"Eurakylon\")."
+      },
+      {
+        "kind": "unit or name",
+        "text": "\"Eurakylon\" (also spelled Euraquilo) is the name of a violent northeast Mediterranean wind."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c7db585306ac441b65fc729b41e35567984f00f31a212a837511413913c40603",
+    "english": "and the ship having been seized and not being able to face the wind, having given way, we were carried along.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"face the wind\" translates ἀντοφθαλμεῖν, literally \"to look eye-to-eye against,\" used of a ship heading into the wind."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "6a0e54ef1bc13b7668c7137b8797af1223f309b527d58002bd1dac966ccff1a8",
+    "english": "And having run under the shelter of a certain small island called Cauda, we were able with difficulty to become masters of the small boat;",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"Clauda\" (following Κλαύδην); the SBLGNT text has Καῦδα (\"Cauda\")."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e9f5966742f0f6c26afaf4bb6b10d734aa467e0f817f884bf9ba8552e049ba74",
+    "english": "having hoisted it up, they used supports, under-girding the ship; and fearing lest they should run aground on the Syrtis, having let down the gear, thus they were carried along.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c and bsb read \"the sea anchor\", which is one possible nautical referent of the general Greek term τὸ σκεῦος (\"the gear\").",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "unit or name",
+        "text": "\"the Syrtis\" refers to the shallow, dangerous sandbanks off the coast of North Africa."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d3c3c55b9132467c522a56e59c5c8023be2ece3f505b24c116c0d3dd2c99930a",
+    "english": "And as we were being violently storm-tossed, on the next [day] they were throwing [cargo] overboard;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c6eff1419c2cc05d8b4f21cbf6bce511cfb160ae575d8be6a5bcf089d2609f1b",
+    "english": "and on the third [day], with [their] own hands, they threw [overboard] the equipment of the ship.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a75b45c5ac477ef521c39e8975172bd2877fbc8d00c76d7a676d0109ce3f5a2d",
+    "english": "And when neither sun nor stars appeared for many days, and no small storm was pressing upon [us], finally all hope of our being saved was being taken away.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "122718f12e64dccf1ffdb002c093b23744a384dde6bd9180b1c71fa988230edc",
+    "english": "And there being much going without food, then Paul, having stood in their midst, said, \"It was necessary, men, having obeyed me, not to have set sail from Crete and [so] to have been spared this damage and loss.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c reads \"have gotten this injury and loss\" literally, while Greek κερδῆσαι with a harm as object idiomatically means to spare oneself or avoid that harm.",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "original image",
+        "text": "\"been spared\" translates κερδῆσαι (literally \"gained\"), a Greek idiom meaning to spare oneself a harm or loss."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5afe46fa774ce13bf3bc4f0fc36f60b07df199645ed1d4a0227cba7bcf27bade",
+    "english": "And now I advise you to take courage, for there will be no loss of life from among you, but only of the ship.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4ba547ceedcf51cc0007b3d8daea8d4ecd64064383a93692699ce0f5ea0830a3",
+    "english": "For there stood beside me this night an angel of the God whose I am [and] whom I also serve,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "05b3b5f8c2bd643f912d61da31395aa49e5779ba0553a9fae8ae99ed9018cff2",
+    "english": "saying, 'Do not fear, Paul; it is necessary for you to stand before Caesar; and look, God has graciously given to you all those sailing with you.'",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"all those sailing with you\" translates the masculine plural participle τοὺς πλέοντας referring to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "df8896950cfb4da40c98683a522547751acdf0fc3cee9f69066f140371671d94",
+    "english": "Therefore take courage, men; for I believe God that it will be thus, in the way it has been spoken to me.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5a4a239201813130fe07058dae78bbde6ee1a2bb3f67757f247e69c0e429d557",
+    "english": "But it is necessary for us to run aground on a certain island.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "86571fcdebd2b796b1278a3b59f97ec4c7e0bdc8ebcfec0ae2585f7850dd30af",
+    "english": "Now when [the] 14th night came, as we were being driven about in the Adria, about the middle of the night the sailors suspected [that] some land was drawing near to them.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"came\" instead of \"become\" because it refers to a period of time arriving."
+      },
+      {
+        "kind": "unit or name",
+        "text": "\"the Adria\" refers in ancient usage to the central Mediterranean Sea between Greece, Crete, Sicily, and Italy."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "28",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1ec88ecceae79d7d3dc0b277d2dc7896b19dc252c19ab0966094d0822b36708b",
+    "english": "And having taken a sounding, they found 20 fathoms; and having gone a little further and taken a sounding again, they found 15 fathoms.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "\"fathom\" (Greek ὀργυιά) is a measure of length equal to the span of outstretched arms, approximately 1.85 meters (6 feet)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "29",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "510e0af7254a2beb5d52bf9265f999bf507da91d071b5b78689502f3db4d7f19",
+    "english": "And fearing lest somewhere we should run aground on rocky places, having thrown four anchors from [the] stern, they prayed for it to become day.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "eng-web-c reads \"wished\" for ηὔχοντο, while Greek εὔχομαι permits both \"wished\" and \"prayed\".",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "30",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "68c188b1a8f79ae5c6c1a30d6e7a577a153da238d9b2a33eb18baeca38c19e0a",
+    "english": "Now as the sailors were seeking to flee from the ship and had let down the small boat into the sea under [the] pretext that they were about to stretch out anchors from [the] bow,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "31",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "c163e7f5eb6dfa1c253d8809267c5d534eab8c97ee953312740b314695bbb6ba",
+    "english": "Paul said to the centurion and to the soldiers, \"Unless these [men] remain in the ship, you cannot be saved.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "32",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e8f2ea5840edd8e7136cf5e8d6e94d830dd271c24e9a3e79759c9db89d6e633d",
+    "english": "Then the soldiers cut away the ropes of the small boat and let it fall away.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "33",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "f5520fc35204cdd188a60382937625d90ae8c17101591d70388af93418b10e4b",
+    "english": "Now until day was about to come, Paul was urging all [of them] to take food, saying, \"Today [is] the 14th day [that] you continue expecting, without food, having taken nothing.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"come\" of day arriving."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "34",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e3f28bf6c99af070219c5fedfa5a9978a8d25f40355648ed803f0b5f5f94a4e2",
+    "english": "Therefore I urge you to take food, for this is for your rescue; for not a hair from the head of any of you will perish.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"not a hair from the head of any of you will perish\" means that none of them will be harmed or lose their life."
+      },
+      {
+        "kind": "term exception",
+        "text": "ὑπάρχω translated as \"be\" with a prepositional predicate."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "35",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5e27e95189f89ca86893d2e740220c71e1236888a87a7e30ec7bb6441f41415d",
+    "english": "And having said these [things] and having taken bread, he gave thanks to God before all [of them], and having broken [it], he began to eat.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "36",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "40b9c3511405d16a95fa8656aab86c265a56c133cb24086dcb067c98da683e65",
+    "english": "And all [of them], having become encouraged, themselves also took food.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "37",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "171b998498727ab50b96621fab4335616aa8908cdb60d17011142d0a08ab7d01",
+    "english": "Now we were in all 276 souls in the ship.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"souls\" refers to people."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "38",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1b6e71efcd495fe9ce0d051e06bfaa461d89ee62ada22ac7442bfd1a5920d4c3",
+    "english": "And having been filled with food, they were lightening the ship, throwing out the wheat into the sea.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "39",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e745fe71a16da537960a25dd6a2322d106463e7eac61dd18eb89459eda175f4c",
+    "english": "Now when day came, they did not recognize the land, but they noticed a certain bay having a beach, onto which they were planning, if they could, to drive the ship.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"come\" of day arriving."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "40",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1a9c281505f617be1002b78cfd28b5d3c59357ecf60fcfc22f2bfd764550e4a3",
+    "english": "And having cast off the anchors, they left [them] in the sea, at the same time loosening the ropes of the rudders, and having hoisted the foresail to the blowing [wind], they were heading toward the beach.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "41",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "3ec92fe983fc59169d85f17aa5059b983d1ded844cedab31953a2cfc71022c0c",
+    "english": "But having fallen into a place where two seas met, they ran the ship aground, and the bow, having stuck fast, remained immovable, but the stern was being broken up by the force.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb read \"of the waves\" (τῶν κυμάτων); the SBLGNT text has only \"by the force\" (ὑπὸ τῆς βίας)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "42",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "b2536b4e553a92f28e635d5ad7e51c23a6353380626a507be8ded56083d8f546",
+    "english": "Now the plan of the soldiers was that they should kill the prisoners, lest anyone, having swum away, should escape;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γίνομαι translated as \"be\" in stating what the soldiers' plan was."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "43",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "aa352c89ed634b38a83856c278c225f6a5c9a12da4fddcc9f7026c237c27d416",
+    "english": "but the centurion, wanting to bring Paul safely [through], kept them from [their] will, and he commanded those who were able to swim, having thrown [themselves] overboard first, to go out onto the land,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"those who were able to swim\" translates a masculine plural participle that may include people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "27",
+    "source_verse": "44",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e78d58b7723227f855e1e05423dc4bf026413dc97317fbe721869d47951a0e21",
+    "english": "and the rest, some on planks and others on some of the [things] from the ship; and so it happened [that] all were brought safely onto the land.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "df661f2f18eedca6d44f6bde6695a99187e16e846b0d746e035bf643e8ef8c5b",
+    "english": "And having been brought safely [to land], then we learned that the island is called Malta.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"they learned\" (ἐπέγνωσαν); the SBLGNT text has \"we learned\" (ἐπέγνωμεν)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9d6e7411d11028c83269d95c6cd2a47b94a92c1dd8480e66be3f1a60f7b88cca",
+    "english": "And the barbarians were showing us no ordinary love for mankind, for having lit a fire, they welcomed all of us because of the rain that had set in and because of the cold.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "6c0db8df1674ed0dc5b92490701ad9d79d00dbfe7264bc8a8e0c3a5f8da2aca3",
+    "english": "Now when Paul had gathered a multitude of sticks and put [them] on the fire, a viper, having come out because of the heat, fastened on his hand.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "adced7083c0941ecaec73ac5311badbe830683eb936c65db1926c55b4da7d1a1",
+    "english": "And when the barbarians saw the wild animal hanging from his hand, they were saying to one another, \"Surely this man is a murderer, whom, though brought safely out of the sea, justice has not allowed to live.\"",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "ἡ δίκη with the article as an agent can be read as personified Justice (as in eng-web-c and bsb) or as the abstract concept justice.",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "240f7f07d9bc6a283233574c6a3ed570d590bd642dc9f3da62c65e1175e99ce3",
+    "english": "So he, having shaken off the wild animal into the fire, suffered nothing harmful;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "1584790fc8664743b3c0918579ec8bc4e7ecacf4e15f02e221ea583718504062",
+    "english": "but they were expecting that he was about to swell up or to fall down suddenly dead. But while they were expecting for a long [time] and seeing nothing unusual happening to him, having changed [their minds], they were saying that he was a god.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "04390c534602e2f071b75d0ddd2d8ef5d1963e976b0b9bdbc53b140d895e1252",
+    "english": "Now in the [areas] around that place, the chief [man] of the island, by name Publius, owned fields; who, having received us, entertained [us] kindly for three days.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e1989dd81d8c92d5c09e0a4869f1ad39e1fe4c46866f081bf90e66bcb955da44",
+    "english": "And it happened [that] the father of Publius was lying [sick], held by fevers and dysentery; to whom Paul, having gone in and having prayed, having laid [his] hands on him, healed him.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8b6a15d28c9ff4b0a3a580dfe257bec4ec6d7de7c5352605de2dff7518363944",
+    "english": "And when this had happened, the rest also who had sicknesses in the island were coming and were being healed,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"the rest ... who had sicknesses\" translates masculine plural forms referring to people regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a79f36fa99b8f530f6809afce10cecf67cf5c3b57475197188d80372f2d31d20",
+    "english": "who also honored us with many honors, and when we set sail, they put [on board] the [things] for [our] needs.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7830de27b950e1a2cecf486c69dcd1db72511d30da476a64720c2b70b7a22d52",
+    "english": "Now after three months we set sail in an Alexandrian ship that had spent the winter at the island, with the figurehead of the Dioscuri.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "Dioscuri refers to the mythological twin sons of Zeus (Castor and Pollux), whose image served as the ship's sign."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "ca77b3d14ea3686fd1cea19949ddfc9a9bbb92d2aef01451acc41427d2877f9e",
+    "english": "And having put in at Syracuse, we stayed three days,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "9afceae93127c37502985f0538d4ce1f2e2dc6d307bf3ab437992fe038bec277",
+    "english": "from where, having cast off, we arrived at Rhegium. And after one day, a south [wind] having come up, on the second day we came to Puteoli,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"circled around\" (περιελθόντες); the SBLGNT text has \"having cast off\" (περιελόντες)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d7f40296d8154cd03d6a1ed7772c34dbf60e643785786719f41cd98888382847",
+    "english": "where, having found brothers, we were urged to stay with them seven days; and so we came to Rome.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"brothers\" refers to fellow believers regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "99cc150f545579e31fc726cb3314e3ab985e704dda4f0b582080f00ff40f1a8e",
+    "english": "And from there the brothers, having heard the [things] about us, came to meet us as far as the Forum of Appius and Three Taverns. When Paul saw them, he gave thanks to God and took courage.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"brothers\" refers to fellow believers regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "57e466b42cf1f47343a31a5c0d16e1757001f9684b833d523919b6e0cba029f5",
+    "english": "Now when we entered Rome, Paul was permitted to remain by himself with the soldier who was guarding him.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c adds \"the centurion delivered the prisoners to the captain of the guard\"; the SBLGNT text omits this clause and reads \"Paul was permitted\" (ἐπετράπη τῷ Παύλῳ)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d50df0f051e610a6f060cf0304e6177268f165573914fbc4d9736f8aa4d1cd2b",
+    "english": "And it happened after three days [that] he called together those who were the chief [men] of the Jews; and when they had come together, he was saying to them, \"Men, brothers, I, having done nothing contrary to the people or to the ancestral customs, was handed over as a prisoner from Jerusalem into the hands of the Romans,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"into the hands of\" means into the power or custody of."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"Paul\" (τὸν Παῦλον); the SBLGNT text has \"he\" (αὐτὸν)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "18",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8d5f659a1b3ba03c0dbec671e706621b5dad945bda643a2434a3e8920d576113",
+    "english": "who, having examined me, wanted to release [me], because no cause for death existed in me;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "19",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7e4f688876b8391cb1c4d5cb393978c1b92d6261fefe55d20b7ccf6b8965bd9d",
+    "english": "but when the Jews objected, I was compelled to appeal to Caesar, not as having anything of which to accuse my nation.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "20",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "7e6e8121d9a3fd6da8bad3d59138f340c25e103f63b36d1b736065b79ad70d60",
+    "english": "For this reason, therefore, I asked to see you and to speak with [you], for on account of the hope of Israel I am bound with this chain.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "21",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "4d675bc5bc27fffec9cef8451813d0631dac8f92d0906c2d7e0207efd3e5fce7",
+    "english": "And they said to him, \"We neither received letters about you from Judea, nor has any of the brothers who arrived reported or spoken anything evil about you.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "γράμμα translated as \"letter\" for written correspondence."
+      },
+      {
+        "kind": "generic person",
+        "text": "\"brothers\" refers to fellow Jews regardless of sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "22",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d35179d5ea51e24f980ce8022110bb58b4834b5aca0fa7182da6258c391e7fd6",
+    "english": "But we think [it] right to hear from you what you think, for concerning this faction it is known to us that everywhere it is spoken against.\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "23",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "e0b6035216d9ac55db50b41ceb73e888456d8ca40901fbea83454a9d3e6d24a4",
+    "english": "And having appointed a day for him, more [of them] came to him at [his] lodging, to whom he was explaining, solemnly testifying [about] the kingdom of God, and persuading them about Jesus, both from the Law of Moses and from the prophets, from morning until evening.",
+    "notes": [
+      {
+        "kind": "hard reading",
+        "text": "πλείονες can be read as a true comparative (\"more [of them]\") or as an elative (\"many people\", as in eng-web-c and bsb).",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "24",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "8bee5afcd0dc437359f2d03e95fd2fe7485122dec1712ff1a5d59d1c7a2dd90f",
+    "english": "And some were being persuaded by the [things] being said, but others were disbelieving,",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "25",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "5acc720e98b78fd81bfae002574b84f295c8cbbe541837d47aacad9ddccba133",
+    "english": "and being in disagreement with one another, they were departing, after Paul had said one statement: \"Well did the Holy Spirit speak through Isaiah the prophet to your fathers,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c reads \"our fathers\" (ἡμῶν); the SBLGNT text has \"your fathers\" (ὑμῶν)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "26",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "3fcffececbf2c31063dead0af24d38ae9852a24d7fb7f245155976ae4d2d9145",
+    "english": "saying, 'Go to this people and say, \"With hearing you will hear and you will certainly not understand, and seeing you will see and you will certainly not perceive;",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "27",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "d0796291edbaef1d9217e7630249c919e564cca1cf448138aeaa403c790b86a5",
+    "english": "for the heart of this people has grown thick, and with [their] ears they have heard heavily, and they have closed their eyes; lest they should see with [their] eyes, and hear with [their] ears, and understand with [their] heart, and turn, and I will heal them.\"'",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"the heart ... has grown thick\", \"heard heavily\", and \"closed their eyes\" describe spiritual dullness and unwillingness to understand."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "28",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "282ac1b84eb6f6dc269b16fdee8b592bc3de4ea3da263444192c8ee9f2b1b037",
+    "english": "Therefore let it be known to you that to the Gentiles this salvation of God has been sent; they will also listen.\"",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb omit \"this\" (τοῦτο); the SBLGNT text has \"this salvation of God\" (τοῦτο τὸ σωτήριον τοῦ θεοῦ)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "30",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "0dbea259db214466f9b7956a05e239e2815b35fa67ac2816dec20b1c1b87f7ce",
+    "english": "Now he remained two whole years in [his] own rented dwelling, and was welcoming all who came in to him,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "\"all who came in\" translates a masculine plural participle referring to people regardless of sex."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-web-c and bsb read \"Paul\" (ὁ Παῦλος); the SBLGNT text omits the name and has \"he remained\" (Ἐνέμεινεν)."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
+      "date": "2026-12-11"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "sblgnt",
+    "source_path": "data/sblgnt/xml/Acts.xml",
+    "source_book": "Ac",
+    "source_chapter": "28",
+    "source_verse": "31",
+    "source_occurrence": 1,
+    "source_revision": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+    "content_hash": "a0b5e08fe41977d364e395402a43dcd4f96924b766d384232c2931c9d9852f06",
+    "english": "proclaiming the kingdom of God and teaching the [things] about the Lord Jesus Christ with all boldness, without hindrance.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "agy (gemini-4-neon-medium), S15 P2-30; reviewed by Claude Code (claude-opus-5-5)",
       "date": "2026-12-11"
     },
     "review_status": "reviewed",
