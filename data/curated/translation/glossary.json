@@ -1057,15 +1057,23 @@
       {
         "english": "gods",
         "condition": "For other deities in the plural."
+      },
+      {
+        "english": "goddess",
+        "condition": "When the feminine article with θεός refers to a female deity (Ac 19:37)."
       }
     ],
     "reason": "Preserve the stated referent and number.",
     "source_examples": [
-      "Ro 14:17"
+      "Ro 14:17",
+      "Ac 19:37"
     ],
     "source_forms": {
       "Ro 14:17": [
         "θεου"
+      ],
+      "Ac 19:37": [
+        "θεὸν"
       ]
     }
   },
@@ -1488,13 +1496,18 @@
       {
         "english": "pledge",
         "condition": "When the context specifically concerns a commitment made."
+      },
+      {
+        "english": "assurance",
+        "condition": "In the expression πίστιν παρέχω, meaning to give proof or assurance (Ac 17:31)."
       }
     ],
     "reason": "Keep trust, fidelity and commitment distinct when the context requires it.",
     "source_examples": [
       "1Tim 5:8-12",
       "Gal 5:22",
-      "Ro 14:22"
+      "Ro 14:22",
+      "Ac 17:31"
     ],
     "source_forms": {
       "1Tim 5:8-12": [
@@ -1505,6 +1518,9 @@
       ],
       "Ro 14:22": [
         "πιστιν"
+      ],
+      "Ac 17:31": [
+        "πίστιν"
       ]
     }
   },
@@ -1972,11 +1988,17 @@
     "lemma": "γραμματεύς",
     "transliteration": "grammateus",
     "default_english": "scribe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "city clerk",
+        "condition": "When referring to the civic official of Ephesus (Ac 19:35)."
+      }
+    ],
     "reason": "Keep the historical role distinct from an ordinary writer.",
     "source_examples": [
       "Mt 5:20",
-      "Jn 8:3"
+      "Jn 8:3",
+      "Ac 19:35"
     ],
     "source_forms": {
       "Mt 5:20": [
@@ -1984,6 +2006,9 @@
       ],
       "Jn 8:3": [
         "γραμματεισ"
+      ],
+      "Ac 19:35": [
+        "γραμματεὺς"
       ]
     }
   },
@@ -2963,7 +2988,8 @@
     "reason": "Distinguish an adult man from a spouse where the text does.",
     "source_examples": [
       "Lu 19:2",
-      "1Tim 5:9"
+      "1Tim 5:9",
+      "Ac 23:30"
     ],
     "source_forms": {
       "Lu 19:2": [
@@ -2971,6 +2997,9 @@
       ],
       "1Tim 5:9": [
         "ανδροσ"
+      ],
+      "Ac 23:30": [
+        "ἄνδρα"
       ]
     }
   },
@@ -3170,13 +3199,18 @@
       {
         "english": "host",
         "condition": "For a person who gives lodging to guests (Romans 16:23)."
+      },
+      {
+        "english": "foreign",
+        "condition": "When used as an adjective describing deities or things from another land (Ac 17:18)."
       }
     ],
     "reason": "Do not assign an origin when a person is simply unknown.",
     "source_examples": [
       "Mt 25:35",
       "1Pe 4:12",
-      "Ro 16:23"
+      "Ro 16:23",
+      "Ac 17:18"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -3187,6 +3221,9 @@
       ],
       "Ro 16:23": [
         "ξένος"
+      ],
+      "Ac 17:18": [
+        "Ξένων"
       ]
     }
   },
@@ -3887,15 +3924,23 @@
       {
         "english": "sanctuary",
         "condition": "When the inner sacred building must be distinguished from the temple grounds."
+      },
+      {
+        "english": "shrine",
+        "condition": "When it names small model shrines made by craftsmen (Ac 19:24)."
       }
     ],
     "reason": "Preserve the temple image in the passage about the body.",
     "source_examples": [
-      "1Co 6:19"
+      "1Co 6:19",
+      "Ac 19:24"
     ],
     "source_forms": {
       "1Co 6:19": [
         "ναοσ"
+      ],
+      "Ac 19:24": [
+        "ναοὺς"
       ]
     }
   },
@@ -6733,14 +6778,23 @@
     "lemma": "ποιητής",
     "transliteration": "poietes",
     "default_english": "doer",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "poet",
+        "condition": "When referring to an author of poetry (Ac 17:28)."
+      }
+    ],
     "reason": "Keep the contrast with the hearer explicit.",
     "source_examples": [
-      "Jam 1:22"
+      "Jam 1:22",
+      "Ac 17:28"
     ],
     "source_forms": {
       "Jam 1:22": [
         "ποιηται"
+      ],
+      "Ac 17:28": [
+        "ποιητῶν"
       ]
     }
   },
@@ -6996,7 +7050,8 @@
     "source_examples": [
       "2Th 3:10",
       "1Tim 5:7",
-      "Ac 1:4"
+      "Ac 1:4",
+      "Ac 23:30"
     ],
     "source_forms": {
       "2Th 3:10": [
@@ -7007,6 +7062,9 @@
       ],
       "Ac 1:4": [
         "παρήγγειλεν"
+      ],
+      "Ac 23:30": [
+        "παραγγείλας"
       ]
     }
   },
@@ -7075,14 +7133,23 @@
     "lemma": "περίεργος",
     "transliteration": "periergos",
     "default_english": "meddlesome",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "magical",
+        "condition": "When the neuter plural τὰ περίεργα refers to magic practices (Ac 19:19)."
+      }
+    ],
     "reason": "Use the same word family as meddle in the related work passage.",
     "source_examples": [
-      "1Tim 5:13"
+      "1Tim 5:13",
+      "Ac 19:19"
     ],
     "source_forms": {
       "1Tim 5:13": [
         "περιεργοι"
+      ],
+      "Ac 19:19": [
+        "περίεργα"
       ]
     }
   },
@@ -9119,14 +9186,23 @@
     "lemma": "ἐξαρτίζω",
     "transliteration": "exartizo",
     "default_english": "equip",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "complete",
+        "condition": "When the object is a period of time or days being finished (Ac 21:5)."
+      }
+    ],
     "reason": "Preserve the purpose for which the person is equipped.",
     "source_examples": [
-      "2Tim 3:17"
+      "2Tim 3:17",
+      "Ac 21:5"
     ],
     "source_forms": {
       "2Tim 3:17": [
         "εξηρτισμενοσ"
+      ],
+      "Ac 21:5": [
+        "ἐξαρτίσαι"
       ]
     }
   },
@@ -11475,14 +11551,39 @@
     "lemma": "στρατηγός",
     "transliteration": "stratēgos",
     "default_english": "captain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "magistrate",
+        "condition": "When referring to the chief civil officials of a Roman colony (Ac 16:20, 16:22, 16:35, 16:36, 16:38)."
+      }
+    ],
     "reason": "The official who goes with the officers in the temple account.",
     "source_examples": [
-      "Ac 5:26"
+      "Ac 5:26",
+      "Ac 16:20",
+      "Ac 16:22",
+      "Ac 16:35",
+      "Ac 16:36",
+      "Ac 16:38"
     ],
     "source_forms": {
       "Ac 5:26": [
         "στρατηγὸς"
+      ],
+      "Ac 16:20": [
+        "στρατηγοῖς"
+      ],
+      "Ac 16:22": [
+        "στρατηγοὶ"
+      ],
+      "Ac 16:35": [
+        "στρατηγοὶ"
+      ],
+      "Ac 16:36": [
+        "στρατηγοὶ"
+      ],
+      "Ac 16:38": [
+        "στρατηγοῖς"
       ]
     }
   },
@@ -11710,12 +11811,17 @@
       {
         "english": "wood",
         "condition": "For wood as a material (Revelation 18:12)."
+      },
+      {
+        "english": "stocks",
+        "condition": "When referring to a wooden restraint device for prisoners' feet (Ac 16:24)."
       }
     ],
     "reason": "The object on which Jesus was hung in Peter's speech.",
     "source_examples": [
       "Ac 5:30",
-      "Re 18:12"
+      "Re 18:12",
+      "Ac 16:24"
     ],
     "source_forms": {
       "Ac 5:30": [
@@ -11724,6 +11830,9 @@
       "Re 18:12": [
         "ξύλον",
         "ξύλου"
+      ],
+      "Ac 16:24": [
+        "ξύλον"
       ]
     }
   },
@@ -12408,14 +12517,23 @@
     "lemma": "εὐγενής",
     "transliteration": "eugenēs",
     "default_english": "of noble birth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "noble-minded",
+        "condition": "When describing openness and nobility of character rather than social rank (Ac 17:11)."
+      }
+    ],
     "reason": "The parable uses this word to describe the man who seeks a kingdom.",
     "source_examples": [
-      "Lu 19:12"
+      "Lu 19:12",
+      "Ac 17:11"
     ],
     "source_forms": {
       "Lu 19:12": [
         "εὐγενὴς"
+      ],
+      "Ac 17:11": [
+        "εὐγενέστεροι"
       ]
     }
   },
@@ -12844,11 +12962,15 @@
     ],
     "reason": "Romans quotes the negative command about coveting.",
     "source_examples": [
-      "Ro 13:9"
+      "Ro 13:9",
+      "Ac 20:33"
     ],
     "source_forms": {
       "Ro 13:9": [
         "ἐπιθυμήσεις"
+      ],
+      "Ac 20:33": [
+        "ἐπεθύμησα"
       ]
     }
   },
@@ -13155,6 +13277,10 @@
       {
         "english": "powerful",
         "condition": "For people who have power or influence in society (1 Corinthians 1:26) or things such as weapons that have power (2 Corinthians 10:4)."
+      },
+      {
+        "english": "mighty",
+        "condition": "When describing great skill and effectiveness in the Scriptures (Ac 18:24)."
       }
     ],
     "reason": "The same term describes the able king and the strong members of the community.",
@@ -13163,7 +13289,8 @@
       "Ro 15:1",
       "Gal 4:15",
       "Ro 9:22",
-      "1Co 1:26"
+      "1Co 1:26",
+      "Ac 18:24"
     ],
     "source_forms": {
       "Lu 14:31": [
@@ -13180,6 +13307,9 @@
       ],
       "1Co 1:26": [
         "δυνατοί"
+      ],
+      "Ac 18:24": [
+        "δυνατὸς"
       ]
     }
   },
@@ -13487,13 +13617,22 @@
     "lemma": "δαιμόνιον",
     "transliteration": "daimonion",
     "default_english": "demon",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "deity",
+        "condition": "When used by non-Jewish speakers in the classical Greek sense of a divine being (Ac 17:18)."
+      }
+    ],
     "reason": "The demons' cup and table are contrasted with the Lord's.",
     "source_examples": [
-      "1Co 10:21"
+      "1Co 10:21",
+      "Ac 17:18"
     ],
     "source_forms": {
       "1Co 10:21": [
+        "δαιμονίων"
+      ],
+      "Ac 17:18": [
         "δαιμονίων"
       ]
     }
@@ -13685,6 +13824,10 @@
       {
         "english": "road",
         "condition": "When referring to a physical route or highway between places (Ac 8:26, Ac 8:36)."
+      },
+      {
+        "english": "Way",
+        "condition": "When it names the movement of the followers of Jesus (Ac 9:2, 19:9, 19:23, 22:4)."
       }
     ],
     "reason": "Paul shows a way as he moves from the gifts to speaking about love.",
@@ -14082,6 +14225,10 @@
       {
         "english": "image",
         "condition": "When it refers to a carved or molded figure of a deity (Ac 7:43)."
+      },
+      {
+        "english": "form",
+        "condition": "When referring to the wording or form of a letter (Ac 23:25)."
       }
     ],
     "reason": "The writers offer themselves as something the readers can imitate.",
@@ -14089,7 +14236,8 @@
       "2Th 3:9",
       "Heb 8:5",
       "Ro 5:14",
-      "Ac 7:43"
+      "Ac 7:43",
+      "Ac 23:25"
     ],
     "source_forms": {
       "2Th 3:9": [
@@ -14103,6 +14251,9 @@
       ],
       "Ac 7:43": [
         "τύπους"
+      ],
+      "Ac 23:25": [
+        "τύπον"
       ]
     }
   },
@@ -20429,11 +20580,15 @@
     "alternatives": [],
     "reason": "To make holy; related to ἁγιασμός (sanctification).",
     "source_examples": [
-      "2Tim 2:21"
+      "2Tim 2:21",
+      "Ac 20:32"
     ],
     "source_forms": {
       "2Tim 2:21": [
         "ἡγιασμένον"
+      ],
+      "Ac 20:32": [
+        "ἡγιασμένοις"
       ]
     }
   },
@@ -21004,11 +21159,19 @@
     "alternatives": [],
     "reason": "Keep distinct from ἀπαγγέλλω (report).",
     "source_examples": [
-      "1Jn 1:5"
+      "1Jn 1:5",
+      "Ac 20:20",
+      "Ac 20:27"
     ],
     "source_forms": {
       "1Jn 1:5": [
         "ἀναγγέλλομεν"
+      ],
+      "Ac 20:20": [
+        "ἀναγγεῖλαι"
+      ],
+      "Ac 20:27": [
+        "ἀναγγεῖλαι"
       ]
     }
   },
@@ -22949,6 +23112,10 @@
       {
         "english": "prove",
         "condition": "When demonstrating a conclusion by putting evidence together (Ac 9:22)."
+      },
+      {
+        "english": "conclude",
+        "condition": "When inferring a conclusion by putting facts together (Ac 16:10)."
       }
     ],
     "reason": "",
@@ -22956,7 +23123,8 @@
       "Col 2:2",
       "Col 2:19",
       "1Co 2:16",
-      "Ac 9:22"
+      "Ac 9:22",
+      "Ac 16:10"
     ],
     "source_forms": {
       "Col 2:2": [
@@ -22970,6 +23138,9 @@
       ],
       "Ac 9:22": [
         "συμβιβάζων"
+      ],
+      "Ac 16:10": [
+        "συμβιβάζοντες"
       ]
     }
   },
@@ -23526,7 +23697,8 @@
     "reason": "To make great in the view of others.",
     "source_examples": [
       "Php 1:20",
-      "Ac 5:13"
+      "Ac 5:13",
+      "Ac 19:17"
     ],
     "source_forms": {
       "Php 1:20": [
@@ -23534,6 +23706,9 @@
       ],
       "Ac 5:13": [
         "ἐμεγάλυνεν"
+      ],
+      "Ac 19:17": [
+        "ἐμεγαλύνετο"
       ]
     }
   },
@@ -23614,11 +23789,15 @@
     "alternatives": [],
     "reason": "Keep the image of citizenship.",
     "source_examples": [
-      "Php 1:27"
+      "Php 1:27",
+      "Ac 23:1"
     ],
     "source_forms": {
       "Php 1:27": [
         "πολιτεύεσθε"
+      ],
+      "Ac 23:1": [
+        "πεπολίτευμαι"
       ]
     }
   },
@@ -24636,14 +24815,31 @@
     "lemma": "εὐχή",
     "transliteration": "euchē",
     "default_english": "prayer",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "vow",
+        "condition": "When referring to a religious vow rather than a spoken prayer (Ac 18:18)."
+      },
+      {
+        "english": "vow",
+        "condition": "When it refers to a religious vow rather than a spoken prayer (Ac 21:23)."
+      }
+    ],
     "reason": "Keep distinct from προσευχή only in a note when needed.",
     "source_examples": [
-      "Jam 5:15"
+      "Jam 5:15",
+      "Ac 18:18",
+      "Ac 21:23"
     ],
     "source_forms": {
       "Jam 5:15": [
         "εὐχὴ"
+      ],
+      "Ac 18:18": [
+        "εὐχήν"
+      ],
+      "Ac 21:23": [
+        "εὐχὴν"
       ]
     }
   },
@@ -26209,6 +26405,10 @@
       {
         "english": "stay as a guest",
         "condition": "When used in the passive for lodging as a guest (Ac 10:6, 10:18, 10:32)."
+      },
+      {
+        "english": "strange",
+        "condition": "When the active participle describes unfamiliar or surprising things (Ac 17:20)."
       }
     ],
     "reason": "Passive: find something strange.",
@@ -26218,7 +26418,8 @@
       "Heb 13:2",
       "Ac 10:6",
       "Ac 10:18",
-      "Ac 10:32"
+      "Ac 10:32",
+      "Ac 17:20"
     ],
     "source_forms": {
       "1Pe 4:4": [
@@ -26238,6 +26439,9 @@
       ],
       "Ac 10:32": [
         "ξενίζεται"
+      ],
+      "Ac 17:20": [
+        "ξενίζοντα"
       ]
     }
   },
@@ -26378,14 +26582,23 @@
     "lemma": "κατακυριεύω",
     "transliteration": "katakyrieuō",
     "default_english": "rule over",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "overpower",
+        "condition": "When referring to physical mastery in a struggle (Ac 19:16)."
+      }
+    ],
     "reason": "With force or harshness.",
     "source_examples": [
-      "1Pe 5:3"
+      "1Pe 5:3",
+      "Ac 19:16"
     ],
     "source_forms": {
       "1Pe 5:3": [
         "κατακυριεύοντες"
+      ],
+      "Ac 19:16": [
+        "κατακυριεύσας"
       ]
     }
   },
@@ -26614,11 +26827,17 @@
     "lemma": "ἀνάθεμα",
     "transliteration": "anathema",
     "default_english": "accursed",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "curse",
+        "condition": "When used as a cognate noun with ἀνεθεματίσαμεν for a self-imposed curse (Ac 23:14)."
+      }
+    ],
     "reason": "Given over to the curse of God; a note explains it.",
     "source_examples": [
       "Gal 1:8",
-      "Gal 1:9"
+      "Gal 1:9",
+      "Ac 23:14"
     ],
     "source_forms": {
       "Gal 1:8": [
@@ -26626,6 +26845,9 @@
       ],
       "Gal 1:9": [
         "ἀνάθεμα"
+      ],
+      "Ac 23:14": [
+        "Ἀναθέματι"
       ]
     }
   },
@@ -27148,7 +27370,9 @@
     "reason": "",
     "source_examples": [
       "Gal 2:12",
-      "Heb 10:38"
+      "Heb 10:38",
+      "Ac 20:20",
+      "Ac 20:27"
     ],
     "source_forms": {
       "Gal 2:12": [
@@ -27156,6 +27380,12 @@
       ],
       "Heb 10:38": [
         "ὑποστείληται"
+      ],
+      "Ac 20:20": [
+        "ὑπεστειλάμην"
+      ],
+      "Ac 20:27": [
+        "ὑπεστειλάμην"
       ]
     }
   },
@@ -27613,7 +27843,8 @@
       "1Co 7:17",
       "1Co 9:14",
       "1Co 11:34",
-      "Ac 7:44"
+      "Ac 7:44",
+      "Ac 23:31"
     ],
     "source_forms": {
       "Gal 3:19": [
@@ -27630,6 +27861,9 @@
       ],
       "Ac 7:44": [
         "διετάξατο"
+      ],
+      "Ac 23:31": [
+        "διατεταγμένον"
       ]
     }
   },
@@ -28378,14 +28612,23 @@
     "lemma": "ἀναστατόω",
     "transliteration": "anastatoō",
     "default_english": "upset",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stir up a revolt",
+        "condition": "When it refers to inciting an armed rebellion (Ac 21:38)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gal 5:12"
+      "Gal 5:12",
+      "Ac 21:38"
     ],
     "source_forms": {
       "Gal 5:12": [
         "ἀναστατοῦντες"
+      ],
+      "Ac 21:38": [
+        "ἀναστατώσας"
       ]
     }
   },
@@ -28490,15 +28733,28 @@
     "lemma": "κατηχέω",
     "transliteration": "katēcheō",
     "default_english": "teach",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "inform",
+        "condition": "When used in the passive for receiving a report or rumor (Ac 21:21, 21:24)."
+      }
+    ],
     "reason": "To instruct by word of mouth.",
     "source_examples": [
-      "Gal 6:6"
+      "Gal 6:6",
+      "Ac 21:21",
+      "Ac 21:24"
     ],
     "source_forms": {
       "Gal 6:6": [
         "κατηχούμενος",
         "κατηχοῦντι"
+      ],
+      "Ac 21:21": [
+        "κατηχήθησαν"
+      ],
+      "Ac 21:24": [
+        "κατήχηνται"
       ]
     }
   },
@@ -30021,11 +30277,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Eph 3:4"
+      "Eph 3:4",
+      "Ac 23:34"
     ],
     "source_forms": {
       "Eph 3:4": [
         "ἀναγινώσκοντες"
+      ],
+      "Ac 23:34": [
+        "ἀναγνοὺς"
       ]
     }
   },
@@ -30355,14 +30615,26 @@
     "lemma": "ἀναλαμβάνω",
     "transliteration": "analambanō",
     "default_english": "take up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "take aboard",
+        "condition": "When taking a passenger onto a ship (Ac 20:13, 20:14)."
+      },
+      {
+        "english": "take",
+        "condition": "When it means taking a person along on a journey (Ac 23:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Eph 6:13",
       "Eph 6:16",
       "Ac 1:2",
       "Ac 1:11",
-      "Ac 1:22"
+      "Ac 1:22",
+      "Ac 20:13",
+      "Ac 20:14",
+      "Ac 23:31"
     ],
     "source_forms": {
       "Eph 6:13": [
@@ -30379,6 +30651,15 @@
       ],
       "Ac 1:22": [
         "ἀνελήμφθη"
+      ],
+      "Ac 20:13": [
+        "ἀναλαμβάνειν"
+      ],
+      "Ac 20:14": [
+        "ἀναλαβόντες"
+      ],
+      "Ac 23:31": [
+        "ἀναλαβόντες"
       ]
     }
   },
@@ -31054,11 +31335,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 2:12"
+      "Heb 2:12",
+      "Ac 16:25"
     ],
     "source_forms": {
       "Heb 2:12": [
         "ὑμνήσω"
+      ],
+      "Ac 16:25": [
+        "ὕμνουν"
       ]
     }
   },
@@ -31067,14 +31352,23 @@
     "lemma": "ἀπαλλάσσω",
     "transliteration": "apallassō",
     "default_english": "set free",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "leave",
+        "condition": "When used passively of diseases departing from someone (Ac 19:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 2:15"
+      "Heb 2:15",
+      "Ac 19:12"
     ],
     "source_forms": {
       "Heb 2:15": [
         "ἀπαλλάξῃ"
+      ],
+      "Ac 19:12": [
+        "ἀπαλλάσσεσθαι"
       ]
     }
   },
@@ -31259,7 +31553,8 @@
     "reason": "",
     "source_examples": [
       "Heb 3:8",
-      "Heb 3:13"
+      "Heb 3:13",
+      "Ac 19:9"
     ],
     "source_forms": {
       "Heb 3:8": [
@@ -31267,6 +31562,9 @@
       ],
       "Heb 3:13": [
         "σκληρυνθῇ"
+      ],
+      "Ac 19:9": [
+        "ἐσκληρύνοντο"
       ]
     }
   },
@@ -31882,14 +32180,23 @@
     "lemma": "αἴτιος",
     "transliteration": "aitios",
     "default_english": "source",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cause",
+        "condition": "When the neuter αἴτιον refers to a legal or factual reason (Ac 19:40)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 5:9"
+      "Heb 5:9",
+      "Ac 19:40"
     ],
     "source_forms": {
       "Heb 5:9": [
         "αἴτιος"
+      ],
+      "Ac 19:40": [
+        "αἰτίου"
       ]
     }
   },
@@ -32642,14 +32949,31 @@
     "lemma": "ἀσφαλής",
     "transliteration": "asphalēs",
     "default_english": "safe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "certain",
+        "condition": "When used substantivally (τὸ ἀσφαλές) for reliable factual certainty (Ac 21:34)."
+      },
+      {
+        "english": "certain",
+        "condition": "When the neuter singular refers to reliable certainty about facts or charges (Ac 22:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 6:19"
+      "Heb 6:19",
+      "Ac 21:34",
+      "Ac 22:30"
     ],
     "source_forms": {
       "Heb 6:19": [
         "ἀσφαλῆ"
+      ],
+      "Ac 21:34": [
+        "ἀσφαλὲς"
+      ],
+      "Ac 22:30": [
+        "ἀσφαλὲς"
       ]
     }
   },
@@ -33598,14 +33922,23 @@
     "lemma": "κεφάλαιον",
     "transliteration": "kephalaion",
     "default_english": "main point",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sum",
+        "condition": "When referring to a sum of money (Ac 22:28)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 8:1"
+      "Heb 8:1",
+      "Ac 22:28"
     ],
     "source_forms": {
       "Heb 8:1": [
         "Κεφάλαιον"
+      ],
+      "Ac 22:28": [
+        "κεφαλαίου"
       ]
     }
   },
@@ -33828,14 +34161,23 @@
     "lemma": "πολίτης",
     "transliteration": "politēs",
     "default_english": "fellow citizen",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "citizen",
+        "condition": "When it states a person's civic membership in a city (Ac 21:39)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 8:11"
+      "Heb 8:11",
+      "Ac 21:39"
     ],
     "source_forms": {
       "Heb 8:11": [
         "πολίτην"
+      ],
+      "Ac 21:39": [
+        "πολίτης"
       ]
     }
   },
@@ -34197,18 +34539,26 @@
       {
         "english": "dissension",
         "condition": "When referring to a dispute or division between parties (Ac 15:2)."
+      },
+      {
+        "english": "rioting",
+        "condition": "When referring to civic unrest or an unlawful uprising (Ac 19:40)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Heb 9:8",
-      "Ac 15:2"
+      "Ac 15:2",
+      "Ac 19:40"
     ],
     "source_forms": {
       "Heb 9:8": [
         "στάσιν"
       ],
       "Ac 15:2": [
+        "στάσεως"
+      ],
+      "Ac 19:40": [
         "στάσεως"
       ]
     }
@@ -34419,7 +34769,8 @@
     "reason": "",
     "source_examples": [
       "Heb 9:13",
-      "Ac 10:15"
+      "Ac 10:15",
+      "Ac 21:28"
     ],
     "source_forms": {
       "Heb 9:13": [
@@ -34427,6 +34778,9 @@
       ],
       "Ac 10:15": [
         "κοίνου"
+      ],
+      "Ac 21:28": [
+        "κεκοίνωκεν"
       ]
     }
   },
@@ -34563,12 +34917,22 @@
       {
         "english": "make clear",
         "condition": "For the active with a clause that states a fact (Hebrews 11:14)."
+      },
+      {
+        "english": "notify",
+        "condition": "When making a formal administrative request to an official (Ac 23:15)."
+      },
+      {
+        "english": "disclose",
+        "condition": "When reporting secret information to an official (Ac 23:22)."
       }
     ],
     "reason": "Passive: appear.",
     "source_examples": [
       "Heb 9:24",
-      "Heb 11:14"
+      "Heb 11:14",
+      "Ac 23:15",
+      "Ac 23:22"
     ],
     "source_forms": {
       "Heb 9:24": [
@@ -34576,6 +34940,12 @@
       ],
       "Heb 11:14": [
         "ἐμφανίζουσιν"
+      ],
+      "Ac 23:15": [
+        "ἐμφανίσατε"
+      ],
+      "Ac 23:22": [
+        "ἐνεφάνισας"
       ]
     }
   },
@@ -34882,7 +35252,8 @@
     "source_examples": [
       "Heb 10:25",
       "Ac 6:14",
-      "Ac 15:1"
+      "Ac 15:1",
+      "Ac 21:21"
     ],
     "source_forms": {
       "Heb 10:25": [
@@ -34893,6 +35264,9 @@
       ],
       "Ac 15:1": [
         "ἔθει"
+      ],
+      "Ac 21:21": [
+        "ἔθεσιν"
       ]
     }
   },
@@ -35167,14 +35541,23 @@
     "lemma": "προσδέχομαι",
     "transliteration": "prosdechomai",
     "default_english": "accept",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wait for",
+        "condition": "When waiting expectantly for a person's consent or promise (Ac 23:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 10:34"
+      "Heb 10:34",
+      "Ac 23:21"
     ],
     "source_forms": {
       "Heb 10:34": [
         "προσεδέξασθε"
+      ],
+      "Ac 23:21": [
+        "προσδεχόμενοι"
       ]
     }
   },
@@ -35293,7 +35676,9 @@
     "reason": "",
     "source_examples": [
       "Heb 10:2",
-      "1Co 13:8"
+      "1Co 13:8",
+      "Ac 20:1",
+      "Ac 20:31"
     ],
     "source_forms": {
       "Heb 10:2": [
@@ -35301,6 +35686,12 @@
       ],
       "1Co 13:8": [
         "παύσονται"
+      ],
+      "Ac 20:1": [
+        "παύσασθαι"
+      ],
+      "Ac 20:31": [
+        "ἐπαυσάμην"
       ]
     }
   },
@@ -36188,14 +36579,23 @@
     "lemma": "ψηλαφάω",
     "transliteration": "psēlaphaō",
     "default_english": "touch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "feel for",
+        "condition": "When describing groping or reaching out to find someone (Ac 17:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 12:18"
+      "Heb 12:18",
+      "Ac 17:27"
     ],
     "source_forms": {
       "Heb 12:18": [
         "ψηλαφωμένῳ"
+      ],
+      "Ac 17:27": [
+        "ψηλαφήσειαν"
       ]
     }
   },
@@ -36530,12 +36930,18 @@
       {
         "english": "army",
         "condition": "When it names soldiers drawn up for battle (Hebrews 11:34)."
+      },
+      {
+        "english": "barracks",
+        "condition": "When it refers to the Roman military quarters in Jerusalem (Ac 21:34, 21:37, 22:24, 23:10, 23:16, 23:32)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Heb 13:11",
-      "Heb 13:13"
+      "Heb 13:13",
+      "Ac 21:34",
+      "Ac 21:37"
     ],
     "source_forms": {
       "Heb 13:11": [
@@ -36543,6 +36949,12 @@
       ],
       "Heb 13:13": [
         "παρεμβολῆς"
+      ],
+      "Ac 21:34": [
+        "παρεμβολήν"
+      ],
+      "Ac 21:37": [
+        "παρεμβολὴν"
       ]
     }
   },
@@ -38484,11 +38896,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Re 8:7"
+      "Re 8:7",
+      "Ac 19:19"
     ],
     "source_forms": {
       "Re 8:7": [
         "κατεκάη"
+      ],
+      "Ac 19:19": [
+        "κατέκαιον"
       ]
     }
   },
@@ -39737,13 +40153,19 @@
     "lemma": "χάραγμα",
     "transliteration": "charagma",
     "default_english": "mark",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "carved image",
+        "condition": "When referring to an image sculpted in metal or stone (Ac 17:29)."
+      }
+    ],
     "reason": "A mark that is cut or stamped.",
     "source_examples": [
       "Re 13:16",
       "Re 13:17",
       "Re 14:9",
-      "Re 14:11"
+      "Re 14:11",
+      "Ac 17:29"
     ],
     "source_forms": {
       "Re 13:16": [
@@ -39757,6 +40179,9 @@
       ],
       "Re 14:11": [
         "χάραγμα"
+      ],
+      "Ac 17:29": [
+        "χαράγματι"
       ]
     }
   },
@@ -41001,13 +41426,22 @@
     "lemma": "κτῆνος",
     "transliteration": "ktēnos",
     "default_english": "cattle",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pack animal",
+        "condition": "When referring to animals used for riding or transport (Ac 23:24)."
+      }
+    ],
     "reason": "Domestic animals.",
     "source_examples": [
-      "Re 18:13"
+      "Re 18:13",
+      "Ac 23:24"
     ],
     "source_forms": {
       "Re 18:13": [
+        "κτήνη"
+      ],
+      "Ac 23:24": [
         "κτήνη"
       ]
     }
@@ -42237,6 +42671,10 @@
       {
         "english": "family",
         "condition": "When it refers to a person's immediate relatives or household (Ac 7:13)."
+      },
+      {
+        "english": "birth",
+        "condition": "In the dative phrase τῷ γένει, indicating geographic origin by birth (Ac 18:2, Ac 18:24)."
       }
     ],
     "reason": "",
@@ -42248,7 +42686,9 @@
       "2Co 11:26",
       "Ac 4:36",
       "Ac 4:6",
-      "Ac 7:13"
+      "Ac 7:13",
+      "Ac 18:2",
+      "Ac 18:24"
     ],
     "source_forms": {
       "Re 22:16": [
@@ -42274,6 +42714,12 @@
       ],
       "Ac 7:13": [
         "γένος"
+      ],
+      "Ac 18:2": [
+        "γένει"
+      ],
+      "Ac 18:24": [
+        "γένει"
       ]
     }
   },
@@ -45718,11 +46164,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ro 15:24"
+      "Ro 15:24",
+      "Ac 20:38"
     ],
     "source_forms": {
       "Ro 15:24": [
         "προπεμφθῆναι"
+      ],
+      "Ac 20:38": [
+        "προέπεμπον"
       ]
     }
   },
@@ -46346,13 +46796,26 @@
     "lemma": "θέατρον",
     "transliteration": "theatron",
     "default_english": "spectacle",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "theater",
+        "condition": "When referring to the physical assembly venue (Ac 19:29, Ac 19:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Co 4:9"
+      "1Co 4:9",
+      "Ac 19:29",
+      "Ac 19:31"
     ],
     "source_forms": {
       "1Co 4:9": [
+        "θέατρον"
+      ],
+      "Ac 19:29": [
+        "θέατρον"
+      ],
+      "Ac 19:31": [
         "θέατρον"
       ]
     }
@@ -46788,14 +47251,23 @@
     "lemma": "ἀπολούω",
     "transliteration": "apolouō",
     "default_english": "wash",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wash away",
+        "condition": "When the object is sins being removed (Ac 22:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Co 6:11"
+      "1Co 6:11",
+      "Ac 22:16"
     ],
     "source_forms": {
       "1Co 6:11": [
         "ἀπελούσασθε"
+      ],
+      "Ac 22:16": [
+        "ἀπόλουσαι"
       ]
     }
   },
@@ -47573,14 +48045,23 @@
     "lemma": "ἔννομος",
     "transliteration": "ennomos",
     "default_english": "under law",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lawful",
+        "condition": "When modifying a legally constituted civic assembly (Ac 19:39)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Co 9:21"
+      "1Co 9:21",
+      "Ac 19:39"
     ],
     "source_forms": {
       "1Co 9:21": [
         "ἔννομος"
+      ],
+      "Ac 19:39": [
+        "ἐννόμῳ"
       ]
     }
   },
@@ -47841,11 +48322,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "1Co 10:13"
+      "1Co 10:13",
+      "Ac 23:32"
     ],
     "source_forms": {
       "1Co 10:13": [
         "ἐάσει"
+      ],
+      "Ac 23:32": [
+        "ἐάσαντες"
       ]
     }
   },
@@ -47951,7 +48436,8 @@
     "reason": "",
     "source_examples": [
       "1Co 11:5",
-      "1Co 11:6"
+      "1Co 11:6",
+      "Ac 21:24"
     ],
     "source_forms": {
       "1Co 11:5": [
@@ -47959,6 +48445,9 @@
       ],
       "1Co 11:6": [
         "ξυρᾶσθαι"
+      ],
+      "Ac 21:24": [
+        "ξυρήσονται"
       ]
     }
   },
@@ -48793,6 +49282,14 @@
       {
         "english": "many",
         "condition": "When describing a considerable number of people (Ac 14:21)."
+      },
+      {
+        "english": "security",
+        "condition": "In the legal expression τὸ ἱκανὸν λαβεῖν, meaning taking bail or security (Ac 17:9)."
+      },
+      {
+        "english": "bright",
+        "condition": "When modifying φῶς (\"light\") to indicate great intensity (Ac 22:6)."
       }
     ],
     "reason": "",
@@ -48807,7 +49304,9 @@
       "Ac 11:24",
       "Ac 11:26",
       "Ac 12:12",
-      "Ac 14:21"
+      "Ac 14:21",
+      "Ac 17:9",
+      "Ac 22:6"
     ],
     "source_forms": {
       "1Co 15:9": [
@@ -48842,6 +49341,12 @@
       ],
       "Ac 14:21": [
         "ἱκανοὺς"
+      ],
+      "Ac 17:9": [
+        "ἱκανὸν"
+      ],
+      "Ac 22:6": [
+        "ἱκανὸν"
       ]
     }
   },
@@ -50603,14 +51108,23 @@
     "lemma": "πράσσω",
     "transliteration": "prassō",
     "default_english": "do",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "act",
+        "condition": "When used without a direct object with an adverbial phrase (Ac 17:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Co 5:10"
+      "2Co 5:10",
+      "Ac 17:7"
     ],
     "source_forms": {
       "2Co 5:10": [
         "ἔπραξεν"
+      ],
+      "Ac 17:7": [
+        "πράσσουσι"
       ]
     }
   },
@@ -50672,15 +51186,23 @@
       {
         "english": "control",
         "condition": "When describing a constraining inner force such as love (2 Corinthians 5:14)."
+      },
+      {
+        "english": "be occupied with",
+        "condition": "In the passive with τῷ λόγῳ, describing complete devotion to proclaiming the word (Ac 18:5)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "2Co 5:14"
+      "2Co 5:14",
+      "Ac 18:5"
     ],
     "source_forms": {
       "2Co 5:14": [
         "συνέχει"
+      ],
+      "Ac 18:5": [
+        "συνείχετο"
       ]
     }
   },
@@ -50962,14 +51484,23 @@
     "lemma": "μερίς",
     "transliteration": "meris",
     "default_english": "share",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "district",
+        "condition": "When referring to a geographical or administrative division of a region (Ac 16:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Co 6:15"
+      "2Co 6:15",
+      "Ac 16:12"
     ],
     "source_forms": {
       "2Co 6:15": [
         "μερὶς"
+      ],
+      "Ac 16:12": [
+        "μερίδος"
       ]
     }
   },
@@ -51706,13 +52237,18 @@
       {
         "english": "take down",
         "condition": "When a body is taken down from a cross or tree (Acts 13:29)."
+      },
+      {
+        "english": "bring down",
+        "condition": "When used passively with a genitive of separation for losing majesty or status (Ac 19:27)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Co 10:4",
       "Ac 13:19",
-      "Ac 13:29"
+      "Ac 13:29",
+      "Ac 19:27"
     ],
     "source_forms": {
       "2Co 10:4": [
@@ -51723,6 +52259,9 @@
       ],
       "Ac 13:29": [
         "καθελόντες"
+      ],
+      "Ac 19:27": [
+        "καθαιρεῖσθαι"
       ]
     }
   },
@@ -52490,11 +53029,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "2Co 12:19"
+      "2Co 12:19",
+      "Ac 19:33"
     ],
     "source_forms": {
       "2Co 12:19": [
         "ἀπολογούμεθα"
+      ],
+      "Ac 19:33": [
+        "ἀπολογεῖσθαι"
       ]
     }
   },
@@ -53209,14 +53752,23 @@
     "lemma": "πνοή",
     "transliteration": "pnoē",
     "default_english": "wind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "breath",
+        "condition": "When referring to the breath of life given to living beings (Ac 17:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 2:2"
+      "Ac 2:2",
+      "Ac 17:25"
     ],
     "source_forms": {
       "Ac 2:2": [
         "πνοῆς"
+      ],
+      "Ac 17:25": [
+        "πνοὴν"
       ]
     }
   },
@@ -53318,14 +53870,23 @@
     "lemma": "συγχέω",
     "transliteration": "syncheō",
     "default_english": "confuse",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "throw into confusion",
+        "condition": "When describing causing a disorderly uproar in a crowd (Ac 21:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 2:6"
+      "Ac 2:6",
+      "Ac 21:27"
     ],
     "source_forms": {
       "Ac 2:6": [
         "συνεχύθη"
+      ],
+      "Ac 21:27": [
+        "συνέχεον"
       ]
     }
   },
@@ -53607,7 +54168,9 @@
     "source_examples": [
       "Ac 2:23",
       "Ac 10:42",
-      "Ac 11:29"
+      "Ac 11:29",
+      "Ac 17:26",
+      "Ac 17:31"
     ],
     "source_forms": {
       "Ac 2:23": [
@@ -53618,6 +54181,12 @@
       ],
       "Ac 11:29": [
         "ὥρισαν"
+      ],
+      "Ac 17:26": [
+        "ὁρίσας"
+      ],
+      "Ac 17:31": [
+        "ὥρισεν"
       ]
     }
   },
@@ -53783,12 +54352,17 @@
       {
         "english": "seat",
         "condition": "When used transitively for placing someone on a throne (Ac 2:30)."
+      },
+      {
+        "english": "stay",
+        "condition": "When used with a duration of time to denote remaining in a place (Ac 18:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ac 2:3",
-      "Ac 2:30"
+      "Ac 2:30",
+      "Ac 18:11"
     ],
     "source_forms": {
       "Ac 2:3": [
@@ -53796,6 +54370,9 @@
       ],
       "Ac 2:30": [
         "καθίσαι"
+      ],
+      "Ac 18:11": [
+        "ἐκάθισεν"
       ]
     }
   },
@@ -53804,13 +54381,22 @@
     "lemma": "ἀσφαλῶς",
     "transliteration": "asphalōs",
     "default_english": "with certainty",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "securely",
+        "condition": "When describing guarding prisoners safely (Ac 16:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 2:36"
+      "Ac 2:36",
+      "Ac 16:23"
     ],
     "source_forms": {
       "Ac 2:36": [
+        "ἀσφαλῶς"
+      ],
+      "Ac 16:23": [
         "ἀσφαλῶς"
       ]
     }
@@ -53930,7 +54516,8 @@
     "reason": "",
     "source_examples": [
       "Ac 3:7",
-      "Ac 3:16"
+      "Ac 3:16",
+      "Ac 16:5"
     ],
     "source_forms": {
       "Ac 3:7": [
@@ -53938,6 +54525,9 @@
       ],
       "Ac 3:16": [
         "ἐστερέωσεν"
+      ],
+      "Ac 16:5": [
+        "ἐστερεοῦντο"
       ]
     }
   },
@@ -54019,6 +54609,10 @@
       {
         "english": "servant",
         "condition": "When it refers to a servant, including God's servant (Ac 4:27, 4:30)."
+      },
+      {
+        "english": "boy",
+        "condition": "When referring to a youth or young man (Ac 20:12)."
       }
     ],
     "reason": "",
@@ -54027,7 +54621,8 @@
       "Ac 3:26",
       "Ac 4:25",
       "Ac 4:27",
-      "Ac 4:30"
+      "Ac 4:30",
+      "Ac 20:12"
     ],
     "source_forms": {
       "Ac 3:13": [
@@ -54044,6 +54639,9 @@
       ],
       "Ac 4:30": [
         "παιδός"
+      ],
+      "Ac 20:12": [
+        "παῖδα"
       ]
     }
   },
@@ -54297,6 +54895,18 @@
       {
         "english": "come",
         "condition": "In the idiom ἐν ἑαυτῷ γενόμενος, meaning to come to oneself or regain awareness (Ac 12:11)."
+      },
+      {
+        "english": "be",
+        "condition": "When referring to arriving at a place, conducting oneself, or an event existing (Ac 20:16, 20:18, 20:37)."
+      },
+      {
+        "english": "arrive",
+        "condition": "When used with εἰς or ἐπί to mean reaching or arriving at a place (Ac 21:17, 21:35)."
+      },
+      {
+        "english": "arise",
+        "condition": "When a dispute or outcry breaks out (Ac 23:7, 23:9, 23:10)."
       }
     ],
     "reason": "",
@@ -54307,7 +54917,15 @@
       "Ac 10:13",
       "Ac 12:5",
       "Ac 12:11",
-      "Ac 15:39"
+      "Ac 15:39",
+      "Ac 20:16",
+      "Ac 20:18",
+      "Ac 20:37",
+      "Ac 21:17",
+      "Ac 21:35",
+      "Ac 23:7",
+      "Ac 23:9",
+      "Ac 23:10"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -54330,6 +54948,30 @@
       ],
       "Ac 15:39": [
         "ἐγένετο"
+      ],
+      "Ac 20:16": [
+        "γενέσθαι"
+      ],
+      "Ac 20:18": [
+        "ἐγενόμην"
+      ],
+      "Ac 20:37": [
+        "ἐγένετο"
+      ],
+      "Ac 21:17": [
+        "Γενομένων"
+      ],
+      "Ac 21:35": [
+        "ἐγένετο"
+      ],
+      "Ac 23:7": [
+        "ἐγένετο"
+      ],
+      "Ac 23:9": [
+        "ἐγένετο"
+      ],
+      "Ac 23:10": [
+        "γινομένης"
       ]
     }
   },
@@ -54410,18 +55052,34 @@
       {
         "english": "call",
         "condition": "When taking a double accusative to mean naming or labeling someone (Ac 10:28)."
+      },
+      {
+        "english": "tell",
+        "condition": "In the direct imperative Λέγε μοι (\"Tell me\") (Ac 22:27)."
+      },
+      {
+        "english": "speak",
+        "condition": "When it is used without an object for stating an accusation or case before a judge (Ac 23:30)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ac 4:32",
-      "Ac 10:28"
+      "Ac 10:28",
+      "Ac 22:27",
+      "Ac 23:30"
     ],
     "source_forms": {
       "Ac 4:32": [
         "ἔλεγεν"
       ],
       "Ac 10:28": [
+        "λέγειν"
+      ],
+      "Ac 22:27": [
+        "Λέγε"
+      ],
+      "Ac 23:30": [
         "λέγειν"
       ]
     }
@@ -54615,14 +55273,31 @@
     "lemma": "ἔχω",
     "transliteration": "echō",
     "default_english": "have",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be",
+        "condition": "When used intransitively with an adverb such as οὕτως to express a state or condition (Ac 17:11)."
+      },
+      {
+        "english": "be ready",
+        "condition": "In the idiom ἑτοίμως ἔχω meaning to be ready (Ac 21:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 4:35"
+      "Ac 4:35",
+      "Ac 17:11",
+      "Ac 21:13"
     ],
     "source_forms": {
       "Ac 4:35": [
         "εἶχεν"
+      ],
+      "Ac 17:11": [
+        "ἔχοι"
+      ],
+      "Ac 21:13": [
+        "ἔχω"
       ]
     }
   },
@@ -55740,11 +56415,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 9:3"
+      "Ac 9:3",
+      "Ac 22:6"
     ],
     "source_forms": {
       "Ac 9:3": [
         "περιήστραψεν"
+      ],
+      "Ac 22:6": [
+        "περιαστράψαι"
       ]
     }
   },
@@ -55858,14 +56537,23 @@
     "lemma": "συγχύννω",
     "transliteration": "synchynnō",
     "default_english": "confound",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "throw into confusion",
+        "condition": "When used passively for a city or crowd in uproar (Ac 21:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 9:22"
+      "Ac 9:22",
+      "Ac 21:31"
     ],
     "source_forms": {
       "Ac 9:22": [
         "συνέχυννεν"
+      ],
+      "Ac 21:31": [
+        "συγχύννεται"
       ]
     }
   },
@@ -55936,7 +56624,9 @@
       "Ac 9:27",
       "Ac 9:28",
       "Ac 13:46",
-      "Ac 14:3"
+      "Ac 14:3",
+      "Ac 18:26",
+      "Ac 19:8"
     ],
     "source_forms": {
       "Ac 9:27": [
@@ -55950,6 +56640,12 @@
       ],
       "Ac 14:3": [
         "παρρησιαζόμενοι"
+      ],
+      "Ac 18:26": [
+        "παρρησιάζεσθαι"
+      ],
+      "Ac 19:8": [
+        "ἐπαρρησιάζετο"
       ]
     },
     "status": "draft"
@@ -56973,7 +57669,8 @@
     "reason": "",
     "source_examples": [
       "Ac 13:8",
-      "Ac 13:10"
+      "Ac 13:10",
+      "Ac 20:30"
     ],
     "source_forms": {
       "Ac 13:8": [
@@ -56981,6 +57678,9 @@
       ],
       "Ac 13:10": [
         "διαστρέφων"
+      ],
+      "Ac 20:30": [
+        "διεστραμμένα"
       ]
     }
   },
@@ -57242,7 +57942,8 @@
     "reason": "",
     "source_examples": [
       "Ac 13:43",
-      "Ac 13:50"
+      "Ac 13:50",
+      "Ac 19:27"
     ],
     "source_forms": {
       "Ac 13:43": [
@@ -57250,6 +57951,9 @@
       ],
       "Ac 13:50": [
         "σεβομένας"
+      ],
+      "Ac 19:27": [
+        "σέβεται"
       ]
     }
   },
@@ -57274,7 +57978,12 @@
     "lemma": "ἐκτινάσσω",
     "transliteration": "ektinassō",
     "default_english": "shake off",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shake out",
+        "condition": "When the object is garments (Ac 18:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 13:51"
@@ -57311,7 +58020,8 @@
     "source_examples": [
       "Ac 14:3",
       "Ac 14:28",
-      "Ac 15:35"
+      "Ac 15:35",
+      "Ac 20:6"
     ],
     "source_forms": {
       "Ac 14:3": [
@@ -57322,6 +58032,9 @@
       ],
       "Ac 15:35": [
         "διέτριβον"
+      ],
+      "Ac 20:6": [
+        "διετρίψαμεν"
       ]
     }
   },
@@ -57581,11 +58294,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 14:23"
+      "Ac 14:23",
+      "Ac 20:32"
     ],
     "source_forms": {
       "Ac 14:23": [
         "παρέθεντο"
+      ],
+      "Ac 20:32": [
+        "παρατίθεμαι"
       ]
     }
   },
@@ -57862,11 +58579,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 15:39"
+      "Ac 15:39",
+      "Ac 20:6"
     ],
     "source_forms": {
       "Ac 15:39": [
         "ἐκπλεῦσαι"
+      ],
+      "Ac 20:6": [
+        "ἐξεπλεύσαμεν"
       ]
     }
   },
@@ -57899,6 +58620,2576 @@
     "source_forms": {
       "Ac 15:41": [
         "διήρχετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐθυδρομέω",
+    "transliteration": "euthydromeō",
+    "default_english": "sail straight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:11",
+      "Ac 21:1"
+    ],
+    "source_forms": {
+      "Ac 16:11": [
+        "εὐθυδρομήσαμεν"
+      ],
+      "Ac 21:1": [
+        "εὐθυδρομήσαντες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κολωνία",
+    "transliteration": "kolōnia",
+    "default_english": "colony",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:12"
+    ],
+    "source_forms": {
+      "Ac 16:12": [
+        "κολωνία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορφυρόπωλις",
+    "transliteration": "porphyropōlis",
+    "default_english": "seller of purple",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:14"
+    ],
+    "source_forms": {
+      "Ac 16:14": [
+        "πορφυρόπωλις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραβιάζομαι",
+    "transliteration": "parabiazomai",
+    "default_english": "prevail upon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:15"
+    ],
+    "source_forms": {
+      "Ac 16:15": [
+        "παρεβιάσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐργασία",
+    "transliteration": "ergasia",
+    "default_english": "work",
+    "alternatives": [
+      {
+        "english": "profit",
+        "condition": "When referring to financial gain earned from an activity (Ac 16:16, 16:19)."
+      },
+      {
+        "english": "business",
+        "condition": "When it names the trade or income of craftsmen (Ac 19:24, 19:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:16",
+      "Ac 16:19",
+      "Ac 19:24",
+      "Ac 19:25"
+    ],
+    "source_forms": {
+      "Ac 16:16": [
+        "ἐργασίαν"
+      ],
+      "Ac 16:19": [
+        "ἐργασίας"
+      ],
+      "Ac 19:24": [
+        "ἐργασίαν"
+      ],
+      "Ac 19:25": [
+        "ἐργασίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαντεύομαι",
+    "transliteration": "manteuomai",
+    "default_english": "practice divination",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:16"
+    ],
+    "source_forms": {
+      "Ac 16:16": [
+        "μαντευομένη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαπονέομαι",
+    "transliteration": "diaponeomai",
+    "default_english": "be greatly annoyed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:18"
+    ],
+    "source_forms": {
+      "Ac 16:18": [
+        "διαπονηθεὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγορά",
+    "transliteration": "agora",
+    "default_english": "marketplace",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:19"
+    ],
+    "source_forms": {
+      "Ac 16:19": [
+        "ἀγορὰν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκταράσσω",
+    "transliteration": "ektarassō",
+    "default_english": "throw into confusion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:20"
+    ],
+    "source_forms": {
+      "Ac 16:20": [
+        "ἐκταράσσουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεσμοφύλαξ",
+    "transliteration": "desmophylax",
+    "default_english": "jailer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:23",
+      "Ac 16:27",
+      "Ac 16:36"
+    ],
+    "source_forms": {
+      "Ac 16:23": [
+        "δεσμοφύλακι"
+      ],
+      "Ac 16:27": [
+        "δεσμοφύλαξ"
+      ],
+      "Ac 16:36": [
+        "δεσμοφύλαξ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσφαλίζω",
+    "transliteration": "asphalizō",
+    "default_english": "secure",
+    "alternatives": [
+      {
+        "english": "fasten",
+        "condition": "When securing a prisoner's feet in stocks (Ac 16:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:24"
+    ],
+    "source_forms": {
+      "Ac 16:24": [
+        "ἠσφαλίσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεσονύκτιον",
+    "transliteration": "mesonuktion",
+    "default_english": "midnight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:25",
+      "Ac 20:7"
+    ],
+    "source_forms": {
+      "Ac 16:25": [
+        "μεσονύκτιον"
+      ],
+      "Ac 20:7": [
+        "μεσονυκτίου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεσμός",
+    "transliteration": "desmos",
+    "default_english": "bond",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:26",
+      "Ac 20:23"
+    ],
+    "source_forms": {
+      "Ac 16:26": [
+        "δεσμὰ"
+      ],
+      "Ac 20:23": [
+        "δεσμὰ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πανοικεί",
+    "transliteration": "panoikei",
+    "default_english": "with his whole household",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:34"
+    ],
+    "source_forms": {
+      "Ac 16:34": [
+        "πανοικεὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥαβδοῦχος",
+    "transliteration": "rhabdouchos",
+    "default_english": "officer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:35",
+      "Ac 16:38"
+    ],
+    "source_forms": {
+      "Ac 16:35": [
+        "ῥαβδούχους"
+      ],
+      "Ac 16:38": [
+        "ῥαβδοῦχοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκατάκριτος",
+    "transliteration": "akatakritos",
+    "default_english": "uncondemned",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 16:37",
+      "Ac 22:25"
+    ],
+    "source_forms": {
+      "Ac 16:37": [
+        "ἀκατακρίτους"
+      ],
+      "Ac 22:25": [
+        "ἀκατάκριτον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαλέγομαι",
+    "transliteration": "dialegomai",
+    "default_english": "reason",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:2",
+      "Ac 17:17",
+      "Ac 18:4",
+      "Ac 18:19",
+      "Ac 19:8",
+      "Ac 19:9",
+      "Ac 20:7",
+      "Ac 20:9"
+    ],
+    "source_forms": {
+      "Ac 17:2": [
+        "διελέξατο"
+      ],
+      "Ac 17:17": [
+        "διελέγετο"
+      ],
+      "Ac 18:4": [
+        "διελέγετο"
+      ],
+      "Ac 18:19": [
+        "διελέξατο"
+      ],
+      "Ac 19:8": [
+        "διαλεγόμενος"
+      ],
+      "Ac 19:9": [
+        "διαλεγόμενος"
+      ],
+      "Ac 20:7": [
+        "διελέγετο"
+      ],
+      "Ac 20:9": [
+        "διαλεγομένου"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολιτάρχης",
+    "transliteration": "politarchēs",
+    "default_english": "city official",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:6",
+      "Ac 17:8"
+    ],
+    "source_forms": {
+      "Ac 17:6": [
+        "πολιτάρχας"
+      ],
+      "Ac 17:8": [
+        "πολιτάρχας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θορυβέω",
+    "transliteration": "thorybeō",
+    "default_english": "cause an uproar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:5",
+      "Ac 20:10"
+    ],
+    "source_forms": {
+      "Ac 17:5": [
+        "ἐθορύβουν"
+      ],
+      "Ac 20:10": [
+        "θορυβεῖσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀχλοποιέω",
+    "transliteration": "ochlopoieō",
+    "default_english": "form a crowd",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:5"
+    ],
+    "source_forms": {
+      "Ac 17:5": [
+        "ὀχλοποιήσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παροξύνω",
+    "transliteration": "paroxynō",
+    "default_english": "provoke",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:16"
+    ],
+    "source_forms": {
+      "Ac 17:16": [
+        "παρωξύνετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατείδωλος",
+    "transliteration": "kateidōlos",
+    "default_english": "full of idols",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:16"
+    ],
+    "source_forms": {
+      "Ac 17:16": [
+        "κατείδωλον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλόσοφος",
+    "transliteration": "philosophos",
+    "default_english": "philosopher",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:18"
+    ],
+    "source_forms": {
+      "Ac 17:18": [
+        "φιλοσόφων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπερμολόγος",
+    "transliteration": "spermologos",
+    "default_english": "seed-picker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:18"
+    ],
+    "source_forms": {
+      "Ac 17:18": [
+        "σπερμολόγος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεισιδαίμων",
+    "transliteration": "deisidaimōn",
+    "default_english": "religious",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:22"
+    ],
+    "source_forms": {
+      "Ac 17:22": [
+        "δεισιδαιμονεστέρους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σέβασμα",
+    "transliteration": "sebasma",
+    "default_english": "object of worship",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:23"
+    ],
+    "source_forms": {
+      "Ac 17:23": [
+        "σεβάσματα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βωμός",
+    "transliteration": "bōmos",
+    "default_english": "altar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:23"
+    ],
+    "source_forms": {
+      "Ac 17:23": [
+        "βωμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄγνωστος",
+    "transliteration": "agnōstos",
+    "default_english": "unknown",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:23"
+    ],
+    "source_forms": {
+      "Ac 17:23": [
+        "Ἀγνώστῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁροθεσία",
+    "transliteration": "horothesia",
+    "default_english": "boundary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:26"
+    ],
+    "source_forms": {
+      "Ac 17:26": [
+        "ὁροθεσίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατοικία",
+    "transliteration": "katoikia",
+    "default_english": "habitation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:26"
+    ],
+    "source_forms": {
+      "Ac 17:26": [
+        "κατοικίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεῖος",
+    "transliteration": "theios",
+    "default_english": "divine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:29"
+    ],
+    "source_forms": {
+      "Ac 17:29": [
+        "θεῖον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπεροράω",
+    "transliteration": "hyperoraō",
+    "default_english": "overlook",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:30"
+    ],
+    "source_forms": {
+      "Ac 17:30": [
+        "ὑπεριδὼν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χλευάζω",
+    "transliteration": "chleuazō",
+    "default_english": "mock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 17:32"
+    ],
+    "source_forms": {
+      "Ac 17:32": [
+        "ἐχλεύαζον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκηνοποιός",
+    "transliteration": "skēnopoios",
+    "default_english": "tentmaker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:3"
+    ],
+    "source_forms": {
+      "Ac 18:3": [
+        "σκηνοποιοὶ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμότεχνος",
+    "transliteration": "homotechnos",
+    "default_english": "of the same craft",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:3"
+    ],
+    "source_forms": {
+      "Ac 18:3": [
+        "ὁμότεχνον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνομορέω",
+    "transliteration": "synomoreō",
+    "default_english": "be next door to",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:7"
+    ],
+    "source_forms": {
+      "Ac 18:7": [
+        "συνομοροῦσα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατεφίστημι",
+    "transliteration": "katephistēmi",
+    "default_english": "rise up against",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:12"
+    ],
+    "source_forms": {
+      "Ac 18:12": [
+        "κατεπέστησαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναπείθω",
+    "transliteration": "anapeithō",
+    "default_english": "persuade",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:13"
+    ],
+    "source_forms": {
+      "Ac 18:13": [
+        "ἀναπείθει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥᾳδιούργημα",
+    "transliteration": "rhadiourgēma",
+    "default_english": "crime",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:14"
+    ],
+    "source_forms": {
+      "Ac 18:14": [
+        "ῥᾳδιούργημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λόγιος",
+    "transliteration": "logios",
+    "default_english": "eloquent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:24"
+    ],
+    "source_forms": {
+      "Ac 18:24": [
+        "λόγιος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτίθημι",
+    "transliteration": "ektithemi",
+    "default_english": "explain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:26"
+    ],
+    "source_forms": {
+      "Ac 18:26": [
+        "ἐξέθεντο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διακατελέγχομαι",
+    "transliteration": "diakatelengchomai",
+    "default_english": "refute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 18:28"
+    ],
+    "source_forms": {
+      "Ac 18:28": [
+        "διακατηλέγχετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σχολή",
+    "transliteration": "schole",
+    "default_english": "school",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:9"
+    ],
+    "source_forms": {
+      "Ac 19:9": [
+        "σχολῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξορκιστής",
+    "transliteration": "exorkistes",
+    "default_english": "exorcist",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:13"
+    ],
+    "source_forms": {
+      "Ac 19:13": [
+        "ἐξορκιστῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁρκίζω",
+    "transliteration": "horkizo",
+    "default_english": "adjure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:13"
+    ],
+    "source_forms": {
+      "Ac 19:13": [
+        "Ὁρκίζω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἰσχύω",
+    "transliteration": "ischyo",
+    "default_english": "prevail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:16",
+      "Ac 19:20"
+    ],
+    "source_forms": {
+      "Ac 19:16": [
+        "ἴσχυσεν"
+      ],
+      "Ac 19:20": [
+        "ἴσχυεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀργυροκόπος",
+    "transliteration": "argyrokopos",
+    "default_english": "silversmith",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:24"
+    ],
+    "source_forms": {
+      "Ac 19:24": [
+        "ἀργυροκόπος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐπορία",
+    "transliteration": "euporia",
+    "default_english": "prosperity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:25"
+    ],
+    "source_forms": {
+      "Ac 19:25": [
+        "εὐπορία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπελεγμός",
+    "transliteration": "apelegmos",
+    "default_english": "disrepute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:27"
+    ],
+    "source_forms": {
+      "Ac 19:27": [
+        "ἀπελεγμὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεά",
+    "transliteration": "thea",
+    "default_english": "goddess",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:27"
+    ],
+    "source_forms": {
+      "Ac 19:27": [
+        "θεᾶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σύγχυσις",
+    "transliteration": "synchysis",
+    "default_english": "confusion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:29"
+    ],
+    "source_forms": {
+      "Ac 19:29": [
+        "συγχύσεως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταστέλλω",
+    "transliteration": "katastello",
+    "default_english": "quiet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:35",
+      "Ac 19:36"
+    ],
+    "source_forms": {
+      "Ac 19:35": [
+        "καταστείλας"
+      ],
+      "Ac 19:36": [
+        "κατεσταλμένους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νεωκόρος",
+    "transliteration": "neokoros",
+    "default_english": "temple keeper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:35"
+    ],
+    "source_forms": {
+      "Ac 19:35": [
+        "νεωκόρον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διοπετής",
+    "transliteration": "diopetes",
+    "default_english": "fallen from the sky",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:35"
+    ],
+    "source_forms": {
+      "Ac 19:35": [
+        "διοπετοῦς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱερόσυλος",
+    "transliteration": "hierosylos",
+    "default_english": "temple robber",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:37"
+    ],
+    "source_forms": {
+      "Ac 19:37": [
+        "ἱεροσύλους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγοραῖος",
+    "transliteration": "agoraios",
+    "default_english": "court",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:38"
+    ],
+    "source_forms": {
+      "Ac 19:38": [
+        "ἀγοραῖοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συστροφή",
+    "transliteration": "systrophe",
+    "default_english": "disorderly gathering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 19:40",
+      "Ac 23:12"
+    ],
+    "source_forms": {
+      "Ac 19:40": [
+        "συστροφῆς"
+      ],
+      "Ac 23:12": [
+        "συστροφὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θόρυβος",
+    "transliteration": "thorybos",
+    "default_english": "uproar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:1",
+      "Ac 21:34"
+    ],
+    "source_forms": {
+      "Ac 20:1": [
+        "θόρυβον"
+      ],
+      "Ac 21:34": [
+        "θόρυβον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάγω",
+    "transliteration": "anagō",
+    "default_english": "set sail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:3",
+      "Ac 20:13"
+    ],
+    "source_forms": {
+      "Ac 20:3": [
+        "ἀνάγεσθαι"
+      ],
+      "Ac 20:13": [
+        "ἀνήχθημεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνέπομαι",
+    "transliteration": "synepomai",
+    "default_english": "accompany",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:4"
+    ],
+    "source_forms": {
+      "Ac 20:4": [
+        "συνείπετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρατείνω",
+    "transliteration": "parateinō",
+    "default_english": "prolong",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:7"
+    ],
+    "source_forms": {
+      "Ac 20:7": [
+        "παρέτεινέν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νεανίας",
+    "transliteration": "neanias",
+    "default_english": "young man",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:9",
+      "Ac 23:17",
+      "Ac 23:18"
+    ],
+    "source_forms": {
+      "Ac 20:9": [
+        "νεανίας"
+      ],
+      "Ac 23:17": [
+        "νεανίαν"
+      ],
+      "Ac 23:18": [
+        "νεανίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταφέρω",
+    "transliteration": "katapherō",
+    "default_english": "overcome",
+    "alternatives": [
+      {
+        "english": "sink into",
+        "condition": "When the present passive describes gradually falling into deep sleep (Ac 20:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:9"
+    ],
+    "source_forms": {
+      "Ac 20:9": [
+        "καταφερόμενος",
+        "κατενεχθεὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρίστεγον",
+    "transliteration": "tristegon",
+    "default_english": "third story",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:9"
+    ],
+    "source_forms": {
+      "Ac 20:9": [
+        "τριστέγου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμπεριλαμβάνω",
+    "transliteration": "symperilambanō",
+    "default_english": "embrace",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:10"
+    ],
+    "source_forms": {
+      "Ac 20:10": [
+        "συμπεριλαβὼν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁμιλέω",
+    "transliteration": "homileō",
+    "default_english": "talk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:11"
+    ],
+    "source_forms": {
+      "Ac 20:11": [
+        "ὁμιλήσας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αὐγή",
+    "transliteration": "augē",
+    "default_english": "dawn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:11"
+    ],
+    "source_forms": {
+      "Ac 20:11": [
+        "αὐγῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πεζεύω",
+    "transliteration": "pezeuō",
+    "default_english": "go on foot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:13"
+    ],
+    "source_forms": {
+      "Ac 20:13": [
+        "πεζεύειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραπλέω",
+    "transliteration": "parapleō",
+    "default_english": "sail past",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:16"
+    ],
+    "source_forms": {
+      "Ac 20:16": [
+        "παραπλεῦσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρονοτριβέω",
+    "transliteration": "chronotribeō",
+    "default_english": "spend time",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:16"
+    ],
+    "source_forms": {
+      "Ac 20:16": [
+        "χρονοτριβῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σπεύδω",
+    "transliteration": "speudō",
+    "default_english": "hurry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:16"
+    ],
+    "source_forms": {
+      "Ac 20:16": [
+        "ἔσπευδεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετακαλέω",
+    "transliteration": "metakaleō",
+    "default_english": "call for",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:17"
+    ],
+    "source_forms": {
+      "Ac 20:17": [
+        "μετεκαλέσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιποιέομαι",
+    "transliteration": "peripoieomai",
+    "default_english": "obtain for oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:28"
+    ],
+    "source_forms": {
+      "Ac 20:28": [
+        "περιεποιήσατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄφιξις",
+    "transliteration": "aphixis",
+    "default_english": "departure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:29"
+    ],
+    "source_forms": {
+      "Ac 20:29": [
+        "ἄφιξίν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λύκος",
+    "transliteration": "lykos",
+    "default_english": "wolf",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:29"
+    ],
+    "source_forms": {
+      "Ac 20:29": [
+        "λύκοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποσπάω",
+    "transliteration": "apospaō",
+    "default_english": "draw away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:30",
+      "Ac 21:1"
+    ],
+    "source_forms": {
+      "Ac 20:30": [
+        "ἀποσπᾶν"
+      ],
+      "Ac 21:1": [
+        "ἀποσπασθέντας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τριετία",
+    "transliteration": "trietia",
+    "default_english": "three years",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:31"
+    ],
+    "source_forms": {
+      "Ac 20:31": [
+        "τριετίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱματισμός",
+    "transliteration": "himatismos",
+    "default_english": "clothing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:33"
+    ],
+    "source_forms": {
+      "Ac 20:33": [
+        "ἱματισμοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑποδείκνυμι",
+    "transliteration": "hypodeiknymi",
+    "default_english": "show",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:35"
+    ],
+    "source_forms": {
+      "Ac 20:35": [
+        "ὑπέδειξα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιλαμβάνομαι",
+    "transliteration": "antilambanomai",
+    "default_english": "help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:35"
+    ],
+    "source_forms": {
+      "Ac 20:35": [
+        "ἀντιλαμβάνεσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλαυθμός",
+    "transliteration": "klauthmos",
+    "default_english": "weeping",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:37"
+    ],
+    "source_forms": {
+      "Ac 20:37": [
+        "κλαυθμὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταφιλέω",
+    "transliteration": "kataphileō",
+    "default_english": "kiss",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:37"
+    ],
+    "source_forms": {
+      "Ac 20:37": [
+        "κατεφίλουν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀδυνάομαι",
+    "transliteration": "odynaomai",
+    "default_english": "be pained",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 20:38"
+    ],
+    "source_forms": {
+      "Ac 20:38": [
+        "ὀδυνώμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαπεράω",
+    "transliteration": "diaperao",
+    "default_english": "cross over",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:2"
+    ],
+    "source_forms": {
+      "Ac 21:2": [
+        "διαπερῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναφαίνω",
+    "transliteration": "anaphaino",
+    "default_english": "sight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:3"
+    ],
+    "source_forms": {
+      "Ac 21:3": [
+        "ἀναφάναντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποφορτίζομαι",
+    "transliteration": "apophortizomai",
+    "default_english": "unload",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:3"
+    ],
+    "source_forms": {
+      "Ac 21:3": [
+        "ἀποφορτιζόμενον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰγιαλός",
+    "transliteration": "aigialos",
+    "default_english": "beach",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:5"
+    ],
+    "source_forms": {
+      "Ac 21:5": [
+        "αἰγιαλὸν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπασπάζομαι",
+    "transliteration": "apaspazomai",
+    "default_english": "say farewell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:6"
+    ],
+    "source_forms": {
+      "Ac 21:6": [
+        "ἀπησπασάμεθα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διανύω",
+    "transliteration": "dianyo",
+    "default_english": "finish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:7"
+    ],
+    "source_forms": {
+      "Ac 21:7": [
+        "διανύσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλοῦς",
+    "transliteration": "plous",
+    "default_english": "voyage",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:7"
+    ],
+    "source_forms": {
+      "Ac 21:7": [
+        "πλοῦν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐντόπιος",
+    "transliteration": "entopios",
+    "default_english": "local",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:12"
+    ],
+    "source_forms": {
+      "Ac 21:12": [
+        "ἐντόπιοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνθρύπτω",
+    "transliteration": "synthrypto",
+    "default_english": "break",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:13"
+    ],
+    "source_forms": {
+      "Ac 21:13": [
+        "συνθρύπτοντές"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπισκευάζομαι",
+    "transliteration": "episkeuazomai",
+    "default_english": "make preparations",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:15"
+    ],
+    "source_forms": {
+      "Ac 21:15": [
+        "ἐπισκευασάμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσμένως",
+    "transliteration": "asmenos",
+    "default_english": "gladly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:17"
+    ],
+    "source_forms": {
+      "Ac 21:17": [
+        "ἀσμένως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκπλήρωσις",
+    "transliteration": "ekplerosis",
+    "default_english": "completion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:26"
+    ],
+    "source_forms": {
+      "Ac 21:26": [
+        "ἐκπλήρωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁγνισμός",
+    "transliteration": "hagnismos",
+    "default_english": "purification",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:26"
+    ],
+    "source_forms": {
+      "Ac 21:26": [
+        "ἁγνισμοῦ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνδρομή",
+    "transliteration": "syndrome",
+    "default_english": "rushing together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:30"
+    ],
+    "source_forms": {
+      "Ac 21:30": [
+        "συνδρομὴ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φάσις",
+    "transliteration": "phasis",
+    "default_english": "report",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:31"
+    ],
+    "source_forms": {
+      "Ac 21:31": [
+        "φάσις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναβαθμός",
+    "transliteration": "anabathmos",
+    "default_english": "step",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:35",
+      "Ac 21:40"
+    ],
+    "source_forms": {
+      "Ac 21:35": [
+        "ἀναβαθμούς"
+      ],
+      "Ac 21:40": [
+        "ἀναβαθμῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σικάριος",
+    "transliteration": "sikarios",
+    "default_english": "Assassin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:38"
+    ],
+    "source_forms": {
+      "Ac 21:38": [
+        "σικαρίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄσημος",
+    "transliteration": "asemos",
+    "default_english": "insignificant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:39"
+    ],
+    "source_forms": {
+      "Ac 21:39": [
+        "ἀσήμου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασείω",
+    "transliteration": "kataseio",
+    "default_english": "motion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 21:40"
+    ],
+    "source_forms": {
+      "Ac 21:40": [
+        "κατέσεισε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσφωνέω",
+    "transliteration": "prosphōneō",
+    "default_english": "address",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:2"
+    ],
+    "source_forms": {
+      "Ac 22:2": [
+        "προσεφώνει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνατρέφω",
+    "transliteration": "anatrephō",
+    "default_english": "bring up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:3"
+    ],
+    "source_forms": {
+      "Ac 22:3": [
+        "ἀνατεθραμμένος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκρίβεια",
+    "transliteration": "akribeia",
+    "default_english": "strictness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:3"
+    ],
+    "source_forms": {
+      "Ac 22:3": [
+        "ἀκρίβειαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πατρῷος",
+    "transliteration": "patrōos",
+    "default_english": "ancestral",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:3"
+    ],
+    "source_forms": {
+      "Ac 22:3": [
+        "πατρῴου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεσμεύω",
+    "transliteration": "desmeuō",
+    "default_english": "bind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:4"
+    ],
+    "source_forms": {
+      "Ac 22:4": [
+        "δεσμεύων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τιμωρέω",
+    "transliteration": "timōreō",
+    "default_english": "punish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:5"
+    ],
+    "source_forms": {
+      "Ac 22:5": [
+        "τιμωρηθῶσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔδαφος",
+    "transliteration": "edaphos",
+    "default_english": "ground",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:7"
+    ],
+    "source_forms": {
+      "Ac 22:7": [
+        "ἔδαφος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμβλέπω",
+    "transliteration": "emblepō",
+    "default_english": "look at",
+    "alternatives": [
+      {
+        "english": "see",
+        "condition": "When used intransitively without an object to mean having sight (Ac 22:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:11"
+    ],
+    "source_forms": {
+      "Ac 22:11": [
+        "ἐνέβλεπον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προχειρίζομαι",
+    "transliteration": "procheirizomai",
+    "default_english": "appoint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:14"
+    ],
+    "source_forms": {
+      "Ac 22:14": [
+        "προεχειρίσατό"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φυλακίζω",
+    "transliteration": "phylakizō",
+    "default_english": "imprison",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:19"
+    ],
+    "source_forms": {
+      "Ac 22:19": [
+        "φυλακίζων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ῥιπτέω",
+    "transliteration": "rhipteō",
+    "default_english": "throw off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:23"
+    ],
+    "source_forms": {
+      "Ac 22:23": [
+        "ῥιπτούντων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μάστιξ",
+    "transliteration": "mastix",
+    "default_english": "whip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:24"
+    ],
+    "source_forms": {
+      "Ac 22:24": [
+        "μάστιξιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνετάζω",
+    "transliteration": "anetazō",
+    "default_english": "examine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:24",
+      "Ac 22:29"
+    ],
+    "source_forms": {
+      "Ac 22:24": [
+        "ἀνετάζεσθαι"
+      ],
+      "Ac 22:29": [
+        "ἀνετάζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιφωνέω",
+    "transliteration": "epiphōneō",
+    "default_english": "shout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:24"
+    ],
+    "source_forms": {
+      "Ac 22:24": [
+        "ἐπεφώνουν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προτείνω",
+    "transliteration": "proteinō",
+    "default_english": "stretch out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:25"
+    ],
+    "source_forms": {
+      "Ac 22:25": [
+        "προέτειναν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱμάς",
+    "transliteration": "himas",
+    "default_english": "strap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:25"
+    ],
+    "source_forms": {
+      "Ac 22:25": [
+        "ἱμᾶσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μαστίζω",
+    "transliteration": "mastizō",
+    "default_english": "whip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 22:25"
+    ],
+    "source_forms": {
+      "Ac 22:25": [
+        "μαστίζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τοῖχος",
+    "transliteration": "toichos",
+    "default_english": "wall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:3"
+    ],
+    "source_forms": {
+      "Ac 23:3": [
+        "τοῖχε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κονιάω",
+    "transliteration": "koniaō",
+    "default_english": "whitewash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:3"
+    ],
+    "source_forms": {
+      "Ac 23:3": [
+        "κεκονιαμένε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρανομέω",
+    "transliteration": "paranomeō",
+    "default_english": "break the law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:3"
+    ],
+    "source_forms": {
+      "Ac 23:3": [
+        "παρανομῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαμάχομαι",
+    "transliteration": "diamachomai",
+    "default_english": "argue fiercely",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:9"
+    ],
+    "source_forms": {
+      "Ac 23:9": [
+        "διεμάχοντο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διασπάω",
+    "transliteration": "diaspaō",
+    "default_english": "tear apart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:10"
+    ],
+    "source_forms": {
+      "Ac 23:10": [
+        "διασπασθῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναθεματίζω",
+    "transliteration": "anathematizō",
+    "default_english": "put under a curse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:12",
+      "Ac 23:14",
+      "Ac 23:21"
+    ],
+    "source_forms": {
+      "Ac 23:12": [
+        "ἀνεθεμάτισαν"
+      ],
+      "Ac 23:14": [
+        "ἀνεθεματίσαμεν"
+      ],
+      "Ac 23:21": [
+        "ἀνεθεμάτισαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνωμοσία",
+    "transliteration": "synōmosia",
+    "default_english": "plot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:13"
+    ],
+    "source_forms": {
+      "Ac 23:13": [
+        "συνωμοσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαγινώσκω",
+    "transliteration": "diaginōskō",
+    "default_english": "examine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:15"
+    ],
+    "source_forms": {
+      "Ac 23:15": [
+        "διαγινώσκειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνέδρα",
+    "transliteration": "enedra",
+    "default_english": "ambush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:16"
+    ],
+    "source_forms": {
+      "Ac 23:16": [
+        "ἐνέδραν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνεδρεύω",
+    "transliteration": "enedreuō",
+    "default_english": "lie in ambush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:21"
+    ],
+    "source_forms": {
+      "Ac 23:21": [
+        "ἐνεδρεύουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκλαλέω",
+    "transliteration": "eklaleō",
+    "default_english": "tell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:22"
+    ],
+    "source_forms": {
+      "Ac 23:22": [
+        "ἐκλαλῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱππεύς",
+    "transliteration": "hippeus",
+    "default_english": "horseman",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:23",
+      "Ac 23:32"
+    ],
+    "source_forms": {
+      "Ac 23:23": [
+        "ἱππεῖς"
+      ],
+      "Ac 23:32": [
+        "ἱππεῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεξιολάβος",
+    "transliteration": "dexiolabos",
+    "default_english": "spearman",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:23"
+    ],
+    "source_forms": {
+      "Ac 23:23": [
+        "δεξιολάβους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιβιβάζω",
+    "transliteration": "epibibazō",
+    "default_english": "put on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:24"
+    ],
+    "source_forms": {
+      "Ac 23:24": [
+        "ἐπιβιβάσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διασῴζω",
+    "transliteration": "diasōzō",
+    "default_english": "bring safely",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:24"
+    ],
+    "source_forms": {
+      "Ac 23:24": [
+        "διασώσωσι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κράτιστος",
+    "transliteration": "kratistos",
+    "default_english": "most excellent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:26"
+    ],
+    "source_forms": {
+      "Ac 23:26": [
+        "κρατίστῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔγκλημα",
+    "transliteration": "enklēma",
+    "default_english": "charge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:29"
+    ],
+    "source_forms": {
+      "Ac 23:29": [
+        "ἔγκλημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαυτῆς",
+    "transliteration": "exautēs",
+    "default_english": "immediately",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:30"
+    ],
+    "source_forms": {
+      "Ac 23:30": [
+        "ἐξαυτῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πέμπω",
+    "transliteration": "pempō",
+    "default_english": "send",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:30"
+    ],
+    "source_forms": {
+      "Ac 23:30": [
+        "ἔπεμψα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄγω",
+    "transliteration": "agō",
+    "default_english": "bring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:31"
+    ],
+    "source_forms": {
+      "Ac 23:31": [
+        "ἤγαγον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νύξ",
+    "transliteration": "nyx",
+    "default_english": "night",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:31"
+    ],
+    "source_forms": {
+      "Ac 23:31": [
+        "νυκτὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαύριον",
+    "transliteration": "epaurion",
+    "default_english": "next",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:32"
+    ],
+    "source_forms": {
+      "Ac 23:32": [
+        "ἐπαύριον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπέρχομαι",
+    "transliteration": "aperchomai",
+    "default_english": "go away",
+    "alternatives": [
+      {
+        "english": "go",
+        "condition": "When the direction or accompaniment is stated without emphasis on departure (Ac 23:32)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:32"
+    ],
+    "source_forms": {
+      "Ac 23:32": [
+        "ἀπέρχεσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰσέρχομαι",
+    "transliteration": "eiserchomai",
+    "default_english": "enter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:33"
+    ],
+    "source_forms": {
+      "Ac 23:33": [
+        "εἰσελθόντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναδίδωμι",
+    "transliteration": "anadidōmi",
+    "default_english": "deliver",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:33"
+    ],
+    "source_forms": {
+      "Ac 23:33": [
+        "ἀναδόντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαρχεία",
+    "transliteration": "eparcheia",
+    "default_english": "province",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:34"
+    ],
+    "source_forms": {
+      "Ac 23:34": [
+        "ἐπαρχείας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πυνθάνομαι",
+    "transliteration": "pynthanomai",
+    "default_english": "inquire",
+    "alternatives": [
+      {
+        "english": "learn",
+        "condition": "When used in the aorist for finding out or learning a fact (Ac 23:34)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:34"
+    ],
+    "source_forms": {
+      "Ac 23:34": [
+        "πυθόμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διακούω",
+    "transliteration": "diakouō",
+    "default_english": "hear fully",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:35"
+    ],
+    "source_forms": {
+      "Ac 23:35": [
+        "Διακούσομαί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φημί",
+    "transliteration": "phēmi",
+    "default_english": "say",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:35"
+    ],
+    "source_forms": {
+      "Ac 23:35": [
+        "ἔφη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραγίνομαι",
+    "transliteration": "paraginomai",
+    "default_english": "arrive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:35"
+    ],
+    "source_forms": {
+      "Ac 23:35": [
+        "παραγένωνται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κελεύω",
+    "transliteration": "keleuō",
+    "default_english": "order",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ac 23:35"
+    ],
+    "source_forms": {
+      "Ac 23:35": [
+        "κελεύσας"
       ]
     }
   }
