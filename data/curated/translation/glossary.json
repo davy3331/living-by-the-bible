@@ -1485,11 +1485,17 @@
     "lemma": "φιλέω",
     "transliteration": "phileo",
     "default_english": "love",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "kiss",
+        "condition": "When the act is a kiss given as a sign or greeting (Mt 26:48, Mk 14:44, Lk 22:47)."
+      }
+    ],
     "reason": "Use the ordinary word for affection in these family relations.",
     "source_examples": [
       "Mt 10:37",
-      "Mt 23:6"
+      "Mt 23:6",
+      "Mt 26:48"
     ],
     "source_forms": {
       "Mt 10:37": [
@@ -1497,6 +1503,9 @@
       ],
       "Mt 23:6": [
         "φιλοῦσι"
+      ],
+      "Mt 26:48": [
+        "φιλήσω"
       ]
     }
   },
@@ -2387,7 +2396,8 @@
     "reason": "Use the verb form of sin.",
     "source_examples": [
       "Mt 18:15",
-      "Jn 8:11"
+      "Jn 8:11",
+      "Mt 27:4"
     ],
     "source_forms": {
       "Mt 18:15": [
@@ -2395,6 +2405,9 @@
       ],
       "Jn 8:11": [
         "αμαρτανε"
+      ],
+      "Mt 27:4": [
+        "Ἥμαρτον"
       ]
     }
   },
@@ -2431,6 +2444,10 @@
       {
         "english": "neglect",
         "condition": "When the objects are duties that people leave undone (Mt 23:23)."
+      },
+      {
+        "english": "release",
+        "condition": "When the object is πνεῦμα and the expression describes a person's death (Mt 27:50)."
       }
     ],
     "reason": "Keep forgiveness and related actions distinct where the object requires it.",
@@ -2450,7 +2467,8 @@
       "Mt 24:2",
       "Mt 24:40",
       "Mt 24:41",
-      "Mt 23:23"
+      "Mt 23:23",
+      "Mt 27:50"
     ],
     "source_forms": {
       "Mt 6:14": [
@@ -2501,6 +2519,9 @@
       "Mt 23:23": [
         "ἀφήκατε",
         "ἀφιέναι"
+      ],
+      "Mt 27:50": [
+        "ἀφῆκεν"
       ]
     }
   },
@@ -2546,6 +2567,10 @@
       {
         "english": "fulfill",
         "condition": "When the object is an oath and the action is doing what was sworn."
+      },
+      {
+        "english": "give over",
+        "condition": "When an official orders something to be handed over to the person who requested it (Mt 27:58)."
       }
     ],
     "reason": "Explain the relation to what was owed or done.",
@@ -2556,7 +2581,8 @@
       "Mt 5:33",
       "Ac 4:33",
       "Mt 12:36",
-      "Mt 20:8"
+      "Mt 20:8",
+      "Mt 27:58"
     ],
     "source_forms": {
       "Lu 19:8": [
@@ -2579,6 +2605,9 @@
       ],
       "Mt 20:8": [
         "ἀπόδος"
+      ],
+      "Mt 27:58": [
+        "ἀποδοθῆναι"
       ]
     }
   },
@@ -2873,7 +2902,8 @@
       "Jam 1:25",
       "Ro 13:3",
       "Mt 11:2",
-      "Mt 11:19"
+      "Mt 11:19",
+      "Mt 26:10"
     ],
     "source_forms": {
       "1Tim 5:10": [
@@ -2890,6 +2920,9 @@
       ],
       "Mt 11:19": [
         "ἔργων"
+      ],
+      "Mt 26:10": [
+        "ἔργον"
       ]
     }
   },
@@ -2916,7 +2949,9 @@
       "Ro 13:10",
       "Jam 2:9",
       "1Co 16:10",
-      "Mt 21:28"
+      "Mt 21:28",
+      "Mt 25:16",
+      "Mt 26:10"
     ],
     "source_forms": {
       "2Th 3:10-12": [
@@ -2939,6 +2974,12 @@
       ],
       "Mt 21:28": [
         "ἐργάζου"
+      ],
+      "Mt 25:16": [
+        "ἠργάσατο"
+      ],
+      "Mt 26:10": [
+        "ἠργάσατο"
       ]
     }
   },
@@ -3480,7 +3521,8 @@
       "Mt 25:35",
       "1Pe 4:12",
       "Ro 16:23",
-      "Ac 17:18"
+      "Ac 17:18",
+      "Mt 27:7"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -3494,6 +3536,9 @@
       ],
       "Ac 17:18": [
         "Ξένων"
+      ],
+      "Mt 27:7": [
+        "ξένοις"
       ]
     }
   },
@@ -3610,7 +3655,8 @@
       "Mt 23:18",
       "Mt 23:20",
       "Mt 23:21",
-      "Mt 23:22"
+      "Mt 23:22",
+      "Mt 26:74"
     ],
     "source_forms": {
       "Mt 5:34-36": [
@@ -3649,6 +3695,9 @@
       "Mt 23:22": [
         "ὀμόσας",
         "ὀμνύει"
+      ],
+      "Mt 26:74": [
+        "ὀμνύειν"
       ]
     }
   },
@@ -3818,7 +3867,9 @@
       "2Tim 3:16",
       "Mk 12:10",
       "Mk 12:24",
-      "Mt 21:42"
+      "Mt 21:42",
+      "Mt 26:54",
+      "Mt 26:56"
     ],
     "source_forms": {
       "2Tim 3:16": [
@@ -3832,6 +3883,12 @@
       ],
       "Mt 21:42": [
         "γραφαῖς"
+      ],
+      "Mt 26:54": [
+        "γραφαὶ"
+      ],
+      "Mt 26:56": [
+        "γραφαὶ"
       ]
     }
   },
@@ -3963,7 +4020,8 @@
     "reason": "Use the established name of the virtue in the list.",
     "source_examples": [
       "Gal 5:22",
-      "Mt 2:10"
+      "Mt 2:10",
+      "Mt 28:8"
     ],
     "source_forms": {
       "Gal 5:22": [
@@ -3971,6 +4029,9 @@
       ],
       "Mt 2:10": [
         "χαρὰν"
+      ],
+      "Mt 28:8": [
+        "χαρᾶς"
       ]
     }
   },
@@ -4807,7 +4868,9 @@
     "source_examples": [
       "Eph 4:28",
       "Mk 10:19",
-      "Mt 19:18"
+      "Mt 19:18",
+      "Mt 27:64",
+      "Mt 28:13"
     ],
     "source_forms": {
       "Eph 4:28": [
@@ -4818,6 +4881,12 @@
       ],
       "Mt 19:18": [
         "κλέψεις"
+      ],
+      "Mt 27:64": [
+        "κλέψωσιν"
+      ],
+      "Mt 28:13": [
+        "ἔκλεψαν"
       ]
     }
   },
@@ -6381,7 +6450,9 @@
       "Mt 4:14",
       "Mt 8:17",
       "Mt 22:10",
-      "Mt 23:32"
+      "Mt 23:32",
+      "Mt 26:54",
+      "Mt 26:56"
     ],
     "source_forms": {
       "Mt 5:17": [
@@ -6407,6 +6478,12 @@
       ],
       "Mt 23:32": [
         "πληρώσατε"
+      ],
+      "Mt 26:54": [
+        "πληρωθῶσιν"
+      ],
+      "Mt 26:56": [
+        "πληρωθῶσιν"
       ]
     }
   },
@@ -6542,11 +6619,21 @@
     "lemma": "τιμάω",
     "transliteration": "timao",
     "default_english": "honor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "value",
+        "condition": "When the perfect passive participle describes a person whose monetary value has been set (Mt 27:9)."
+      },
+      {
+        "english": "price",
+        "condition": "When the middle voice describes people who set a monetary price on a person (Mt 27:9)."
+      }
+    ],
     "reason": "Use one form in the family duty passages.",
     "source_examples": [
       "Eph 6:2",
-      "1Tim 5:3"
+      "1Tim 5:3",
+      "Mt 27:9"
     ],
     "source_forms": {
       "Eph 6:2": [
@@ -6554,6 +6641,10 @@
       ],
       "1Tim 5:3": [
         "τιμα"
+      ],
+      "Mt 27:9": [
+        "τετιμημένου",
+        "ἐτιμήσαντο"
       ]
     }
   },
@@ -7413,11 +7504,19 @@
     "alternatives": [],
     "reason": "Preserve the contrast with evil.",
     "source_examples": [
-      "Ro 12:21"
+      "Ro 12:21",
+      "Mt 25:21",
+      "Mt 25:23"
     ],
     "source_forms": {
       "Ro 12:21": [
         "αγαθωι"
+      ],
+      "Mt 25:21": [
+        "ἀγαθὲ"
+      ],
+      "Mt 25:23": [
+        "ἀγαθὲ"
       ]
     }
   },
@@ -7610,6 +7709,10 @@
       {
         "english": "ask",
         "condition": "When requesting to see or meet someone (Ac 28:20)."
+      },
+      {
+        "english": "appeal to",
+        "condition": "When requesting help from the Father (Mt 26:53)."
       }
     ],
     "reason": "Preserve who asks and the direction of the request.",
@@ -7624,7 +7727,8 @@
       "2Co 7:13",
       "Ac 28:20",
       "Mt 2:18",
-      "Mt 5:4"
+      "Mt 5:4",
+      "Mt 26:53"
     ],
     "source_forms": {
       "2Th 3:12": [
@@ -7662,6 +7766,9 @@
       ],
       "Mt 5:4": [
         "παρακληθήσονται"
+      ],
+      "Mt 26:53": [
+        "παρακαλέσαι"
       ]
     }
   },
@@ -7766,7 +7873,9 @@
       "Ac 3:13",
       "Ac 3:14",
       "Ac 4:16",
-      "Ac 7:35"
+      "Ac 7:35",
+      "Mt 26:70",
+      "Mt 26:72"
     ],
     "source_forms": {
       "1Tim 5:8": [
@@ -7783,6 +7892,12 @@
       ],
       "Ac 7:35": [
         "ἠρνήσαντο"
+      ],
+      "Mt 26:70": [
+        "ἠρνήσατο"
+      ],
+      "Mt 26:72": [
+        "ἠρνήσατο"
       ]
     }
   },
@@ -8153,7 +8268,8 @@
     "source_examples": [
       "Jn 8:5",
       "Ac 13:47",
-      "Mt 4:6"
+      "Mt 4:6",
+      "Mt 28:20"
     ],
     "source_forms": {
       "Jn 8:5": [
@@ -8164,6 +8280,9 @@
       ],
       "Mt 4:6": [
         "ἐντελεῖται"
+      ],
+      "Mt 28:20": [
+        "ἐνετειλάμην"
       ]
     }
   },
@@ -8482,7 +8601,8 @@
     "reason": "Preserve whether the reference is to a parent or to God.",
     "source_examples": [
       "Eph 6:2",
-      "Mt 6:14"
+      "Mt 6:14",
+      "Mt 28:19"
     ],
     "source_forms": {
       "Eph 6:2": [
@@ -8490,6 +8610,9 @@
       ],
       "Mt 6:14": [
         "πατηρ"
+      ],
+      "Mt 28:19": [
+        "πατρὸς"
       ]
     }
   },
@@ -9010,14 +9133,23 @@
     "lemma": "ἀγοράζω",
     "transliteration": "agorazo",
     "default_english": "buy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "use to buy",
+        "condition": "When ἐξ with a pronoun identifies the money used to pay for a purchase (Mt 27:7)."
+      }
+    ],
     "reason": "Preserve the purchase image.",
     "source_examples": [
-      "1Co 6:20"
+      "1Co 6:20",
+      "Mt 27:7"
     ],
     "source_forms": {
       "1Co 6:20": [
         "ηγορασθητε"
+      ],
+      "Mt 27:7": [
+        "ἠγόρασαν"
       ]
     }
   },
@@ -9031,7 +9163,9 @@
     "source_examples": [
       "Lu 10:30",
       "Mk 11:17",
-      "Mk 15:27"
+      "Mk 15:27",
+      "Mt 27:38",
+      "Mt 27:44"
     ],
     "source_forms": {
       "Lu 10:30": [
@@ -9042,6 +9176,12 @@
       ],
       "Mk 15:27": [
         "λῃστάς"
+      ],
+      "Mt 27:38": [
+        "λῃσταί"
+      ],
+      "Mt 27:44": [
+        "λῃσταὶ"
       ]
     }
   },
@@ -9247,7 +9387,11 @@
       "Jam 4:13",
       "Mt 18:15",
       "Mk 8:36",
-      "Mt 16:26"
+      "Mt 16:26",
+      "Mt 25:16",
+      "Mt 25:17",
+      "Mt 25:20",
+      "Mt 25:22"
     ],
     "source_forms": {
       "Jam 4:13": [
@@ -9261,6 +9405,18 @@
       ],
       "Mt 16:26": [
         "κερδήσῃ"
+      ],
+      "Mt 25:16": [
+        "ἐκέρδησεν"
+      ],
+      "Mt 25:17": [
+        "ἐκέρδησεν"
+      ],
+      "Mt 25:20": [
+        "ἐκέρδησα"
+      ],
+      "Mt 25:22": [
+        "ἐκέρδησα"
       ]
     }
   },
@@ -9468,7 +9624,8 @@
       "Mt 10:6",
       "Mt 10:28",
       "Mt 10:42",
-      "Mt 22:7"
+      "Mt 22:7",
+      "Mt 26:52"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -9509,6 +9666,9 @@
       ],
       "Mt 22:7": [
         "ἀπώλεσεν"
+      ],
+      "Mt 26:52": [
+        "ἀπολοῦνται"
       ]
     }
   },
@@ -9545,7 +9705,9 @@
       "Mt 18:31",
       "1Pe 1:6",
       "Mk 10:22",
-      "Mt 14:9"
+      "Mt 14:9",
+      "Mt 26:22",
+      "Mt 26:37"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -9562,6 +9724,12 @@
       ],
       "Mt 14:9": [
         "λυπηθεὶς"
+      ],
+      "Mt 26:22": [
+        "λυπούμενοι"
+      ],
+      "Mt 26:37": [
+        "λυπεῖσθαι"
       ]
     }
   },
@@ -10108,7 +10276,8 @@
     "source_examples": [
       "Mt 18:16",
       "1Pe 1:25",
-      "Mt 4:4"
+      "Mt 4:4",
+      "Mt 26:75"
     ],
     "source_forms": {
       "Mt 18:16": [
@@ -10119,6 +10288,9 @@
       ],
       "Mt 4:4": [
         "ῥήματι"
+      ],
+      "Mt 26:75": [
+        "ῥήματος"
       ]
     }
   },
@@ -10145,7 +10317,10 @@
     "source_examples": [
       "Ro 14:14",
       "2Th 3:4",
-      "Jam 3:3"
+      "Jam 3:3",
+      "Mt 27:20",
+      "Mt 27:43",
+      "Mt 28:14"
     ],
     "source_forms": {
       "Ro 14:14": [
@@ -10156,6 +10331,15 @@
       ],
       "Jam 3:3": [
         "πείθεσθαι"
+      ],
+      "Mt 27:20": [
+        "ἔπεισαν"
+      ],
+      "Mt 27:43": [
+        "πέποιθεν"
+      ],
+      "Mt 28:14": [
+        "πείσομεν"
       ]
     }
   },
@@ -10168,7 +10352,8 @@
     "reason": "Keep the condition of the person receiving food explicit.",
     "source_examples": [
       "Mt 25:35",
-      "Mk 11:12"
+      "Mk 11:12",
+      "Mt 25:44"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -10176,6 +10361,9 @@
       ],
       "Mk 11:12": [
         "ἐπείνασεν"
+      ],
+      "Mt 25:44": [
+        "πεινῶντα"
       ]
     }
   },
@@ -10188,7 +10376,8 @@
     "reason": "Keep the condition of the person receiving water explicit.",
     "source_examples": [
       "Mt 25:35",
-      "Mt 5:6"
+      "Mt 5:6",
+      "Mt 25:44"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -10196,6 +10385,9 @@
       ],
       "Mt 5:6": [
         "διψῶντες"
+      ],
+      "Mt 25:44": [
+        "διψῶντα"
       ]
     }
   },
@@ -10588,11 +10780,15 @@
     ],
     "reason": "Keep the distinction between support owed by relatives and support provided by the church.",
     "source_examples": [
-      "1Tim 5:16"
+      "1Tim 5:16",
+      "Mt 26:43"
     ],
     "source_forms": {
       "1Tim 5:16": [
         "βαρεισθω"
+      ],
+      "Mt 26:43": [
+        "βεβαρημένοι"
       ]
     }
   },
@@ -11057,7 +11253,7 @@
       },
       {
         "english": "foolish",
-        "condition": "For the neuter plural that names things (τὰ μωρά, 1 Corinthians 1:27)."
+        "condition": "When the word describes a person as an adjective, names a group of foolish people as a substantival adjective, or names things in the neuter plural τὰ μωρά (Mt 7:26, Mt 25:2, Mt 25:3, Mt 25:8, 1 Corinthians 1:27)."
       }
     ],
     "reason": "The vocative occurs as a direct insult in the warning.",
@@ -11066,7 +11262,10 @@
       "1Co 1:25",
       "1Co 1:27",
       "Mt 7:26",
-      "Mt 23:17"
+      "Mt 23:17",
+      "Mt 25:2",
+      "Mt 25:3",
+      "Mt 25:8"
     ],
     "source_forms": {
       "Mt 5:22": [
@@ -11083,6 +11282,15 @@
       ],
       "Mt 23:17": [
         "μωροὶ"
+      ],
+      "Mt 25:2": [
+        "μωραὶ"
+      ],
+      "Mt 25:3": [
+        "μωραὶ"
+      ],
+      "Mt 25:8": [
+        "μωραὶ"
       ]
     }
   },
@@ -11159,7 +11367,8 @@
     "reason": "The oaths create the obligation in the second half of the saying.",
     "source_examples": [
       "Mt 5:33",
-      "Ac 2:30"
+      "Ac 2:30",
+      "Mt 26:72"
     ],
     "source_forms": {
       "Mt 5:33": [
@@ -11167,6 +11376,9 @@
       ],
       "Ac 2:30": [
         "ὅρκῳ"
+      ],
+      "Mt 26:72": [
+        "ὅρκου"
       ]
     }
   },
@@ -11308,11 +11520,15 @@
     "alternatives": [],
     "reason": "The speakers ask to be rescued from what follows the preposition from.",
     "source_examples": [
-      "Mt 6:13"
+      "Mt 6:13",
+      "Mt 27:43"
     ],
     "source_forms": {
       "Mt 6:13": [
         "ῥῦσαι"
+      ],
+      "Mt 27:43": [
+        "ῥυσάσθω"
       ]
     }
   },
@@ -12063,7 +12279,9 @@
     "reason": "The door is shut so the prayer can be private.",
     "source_examples": [
       "Mt 6:6",
-      "Mt 24:33"
+      "Mt 24:33",
+      "Mt 25:10",
+      "Mt 27:60"
     ],
     "source_forms": {
       "Mt 6:6": [
@@ -12071,6 +12289,12 @@
       ],
       "Mt 24:33": [
         "θύραις"
+      ],
+      "Mt 25:10": [
+        "θύρα"
+      ],
+      "Mt 27:60": [
+        "θύρᾳ"
       ]
     }
   },
@@ -12136,7 +12360,11 @@
       "Mt 25:35",
       "Mk 6:30",
       "Mt 18:20",
-      "Mt 25:38"
+      "Mt 25:38",
+      "Mt 27:17",
+      "Mt 27:27",
+      "Mt 27:62",
+      "Mt 28:12"
     ],
     "source_forms": {
       "Mt 25:32": [
@@ -12153,6 +12381,18 @@
       ],
       "Mt 25:38": [
         "συνηγάγομεν"
+      ],
+      "Mt 27:17": [
+        "συνηγμένων"
+      ],
+      "Mt 27:27": [
+        "συνήγαγον"
+      ],
+      "Mt 27:62": [
+        "συνήχθησαν"
+      ],
+      "Mt 28:12": [
+        "συναχθέντες"
       ]
     }
   },
@@ -12321,14 +12561,23 @@
     "lemma": "ἀποστρέφω",
     "transliteration": "apostrephō",
     "default_english": "turn away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "put back",
+        "condition": "When an object is returned to its place with εἰς τὸν τόπον αὐτῆς (Mt 26:52)."
+      }
+    ],
     "reason": "The command forbids turning away from someone who wants to borrow.",
     "source_examples": [
-      "Mt 5:42"
+      "Mt 5:42",
+      "Mt 26:52"
     ],
     "source_forms": {
       "Mt 5:42": [
         "ἀποστραφῇς"
+      ],
+      "Mt 26:52": [
+        "Ἀπόστρεψον"
       ]
     }
   },
@@ -13007,7 +13256,9 @@
     "source_examples": [
       "Ac 5:30",
       "Re 18:12",
-      "Ac 16:24"
+      "Ac 16:24",
+      "Mt 26:47",
+      "Mt 26:55"
     ],
     "source_forms": {
       "Ac 5:30": [
@@ -13019,6 +13270,12 @@
       ],
       "Ac 16:24": [
         "ξύλον"
+      ],
+      "Mt 26:47": [
+        "ξύλων"
+      ],
+      "Mt 26:55": [
+        "ξύλων"
       ]
     }
   },
@@ -14137,12 +14394,18 @@
     "lemma": "τάσσω",
     "transliteration": "tassō",
     "default_english": "appoint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "direct",
+        "condition": "When the middle voice with a dative person and a place states where someone is to go (Mt 28:16)."
+      }
+    ],
     "reason": "The passive describes how the authorities were placed by God.",
     "source_examples": [
       "Ro 13:1",
       "1Co 16:15",
-      "Ac 13:48"
+      "Ac 13:48",
+      "Mt 28:16"
     ],
     "source_forms": {
       "Ro 13:1": [
@@ -14153,6 +14416,9 @@
       ],
       "Ac 13:48": [
         "τεταγμένοι"
+      ],
+      "Mt 28:16": [
+        "ἐτάξατο"
       ]
     }
   },
@@ -14650,7 +14916,7 @@
     "alternatives": [
       {
         "english": "Greetings",
-        "condition": "For the infinitive χαίρειν used as a word of greeting."
+        "condition": "When the infinitive χαίρειν or an imperative form is used as a greeting (Mt 26:49, Mt 27:29, Mt 28:9)."
       }
     ],
     "reason": "Paul tells the readers to share the rejoicing of others. Zacchaeus also acts with joy as he welcomes Jesus.",
@@ -14694,7 +14960,8 @@
     "source_examples": [
       "Ro 12:15",
       "Mk 16:10",
-      "Mt 2:18"
+      "Mt 2:18",
+      "Mt 26:75"
     ],
     "source_forms": {
       "Ro 12:15": [
@@ -14706,6 +14973,9 @@
       ],
       "Mt 2:18": [
         "κλαίουσα"
+      ],
+      "Mt 26:75": [
+        "ἔκλαυσεν"
       ]
     }
   },
@@ -15753,7 +16023,8 @@
     "source_examples": [
       "2Tim 4:2",
       "Mk 6:12",
-      "Mt 24:14"
+      "Mt 24:14",
+      "Mt 26:13"
     ],
     "source_forms": {
       "2Tim 4:2": [
@@ -15764,6 +16035,9 @@
       ],
       "Mt 24:14": [
         "κηρυχθήσεται"
+      ],
+      "Mt 26:13": [
+        "κηρυχθῇ"
       ]
     }
   },
@@ -16218,7 +16492,8 @@
       "Mk 11:32",
       "Mk 16:8",
       "Mt 1:20",
-      "Mt 2:22"
+      "Mt 2:22",
+      "Mt 25:25"
     ],
     "source_forms": {
       "Col 3:22": [
@@ -16253,6 +16528,9 @@
       ],
       "Mt 2:22": [
         "ἐφοβήθη"
+      ],
+      "Mt 25:25": [
+        "φοβηθεὶς"
       ]
     }
   },
@@ -21426,11 +21704,17 @@
     "lemma": "σβέννυμι",
     "transliteration": "sbennymi",
     "default_english": "quench",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "go out",
+        "condition": "When the passive describes lamps ceasing to burn (Mt 25:8)."
+      }
+    ],
     "reason": "Keep the image of putting out a fire.",
     "source_examples": [
       "1Th 5:19",
-      "Mt 12:20"
+      "Mt 12:20",
+      "Mt 25:8"
     ],
     "source_forms": {
       "1Th 5:19": [
@@ -21438,6 +21722,9 @@
       ],
       "Mt 12:20": [
         "σβέσει"
+      ],
+      "Mt 25:8": [
+        "σβέννυνται"
       ]
     }
   },
@@ -21682,11 +21969,15 @@
     "alternatives": [],
     "reason": "Wandering from the truth; related to πλανάω.",
     "source_examples": [
-      "2Th 2:11"
+      "2Th 2:11",
+      "Mt 27:64"
     ],
     "source_forms": {
       "2Th 2:11": [
         "πλάνης"
+      ],
+      "Mt 27:64": [
+        "πλάνη"
       ]
     }
   },
@@ -22637,7 +22928,8 @@
       "1Jn 2:24",
       "1Jn 3:24",
       "1Jn 4:16",
-      "Mt 11:23"
+      "Mt 11:23",
+      "Mt 26:38"
     ],
     "source_forms": {
       "1Jn 2:6": [
@@ -22659,6 +22951,9 @@
       ],
       "Mt 11:23": [
         "ἔμεινεν"
+      ],
+      "Mt 26:38": [
+        "μείνατε"
       ]
     }
   },
@@ -22886,7 +23181,16 @@
     "lemma": "τηρέω",
     "transliteration": "tēreō",
     "default_english": "keep",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "keep watch over",
+        "condition": "When the object is a person under guard (Mt 27:36, Mt 27:54)."
+      },
+      {
+        "english": "keep watch",
+        "condition": "When the participle identifies guards on duty without an expressed object (Mt 28:4)."
+      }
+    ],
     "reason": "To keep a commandment or to keep a person safe.",
     "source_examples": [
       "1Jn 2:3",
@@ -22894,7 +23198,10 @@
       "Ac 12:5",
       "Ac 12:6",
       "Mt 19:17",
-      "Mt 23:3"
+      "Mt 23:3",
+      "Mt 27:36",
+      "Mt 27:54",
+      "Mt 28:4"
     ],
     "source_forms": {
       "1Jn 2:3": [
@@ -22914,6 +23221,15 @@
       ],
       "Mt 23:3": [
         "τηρεῖτε"
+      ],
+      "Mt 27:36": [
+        "ἐτήρουν"
+      ],
+      "Mt 27:54": [
+        "τηροῦντες"
+      ],
+      "Mt 28:4": [
+        "τηροῦντες"
       ]
     }
   },
@@ -30459,12 +30775,18 @@
     "lemma": "ὠφελέω",
     "transliteration": "ōpheleō",
     "default_english": "benefit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "gain a benefit",
+        "condition": "When the subject gains or fails to gain a benefit from his own efforts (Mt 27:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gal 5:2",
       "Mt 15:5",
-      "Mt 16:26"
+      "Mt 16:26",
+      "Mt 27:24"
     ],
     "source_forms": {
       "Gal 5:2": [
@@ -30475,6 +30797,9 @@
       ],
       "Mt 16:26": [
         "ὠφεληθήσεται"
+      ],
+      "Mt 27:24": [
+        "ὠφελεῖ"
       ]
     }
   },
@@ -34627,7 +34952,8 @@
       "Heb 2:9",
       "Heb 6:4",
       "Heb 6:5",
-      "Mk 9:1"
+      "Mk 9:1",
+      "Mt 27:34"
     ],
     "source_forms": {
       "Heb 2:9": [
@@ -34641,6 +34967,9 @@
       ],
       "Mk 9:1": [
         "γεύσωνται"
+      ],
+      "Mt 27:34": [
+        "γευσάμενος"
       ]
     }
   },
@@ -35822,7 +36151,8 @@
     "reason": "",
     "source_examples": [
       "Heb 7:21",
-      "2Co 7:8"
+      "2Co 7:8",
+      "Mt 27:3"
     ],
     "source_forms": {
       "Heb 7:21": [
@@ -35831,6 +36161,9 @@
       "2Co 7:8": [
         "μεταμέλομαι",
         "μετεμελόμην"
+      ],
+      "Mt 27:3": [
+        "μεταμεληθεὶς"
       ]
     }
   },
@@ -36054,7 +36387,9 @@
       "Heb 7:28",
       "Ac 7:10",
       "Ac 7:27",
-      "Ac 7:35"
+      "Ac 7:35",
+      "Mt 25:21",
+      "Mt 25:23"
     ],
     "source_forms": {
       "Heb 5:1": [
@@ -36071,6 +36406,12 @@
       ],
       "Ac 7:35": [
         "κατέστησεν"
+      ],
+      "Mt 25:21": [
+        "καταστήσω"
+      ],
+      "Mt 25:23": [
+        "καταστήσω"
       ]
     }
   },
@@ -36101,7 +36442,8 @@
       "Mk 10:13",
       "Mt 2:11",
       "Mt 12:22",
-      "Mt 19:13"
+      "Mt 19:13",
+      "Mt 25:20"
     ],
     "source_forms": {
       "Heb 5:1": [
@@ -36124,6 +36466,9 @@
       ],
       "Mt 19:13": [
         "προσηνέχθησαν"
+      ],
+      "Mt 25:20": [
+        "προσήνεγκεν"
       ]
     }
   },
@@ -37457,14 +37802,23 @@
     "lemma": "ἀφαιρέω",
     "transliteration": "aphaireō",
     "default_english": "take away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cut off",
+        "condition": "When the object is an ear struck with a sword (Mt 26:51, Mk 14:47, Lk 22:50)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 10:4"
+      "Heb 10:4",
+      "Mt 26:51"
     ],
     "source_forms": {
       "Heb 10:4": [
         "ἀφαιρεῖν"
+      ],
+      "Mt 26:51": [
+        "ἀφεῖλεν"
       ]
     }
   },
@@ -41381,11 +41735,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Re 8:7"
+      "Re 8:7",
+      "Mt 27:34"
     ],
     "source_forms": {
       "Re 8:7": [
         "μεμιγμένα"
+      ],
+      "Mt 27:34": [
+        "μεμιγμένον"
       ]
     }
   },
@@ -41799,11 +42157,15 @@
     ],
     "reason": "",
     "source_examples": [
-      "Re 9:5"
+      "Re 9:5",
+      "Mt 26:68"
     ],
     "source_forms": {
       "Re 9:5": [
         "παίσῃ"
+      ],
+      "Mt 26:68": [
+        "παίσας"
       ]
     }
   },
@@ -44345,7 +44707,8 @@
     "reason": "",
     "source_examples": [
       "Re 19:7",
-      "Re 19:9"
+      "Re 19:9",
+      "Mt 25:10"
     ],
     "source_forms": {
       "Re 19:7": [
@@ -44353,6 +44716,9 @@
       ],
       "Re 19:9": [
         "γάμου"
+      ],
+      "Mt 25:10": [
+        "γάμους"
       ]
     }
   },
@@ -44534,12 +44900,18 @@
     "lemma": "κοσμέω",
     "transliteration": "kosmeō",
     "default_english": "adorn",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "prepare",
+        "condition": "When the objects are lamps being put in order for use (Mt 25:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 21:2",
       "Re 21:19",
-      "Mt 12:44"
+      "Mt 12:44",
+      "Mt 25:7"
     ],
     "source_forms": {
       "Re 21:2": [
@@ -44550,6 +44922,9 @@
       ],
       "Mt 12:44": [
         "κεκοσμημένον"
+      ],
+      "Mt 25:7": [
+        "ἐκόσμησαν"
       ]
     }
   },
@@ -44736,7 +45111,8 @@
       "Re 21:15",
       "Re 21:21",
       "Re 21:25",
-      "Re 22:14"
+      "Re 22:14",
+      "Mt 26:71"
     ],
     "source_forms": {
       "Re 21:12": [
@@ -44758,6 +45134,9 @@
       ],
       "Re 22:14": [
         "πυλῶσιν"
+      ],
+      "Mt 26:71": [
+        "πυλῶνα"
       ]
     }
   },
@@ -45333,6 +45712,10 @@
       {
         "english": "add",
         "condition": "When the object is words or plagues added to something (Revelation 22:18)."
+      },
+      {
+        "english": "put",
+        "condition": "When ἐπάνω specifies the position above a person's head where an inscription is placed (Mt 27:37)."
       }
     ],
     "reason": "",
@@ -45341,7 +45724,8 @@
       "Mk 16:18",
       "Mt 9:18",
       "Mt 21:7",
-      "Mt 23:4"
+      "Mt 23:4",
+      "Mt 27:37"
     ],
     "source_forms": {
       "Re 22:18": [
@@ -45359,6 +45743,9 @@
       ],
       "Mt 23:4": [
         "ἐπιτιθέασιν"
+      ],
+      "Mt 27:37": [
+        "ἐπέθηκαν"
       ]
     }
   },
@@ -47058,11 +47445,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ro 7:14"
+      "Ro 7:14",
+      "Mt 26:9"
     ],
     "source_forms": {
       "Ro 7:14": [
         "πεπραμένος"
+      ],
+      "Mt 26:9": [
+        "πραθῆναι"
       ]
     }
   },
@@ -48762,7 +49153,8 @@
     "reason": "",
     "source_examples": [
       "Ro 14:10",
-      "Ac 7:5"
+      "Ac 7:5",
+      "Mt 27:19"
     ],
     "source_forms": {
       "Ro 14:10": [
@@ -48770,6 +49162,9 @@
       ],
       "Ac 7:5": [
         "βῆμα"
+      ],
+      "Mt 27:19": [
+        "βήματος"
       ]
     }
   },
@@ -49799,7 +50194,8 @@
     "reason": "",
     "source_examples": [
       "1Co 5:7",
-      "1Co 5:8"
+      "1Co 5:8",
+      "Mt 26:17"
     ],
     "source_forms": {
       "1Co 5:7": [
@@ -49807,6 +50203,9 @@
       ],
       "1Co 5:8": [
         "ἀζύμοις"
+      ],
+      "Mt 26:17": [
+        "ἀζύμων"
       ]
     }
   },
@@ -52255,7 +52654,8 @@
       "Ac 14:21",
       "Ac 17:9",
       "Ac 22:6",
-      "Mk 15:15"
+      "Mk 15:15",
+      "Mt 28:12"
     ],
     "source_forms": {
       "1Co 15:9": [
@@ -52299,6 +52699,9 @@
       ],
       "Mk 15:15": [
         "ἱκανὸν"
+      ],
+      "Mt 28:12": [
+        "ἱκανὰ"
       ]
     }
   },
@@ -53387,7 +53790,9 @@
       "2Co 6:11",
       "Mt 2:11",
       "Mt 3:16",
-      "Mt 5:2"
+      "Mt 5:2",
+      "Mt 25:11",
+      "Mt 27:52"
     ],
     "source_forms": {
       "2Co 2:12": [
@@ -53404,6 +53809,12 @@
       ],
       "Mt 5:2": [
         "ἀνοίξας"
+      ],
+      "Mt 25:11": [
+        "ἄνοιξον"
+      ],
+      "Mt 27:52": [
+        "ἀνεῴχθησαν"
       ]
     }
   },
@@ -53536,7 +53947,8 @@
       "2Co 8:19",
       "2Co 8:20",
       "Mk 1:13",
-      "Mk 1:31"
+      "Mk 1:31",
+      "Mt 25:44"
     ],
     "source_forms": {
       "2Co 3:3": [
@@ -53553,6 +53965,9 @@
       ],
       "Mk 1:31": [
         "διηκόνει"
+      ],
+      "Mt 25:44": [
+        "διηκονήσαμέν"
       ]
     }
   },
@@ -53701,7 +54116,8 @@
     "reason": "",
     "source_examples": [
       "2Co 3:15",
-      "Mt 5:14"
+      "Mt 5:14",
+      "Mt 28:6"
     ],
     "source_forms": {
       "2Co 3:15": [
@@ -53709,6 +54125,9 @@
       ],
       "Mt 5:14": [
         "κειμένη"
+      ],
+      "Mt 28:6": [
+        "ἔκειτο"
       ]
     }
   },
@@ -53963,6 +54382,10 @@
       {
         "english": "stand beside",
         "condition": "When used intransitively for standing near a person (Ac 9:39)."
+      },
+      {
+        "english": "place beside",
+        "condition": "When the active verb describes causing angels to stand beside a person (Mt 26:53)."
       }
     ],
     "reason": "",
@@ -53972,7 +54395,8 @@
       "Ac 1:10",
       "Ac 9:39",
       "Mk 15:35",
-      "Mk 15:39"
+      "Mk 15:39",
+      "Mt 26:53"
     ],
     "source_forms": {
       "2Co 4:14": [
@@ -53992,6 +54416,9 @@
       ],
       "Mk 15:39": [
         "παρεστηκὼς"
+      ],
+      "Mt 26:53": [
+        "παραστήσει"
       ]
     }
   },
@@ -56088,11 +56515,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "2Co 12:9"
+      "2Co 12:9",
+      "Mt 25:9"
     ],
     "source_forms": {
       "2Co 12:9": [
         "Ἀρκεῖ"
+      ],
+      "Mt 25:9": [
+        "ἀρκέσῃ"
       ]
     }
   },
@@ -56356,7 +56787,9 @@
       "2Co 13:4",
       "Mk 12:27",
       "Mt 4:4",
-      "Mt 9:18"
+      "Mt 9:18",
+      "Mt 26:63",
+      "Mt 27:63"
     ],
     "source_forms": {
       "2Co 13:4": [
@@ -56371,6 +56804,12 @@
       ],
       "Mt 9:18": [
         "ζήσεται"
+      ],
+      "Mt 26:63": [
+        "ζῶντος"
+      ],
+      "Mt 27:63": [
+        "ζῶν"
       ]
     }
   },
@@ -56442,11 +56881,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 1:3"
+      "Ac 1:3",
+      "Mt 27:19"
     ],
     "source_forms": {
       "Ac 1:3": [
         "παθεῖν"
+      ],
+      "Mt 27:19": [
+        "ἔπαθον"
       ]
     }
   },
@@ -57098,7 +57541,8 @@
     "reason": "",
     "source_examples": [
       "Ac 2:4",
-      "Ac 4:31"
+      "Ac 4:31",
+      "Mt 27:48"
     ],
     "source_forms": {
       "Ac 2:4": [
@@ -57106,6 +57550,9 @@
       ],
       "Ac 4:31": [
         "ἐπλήσθησαν"
+      ],
+      "Mt 27:48": [
+        "πλήσας"
       ]
     }
   },
@@ -57699,7 +58146,9 @@
       "Ac 18:11",
       "Mk 12:41",
       "Mt 5:1",
-      "Mt 23:2"
+      "Mt 23:2",
+      "Mt 25:31",
+      "Mt 26:36"
     ],
     "source_forms": {
       "Ac 2:3": [
@@ -57719,6 +58168,12 @@
       ],
       "Mt 23:2": [
         "ἐκάθισαν"
+      ],
+      "Mt 25:31": [
+        "καθίσει"
+      ],
+      "Mt 26:36": [
+        "Καθίσατε"
       ]
     }
   },
@@ -58308,6 +58763,10 @@
       {
         "english": "work",
         "condition": "When a duration of hired labor is the direct object (Mt 20:12)."
+      },
+      {
+        "english": "celebrate",
+        "condition": "When the object is the Passover as a feast being observed (Mt 26:18)."
       }
     ],
     "reason": "",
@@ -58332,7 +58791,8 @@
       "Mt 7:18",
       "Mt 7:19",
       "Mt 20:12",
-      "Mt 24:46"
+      "Mt 24:46",
+      "Mt 26:18"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -58397,6 +58857,9 @@
       ],
       "Mt 24:46": [
         "ποιοῦντα"
+      ],
+      "Mt 26:18": [
+        "ποιῶ"
       ]
     }
   },
@@ -58449,6 +58912,14 @@
       {
         "english": "grow",
         "condition": "When the subject is fruit developing on a tree (Mt 21:19)."
+      },
+      {
+        "english": "take place",
+        "condition": "When the subject is the Passover as a scheduled celebration (Mt 26:2)."
+      },
+      {
+        "english": "be done",
+        "condition": "When the imperative expresses a request for God's will to be fulfilled (Mt 26:42)."
       }
     ],
     "reason": "",
@@ -58475,7 +58946,9 @@
       "Mt 4:3",
       "Mt 6:10",
       "Mt 18:12",
-      "Mt 21:19"
+      "Mt 21:19",
+      "Mt 26:2",
+      "Mt 26:42"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -58547,6 +59020,12 @@
       ],
       "Mt 21:19": [
         "γένηται"
+      ],
+      "Mt 26:2": [
+        "γίνεται"
+      ],
+      "Mt 26:42": [
+        "γενηθήτω"
       ]
     }
   },
@@ -58621,7 +59100,8 @@
       "Ac 4:31",
       "Mt 12:43",
       "Mt 24:7",
-      "Mt 24:15"
+      "Mt 24:15",
+      "Mt 26:52"
     ],
     "source_forms": {
       "Ac 4:31": [
@@ -58635,6 +59115,9 @@
       ],
       "Mt 24:15": [
         "τόπῳ"
+      ],
+      "Mt 26:52": [
+        "τόπον"
       ]
     }
   },
@@ -60291,11 +60774,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 8:23"
+      "Ac 8:23",
+      "Mt 27:34"
     ],
     "source_forms": {
       "Ac 8:23": [
         "χολὴν"
+      ],
+      "Mt 27:34": [
+        "χολῆς"
       ]
     }
   },
@@ -62152,13 +62639,18 @@
       {
         "english": "tear",
         "condition": "When the temple curtain is torn in two (Mk 15:38)."
+      },
+      {
+        "english": "split",
+        "condition": "When rocks break apart (Mt 27:51)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ac 14:4",
       "Mk 1:10",
-      "Mk 15:38"
+      "Mk 15:38",
+      "Mt 27:51"
     ],
     "source_forms": {
       "Ac 14:4": [
@@ -62169,6 +62661,9 @@
       ],
       "Mk 15:38": [
         "ἐσχίσθη"
+      ],
+      "Mt 27:51": [
+        "ἐσχίσθησαν"
       ]
     }
   },
@@ -62661,7 +63156,8 @@
       "Ac 15:37",
       "Mk 11:17",
       "Mt 9:13",
-      "Mt 20:8"
+      "Mt 20:8",
+      "Mt 27:8"
     ],
     "source_forms": {
       "Ac 15:37": [
@@ -62675,6 +63171,9 @@
       ],
       "Mt 20:8": [
         "Κάλεσον"
+      ],
+      "Mt 27:8": [
+        "ἐκλήθη"
       ]
     }
   },
@@ -62734,7 +63233,8 @@
       "Mt 2:13",
       "Mt 2:14",
       "Mt 2:20",
-      "Mt 2:21"
+      "Mt 2:21",
+      "Mt 27:27"
     ],
     "source_forms": {
       "Ac 15:39": [
@@ -62760,6 +63260,9 @@
       ],
       "Mt 2:21": [
         "παρέλαβε"
+      ],
+      "Mt 27:27": [
+        "παραλαβόντες"
       ]
     }
   },
@@ -63681,7 +64184,8 @@
       "Ac 25:7",
       "Ac 27:16",
       "Mk 2:17",
-      "Mt 5:13"
+      "Mt 5:13",
+      "Mt 26:40"
     ],
     "source_forms": {
       "Ac 19:16": [
@@ -63701,6 +64205,9 @@
       ],
       "Mt 5:13": [
         "ἰσχύει"
+      ],
+      "Mt 26:40": [
+        "ἰσχύσατε"
       ]
     }
   },
@@ -64229,11 +64736,17 @@
     "lemma": "ἀποσπάω",
     "transliteration": "apospaō",
     "default_english": "draw away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "draw",
+        "condition": "When the direct object is a sword (Mt 26:51)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 20:30",
-      "Ac 21:1"
+      "Ac 21:1",
+      "Mt 26:51"
     ],
     "source_forms": {
       "Ac 20:30": [
@@ -64241,6 +64754,9 @@
       ],
       "Ac 21:1": [
         "ἀποσπασθέντας"
+      ],
+      "Mt 26:51": [
+        "ἀπέσπασεν"
       ]
     }
   },
@@ -65439,7 +65955,8 @@
       "Mk 10:25",
       "Mk 11:11",
       "Mk 11:15",
-      "Mk 15:43"
+      "Mk 15:43",
+      "Mt 27:53"
     ],
     "source_forms": {
       "Ac 23:33": [
@@ -65465,6 +65982,9 @@
       ],
       "Mk 15:43": [
         "εἰσῆλθεν"
+      ],
+      "Mt 27:53": [
+        "εἰσῆλθον"
       ]
     }
   },
@@ -69469,11 +69989,23 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 8:34"
+      "Mk 8:34",
+      "Mt 26:34",
+      "Mt 26:35",
+      "Mt 26:75"
     ],
     "source_forms": {
       "Mk 8:34": [
         "ἀπαρνησάσθω"
+      ],
+      "Mt 26:34": [
+        "ἀπαρνήσῃ"
+      ],
+      "Mt 26:35": [
+        "ἀπαρνήσομαι"
+      ],
+      "Mt 26:75": [
+        "ἀπαρνήσῃ"
       ]
     }
   },
@@ -69972,7 +70504,8 @@
       "Mk 10:4",
       "Mk 10:5",
       "Mk 11:17",
-      "Mk 12:19"
+      "Mk 12:19",
+      "Mt 27:37"
     ],
     "source_forms": {
       "Mk 10:4": [
@@ -69986,6 +70519,9 @@
       ],
       "Mk 12:19": [
         "ἔγραψεν"
+      ],
+      "Mt 27:37": [
+        "γεγραμμένην"
       ]
     }
   },
@@ -70336,13 +70872,18 @@
       {
         "english": "can",
         "condition": "When translating δύναται in a rhetorical question (Mk 10:26)."
+      },
+      {
+        "english": "could have",
+        "condition": "When the imperfect with a passive infinitive describes an unrealized possibility in the past (Mt 26:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Mk 10:26",
       "Mk 10:38",
-      "Mk 10:39"
+      "Mk 10:39",
+      "Mt 26:9"
     ],
     "source_forms": {
       "Mk 10:26": [
@@ -70353,6 +70894,9 @@
       ],
       "Mk 10:39": [
         "Δυνάμεθα"
+      ],
+      "Mt 26:9": [
+        "ἐδύνατο"
       ]
     }
   },
@@ -70520,7 +71064,8 @@
     "source_examples": [
       "Mk 10:32",
       "Mk 11:9",
-      "Mt 2:9"
+      "Mt 2:9",
+      "Mt 26:32"
     ],
     "source_forms": {
       "Mk 10:32": [
@@ -70531,6 +71076,9 @@
       ],
       "Mt 2:9": [
         "προῆγεν"
+      ],
+      "Mt 26:32": [
+        "προάξω"
       ]
     }
   },
@@ -70839,6 +71387,10 @@
       {
         "english": "think",
         "condition": "When it means to suppose or believe something (Mt 3:9, Mt 6:7, Mk 6:49)."
+      },
+      {
+        "english": "seem",
+        "condition": "When τί with a dative asks for the judgment of those addressed (Mt 26:66)."
       }
     ],
     "reason": "",
@@ -70848,7 +71400,8 @@
       "Mt 6:7",
       "Mt 18:12",
       "Mt 21:28",
-      "Mt 24:44"
+      "Mt 24:44",
+      "Mt 26:66"
     ],
     "source_forms": {
       "Mk 10:42": [
@@ -70868,6 +71421,9 @@
       ],
       "Mt 24:44": [
         "δοκεῖτε"
+      ],
+      "Mt 26:66": [
+        "δοκεῖ"
       ]
     }
   },
@@ -70952,6 +71508,10 @@
       {
         "english": "set",
         "condition": "For the transitive form with a person or thing as object placed somewhere (Mt 4:5, Mk 9:36)."
+      },
+      {
+        "english": "weigh out",
+        "condition": "When the object is an amount of silver paid to a person (Mt 26:15)."
       }
     ],
     "reason": "",
@@ -70964,7 +71524,9 @@
       "Mt 12:26",
       "Mt 12:46",
       "Mt 12:47",
-      "Mt 24:15"
+      "Mt 24:15",
+      "Mt 26:15",
+      "Mt 26:73"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -70993,6 +71555,12 @@
       ],
       "Mt 24:15": [
         "ἑστὸς"
+      ],
+      "Mt 26:15": [
+        "ἔστησαν"
+      ],
+      "Mt 26:73": [
+        "ἑστῶτες"
       ]
     }
   },
@@ -71001,11 +71569,19 @@
     "lemma": "φωνέω",
     "transliteration": "phōneō",
     "default_english": "call",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "crow",
+        "condition": "When the subject is a rooster (Mt 26:34, Mt 26:74, Mt 26:75)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 10:49",
-      "Mt 20:32"
+      "Mt 20:32",
+      "Mt 26:34",
+      "Mt 26:74",
+      "Mt 26:75"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -71015,6 +71591,15 @@
       ],
       "Mt 20:32": [
         "ἐφώνησεν"
+      ],
+      "Mt 26:34": [
+        "φωνῆσαι"
+      ],
+      "Mt 26:74": [
+        "ἐφώνησεν"
+      ],
+      "Mt 26:75": [
+        "φωνῆσαι"
       ]
     }
   },
@@ -71261,11 +71846,17 @@
     "lemma": "ὀψέ",
     "transliteration": "opse",
     "default_english": "late",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "after",
+        "condition": "When the genitive σαββάτων identifies the Sabbath that precedes the dawn of the first day of the week (Mt 28:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 11:11",
-      "Mk 11:19"
+      "Mk 11:19",
+      "Mt 28:1"
     ],
     "source_forms": {
       "Mk 11:11": [
@@ -71273,6 +71864,9 @@
       ],
       "Mk 11:19": [
         "ὀψὲ"
+      ],
+      "Mt 28:1": [
+        "Ὀψὲ"
       ]
     }
   },
@@ -71614,6 +72208,14 @@
       {
         "english": "lie",
         "condition": "For the perfect passive of a sick person lying on a bed or in a house (Mk 7:30, Mt 8:6, Mt 8:14, Mt 9:2)."
+      },
+      {
+        "english": "deposit",
+        "condition": "When silver is placed with bankers to earn interest (Mt 25:27)."
+      },
+      {
+        "english": "pour",
+        "condition": "When perfume is applied to a person's body (Mt 26:12)."
       }
     ],
     "reason": "",
@@ -71638,7 +72240,9 @@
       "Mt 8:14",
       "Mt 9:2",
       "Mt 9:17",
-      "Mt 15:26"
+      "Mt 15:26",
+      "Mt 25:27",
+      "Mt 26:12"
     ],
     "source_forms": {
       "Mk 11:23": [
@@ -71707,6 +72311,12 @@
       ],
       "Mt 15:26": [
         "βαλεῖν"
+      ],
+      "Mt 25:27": [
+        "βαλεῖν"
+      ],
+      "Mt 26:12": [
+        "βαλοῦσα"
       ]
     },
     "status": "draft"
@@ -71860,6 +72470,10 @@
       {
         "english": "much",
         "condition": "When modifying a singular mass noun such as γῆ ('soil') (Mt 13:5)."
+      },
+      {
+        "english": "long",
+        "condition": "When modifying χρόνος to describe the duration of a period (Mt 25:19)."
       }
     ],
     "reason": "",
@@ -71874,7 +72488,8 @@
       "Mt 9:37",
       "Mt 13:5",
       "Mt 21:8",
-      "Mt 21:36"
+      "Mt 21:36",
+      "Mt 25:19"
     ],
     "source_forms": {
       "Mk 12:5": [
@@ -71910,6 +72525,9 @@
       ],
       "Mt 21:36": [
         "πλείονας"
+      ],
+      "Mt 25:19": [
+        "πολὺν"
       ]
     },
     "status": "draft"
@@ -72250,7 +72868,8 @@
       "Mk 12:19",
       "Mk 12:20",
       "Mk 12:21",
-      "Mk 12:22"
+      "Mk 12:22",
+      "Mt 26:35"
     ],
     "source_forms": {
       "Mk 12:19": [
@@ -72264,6 +72883,9 @@
       ],
       "Mk 12:22": [
         "ἀπέθανεν"
+      ],
+      "Mt 26:35": [
+        "ἀποθανεῖν"
       ]
     }
   },
@@ -72317,7 +72939,8 @@
     "source_examples": [
       "Mk 12:20",
       "Mk 12:28",
-      "Mk 12:29"
+      "Mk 12:29",
+      "Mt 27:64"
     ],
     "source_forms": {
       "Mk 12:20": [
@@ -72328,6 +72951,9 @@
       ],
       "Mk 12:29": [
         "Πρώτη"
+      ],
+      "Mt 27:64": [
+        "πρώτης"
       ]
     }
   },
@@ -72360,7 +72986,8 @@
     "reason": "",
     "source_examples": [
       "Mk 12:21",
-      "Mk 15:25"
+      "Mk 15:25",
+      "Mt 27:64"
     ],
     "source_forms": {
       "Mk 12:21": [
@@ -72368,6 +72995,9 @@
       ],
       "Mk 15:25": [
         "τρίτη"
+      ],
+      "Mt 27:64": [
+        "τρίτης"
       ]
     },
     "status": "draft"
@@ -73381,11 +74011,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 15:6"
+      "Mk 15:6",
+      "Mt 26:5"
     ],
     "source_forms": {
       "Mk 15:6": [
         "ἑορτὴν"
+      ],
+      "Mt 26:5": [
+        "ἑορτῇ"
       ]
     }
   },
@@ -73603,7 +74237,8 @@
     "reason": "",
     "source_examples": [
       "Mk 15:29",
-      "Mt 15:32"
+      "Mt 15:32",
+      "Mt 26:61"
     ],
     "source_forms": {
       "Mk 15:29": [
@@ -73611,6 +74246,9 @@
       ],
       "Mt 15:32": [
         "τρεῖς"
+      ],
+      "Mt 26:61": [
+        "τριῶν"
       ]
     }
   },
@@ -73665,12 +74303,12 @@
         "condition": "When referring to the earth as a whole in contrast with heaven (Mt 9:6)."
       },
       {
-        "english": "ground",
-        "condition": "When referring to the earth's surface onto which something falls (Mt 10:29)."
-      },
-      {
         "english": "soil",
         "condition": "When referring to dirt for growing plants (Mt 13:5, Mt 13:8, Mt 13:23)."
+      },
+      {
+        "english": "ground",
+        "condition": "When referring to the earth's surface onto which something falls or the ground in which something is buried (Mt 10:29, Mt 25:18, Mt 25:25)."
       }
     ],
     "reason": "",
@@ -74393,7 +75031,10 @@
     "source_examples": [
       "Mk 16:10",
       "Mk 16:12",
-      "Mk 16:15"
+      "Mk 16:15",
+      "Mt 25:9",
+      "Mt 25:16",
+      "Mt 26:14"
     ],
     "source_forms": {
       "Mk 16:10": [
@@ -74404,6 +75045,15 @@
       ],
       "Mk 16:15": [
         "Πορευθέντες"
+      ],
+      "Mt 25:9": [
+        "πορεύεσθε"
+      ],
+      "Mt 25:16": [
+        "πορευθεὶς"
+      ],
+      "Mt 26:14": [
+        "πορευθεὶς"
       ]
     }
   },
@@ -74520,11 +75170,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 16:17"
+      "Mk 16:17",
+      "Mt 27:60"
     ],
     "source_forms": {
       "Mk 16:17": [
         "καιναῖς"
+      ],
+      "Mt 27:60": [
+        "καινῷ"
       ]
     }
   },
@@ -75595,7 +76249,9 @@
     "reason": "",
     "source_examples": [
       "Mt 5:14",
-      "Mt 11:25"
+      "Mt 11:25",
+      "Mt 25:18",
+      "Mt 25:25"
     ],
     "source_forms": {
       "Mt 5:14": [
@@ -75603,6 +76259,12 @@
       ],
       "Mt 11:25": [
         "ἔκρυψας"
+      ],
+      "Mt 25:18": [
+        "ἔκρυψεν"
+      ],
+      "Mt 25:25": [
+        "ἔκρυψα"
       ]
     },
     "status": "draft"
@@ -75615,11 +76277,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 5:23"
+      "Mt 5:23",
+      "Mt 26:75",
+      "Mt 27:63"
     ],
     "source_forms": {
       "Mt 5:23": [
         "μνησθῇς"
+      ],
+      "Mt 26:75": [
+        "ἐμνήσθη"
+      ],
+      "Mt 27:63": [
+        "ἐμνήσθημεν"
       ]
     }
   },
@@ -76111,12 +76781,18 @@
     "lemma": "στρέφω",
     "transliteration": "strephō",
     "default_english": "turn",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "return",
+        "condition": "When a person gives money back to the people who supplied it (Mt 27:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mt 7:6",
       "Mt 9:22",
-      "Mt 18:3"
+      "Mt 18:3",
+      "Mt 27:3"
     ],
     "source_forms": {
       "Mt 7:6": [
@@ -76127,6 +76803,9 @@
       ],
       "Mt 18:3": [
         "στραφῆτε"
+      ],
+      "Mt 27:3": [
+        "ἔστρεψεν"
       ]
     }
   },
@@ -76227,7 +76906,9 @@
     "reason": "",
     "source_examples": [
       "Mt 7:14",
-      "Mt 9:37"
+      "Mt 9:37",
+      "Mt 25:21",
+      "Mt 25:23"
     ],
     "source_forms": {
       "Mt 7:14": [
@@ -76235,6 +76916,12 @@
       ],
       "Mt 9:37": [
         "ὀλίγοι"
+      ],
+      "Mt 25:21": [
+        "ὀλίγα"
+      ],
+      "Mt 25:23": [
+        "ὀλίγα"
       ]
     }
   },
@@ -76604,11 +77291,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 8:28"
+      "Mt 8:28",
+      "Mt 28:9"
     ],
     "source_forms": {
       "Mt 8:28": [
         "ὑπήντησαν"
+      ],
+      "Mt 28:9": [
+        "ὑπήντησεν"
       ]
     }
   },
@@ -76637,6 +77328,10 @@
       {
         "english": "pass",
         "condition": "When the subject is a period of time (Mt 14:15)."
+      },
+      {
+        "english": "pass from",
+        "condition": "When the subject is a cup representing suffering and ἀπό identifies the person who might avoid it (Mt 26:39)."
       }
     ],
     "reason": "",
@@ -76644,7 +77339,8 @@
       "Mt 8:28",
       "Mt 14:15",
       "Mt 24:34",
-      "Mt 24:35"
+      "Mt 24:35",
+      "Mt 26:39"
     ],
     "source_forms": {
       "Mt 8:28": [
@@ -76659,6 +77355,9 @@
       "Mt 24:35": [
         "παρελεύσεται",
         "παρέλθωσιν"
+      ],
+      "Mt 26:39": [
+        "παρελθάτω"
       ]
     }
   },
@@ -76949,7 +77648,8 @@
     "reason": "",
     "source_examples": [
       "Mt 9:36",
-      "Mt 15:30"
+      "Mt 15:30",
+      "Mt 27:5"
     ],
     "source_forms": {
       "Mt 9:36": [
@@ -76957,6 +77657,9 @@
       ],
       "Mt 15:30": [
         "ἔρριψαν"
+      ],
+      "Mt 27:5": [
+        "ῥίψας"
       ]
     }
   },
@@ -77774,11 +78477,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 14:6"
+      "Mt 14:6",
+      "Mt 25:6"
     ],
     "source_forms": {
       "Mt 14:6": [
         "μέσῳ"
+      ],
+      "Mt 25:6": [
+        "μέσης"
       ]
     }
   },
@@ -79424,7 +80131,11 @@
     "reason": "",
     "source_examples": [
       "Mt 23:27",
-      "Mt 23:29"
+      "Mt 23:29",
+      "Mt 27:61",
+      "Mt 27:64",
+      "Mt 27:66",
+      "Mt 28:1"
     ],
     "source_forms": {
       "Mt 23:27": [
@@ -79432,6 +80143,18 @@
       ],
       "Mt 23:29": [
         "τάφους"
+      ],
+      "Mt 27:61": [
+        "τάφου"
+      ],
+      "Mt 27:64": [
+        "τάφον"
+      ],
+      "Mt 27:66": [
+        "τάφον"
+      ],
+      "Mt 28:1": [
+        "τάφον"
       ]
     }
   },
@@ -79717,6 +80440,731 @@
     "source_forms": {
       "Mt 24:51": [
         "διχοτομήσει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγγεῖον",
+    "transliteration": "angeion",
+    "default_english": "container",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:4"
+    ],
+    "source_forms": {
+      "Mt 25:4": [
+        "ἀγγείοις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νυστάζω",
+    "transliteration": "nystazō",
+    "default_english": "become drowsy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:5"
+    ],
+    "source_forms": {
+      "Mt 25:5": [
+        "ἐνύσταξαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπάντησις",
+    "transliteration": "apantēsis",
+    "default_english": "meeting",
+    "alternatives": [
+      {
+        "english": "meet",
+        "condition": "When εἰς ἀπάντησιν expresses the purpose of going out to meet someone (Mt 25:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:6"
+    ],
+    "source_forms": {
+      "Mt 25:6": [
+        "ἀπάντησιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μᾶλλον",
+    "transliteration": "mallon",
+    "default_english": "more",
+    "alternatives": [
+      {
+        "english": "instead",
+        "condition": "When introducing an alternative course of action (Mt 25:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:9"
+    ],
+    "source_forms": {
+      "Mt 25:9": [
+        "μᾶλλον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὖ",
+    "transliteration": "eu",
+    "default_english": "well",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:21",
+      "Mt 25:23"
+    ],
+    "source_forms": {
+      "Mt 25:21": [
+        "Εὖ"
+      ],
+      "Mt 25:23": [
+        "Εὖ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκληρός",
+    "transliteration": "sklēros",
+    "default_english": "hard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:24"
+    ],
+    "source_forms": {
+      "Mt 25:24": [
+        "σκληρὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τραπεζίτης",
+    "transliteration": "trapezitēs",
+    "default_english": "banker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:27"
+    ],
+    "source_forms": {
+      "Mt 25:27": [
+        "τραπεζίταις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τόκος",
+    "transliteration": "tokos",
+    "default_english": "interest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:27"
+    ],
+    "source_forms": {
+      "Mt 25:27": [
+        "τόκῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀχρεῖος",
+    "transliteration": "achreios",
+    "default_english": "useless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 25:30"
+    ],
+    "source_forms": {
+      "Mt 25:30": [
+        "ἀχρεῖον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαρύτιμος",
+    "transliteration": "barytimos",
+    "default_english": "very expensive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:7"
+    ],
+    "source_forms": {
+      "Mt 26:7": [
+        "βαρυτίμου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρέχω",
+    "transliteration": "parechō",
+    "default_english": "provide",
+    "alternatives": [
+      {
+        "english": "cause",
+        "condition": "When κόπους is the object and a person experiences trouble (Mt 26:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:10"
+    ],
+    "source_forms": {
+      "Mt 26:10": [
+        "παρέχετε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάντοτε",
+    "transliteration": "pantote",
+    "default_english": "always",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:11"
+    ],
+    "source_forms": {
+      "Mt 26:11": [
+        "πάντοτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνταφιάζω",
+    "transliteration": "entaphiazō",
+    "default_english": "prepare for burial",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:12"
+    ],
+    "source_forms": {
+      "Mt 26:12": [
+        "ἐνταφιάσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τριάκοντα",
+    "transliteration": "triakonta",
+    "default_english": "30",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:15",
+      "Mt 27:3",
+      "Mt 27:9"
+    ],
+    "source_forms": {
+      "Mt 26:15": [
+        "τριάκοντα"
+      ],
+      "Mt 27:3": [
+        "τριάκοντα"
+      ],
+      "Mt 27:9": [
+        "τριάκοντα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐκαιρία",
+    "transliteration": "eukairia",
+    "default_english": "opportunity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:16"
+    ],
+    "source_forms": {
+      "Mt 26:16": [
+        "εὐκαιρίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμβάπτω",
+    "transliteration": "embaptō",
+    "default_english": "dip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:23"
+    ],
+    "source_forms": {
+      "Mt 26:23": [
+        "ἐμβάψας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οὐδέποτε",
+    "transliteration": "oudepote",
+    "default_english": "never",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:33"
+    ],
+    "source_forms": {
+      "Mt 26:33": [
+        "οὐδέποτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρίς",
+    "transliteration": "tris",
+    "default_english": "three times",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:34",
+      "Mt 26:75"
+    ],
+    "source_forms": {
+      "Mt 26:34": [
+        "τρὶς"
+      ],
+      "Mt 26:75": [
+        "τρὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προέρχομαι",
+    "transliteration": "proerchomai",
+    "default_english": "go forward",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:39"
+    ],
+    "source_forms": {
+      "Mt 26:39": [
+        "προελθὼν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πάρειμι",
+    "transliteration": "pareimi",
+    "default_english": "be present",
+    "alternatives": [
+      {
+        "english": "be here",
+        "condition": "When asking or stating the purpose of someone's presence at the speaker's location (Mt 26:50)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:50"
+    ],
+    "source_forms": {
+      "Mt 26:50": [
+        "πάρει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὠτίον",
+    "transliteration": "ōtion",
+    "default_english": "ear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:51"
+    ],
+    "source_forms": {
+      "Mt 26:51": [
+        "ὠτίον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λεγιών",
+    "transliteration": "legiōn",
+    "default_english": "legion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:53"
+    ],
+    "source_forms": {
+      "Mt 26:53": [
+        "λεγιῶνας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθέζομαι",
+    "transliteration": "kathezomai",
+    "default_english": "sit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:55"
+    ],
+    "source_forms": {
+      "Mt 26:55": [
+        "ἐκαθεζόμην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔσω",
+    "transliteration": "esō",
+    "default_english": "inside",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:58"
+    ],
+    "source_forms": {
+      "Mt 26:58": [
+        "ἔσω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξορκίζω",
+    "transliteration": "exorkizō",
+    "default_english": "put under oath",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:63"
+    ],
+    "source_forms": {
+      "Mt 26:63": [
+        "Ἐξορκίζω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λαλιά",
+    "transliteration": "lalia",
+    "default_english": "speech",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:73"
+    ],
+    "source_forms": {
+      "Mt 26:73": [
+        "λαλιά"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταθεματίζω",
+    "transliteration": "katathematizō",
+    "default_english": "curse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:74"
+    ],
+    "source_forms": {
+      "Mt 26:74": [
+        "καταθεματίζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πικρῶς",
+    "transliteration": "pikrōs",
+    "default_english": "bitterly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 26:75"
+    ],
+    "source_forms": {
+      "Mt 26:75": [
+        "πικρῶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρωΐα",
+    "transliteration": "prōia",
+    "default_english": "morning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:1"
+    ],
+    "source_forms": {
+      "Mt 27:1": [
+        "Πρωΐας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀθῷος",
+    "transliteration": "athōos",
+    "default_english": "innocent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:4",
+      "Mt 27:24"
+    ],
+    "source_forms": {
+      "Mt 27:4": [
+        "ἀθῷον"
+      ],
+      "Mt 27:24": [
+        "Ἀθῷός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπάγχομαι",
+    "transliteration": "apanchomai",
+    "default_english": "hang oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:5"
+    ],
+    "source_forms": {
+      "Mt 27:5": [
+        "ἀπήγξατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κορβανᾶς",
+    "transliteration": "korbanas",
+    "default_english": "temple treasury",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:6"
+    ],
+    "source_forms": {
+      "Mt 27:6": [
+        "κορβανᾶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταφή",
+    "transliteration": "taphē",
+    "default_english": "burial",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:7"
+    ],
+    "source_forms": {
+      "Mt 27:7": [
+        "ταφὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπονίπτω",
+    "transliteration": "aponiptō",
+    "default_english": "wash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:24"
+    ],
+    "source_forms": {
+      "Mt 27:24": [
+        "ἀπενίψατο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χλαμύς",
+    "transliteration": "chlamys",
+    "default_english": "mantle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:28",
+      "Mt 27:31"
+    ],
+    "source_forms": {
+      "Mt 27:28": [
+        "χλαμύδα"
+      ],
+      "Mt 27:31": [
+        "χλαμύδα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναβοάω",
+    "transliteration": "anaboaō",
+    "default_english": "call out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:46"
+    ],
+    "source_forms": {
+      "Mt 27:46": [
+        "ἀνεβόησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἱνατί",
+    "transliteration": "hinati",
+    "default_english": "why",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:46"
+    ],
+    "source_forms": {
+      "Mt 27:46": [
+        "ἱνατί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔγερσις",
+    "transliteration": "egersis",
+    "default_english": "resurrection",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:53"
+    ],
+    "source_forms": {
+      "Mt 27:53": [
+        "ἔγερσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐντυλίσσω",
+    "transliteration": "entylissō",
+    "default_english": "wrap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:59"
+    ],
+    "source_forms": {
+      "Mt 27:59": [
+        "ἐνετύλιξεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κουστωδία",
+    "transliteration": "koustōdia",
+    "default_english": "guard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 27:65",
+      "Mt 27:66",
+      "Mt 28:11"
+    ],
+    "source_forms": {
+      "Mt 27:65": [
+        "κουστωδίαν"
+      ],
+      "Mt 27:66": [
+        "κουστωδίας"
+      ],
+      "Mt 28:11": [
+        "κουστωδίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιφώσκω",
+    "transliteration": "epiphōskō",
+    "default_english": "dawn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 28:1"
+    ],
+    "source_forms": {
+      "Mt 28:1": [
+        "ἐπιφωσκούσῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εἰδέα",
+    "transliteration": "eidea",
+    "default_english": "appearance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Mt 28:3"
+    ],
+    "source_forms": {
+      "Mt 28:3": [
+        "εἰδέα"
       ]
     }
   }
