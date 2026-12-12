@@ -9568,12 +9568,12 @@
         "condition": "When the object is a wife and the context concerns ending a marriage."
       },
       {
-        "english": "send away",
-        "condition": "When the context concerns dismissing a crowd so they can leave."
-      },
-      {
         "english": "depart",
         "condition": "When used in the middle voice for people leaving a gathering (Ac 28:25)."
+      },
+      {
+        "english": "send away",
+        "condition": "When the context concerns dismissing a person or a crowd so that they leave (Mt 14:15, Mt 15:23)."
       }
     ],
     "reason": "Keep the person's release distinct from cancellation of the loan.",
@@ -11034,6 +11034,10 @@
       {
         "english": "keep away",
         "condition": "For the middle voice with ἀπό or a genitive."
+      },
+      {
+        "english": "be far away",
+        "condition": "For the active intransitive voice with ἀπό and πόρρω, meaning to be distant (Mk 7:6, Mt 15:8)."
       }
     ],
     "reason": "The people who seek public praise are described as already having their reward.",
@@ -30516,7 +30520,12 @@
     "lemma": "ἐκλύω",
     "transliteration": "eklyō",
     "default_english": "give up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "faint",
+        "condition": "For the passive of bodily weakness from hunger (Mk 8:3, Mt 15:32)."
+      }
+    ],
     "reason": "Passive: become weary, give up.",
     "source_examples": [
       "Gal 6:9",
@@ -54328,6 +54337,10 @@
       {
         "english": "have room",
         "condition": "When referring to the spatial capacity of a place (Mk 2:2)."
+      },
+      {
+        "english": "go",
+        "condition": "When used intransitively for movement into a place (Mt 15:17)."
       }
     ],
     "reason": "",
@@ -58198,6 +58211,10 @@
       {
         "english": "by himself",
         "condition": "In the idiom κατʼ ἰδίαν meaning privately or by oneself (Mt 14:13, Mt 14:23)."
+      },
+      {
+        "english": "privately",
+        "condition": "In the idiom κατʼ ἰδίαν for a request or conversation away from others (Mk 9:28, Mt 17:19)."
       }
     ],
     "reason": "",
@@ -64463,7 +64480,12 @@
     "lemma": "διασῴζω",
     "transliteration": "diasōzō",
     "default_english": "bring safely",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be completely healed",
+        "condition": "For the passive of sick people restored to health (Mt 14:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 23:24",
@@ -71257,7 +71279,12 @@
     "lemma": "ὁράω",
     "transliteration": "horaō",
     "default_english": "see",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "watch",
+        "condition": "For the imperative ὁρᾶτε in a warning (Mk 8:15, Mt 16:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 12:15",
@@ -75627,7 +75654,12 @@
     "lemma": "παρέρχομαι",
     "transliteration": "parerchomai",
     "default_english": "pass along",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pass",
+        "condition": "When the subject is a period of time (Mt 14:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mt 8:28",
@@ -75720,7 +75752,12 @@
     "lemma": "μεταβαίνω",
     "transliteration": "metabainō",
     "default_english": "depart",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "move",
+        "condition": "When a thing such as a mountain changes its place (Mt 17:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mt 8:34",
@@ -76730,8 +76767,7 @@
       "Mt 14:6": [
         "γενεσίοις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76747,8 +76783,7 @@
       "Mt 14:6": [
         "μέσῳ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76764,8 +76799,7 @@
       "Mt 14:8": [
         "προβιβασθεῖσα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76789,8 +76823,7 @@
       "Mt 15:29": [
         "ἐκεῖθεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76806,8 +76839,7 @@
       "Mt 14:13": [
         "πεζῇ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76827,8 +76859,7 @@
       "Mt 14:19": [
         "πέντε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76844,8 +76875,7 @@
       "Mt 14:20": [
         "δώδεκα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76865,8 +76895,7 @@
       "Mt 15:37": [
         "πλήρεις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76886,8 +76915,7 @@
       "Mt 16:9": [
         "πεντακισχιλίων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76903,8 +76931,7 @@
       "Mt 14:25": [
         "τετάρτῃ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76920,8 +76947,7 @@
       "Mt 14:30": [
         "καταποντίζεσθαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76937,8 +76963,7 @@
       "Mt 14:31": [
         "ἐδίστασας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76954,8 +76979,7 @@
       "Mt 14:32": [
         "ἐκόπασεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76971,8 +76995,7 @@
       "Mt 15:8": [
         "πόρρω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -76988,8 +77011,7 @@
       "Mt 15:13": [
         "φυτεία"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77005,8 +77027,7 @@
       "Mt 15:15": [
         "Φράσον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77022,8 +77043,7 @@
       "Mt 15:16": [
         "Ἀκμὴν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77039,8 +77059,7 @@
       "Mt 15:19": [
         "ψευδομαρτυρίαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77056,8 +77075,7 @@
       "Mt 15:32": [
         "ἐκλυθῶσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77077,8 +77095,7 @@
       "Mt 16:10": [
         "τετρακισχιλίων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77094,8 +77111,7 @@
       "Mt 16:2": [
         "Εὐδία"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77115,8 +77131,7 @@
       "Mt 16:3": [
         "πυρράζει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77132,8 +77147,7 @@
       "Mt 16:18": [
         "κατισχύσουσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77149,8 +77163,7 @@
       "Mt 17:15": [
         "πολλάκις"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77166,8 +77179,7 @@
       "Mt 17:20": [
         "ὀλιγοπιστίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77183,8 +77195,7 @@
       "Mt 17:20": [
         "ἀδυνατήσει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77200,8 +77211,7 @@
       "Mt 17:22": [
         "Συστρεφομένων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77217,8 +77227,7 @@
       "Mt 17:24": [
         "δίδραχμα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77234,8 +77243,7 @@
       "Mt 17:25": [
         "προέφθασεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77251,8 +77259,7 @@
       "Mt 17:27": [
         "ἄγκιστρον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -77268,7 +77275,6 @@
       "Mt 17:27": [
         "στατῆρα"
       ]
-    },
-    "status": "draft"
+    }
   }
 ]
