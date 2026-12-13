@@ -109,14 +109,15 @@ Measured in rounds 22-23:
 | Codex tokens per group (draft, comparison, lint fix, fix) | about 1,200 to 1,850 |
 | `agy` review, per part of about 60 records | about 150 s; about 55,000-60,000 tokens; about 0.3 percentage points of the weekly Gemini limit |
 | Claude Code review subagent, per batch of about 120 records | about 110,000 tokens |
-| Batches finished in the round-23 Claude Code window | 7 Luke batches (P2-46 to P2-52, 885 groups) reviewed and committed; 7 John batches (860 groups) drafted |
+| Batches finished in the round-23 Claude Code window | 14 batches (P2-46 to P2-59: Luke 6-24 and all of John, 1,745 groups) reviewed and committed; P2 is complete (7,939 SBLGNT groups, all reviewed) |
 | Pre-review lint pass, first use (P2-50 to P2-52) | 8 to 13 records per batch corrected before the review; review MAJOR findings fell from 13-19 glossary verses per batch to about 5 |
+| Corrected turn-2 rule for `hard reading` notes (from P2-56) | review MAJOR findings per batch: P2-53 19, P2-54 9 (old prompt); P2-56 to P2-59: 5, 3, 8, 4 |
 
 Estimate in 5-hour Claude Code windows (an estimate, not a measurement of the window):
 
 | Phase | Groups still without a reviewed record (2026-12-13) | Windows |
 | --- | --- | --- |
-| P2 New Testament (John) | 860 (in progress) | about 1 |
+| P2 New Testament | 0 (complete, round 23) | 0 |
 | P3 tooling (Hebrew and Greek Old Testament prep, glossary with Strong numbers, lint and review sheet for Hebrew) | - | 1 to 2 |
 | P3 Old Testament and deuterocanon | about 27,750 | about 35 (range 28 to 45), at about 800 groups per window with shared review |
-| **Total** | about 28,600 | **about 38 (range 30 to 48)** |
+| **Total** | about 27,750 | **about 37 (range 29 to 47)** |

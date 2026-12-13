@@ -1472,7 +1472,10 @@
       "Ro 13:8",
       "Mk 10:21",
       "Mt 6:24",
-      "Mt 19:19"
+      "Mt 19:19",
+      "Jn 17:23",
+      "Jn 17:24",
+      "Jn 17:26"
     ],
     "source_forms": {
       "Mt 5:44": [
@@ -1489,6 +1492,15 @@
       ],
       "Mt 19:19": [
         "Ἀγαπήσεις"
+      ],
+      "Jn 17:23": [
+        "ἠγάπησας"
+      ],
+      "Jn 17:24": [
+        "ἠγάπησάς"
+      ],
+      "Jn 17:26": [
+        "ἠγάπησάς"
       ]
     }
   },
@@ -1689,7 +1701,8 @@
     "reason": "Keep the image when the context contrasts flesh and Spirit.",
     "source_examples": [
       "Gal 5:24",
-      "Mt 24:22"
+      "Mt 24:22",
+      "Jn 17:2"
     ],
     "source_forms": {
       "Gal 5:24": [
@@ -1697,6 +1710,9 @@
       ],
       "Mt 24:22": [
         "σάρξ"
+      ],
+      "Jn 17:2": [
+        "σαρκός"
       ]
     }
   },
@@ -2347,7 +2363,8 @@
       "Mt 19:28",
       "Lu 19:22",
       "Jn 3:17",
-      "Jn 3:18"
+      "Jn 3:18",
+      "Jn 18:31"
     ],
     "source_forms": {
       "Ro 14:13": [
@@ -2376,6 +2393,9 @@
       "Jn 3:18": [
         "κρίνεται",
         "κέκριται"
+      ],
+      "Jn 18:31": [
+        "κρίνατε"
       ]
     }
   },
@@ -2466,7 +2486,9 @@
     "source_examples": [
       "Mt 18:15",
       "Jn 8:11",
-      "Mt 27:4"
+      "Mt 27:4",
+      "Jn 9:2",
+      "Jn 9:3"
     ],
     "source_forms": {
       "Mt 18:15": [
@@ -2477,6 +2499,12 @@
       ],
       "Mt 27:4": [
         "Ἥμαρτον"
+      ],
+      "Jn 9:2": [
+        "ἥμαρτεν"
+      ],
+      "Jn 9:3": [
+        "ἥμαρτεν"
       ]
     }
   },
@@ -2517,6 +2545,10 @@
       {
         "english": "release",
         "condition": "When the object is πνεῦμα and the expression describes a person's death (Mt 27:50)."
+      },
+      {
+        "english": "leave [alone]",
+        "condition": "When an imperative directs someone to stop criticizing another person (Jn 12:7)."
       }
     ],
     "reason": "Keep forgiveness and related actions distinct where the object requires it.",
@@ -2538,7 +2570,9 @@
       "Mt 24:41",
       "Mt 23:23",
       "Mt 27:50",
-      "Lu 19:44"
+      "Lu 19:44",
+      "Jn 10:12",
+      "Jn 12:7"
     ],
     "source_forms": {
       "Mt 6:14": [
@@ -2595,6 +2629,12 @@
       ],
       "Lu 19:44": [
         "ἀφήσουσιν"
+      ],
+      "Jn 10:12": [
+        "ἀφίησιν"
+      ],
+      "Jn 12:7": [
+        "Ἄφες"
       ]
     }
   },
@@ -3357,13 +3397,18 @@
       {
         "english": "human being",
         "condition": "When the contrast is humanity as a class with God or another kind of being."
+      },
+      {
+        "english": "Man",
+        "condition": "When the singular genitive forms part of the title 'the Son of Man' referring to Jesus (Jn 13:31)."
       }
     ],
     "reason": "Owner decision (round 7): keep the literal generic form and explain the referent in a `generic person` note.",
     "source_examples": [
       "Lu 10:30",
       "Ro 12:18",
-      "Col 3:9"
+      "Col 3:9",
+      "Jn 13:31"
     ],
     "source_forms": {
       "Lu 10:30": [
@@ -3374,6 +3419,9 @@
       ],
       "Col 3:9": [
         "ανθρωπον"
+      ],
+      "Jn 13:31": [
+        "ἀνθρώπου"
       ]
     }
   },
@@ -6649,6 +6697,10 @@
       {
         "english": "finish",
         "condition": "When the object is a series of spoken words (Lu 7:1)."
+      },
+      {
+        "english": "be complete",
+        "condition": "When the subject of the passive verb or passive participle is joy (Jn 15:11, Jn 16:24)."
       }
     ],
     "reason": "Keep fulfillment of the law distinct from filling a place.",
@@ -6666,7 +6718,9 @@
       "Lu 3:5",
       "Lu 4:21",
       "Lu 7:1",
-      "Lu 24:44"
+      "Lu 24:44",
+      "Jn 15:11",
+      "Jn 16:24"
     ],
     "source_forms": {
       "Mt 5:17": [
@@ -6710,6 +6764,12 @@
       ],
       "Lu 24:44": [
         "πληρωθῆναι"
+      ],
+      "Jn 15:11": [
+        "πληρωθῇ"
+      ],
+      "Jn 16:24": [
+        "πεπληρωμένη"
       ]
     }
   },
@@ -6771,6 +6831,10 @@
       {
         "english": "expose",
         "condition": "When the passive describes evil works being revealed by the light (Jn 3:20)."
+      },
+      {
+        "english": "show [that it is] wrong",
+        "condition": "When the object is the world and περί introduces the matters about which it is wrong (Jn 16:8)."
       }
     ],
     "reason": "Keep the corrective action explicit.",
@@ -6778,7 +6842,8 @@
       "Mt 18:15",
       "Jud 1:15",
       "1Co 14:24",
-      "Jn 3:20"
+      "Jn 3:20",
+      "Jn 16:8"
     ],
     "source_forms": {
       "Mt 18:15": [
@@ -6792,6 +6857,9 @@
       ],
       "Jn 3:20": [
         "ἐλεγχθῇ"
+      ],
+      "Jn 16:8": [
+        "ἐλέγξει"
       ]
     }
   },
@@ -6867,7 +6935,9 @@
     "source_examples": [
       "Eph 6:2",
       "1Tim 5:3",
-      "Mt 27:9"
+      "Mt 27:9",
+      "Jn 8:49",
+      "Jn 12:26"
     ],
     "source_forms": {
       "Eph 6:2": [
@@ -6879,6 +6949,12 @@
       "Mt 27:9": [
         "τετιμημένου",
         "ἐτιμήσαντο"
+      ],
+      "Jn 8:49": [
+        "τιμῶ"
+      ],
+      "Jn 12:26": [
+        "τιμήσει"
       ]
     }
   },
@@ -7436,7 +7512,8 @@
       "Mt 4:5",
       "Mt 7:6",
       "Mt 12:32",
-      "Lu 4:34"
+      "Lu 4:34",
+      "Jn 17:11"
     ],
     "source_forms": {
       "1Tim 5:10": [
@@ -7456,6 +7533,9 @@
       ],
       "Lu 4:34": [
         "ἅγιος"
+      ],
+      "Jn 17:11": [
+        "ἅγιε"
       ]
     }
   },
@@ -7499,11 +7579,19 @@
     "alternatives": [],
     "reason": "Keep the action consistent with the related noun.",
     "source_examples": [
-      "Mt 5:19"
+      "Mt 5:19",
+      "Jn 14:26",
+      "Jn 18:20"
     ],
     "source_forms": {
       "Mt 5:19": [
         "διδαξηι"
+      ],
+      "Jn 14:26": [
+        "διδάξει"
+      ],
+      "Jn 18:20": [
+        "ἐδίδαξα"
       ]
     }
   },
@@ -7512,14 +7600,27 @@
     "lemma": "διδάσκαλος",
     "transliteration": "didaskalos",
     "default_english": "teacher",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Teacher",
+        "condition": "When Jesus identifies the title his disciples use for him (Jn 13:13, Jn 13:14)."
+      }
+    ],
     "reason": "Keep the form of address explicit.",
     "source_examples": [
-      "Jn 8:4"
+      "Jn 8:4",
+      "Jn 13:13",
+      "Jn 13:14"
     ],
     "source_forms": {
       "Jn 8:4": [
         "διδασκαλε"
+      ],
+      "Jn 13:13": [
+        "διδάσκαλος"
+      ],
+      "Jn 13:14": [
+        "διδάσκαλος"
       ]
     }
   },
@@ -7942,7 +8043,9 @@
       "Lu 6:27",
       "Lu 19:14",
       "Jn 3:20",
-      "Jn 7:7"
+      "Jn 7:7",
+      "Jn 12:25",
+      "Jn 17:14"
     ],
     "source_forms": {
       "Mt 5:43": [
@@ -7972,6 +8075,12 @@
       "Jn 7:7": [
         "μισεῖν",
         "μισεῖ"
+      ],
+      "Jn 12:25": [
+        "μισῶν"
+      ],
+      "Jn 17:14": [
+        "ἐμίσησεν"
       ]
     }
   },
@@ -8235,7 +8344,8 @@
       "Mt 26:72",
       "Lu 8:45",
       "Lu 9:23",
-      "Lu 12:9"
+      "Lu 12:9",
+      "Jn 13:38"
     ],
     "source_forms": {
       "1Tim 5:8": [
@@ -8267,6 +8377,9 @@
       ],
       "Lu 12:9": [
         "ἀρνησάμενός"
+      ],
+      "Jn 13:38": [
+        "ἀρνήσῃ"
       ]
     }
   },
@@ -8499,7 +8612,8 @@
     "source_examples": [
       "Col 3:24",
       "Ro 14:18",
-      "Gal 4:25"
+      "Gal 4:25",
+      "Jn 8:33"
     ],
     "source_forms": {
       "Col 3:24": [
@@ -8510,6 +8624,9 @@
       ],
       "Gal 4:25": [
         "δουλεύει"
+      ],
+      "Jn 8:33": [
+        "δεδουλεύκαμεν"
       ]
     }
   },
@@ -8975,7 +9092,13 @@
     "source_examples": [
       "Eph 6:2",
       "Mt 6:14",
-      "Mt 28:19"
+      "Mt 28:19",
+      "Jn 17:1",
+      "Jn 17:5",
+      "Jn 17:11",
+      "Jn 17:21",
+      "Jn 17:24",
+      "Jn 17:25"
     ],
     "source_forms": {
       "Eph 6:2": [
@@ -8986,6 +9109,24 @@
       ],
       "Mt 28:19": [
         "πατρὸς"
+      ],
+      "Jn 17:1": [
+        "Πάτερ"
+      ],
+      "Jn 17:5": [
+        "πάτερ"
+      ],
+      "Jn 17:11": [
+        "πάτερ"
+      ],
+      "Jn 17:21": [
+        "πάτερ"
+      ],
+      "Jn 17:24": [
+        "πάτερ"
+      ],
+      "Jn 17:25": [
+        "Πάτερ"
       ]
     }
   },
@@ -9029,7 +9170,7 @@
     "alternatives": [
       {
         "english": "Son",
-        "condition": "When used as a title for Jesus in direct address (Lu 8:28)."
+        "condition": "When used as a title for Jesus (the Son, the Son of God, the Son of Man), in address or in statements (Lu 8:28, Jn 8:36, Jn 11:4, Jn 14:13)."
       }
     ],
     "reason": "Keep the original family image and note any generic reference.",
@@ -9038,7 +9179,8 @@
       "Mk 12:6",
       "Mk 12:35",
       "Mk 12:37",
-      "Lu 8:28"
+      "Lu 8:28",
+      "Jn 14:13"
     ],
     "source_forms": {
       "Mt 5:45": [
@@ -9056,6 +9198,9 @@
       ],
       "Lu 8:28": [
         "υἱὲ"
+      ],
+      "Jn 14:13": [
+        "υἱῷ"
       ]
     }
   },
@@ -9533,7 +9678,8 @@
       "1Co 6:20",
       "Mt 6:2",
       "Ac 3:13",
-      "Ac 4:21"
+      "Ac 4:21",
+      "Jn 21:19"
     ],
     "source_forms": {
       "1Co 6:20": [
@@ -9547,6 +9693,9 @@
       ],
       "Ac 4:21": [
         "ἐδόξαζον"
+      ],
+      "Jn 21:19": [
+        "δοξάσει"
       ]
     }
   },
@@ -10099,7 +10248,9 @@
       "Lu 11:51",
       "Lu 13:3",
       "Lu 13:5",
-      "Lu 13:33"
+      "Lu 13:33",
+      "Jn 17:12",
+      "Jn 18:9"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -10155,6 +10306,12 @@
       ],
       "Lu 13:33": [
         "ἀπολέσθαι"
+      ],
+      "Jn 17:12": [
+        "ἀπώλετο"
+      ],
+      "Jn 18:9": [
+        "ἀπώλεσα"
       ]
     }
   },
@@ -10183,6 +10340,10 @@
       {
         "english": "distress",
         "condition": "When a person or an act causes the grief."
+      },
+      {
+        "english": "have sorrow",
+        "condition": "When the passive describes the sorrow experienced by the disciples (Jn 16:20)."
       }
     ],
     "reason": "Keep the effect on the people in the passage explicit.",
@@ -10193,7 +10354,9 @@
       "Mk 10:22",
       "Mt 14:9",
       "Mt 26:22",
-      "Mt 26:37"
+      "Mt 26:37",
+      "Jn 16:20",
+      "Jn 21:17"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -10216,6 +10379,12 @@
       ],
       "Mt 26:37": [
         "λυπεῖσθαι"
+      ],
+      "Jn 16:20": [
+        "λυπηθήσεσθε"
+      ],
+      "Jn 21:17": [
+        "ἐλυπήθη"
       ]
     }
   },
@@ -10439,6 +10608,10 @@
       {
         "english": "overcome",
         "condition": "When darkness acts against the light (Jn 1:5)."
+      },
+      {
+        "english": "overtake",
+        "condition": "When darkness threatens to reach people while they are walking (Jn 12:35)."
       }
     ],
     "reason": "Keep the accusation as stated in the passage.",
@@ -10447,7 +10620,8 @@
       "Php 3:12",
       "Php 3:13",
       "Eph 3:18",
-      "Jn 1:5"
+      "Jn 1:5",
+      "Jn 12:35"
     ],
     "source_forms": {
       "Jn 8:3-4": [
@@ -10466,6 +10640,9 @@
       ],
       "Jn 1:5": [
         "κατέλαβεν"
+      ],
+      "Jn 12:35": [
+        "καταλάβῃ"
       ]
     }
   },
@@ -10720,7 +10897,8 @@
     "reason": "Keep the original contrast between being overcome and overcoming.",
     "source_examples": [
       "Ro 12:21",
-      "Lu 11:22"
+      "Lu 11:22",
+      "Jn 16:33"
     ],
     "source_forms": {
       "Ro 12:21": [
@@ -10729,6 +10907,9 @@
       ],
       "Lu 11:22": [
         "νικήσῃ"
+      ],
+      "Jn 16:33": [
+        "νενίκηκα"
       ]
     }
   },
@@ -10770,12 +10951,17 @@
       {
         "english": "make known",
         "condition": "When the object is a fact expressed by a clause and no recipient is named (Lu 20:37)."
+      },
+      {
+        "english": "report",
+        "condition": "When someone is commanded to disclose another person's location and the recipient is implicit (Jn 11:57)."
       }
     ],
     "reason": "Keep the role of the person who gave the information.",
     "source_examples": [
       "1Co 10:28",
-      "Lu 20:37"
+      "Lu 20:37",
+      "Jn 11:57"
     ],
     "source_forms": {
       "1Co 10:28": [
@@ -10783,6 +10969,9 @@
       ],
       "Lu 20:37": [
         "ἐμήνυσεν"
+      ],
+      "Jn 11:57": [
+        "μηνύσῃ"
       ]
     }
   },
@@ -11154,7 +11343,9 @@
       "Mt 17:24",
       "Lu 12:50",
       "Lu 18:31",
-      "Lu 22:37"
+      "Lu 22:37",
+      "Jn 19:28",
+      "Jn 19:30"
     ],
     "source_forms": {
       "Ro 13:6": [
@@ -11177,6 +11368,12 @@
       ],
       "Lu 22:37": [
         "τελεσθῆναι"
+      ],
+      "Jn 19:28": [
+        "τετέλεσται"
+      ],
+      "Jn 19:30": [
+        "Τετέλεσται"
       ]
     }
   },
@@ -11525,7 +11722,10 @@
       "Mk 10:16",
       "Mt 3:12",
       "Mt 4:6",
-      "Mt 5:30"
+      "Mt 5:30",
+      "Jn 10:28",
+      "Jn 10:29",
+      "Jn 10:39"
     ],
     "source_forms": {
       "Mk 3:1": [
@@ -11542,6 +11742,15 @@
       ],
       "Mt 5:30": [
         "χεὶρ"
+      ],
+      "Jn 10:28": [
+        "χειρός"
+      ],
+      "Jn 10:29": [
+        "χειρὸς"
+      ],
+      "Jn 10:39": [
+        "χειρὸς"
       ]
     }
   },
@@ -12241,7 +12450,9 @@
     "source_examples": [
       "Mt 6:17",
       "Mk 6:13",
-      "Mk 16:1"
+      "Mk 16:1",
+      "Jn 11:2",
+      "Jn 12:3"
     ],
     "source_forms": {
       "Mt 6:17": [
@@ -12252,6 +12463,12 @@
       ],
       "Mk 16:1": [
         "ἀλείψωσιν"
+      ],
+      "Jn 11:2": [
+        "ἀλείψασα"
+      ],
+      "Jn 12:3": [
+        "ἤλειψεν"
       ]
     }
   },
@@ -13040,7 +13257,9 @@
       "Mt 6:6",
       "Mt 24:33",
       "Mt 25:10",
-      "Mt 27:60"
+      "Mt 27:60",
+      "Jn 20:19",
+      "Jn 20:26"
     ],
     "source_forms": {
       "Mt 6:6": [
@@ -13054,6 +13273,12 @@
       ],
       "Mt 27:60": [
         "θύρᾳ"
+      ],
+      "Jn 20:19": [
+        "θυρῶν"
+      ],
+      "Jn 20:26": [
+        "θυρῶν"
       ]
     }
   },
@@ -13193,7 +13418,8 @@
       "Lu 24:7",
       "Lu 24:20",
       "Jn 6:64",
-      "Jn 6:71"
+      "Jn 6:71",
+      "Jn 21:20"
     ],
     "source_forms": {
       "Mt 18:34": [
@@ -13250,6 +13476,9 @@
       ],
       "Jn 6:71": [
         "παραδιδόναι"
+      ],
+      "Jn 21:20": [
+        "παραδιδούς"
       ]
     }
   },
@@ -13784,12 +14013,16 @@
     "alternatives": [],
     "reason": "The command and the following action both concern stretching out the hand.",
     "source_examples": [
-      "Mk 3:5"
+      "Mk 3:5",
+      "Jn 21:18"
     ],
     "source_forms": {
       "Mk 3:5": [
         "Ἔκτεινον",
         "ἐξέτεινεν"
+      ],
+      "Jn 21:18": [
+        "ἐκτενεῖς"
       ]
     }
   },
@@ -13945,7 +14178,8 @@
     "reason": "The action the officers fear from the people.",
     "source_examples": [
       "Ac 5:26",
-      "2Co 11:25"
+      "2Co 11:25",
+      "Jn 11:8"
     ],
     "source_forms": {
       "Ac 5:26": [
@@ -13953,6 +14187,9 @@
       ],
       "2Co 11:25": [
         "ἐλιθάσθην"
+      ],
+      "Jn 11:8": [
+        "λιθάσαι"
       ]
     }
   },
@@ -14096,7 +14333,8 @@
       "Mk 16:6",
       "Mk 16:14",
       "Mt 20:19",
-      "Lu 13:25"
+      "Lu 13:25",
+      "Jn 21:14"
     ],
     "source_forms": {
       "Ac 5:30": [
@@ -14119,6 +14357,9 @@
       ],
       "Lu 13:25": [
         "ἐγερθῇ"
+      ],
+      "Jn 21:14": [
+        "ἐγερθεὶς"
       ]
     }
   },
@@ -14268,7 +14509,7 @@
     "alternatives": [
       {
         "english": "lift up",
-        "condition": "When the physical raising of the snake is compared with the raising of the Son of Man (Jn 3:14)."
+        "condition": "When the physical raising of the snake is compared with the raising of the Son of Man (Jn 3:14), or when Jesus speaks of people raising the Son of Man in a way that can also signify his exaltation (Jn 8:28)."
       }
     ],
     "reason": "God exalts Jesus in the account.",
@@ -14278,7 +14519,8 @@
       "Ac 2:33",
       "Mt 11:23",
       "Mt 23:12",
-      "Jn 3:14"
+      "Jn 3:14",
+      "Jn 8:28"
     ],
     "source_forms": {
       "Ac 5:31": [
@@ -14300,6 +14542,9 @@
       "Jn 3:14": [
         "ὕψωσεν",
         "ὑψωθῆναι"
+      ],
+      "Jn 8:28": [
+        "ὑψώσητε"
       ]
     }
   },
@@ -14410,7 +14655,9 @@
       "Jn 8:7",
       "Mt 3:9",
       "Lu 17:2",
-      "Lu 22:41"
+      "Lu 22:41",
+      "Jn 8:59",
+      "Jn 10:31"
     ],
     "source_forms": {
       "Jn 8:7": [
@@ -14424,6 +14671,12 @@
       ],
       "Lu 22:41": [
         "λίθου"
+      ],
+      "Jn 8:59": [
+        "λίθους"
+      ],
+      "Jn 10:31": [
+        "λίθους"
       ]
     }
   },
@@ -14702,6 +14955,18 @@
       {
         "english": "support",
         "condition": "When a root or a foundation holds up what rests on it (Romans 11:18)."
+      },
+      {
+        "english": "pick up",
+        "condition": "When the objects are stones taken up to stone someone (Jn 10:31)."
+      },
+      {
+        "english": "carry away",
+        "condition": "When the subject is a thief and the object is what people deposit in a money box (Jn 12:6)."
+      },
+      {
+        "english": "carry away",
+        "condition": "When the object is a body removed from its previous location (Jn 20:15)."
       }
     ],
     "reason": "The object is a cross in Luke and weaknesses in Romans. The verb preserves the image of carrying another's load.",
@@ -14710,7 +14975,10 @@
       "Gal 6:2",
       "Re 2:2",
       "Re 2:3",
-      "Ro 11:18"
+      "Ro 11:18",
+      "Jn 10:31",
+      "Jn 12:6",
+      "Jn 20:15"
     ],
     "source_forms": {
       "Lu 14:27": [
@@ -14727,6 +14995,15 @@
       ],
       "Ro 11:18": [
         "βαστάζεις"
+      ],
+      "Jn 10:31": [
+        "Ἐβάστασαν"
+      ],
+      "Jn 12:6": [
+        "ἐβάσταζεν"
+      ],
+      "Jn 20:15": [
+        "ἐβάστασας"
       ]
     }
   },
@@ -14869,15 +15146,32 @@
       {
         "english": "look up",
         "condition": "When the context describes the direction of a gaze."
+      },
+      {
+        "english": "gain sight",
+        "condition": "When the person receiving sight has been blind from birth (Jn 9:11, Jn 9:15, Jn 9:18)."
       }
     ],
     "reason": "The man asks for sight and Jesus answers with this verb.",
     "source_examples": [
-      "Lu 18:42"
+      "Lu 18:42",
+      "Jn 9:11",
+      "Jn 9:15",
+      "Jn 9:18"
     ],
     "source_forms": {
       "Lu 18:42": [
         "Ἀνάβλεψον"
+      ],
+      "Jn 9:11": [
+        "ἀνέβλεψα"
+      ],
+      "Jn 9:15": [
+        "ἀνέβλεψεν"
+      ],
+      "Jn 9:18": [
+        "ἀνέβλεψεν",
+        "ἀναβλέψαντος"
       ]
     }
   },
@@ -16001,7 +16295,12 @@
       "Lu 6:23",
       "Lu 19:37",
       "Jn 3:29",
-      "Jn 4:36"
+      "Jn 4:36",
+      "Jn 8:56",
+      "Jn 11:15",
+      "Jn 14:28",
+      "Jn 16:20",
+      "Jn 16:22"
     ],
     "source_forms": {
       "Ro 12:15": [
@@ -16034,6 +16333,21 @@
       ],
       "Jn 4:36": [
         "χαίρῃ"
+      ],
+      "Jn 8:56": [
+        "ἐχάρη"
+      ],
+      "Jn 11:15": [
+        "χαίρω"
+      ],
+      "Jn 14:28": [
+        "ἐχάρητε"
+      ],
+      "Jn 16:20": [
+        "χαρήσεται"
+      ],
+      "Jn 16:22": [
+        "χαρήσεται"
       ]
     }
   },
@@ -16048,7 +16362,10 @@
       "Ro 12:15",
       "Mk 16:10",
       "Mt 2:18",
-      "Mt 26:75"
+      "Mt 26:75",
+      "Jn 11:31",
+      "Jn 11:33",
+      "Jn 16:20"
     ],
     "source_forms": {
       "Ro 12:15": [
@@ -16063,6 +16380,16 @@
       ],
       "Mt 26:75": [
         "ἔκλαυσεν"
+      ],
+      "Jn 11:31": [
+        "κλαύσῃ"
+      ],
+      "Jn 11:33": [
+        "κλαίουσαν",
+        "κλαίοντας"
+      ],
+      "Jn 16:20": [
+        "κλαύσετε"
       ]
     }
   },
@@ -16589,7 +16916,8 @@
       "1Co 13:3",
       "Lu 12:35",
       "Lu 24:32",
-      "Jn 5:35"
+      "Jn 5:35",
+      "Jn 15:6"
     ],
     "source_forms": {
       "1Co 13:3": [
@@ -16603,6 +16931,9 @@
       ],
       "Jn 5:35": [
         "καιόμενος"
+      ],
+      "Jn 15:6": [
+        "καίεται"
       ]
     }
   },
@@ -17026,6 +17357,10 @@
       {
         "english": "form",
         "condition": "When referring to the wording or form of a letter (Ac 23:25)."
+      },
+      {
+        "english": "mark",
+        "condition": "When the noun denotes the impression left by nails in a person's hands (Jn 20:25)."
       }
     ],
     "reason": "The writers offer themselves as something the readers can imitate.",
@@ -17034,7 +17369,8 @@
       "Heb 8:5",
       "Ro 5:14",
       "Ac 7:43",
-      "Ac 23:25"
+      "Ac 23:25",
+      "Jn 20:25"
     ],
     "source_forms": {
       "2Th 3:9": [
@@ -17050,6 +17386,9 @@
         "τύπους"
       ],
       "Ac 23:25": [
+        "τύπον"
+      ],
+      "Jn 20:25": [
         "τύπον"
       ]
     }
@@ -21102,6 +21441,14 @@
       {
         "english": "go away",
         "condition": "When an imperative with ἀπό asks someone to leave the speaker's presence (Lu 5:8)."
+      },
+      {
+        "english": "come from",
+        "condition": "When a prepositional phrase identifies God or the Father as the source of Jesus' coming (Jn 16:27, Jn 16:28, Jn 16:30)."
+      },
+      {
+        "english": "come",
+        "condition": "When παρά with the genitive identifies the person from whom Jesus came (Jn 17:8)."
       }
     ],
     "reason": "The woman's child is the subject of coming out.",
@@ -21118,7 +21465,11 @@
       "Mt 15:21",
       "Mt 15:22",
       "Lu 5:8",
-      "Jn 1:43"
+      "Jn 1:43",
+      "Jn 16:27",
+      "Jn 16:28",
+      "Jn 16:30",
+      "Jn 17:8"
     ],
     "source_forms": {
       "Swete 2 21:22": [
@@ -21159,6 +21510,18 @@
       ],
       "Jn 1:43": [
         "ἐξελθεῖν"
+      ],
+      "Jn 16:27": [
+        "ἐξῆλθον"
+      ],
+      "Jn 16:28": [
+        "ἐξῆλθον"
+      ],
+      "Jn 16:30": [
+        "ἐξῆλθες"
+      ],
+      "Jn 17:8": [
+        "ἐξῆλθον"
       ]
     },
     "status": "draft"
@@ -21426,6 +21789,18 @@
       {
         "english": "openly",
         "condition": "When the dative without a preposition describes speaking publicly (Jn 7:13, Jn 7:26)."
+      },
+      {
+        "english": "plainly",
+        "condition": "When the dative describes the requested manner of giving an explicit answer (Jn 10:24)."
+      },
+      {
+        "english": "plainly",
+        "condition": "When the dative describes speaking explicitly to resolve a misunderstanding (Jn 11:14)."
+      },
+      {
+        "english": "plainly",
+        "condition": "When the dative, with or without ἐν, describes speech contrasted with figures of speech (Jn 16:25, Jn 16:29)."
       }
     ],
     "reason": "Freedom and confidence to speak or act.",
@@ -21433,7 +21808,11 @@
       "Phm 1:8",
       "Col 2:15",
       "Jn 7:13",
-      "Jn 7:26"
+      "Jn 7:26",
+      "Jn 10:24",
+      "Jn 11:14",
+      "Jn 16:25",
+      "Jn 16:29"
     ],
     "source_forms": {
       "Phm 1:8": [
@@ -21446,6 +21825,18 @@
         "παρρησίᾳ"
       ],
       "Jn 7:26": [
+        "παρρησίᾳ"
+      ],
+      "Jn 10:24": [
+        "παρρησίᾳ"
+      ],
+      "Jn 11:14": [
+        "παρρησίᾳ"
+      ],
+      "Jn 16:25": [
+        "παρρησίᾳ"
+      ],
+      "Jn 16:29": [
         "παρρησίᾳ"
       ]
     }
@@ -21561,6 +21952,10 @@
       {
         "english": "rule",
         "condition": "When it names a ruling power next to ἐξουσία (Lu 20:20, 1 Corinthians 15:24)."
+      },
+      {
+        "english": "at all",
+        "condition": "When τὴν ἀρχήν functions adverbially in a question about why someone speaks (Jn 8:25)."
       }
     ],
     "reason": "Keep the time sense distinct from the sense of rule.",
@@ -21573,7 +21968,8 @@
       "1Co 15:24",
       "Ac 10:11",
       "Ac 11:5",
-      "Lu 20:20"
+      "Lu 20:20",
+      "Jn 8:25"
     ],
     "source_forms": {
       "2Jn 1:5": [
@@ -21602,6 +21998,9 @@
       ],
       "Lu 20:20": [
         "ἀρχῇ"
+      ],
+      "Jn 8:25": [
+        "ἀρχὴν"
       ]
     }
   },
@@ -22590,7 +22989,9 @@
     "source_examples": [
       "2Pe 3:4",
       "1Th 4:13",
-      "1Th 4:14"
+      "1Th 4:14",
+      "Jn 11:11",
+      "Jn 11:12"
     ],
     "source_forms": {
       "2Pe 3:4": [
@@ -22601,6 +23002,12 @@
       ],
       "1Th 4:14": [
         "κοιμηθέντας"
+      ],
+      "Jn 11:11": [
+        "κεκοίμηται"
+      ],
+      "Jn 11:12": [
+        "κεκοίμηται"
       ]
     }
   },
@@ -22750,14 +23157,35 @@
     "lemma": "παροιμία",
     "transliteration": "paroimia",
     "default_english": "proverb",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "figure of speech",
+        "condition": "When it describes an extended figurative account whose meaning the hearers do not understand (Jn 10:6)."
+      },
+      {
+        "english": "figure of speech",
+        "condition": "When indirect language is contrasted with plain speech (Jn 16:25, Jn 16:29)."
+      }
+    ],
     "reason": "A short traditional saying.",
     "source_examples": [
-      "2Pe 2:22"
+      "2Pe 2:22",
+      "Jn 10:6",
+      "Jn 16:25",
+      "Jn 16:29"
     ],
     "source_forms": {
       "2Pe 2:22": [
         "παροιμίας"
+      ],
+      "Jn 10:6": [
+        "παροιμίαν"
+      ],
+      "Jn 16:25": [
+        "παροιμίαις"
+      ],
+      "Jn 16:29": [
+        "παροιμίαν"
       ]
     }
   },
@@ -23840,6 +24268,10 @@
       {
         "english": "appear",
         "condition": "For the passive when Christ comes into view, at his coming or after his resurrection (Mk 16:12, Mk 16:14)."
+      },
+      {
+        "english": "reveal",
+        "condition": "When the object is the Father's name and the action makes his identity known to people (Jn 17:6)."
       }
     ],
     "reason": "To bring into view; keep distinct from ἀποκαλύπτω (reveal).",
@@ -23847,7 +24279,8 @@
       "2Tim 1:10",
       "1Pe 5:4",
       "Mk 16:12",
-      "Mk 16:14"
+      "Mk 16:14",
+      "Jn 17:6"
     ],
     "source_forms": {
       "2Tim 1:10": [
@@ -23861,6 +24294,9 @@
       ],
       "Mk 16:14": [
         "ἐφανερώθη"
+      ],
+      "Jn 17:6": [
+        "Ἐφανέρωσά"
       ]
     }
   },
@@ -23992,7 +24428,8 @@
     "source_examples": [
       "2Tim 2:21",
       "Ac 20:32",
-      "Mt 6:9"
+      "Mt 6:9",
+      "Jn 10:36"
     ],
     "source_forms": {
       "2Tim 2:21": [
@@ -24003,6 +24440,9 @@
       ],
       "Mt 6:9": [
         "ἁγιασθήτω"
+      ],
+      "Jn 10:36": [
+        "ἡγίασεν"
       ]
     }
   },
@@ -24022,7 +24462,7 @@
       },
       {
         "english": "ever",
-        "condition": "When εἰς τὸν αἰῶνα occurs within a negative expression about something never happening again (Mt 21:19)."
+        "condition": "When εἰς τὸν αἰῶνα occurs within a negative expression about something never happening or never happening again (Mt 21:19, Jn 8:51, Jn 8:52)."
       }
     ],
     "reason": "A long period of time; “to the ages of the ages” is kept literally.",
@@ -24536,7 +24976,7 @@
     "alternatives": [
       {
         "english": "see",
-        "condition": "When it refers to seeing a person who appears, such as the risen Jesus (Mk 16:11, Mk 16:14)."
+        "condition": "When it refers to seeing a person who appears, such as the risen Jesus (Mk 16:11, Mk 16:14), or witnessing what someone has done (Jn 11:45)."
       }
     ],
     "reason": "To see with attention.",
@@ -24550,7 +24990,8 @@
       "Lu 5:27",
       "Lu 23:55",
       "Jn 4:35",
-      "Jn 6:5"
+      "Jn 6:5",
+      "Jn 11:45"
     ],
     "source_forms": {
       "1Jn 1:1": [
@@ -24582,6 +25023,9 @@
       ],
       "Jn 6:5": [
         "θεασάμενος"
+      ],
+      "Jn 11:45": [
+        "θεασάμενοι"
       ]
     }
   },
@@ -24693,7 +25137,8 @@
       "Mt 27:36",
       "Mt 27:54",
       "Mt 28:4",
-      "Jn 2:10"
+      "Jn 2:10",
+      "Jn 12:7"
     ],
     "source_forms": {
       "1Jn 2:3": [
@@ -24725,6 +25170,9 @@
       ],
       "Jn 2:10": [
         "τετήρηκας"
+      ],
+      "Jn 12:7": [
+        "τηρήσῃ"
       ]
     }
   },
@@ -24745,7 +25193,9 @@
       "1Tim 5:21",
       "Ac 7:53",
       "Mk 10:20",
-      "Lu 18:21"
+      "Lu 18:21",
+      "Jn 12:25",
+      "Jn 12:47"
     ],
     "source_forms": {
       "1Jn 5:21": [
@@ -24762,6 +25212,12 @@
       ],
       "Lu 18:21": [
         "ἐφύλαξα"
+      ],
+      "Jn 12:25": [
+        "φυλάξει"
+      ],
+      "Jn 12:47": [
+        "φυλάξῃ"
       ]
     }
   },
@@ -24815,7 +25271,8 @@
     "source_examples": [
       "1Jn 3:3",
       "1Pe 1:22",
-      "Ac 24:18"
+      "Ac 24:18",
+      "Jn 11:55"
     ],
     "source_forms": {
       "1Jn 3:3": [
@@ -24826,6 +25283,9 @@
       ],
       "Ac 24:18": [
         "ἡγνισμένον"
+      ],
+      "Jn 11:55": [
+        "ἁγνίσωσιν"
       ]
     }
   },
@@ -24939,7 +25399,8 @@
       "Lu 6:30",
       "Lu 12:48",
       "Jn 4:9",
-      "Jn 4:10"
+      "Jn 4:10",
+      "Jn 11:22"
     ],
     "source_forms": {
       "1Jn 3:22": [
@@ -24986,6 +25447,9 @@
       ],
       "Jn 4:10": [
         "ᾔτησας"
+      ],
+      "Jn 11:22": [
+        "αἰτήσῃ"
       ]
     }
   },
@@ -25010,7 +25474,8 @@
       "Lu 9:45",
       "Lu 14:18",
       "Lu 14:19",
-      "Lu 16:27"
+      "Lu 16:27",
+      "Jn 12:21"
     ],
     "source_forms": {
       "1Jn 5:16": [
@@ -25039,6 +25504,9 @@
       ],
       "Lu 16:27": [
         "Ἐρωτῶ"
+      ],
+      "Jn 12:21": [
+        "ἠρώτων"
       ]
     }
   },
@@ -25071,7 +25539,8 @@
       "1Jn 5:1",
       "Gal 4:24",
       "Ac 13:33",
-      "Mt 1:20"
+      "Mt 1:20",
+      "Jn 18:37"
     ],
     "source_forms": {
       "1Jn 2:29": [
@@ -25089,6 +25558,9 @@
       ],
       "Mt 1:20": [
         "γεννηθὲν"
+      ],
+      "Jn 18:37": [
+        "γεγέννημαι"
       ]
     }
   },
@@ -28023,11 +28495,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Php 4:18"
+      "Php 4:18",
+      "Jn 12:3"
     ],
     "source_forms": {
       "Php 4:18": [
         "ὀσμὴν"
+      ],
+      "Jn 12:3": [
+        "ὀσμῆς"
       ]
     }
   },
@@ -30684,7 +31160,9 @@
       "Mt 2:3",
       "Mt 14:26",
       "Lu 24:38",
-      "Jn 5:7"
+      "Jn 5:7",
+      "Jn 11:33",
+      "Jn 12:27"
     ],
     "source_forms": {
       "Gal 1:7": [
@@ -30707,6 +31185,12 @@
       ],
       "Jn 5:7": [
         "ταραχθῇ"
+      ],
+      "Jn 11:33": [
+        "ἐτάραξεν"
+      ],
+      "Jn 12:27": [
+        "τετάρακται"
       ]
     }
   },
@@ -32290,7 +32774,8 @@
     "reason": "",
     "source_examples": [
       "Gal 4:20",
-      "Mk 6:20"
+      "Mk 6:20",
+      "Jn 13:22"
     ],
     "source_forms": {
       "Gal 4:20": [
@@ -32298,6 +32783,9 @@
       ],
       "Mk 6:20": [
         "ἠπόρει"
+      ],
+      "Jn 13:22": [
+        "ἀπορούμενοι"
       ]
     }
   },
@@ -32534,6 +33022,10 @@
       {
         "english": "bring benefit",
         "condition": "When οὐκ and οὐδέν deny any benefit without naming a recipient (Jn 6:63)."
+      },
+      {
+        "english": "accomplish",
+        "condition": "When οὐκ with οὐδέν describes failure to achieve an intended result (Jn 12:19)."
       }
     ],
     "reason": "",
@@ -32542,7 +33034,8 @@
       "Mt 15:5",
       "Mt 16:26",
       "Mt 27:24",
-      "Jn 6:63"
+      "Jn 6:63",
+      "Jn 12:19"
     ],
     "source_forms": {
       "Gal 5:2": [
@@ -32559,6 +33052,9 @@
       ],
       "Jn 6:63": [
         "ὠφελεῖ"
+      ],
+      "Jn 12:19": [
+        "ὠφελεῖτε"
       ]
     }
   },
@@ -32708,7 +33204,9 @@
     "source_examples": [
       "Gal 5:12",
       "Mk 9:43",
-      "Mk 9:45"
+      "Mk 9:45",
+      "Jn 18:10",
+      "Jn 18:26"
     ],
     "source_forms": {
       "Gal 5:12": [
@@ -32719,6 +33217,12 @@
       ],
       "Mk 9:45": [
         "ἀπόκοψον"
+      ],
+      "Jn 18:10": [
+        "ἀπέκοψεν"
+      ],
+      "Jn 18:26": [
+        "ἀπέκοψεν"
       ]
     }
   },
@@ -34484,7 +34988,8 @@
       "Ac 23:34",
       "Mk 12:10",
       "Mk 12:26",
-      "Lu 4:16"
+      "Lu 4:16",
+      "Jn 19:20"
     ],
     "source_forms": {
       "Eph 3:4": [
@@ -34501,6 +35006,9 @@
       ],
       "Lu 4:16": [
         "ἀναγνῶναι"
+      ],
+      "Jn 19:20": [
+        "ἀνέγνωσαν"
       ]
     }
   },
@@ -34515,7 +35023,8 @@
       "Eph 3:4",
       "Mk 7:18",
       "Mk 8:17",
-      "Mt 24:15"
+      "Mt 24:15",
+      "Jn 12:40"
     ],
     "source_forms": {
       "Eph 3:4": [
@@ -34529,6 +35038,9 @@
       ],
       "Mt 24:15": [
         "νοείτω"
+      ],
+      "Jn 12:40": [
+        "νοήσωσιν"
       ]
     }
   },
@@ -39195,6 +39707,14 @@
       {
         "english": "persist",
         "condition": "When people press their demand with loud voices (Lu 23:23)."
+      },
+      {
+        "english": "lie against",
+        "condition": "When a stone covers the opening of a cave used as a tomb (Jn 11:38)."
+      },
+      {
+        "english": "lie on",
+        "condition": "When the participle describes food resting on a fire (Jn 21:9)."
       }
     ],
     "reason": "",
@@ -39202,7 +39722,9 @@
       "Heb 9:10",
       "Ac 27:20",
       "Lu 5:1",
-      "Lu 23:23"
+      "Lu 23:23",
+      "Jn 11:38",
+      "Jn 21:9"
     ],
     "source_forms": {
       "Heb 9:10": [
@@ -39216,6 +39738,12 @@
       ],
       "Lu 23:23": [
         "ἐπέκειντο"
+      ],
+      "Jn 11:38": [
+        "ἐπέκειτο"
+      ],
+      "Jn 21:9": [
+        "ἐπικείμενον"
       ]
     }
   },
@@ -39590,6 +40118,10 @@
       {
         "english": "others",
         "condition": "When used as a plural noun for people outside a king's family (Mt 17:25, Mt 17:26)."
+      },
+      {
+        "english": "stranger",
+        "condition": "When used substantivally for someone whose voice the sheep do not know (Jn 10:5)."
       }
     ],
     "reason": "",
@@ -39597,7 +40129,8 @@
       "Heb 9:25",
       "Heb 11:34",
       "Mt 17:25",
-      "Mt 17:26"
+      "Mt 17:26",
+      "Jn 10:5"
     ],
     "source_forms": {
       "Heb 9:25": [
@@ -39610,6 +40143,10 @@
         "ἀλλοτρίων"
       ],
       "Mt 17:26": [
+        "ἀλλοτρίων"
+      ],
+      "Jn 10:5": [
+        "ἀλλοτρίῳ",
         "ἀλλοτρίων"
       ]
     }
@@ -40445,11 +40982,17 @@
     "lemma": "λούω",
     "transliteration": "louō",
     "default_english": "wash",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bathe",
+        "condition": "When washing the whole body is contrasted with washing only the feet using νίπτω (Jn 13:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Heb 10:22",
-      "Ac 9:37"
+      "Ac 9:37",
+      "Jn 13:10"
     ],
     "source_forms": {
       "Heb 10:22": [
@@ -40457,6 +41000,9 @@
       ],
       "Ac 9:37": [
         "λούσαντες"
+      ],
+      "Jn 13:10": [
+        "λελουμένος"
       ]
     }
   },
@@ -42141,11 +42687,17 @@
     "lemma": "ὄψις",
     "transliteration": "opsis",
     "default_english": "appearance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "face",
+        "condition": "When the noun identifies the part of a person's body wrapped in a cloth (Jn 11:44)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 1:16",
-      "Jn 7:24"
+      "Jn 7:24",
+      "Jn 11:44"
     ],
     "source_forms": {
       "Re 1:16": [
@@ -42153,6 +42705,9 @@
       ],
       "Jn 7:24": [
         "ὄψιν"
+      ],
+      "Jn 11:44": [
+        "ὄψις"
       ]
     }
   },
@@ -42233,6 +42788,10 @@
       {
         "english": "take hold of",
         "condition": "When grasping someone's hand to lift them up (Mk 1:31)."
+      },
+      {
+        "english": "retain",
+        "condition": "When the object is sins in contrast with forgiving them (Jn 20:23)."
       }
     ],
     "reason": "",
@@ -42247,7 +42806,8 @@
       "Mk 1:31",
       "Mk 12:12",
       "Mt 12:11",
-      "Mt 22:6"
+      "Mt 22:6",
+      "Jn 20:23"
     ],
     "source_forms": {
       "Re 2:13": [
@@ -42282,6 +42842,10 @@
       ],
       "Mt 22:6": [
         "κρατήσαντες"
+      ],
+      "Jn 20:23": [
+        "κρατῆτε",
+        "κεκράτηνται"
       ]
     }
   },
@@ -43098,7 +43662,8 @@
     "source_examples": [
       "Re 5:6",
       "Re 5:8",
-      "Re 6:16"
+      "Re 6:16",
+      "Jn 21:15"
     ],
     "source_forms": {
       "Re 5:6": [
@@ -43109,6 +43674,9 @@
       ],
       "Re 6:16": [
         "ἀρνίου"
+      ],
+      "Jn 21:15": [
+        "ἀρνία"
       ]
     }
   },
@@ -43636,14 +44204,23 @@
     "lemma": "φοῖνιξ",
     "transliteration": "phoinix",
     "default_english": "palm branch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "palm tree",
+        "condition": "When the genitive plural identifies the trees from which branches come (Jn 12:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Re 7:9"
+      "Re 7:9",
+      "Jn 12:13"
     ],
     "source_forms": {
       "Re 7:9": [
         "φοίνικες"
+      ],
+      "Jn 12:13": [
+        "φοινίκων"
       ]
     }
   },
@@ -44289,7 +44866,8 @@
     "reason": "",
     "source_examples": [
       "Re 9:5",
-      "Mt 26:68"
+      "Mt 26:68",
+      "Jn 18:10"
     ],
     "source_forms": {
       "Re 9:5": [
@@ -44297,6 +44875,9 @@
       ],
       "Mt 26:68": [
         "παίσας"
+      ],
+      "Jn 18:10": [
+        "ἔπαισεν"
       ]
     }
   },
@@ -44874,17 +45455,30 @@
     "lemma": "αὐλή",
     "transliteration": "aulē",
     "default_english": "court",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "enclosure",
+        "condition": "When the enclosed area contains sheep (Jn 10:1, Jn 10:16)."
+      }
+    ],
     "reason": "An open space inside or beside a building.",
     "source_examples": [
       "Re 11:2",
-      "Mk 15:16"
+      "Mk 15:16",
+      "Jn 10:1",
+      "Jn 10:16"
     ],
     "source_forms": {
       "Re 11:2": [
         "αὐλὴν"
       ],
       "Mk 15:16": [
+        "αὐλῆς"
+      ],
+      "Jn 10:1": [
+        "αὐλὴν"
+      ],
+      "Jn 10:16": [
         "αὐλῆς"
       ]
     }
@@ -45038,7 +45632,8 @@
       "Re 12:4",
       "Re 12:5",
       "Re 12:13",
-      "Mt 2:2"
+      "Mt 2:2",
+      "Jn 16:21"
     ],
     "source_forms": {
       "Re 12:2": [
@@ -45056,6 +45651,9 @@
       ],
       "Mt 2:2": [
         "τεχθεὶς"
+      ],
+      "Jn 16:21": [
+        "τίκτῃ"
       ]
     }
   },
@@ -45117,7 +45715,8 @@
     "reason": "",
     "source_examples": [
       "Re 12:4",
-      "Ac 14:19"
+      "Ac 14:19",
+      "Jn 21:8"
     ],
     "source_forms": {
       "Re 12:4": [
@@ -45125,6 +45724,9 @@
       ],
       "Ac 14:19": [
         "ἔσυρον"
+      ],
+      "Jn 21:8": [
+        "σύροντες"
       ]
     }
   },
@@ -46946,7 +47548,8 @@
     "reason": "",
     "source_examples": [
       "Re 19:13",
-      "Lu 16:24"
+      "Lu 16:24",
+      "Jn 13:26"
     ],
     "source_forms": {
       "Re 19:13": [
@@ -46954,6 +47557,10 @@
       ],
       "Lu 16:24": [
         "βάψῃ"
+      ],
+      "Jn 13:26": [
+        "βάψω",
+        "βάψας"
       ]
     }
   },
@@ -46994,11 +47601,24 @@
     "lemma": "πιάζω",
     "transliteration": "piazō",
     "default_english": "seize",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "arrest",
+        "condition": "When authorities intend to take a person into custody (Jn 11:57)."
+      },
+      {
+        "english": "catch",
+        "condition": "When the verb describes catching fish (Jn 21:3, Jn 21:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 19:20",
-      "2Co 11:32"
+      "2Co 11:32",
+      "Jn 8:20",
+      "Jn 11:57",
+      "Jn 21:3",
+      "Jn 21:10"
     ],
     "source_forms": {
       "Re 19:20": [
@@ -47006,6 +47626,18 @@
       ],
       "2Co 11:32": [
         "πιάσαι"
+      ],
+      "Jn 8:20": [
+        "ἐπίασεν"
+      ],
+      "Jn 11:57": [
+        "πιάσωσιν"
+      ],
+      "Jn 21:3": [
+        "ἐπίασαν"
+      ],
+      "Jn 21:10": [
+        "ἐπιάσατε"
       ]
     }
   },
@@ -49158,6 +49790,10 @@
       {
         "english": "more",
         "condition": "When used in the comparative περισσότερον with a genitive of comparison (Mt 11:9)."
+      },
+      {
+        "english": "in abundance",
+        "condition": "When the neuter singular describes the abundance of life that people may have (Jn 10:10)."
       }
     ],
     "reason": "What is more; an advantage.",
@@ -49167,7 +49803,8 @@
       "Mk 6:51",
       "Mk 12:33",
       "Mk 12:40",
-      "Mt 11:9"
+      "Mt 11:9",
+      "Jn 10:10"
     ],
     "source_forms": {
       "Ro 3:1": [
@@ -49187,6 +49824,9 @@
       ],
       "Mt 11:9": [
         "περισσότερον"
+      ],
+      "Jn 10:10": [
+        "περισσὸν"
       ]
     }
   },
@@ -49595,11 +50235,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ro 6:13"
+      "Ro 6:13",
+      "Jn 18:3"
     ],
     "source_forms": {
       "Ro 6:13": [
         "ὅπλα"
+      ],
+      "Jn 18:3": [
+        "ὅπλων"
       ]
     }
   },
@@ -49696,7 +50340,8 @@
     "reason": "",
     "source_examples": [
       "Ro 7:14",
-      "Mt 26:9"
+      "Mt 26:9",
+      "Jn 12:5"
     ],
     "source_forms": {
       "Ro 7:14": [
@@ -49704,6 +50349,9 @@
       ],
       "Mt 26:9": [
         "πραθῆναι"
+      ],
+      "Jn 12:5": [
+        "ἐπράθη"
       ]
     }
   },
@@ -50428,11 +51076,27 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ro 9:21"
+      "Ro 9:21",
+      "Jn 9:6",
+      "Jn 9:11",
+      "Jn 9:14",
+      "Jn 9:15"
     ],
     "source_forms": {
       "Ro 9:21": [
         "πηλοῦ"
+      ],
+      "Jn 9:6": [
+        "πηλὸν"
+      ],
+      "Jn 9:11": [
+        "πηλὸν"
+      ],
+      "Jn 9:14": [
+        "πηλὸν"
+      ],
+      "Jn 9:15": [
+        "Πηλὸν"
       ]
     }
   },
@@ -50509,6 +51173,10 @@
       {
         "english": "come up",
         "condition": "When referring to plants sprouting and rising (Mk 4:7, 4:8, 4:32)."
+      },
+      {
+        "english": "climb up",
+        "condition": "When a person climbs to enter a sheep enclosure without using the door (Jn 10:1)."
       }
     ],
     "reason": "",
@@ -50521,7 +51189,8 @@
       "Mt 3:16",
       "Mt 5:1",
       "Lu 5:19",
-      "Jn 3:13"
+      "Jn 3:13",
+      "Jn 10:1"
     ],
     "source_forms": {
       "Ro 10:6": [
@@ -50550,6 +51219,9 @@
       ],
       "Jn 3:13": [
         "ἀναβέβηκεν"
+      ],
+      "Jn 10:1": [
+        "ἀναβαίνων"
       ]
     }
   },
@@ -50854,7 +51526,8 @@
     "source_examples": [
       "Ro 11:7",
       "Mk 6:52",
-      "Mk 8:17"
+      "Mk 8:17",
+      "Jn 12:40"
     ],
     "source_forms": {
       "Ro 11:7": [
@@ -50865,6 +51538,9 @@
       ],
       "Mk 8:17": [
         "πεπωρωμένην"
+      ],
+      "Jn 12:40": [
+        "ἐπώρωσεν"
       ]
     }
   },
@@ -53771,7 +54447,8 @@
       "Mk 12:3",
       "Mk 12:5",
       "Lu 12:47",
-      "Lu 12:48"
+      "Lu 12:48",
+      "Jn 18:23"
     ],
     "source_forms": {
       "1Co 9:26": [
@@ -53794,6 +54471,9 @@
       ],
       "Lu 12:48": [
         "δαρήσεται"
+      ],
+      "Jn 18:23": [
+        "δέρεις"
       ]
     }
   },
@@ -54079,6 +54759,10 @@
       {
         "english": "kill",
         "condition": "When animals are killed for food, not for an offering (Acts 10:13; 11:7)."
+      },
+      {
+        "english": "slaughter",
+        "condition": "When a thief kills sheep in a description of the harm he intends to cause (Jn 10:10)."
       }
     ],
     "reason": "",
@@ -54092,7 +54776,8 @@
       "Lu 15:23",
       "Lu 15:27",
       "Lu 15:30",
-      "Lu 22:7"
+      "Lu 22:7",
+      "Jn 10:10"
     ],
     "source_forms": {
       "1Co 10:20": [
@@ -54124,6 +54809,9 @@
       ],
       "Lu 22:7": [
         "θύεσθαι"
+      ],
+      "Jn 10:10": [
+        "θύσῃ"
       ]
     }
   },
@@ -54602,7 +55290,8 @@
       "1Co 12:23",
       "Mk 12:1",
       "Mk 15:17",
-      "Mk 15:36"
+      "Mk 15:36",
+      "Jn 19:29"
     ],
     "source_forms": {
       "1Co 12:23": [
@@ -54616,6 +55305,9 @@
       ],
       "Mk 15:36": [
         "περιθεὶς"
+      ],
+      "Jn 19:29": [
+        "περιθέντες"
       ]
     }
   },
@@ -54940,7 +55632,8 @@
     "reason": "",
     "source_examples": [
       "1Co 14:23",
-      "Ac 12:15"
+      "Ac 12:15",
+      "Jn 10:20"
     ],
     "source_forms": {
       "1Co 14:23": [
@@ -54948,6 +55641,9 @@
       ],
       "Ac 12:15": [
         "Μαίνῃ"
+      ],
+      "Jn 10:20": [
+        "μαίνεται"
       ]
     }
   },
@@ -55515,7 +56211,8 @@
     "reason": "",
     "source_examples": [
       "1Co 15:49",
-      "Mt 11:8"
+      "Mt 11:8",
+      "Jn 19:5"
     ],
     "source_forms": {
       "1Co 15:49": [
@@ -55524,6 +56221,9 @@
       ],
       "Mt 11:8": [
         "φοροῦντες"
+      ],
+      "Jn 19:5": [
+        "φορῶν"
       ]
     }
   },
@@ -56676,7 +57376,8 @@
       "Ac 11:21",
       "Ac 15:36",
       "Mt 10:13",
-      "Lu 22:32"
+      "Lu 22:32",
+      "Jn 21:20"
     ],
     "source_forms": {
       "2Co 3:16": [
@@ -56693,6 +57394,9 @@
       ],
       "Lu 22:32": [
         "ἐπιστρέψας"
+      ],
+      "Jn 21:20": [
+        "Ἐπιστραφεὶς"
       ]
     }
   },
@@ -57760,6 +58464,10 @@
       {
         "english": "light",
         "condition": "When the object is a lamp or a fire (Mt 5:15, Lu 8:16, Lu 11:33)."
+      },
+      {
+        "english": "hold on to",
+        "condition": "When the present middle imperative prohibits maintaining physical contact with Jesus (Jn 20:17)."
       }
     ],
     "reason": "",
@@ -57771,7 +58479,8 @@
       "Lu 11:33",
       "Lu 15:8",
       "Lu 18:15",
-      "Lu 22:51"
+      "Lu 22:51",
+      "Jn 20:17"
     ],
     "source_forms": {
       "2Co 6:17": [
@@ -57798,6 +58507,9 @@
       ],
       "Lu 22:51": [
         "ἁψάμενος"
+      ],
+      "Jn 20:17": [
+        "ἅπτου"
       ]
     }
   },
@@ -57866,6 +58578,10 @@
       {
         "english": "hold",
         "condition": "When the subject is a container and the object states its measured capacity (Jn 2:6)."
+      },
+      {
+        "english": "find room",
+        "condition": "When the subject is a word and ἐν identifies the people who do not accept it (Jn 8:37)."
       }
     ],
     "reason": "",
@@ -57873,7 +58589,9 @@
       "2Co 7:2",
       "Mk 2:2",
       "Mt 15:17",
-      "Jn 2:6"
+      "Jn 2:6",
+      "Jn 8:37",
+      "Jn 21:25"
     ],
     "source_forms": {
       "2Co 7:2": [
@@ -57887,6 +58605,12 @@
       ],
       "Jn 2:6": [
         "χωροῦσαι"
+      ],
+      "Jn 8:37": [
+        "χωρεῖ"
+      ],
+      "Jn 21:25": [
+        "χωρήσειν"
       ]
     }
   },
@@ -59032,11 +59756,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "2Co 11:27"
+      "2Co 11:27",
+      "Jn 18:18"
     ],
     "source_forms": {
       "2Co 11:27": [
         "ψύχει"
+      ],
+      "Jn 18:18": [
+        "ψῦχος"
       ]
     }
   },
@@ -59526,7 +60254,8 @@
       "Lu 2:36",
       "Lu 15:32",
       "Lu 24:5",
-      "Lu 24:23"
+      "Lu 24:23",
+      "Jn 14:19"
     ],
     "source_forms": {
       "2Co 13:4": [
@@ -59559,6 +60288,10 @@
       ],
       "Lu 24:23": [
         "ζῆν"
+      ],
+      "Jn 14:19": [
+        "ζῶ",
+        "ζήσετε"
       ]
     }
   },
@@ -59960,12 +60693,17 @@
       {
         "english": "be chosen by lot",
         "condition": "When a priest receives a duty by lot and an infinitive specifies the duty (Lu 1:9)."
+      },
+      {
+        "english": "draw lots",
+        "condition": "When περί introduces the item whose ownership is to be decided by lot (Jn 19:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ac 1:17",
-      "Lu 1:9"
+      "Lu 1:9",
+      "Jn 19:24"
     ],
     "source_forms": {
       "Ac 1:17": [
@@ -59973,6 +60711,9 @@
       ],
       "Lu 1:9": [
         "ἔλαχε"
+      ],
+      "Jn 19:24": [
+        "λάχωμεν"
       ]
     }
   },
@@ -61068,11 +61809,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 2:29"
+      "Ac 2:29",
+      "Jn 11:39"
     ],
     "source_forms": {
       "Ac 2:29": [
         "ἐτελεύτησεν"
+      ],
+      "Jn 11:39": [
+        "τετελευτηκότος"
       ]
     }
   },
@@ -61787,6 +62532,10 @@
       {
         "english": "carry out",
         "condition": "When the object is κρίσιν and the subject has authority to judge (Jn 5:27)."
+      },
+      {
+        "english": "exclude",
+        "condition": "When ἀποσυναγώγους is the predicate adjective and the object identifies people excluded from the synagogues (Jn 16:2)."
       }
     ],
     "reason": "",
@@ -61822,7 +62571,8 @@
       "Lu 16:9",
       "Lu 18:7",
       "Lu 18:8",
-      "Jn 5:27"
+      "Jn 5:27",
+      "Jn 16:2"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -61920,6 +62670,9 @@
       ],
       "Jn 5:27": [
         "ποιεῖν"
+      ],
+      "Jn 16:2": [
+        "ποιήσουσιν"
       ]
     }
   },
@@ -62162,7 +62915,11 @@
       "Mt 9:18",
       "Mt 9:33",
       "Mt 23:1",
-      "Lu 12:3"
+      "Lu 12:3",
+      "Jn 18:20",
+      "Jn 18:21",
+      "Jn 18:23",
+      "Jn 19:10"
     ],
     "source_forms": {
       "Ac 4:29": [
@@ -62191,6 +62948,19 @@
       ],
       "Lu 12:3": [
         "ἐλαλήσατε"
+      ],
+      "Jn 18:20": [
+        "λελάληκα",
+        "ἐλάλησα"
+      ],
+      "Jn 18:21": [
+        "ἐλάλησα"
+      ],
+      "Jn 18:23": [
+        "ἐλάλησα"
+      ],
+      "Jn 19:10": [
+        "λαλεῖς"
       ]
     }
   },
@@ -62271,10 +63041,6 @@
     "default_english": "say",
     "alternatives": [
       {
-        "english": "call",
-        "condition": "When taking a double accusative to mean naming or labeling someone (Ac 10:28)."
-      },
-      {
         "english": "tell",
         "condition": "In the direct imperative Λέγε μοι (\"Tell me\") (Ac 22:27)."
       },
@@ -62305,6 +63071,18 @@
       {
         "english": "make",
         "condition": "When the object is a statement expressed by λόγος and English uses make a statement (Jn 7:36)."
+      },
+      {
+        "english": "use",
+        "condition": "When the direct object is a figure of speech used in speaking (Jn 16:29)."
+      },
+      {
+        "english": "translate",
+        "condition": "When the passive introduces the equivalent of a word in another language (Jn 20:16)."
+      },
+      {
+        "english": "call",
+        "condition": "When taking a double accusative to mean naming or labeling someone (Ac 10:28), or when a passive form with a predicate nominative names a person (Jn 9:11)."
       }
     ],
     "reason": "",
@@ -62356,7 +63134,9 @@
       "Mt 20:33",
       "Mt 21:24",
       "Lu 9:31",
-      "Jn 7:36"
+      "Jn 7:36",
+      "Jn 16:29",
+      "Jn 20:16"
     ],
     "source_forms": {
       "Ac 4:32": [
@@ -62510,6 +63290,12 @@
       ],
       "Jn 7:36": [
         "εἶπε"
+      ],
+      "Jn 16:29": [
+        "λέγεις"
+      ],
+      "Jn 20:16": [
+        "λέγεται"
       ]
     }
   },
@@ -62536,7 +63322,8 @@
       "Mt 14:13",
       "Mt 14:23",
       "Lu 6:41",
-      "Lu 6:44"
+      "Lu 6:44",
+      "Jn 13:1"
     ],
     "source_forms": {
       "Ac 4:32": [
@@ -62559,6 +63346,9 @@
       ],
       "Lu 6:44": [
         "ἰδίου"
+      ],
+      "Jn 13:1": [
+        "ἰδίους"
       ]
     }
   },
@@ -62606,7 +63396,8 @@
       "Mt 20:31",
       "Lu 9:46",
       "Lu 12:18",
-      "Jn 1:50"
+      "Jn 1:50",
+      "Jn 21:11"
     ],
     "source_forms": {
       "Ac 4:33": [
@@ -62645,6 +63436,9 @@
       ],
       "Jn 1:50": [
         "μείζω"
+      ],
+      "Jn 21:11": [
+        "μεγάλων"
       ]
     }
   },
@@ -62763,7 +63557,20 @@
     "lemma": "φέρω",
     "transliteration": "pherō",
     "default_english": "bring",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bear",
+        "condition": "When the object is καρπός and the subject produces fruit (Jn 12:24)."
+      },
+      {
+        "english": "bear",
+        "condition": "When καρπός is the object and a branch or a disciple produces fruit (Jn 15:2, Jn 15:4, Jn 15:5, Jn 15:8, Jn 15:16)."
+      },
+      {
+        "english": "carry",
+        "condition": "When another person carries someone to an unwanted destination (Jn 21:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 4:34",
@@ -62774,7 +63581,16 @@
       "Mk 12:16",
       "Lu 5:18",
       "Lu 23:26",
-      "Lu 24:1"
+      "Lu 24:1",
+      "Jn 12:24",
+      "Jn 15:2",
+      "Jn 15:4",
+      "Jn 15:5",
+      "Jn 15:8",
+      "Jn 15:16",
+      "Jn 20:27",
+      "Jn 21:10",
+      "Jn 21:18"
     ],
     "source_forms": {
       "Ac 4:34": [
@@ -62803,6 +63619,35 @@
       ],
       "Lu 24:1": [
         "φέρουσαι"
+      ],
+      "Jn 12:24": [
+        "φέρει"
+      ],
+      "Jn 15:2": [
+        "φέρον",
+        "φέρῃ"
+      ],
+      "Jn 15:4": [
+        "φέρειν"
+      ],
+      "Jn 15:5": [
+        "φέρει"
+      ],
+      "Jn 15:8": [
+        "φέρητε"
+      ],
+      "Jn 15:16": [
+        "φέρητε"
+      ],
+      "Jn 20:27": [
+        "Φέρε",
+        "φέρε"
+      ],
+      "Jn 21:10": [
+        "Ἐνέγκατε"
+      ],
+      "Jn 21:18": [
+        "οἴσει"
       ]
     }
   },
@@ -62823,6 +63668,22 @@
       {
         "english": "put",
         "condition": "When a lamp is put in a hidden place, under a container or on a lampstand (Mt 5:15, Mk 4:21, Lu 8:16, Lu 11:33)."
+      },
+      {
+        "english": "lay down",
+        "condition": "When the object is one's life or a pronoun referring to it and the action is voluntary (Jn 10:11, Jn 10:15, Jn 10:17, Jn 10:18)."
+      },
+      {
+        "english": "lay aside",
+        "condition": "When the object is clothing that a person removes before performing a task (Jn 13:4)."
+      },
+      {
+        "english": "lay down",
+        "condition": "When the object is one's life and the action means willingly giving that life for another person (Jn 13:37, Jn 13:38)."
+      },
+      {
+        "english": "appoint",
+        "condition": "When people are designated to carry out a particular task (Jn 15:16)."
       }
     ],
     "reason": "",
@@ -62839,7 +63700,20 @@
       "Lu 8:16",
       "Lu 9:44",
       "Lu 11:33",
-      "Lu 21:14"
+      "Lu 21:14",
+      "Jn 10:11",
+      "Jn 10:15",
+      "Jn 10:17",
+      "Jn 10:18",
+      "Jn 11:34",
+      "Jn 13:4",
+      "Jn 13:37",
+      "Jn 13:38",
+      "Jn 15:13",
+      "Jn 15:16",
+      "Jn 20:2",
+      "Jn 20:13",
+      "Jn 20:15"
     ],
     "source_forms": {
       "Ac 4:35": [
@@ -62880,6 +63754,46 @@
       ],
       "Lu 21:14": [
         "θέτε"
+      ],
+      "Jn 10:11": [
+        "τίθησιν"
+      ],
+      "Jn 10:15": [
+        "τίθημι"
+      ],
+      "Jn 10:17": [
+        "τίθημι"
+      ],
+      "Jn 10:18": [
+        "τίθημι",
+        "θεῖναι"
+      ],
+      "Jn 11:34": [
+        "τεθείκατε"
+      ],
+      "Jn 13:4": [
+        "τίθησιν"
+      ],
+      "Jn 13:37": [
+        "θήσω"
+      ],
+      "Jn 13:38": [
+        "θήσεις"
+      ],
+      "Jn 15:13": [
+        "θῇ"
+      ],
+      "Jn 15:16": [
+        "ἔθηκα"
+      ],
+      "Jn 20:2": [
+        "ἔθηκαν"
+      ],
+      "Jn 20:13": [
+        "ἔθηκαν"
+      ],
+      "Jn 20:15": [
+        "ἔθηκας"
       ]
     }
   },
@@ -64559,7 +65473,8 @@
       "Lu 7:7",
       "Lu 14:4",
       "Jn 4:47",
-      "Jn 5:13"
+      "Jn 5:13",
+      "Jn 12:40"
     ],
     "source_forms": {
       "Ac 9:34": [
@@ -64591,6 +65506,9 @@
       ],
       "Jn 5:13": [
         "ἰαθεὶς"
+      ],
+      "Jn 12:40": [
+        "ἰάσομαι"
       ]
     }
   },
@@ -66030,12 +66948,12 @@
         "condition": "When the heavens split apart (Mk 1:10)."
       },
       {
-        "english": "tear",
-        "condition": "When the temple curtain is torn in two (Mk 15:38)."
-      },
-      {
         "english": "split",
         "condition": "When rocks break apart (Mt 27:51)."
+      },
+      {
+        "english": "tear",
+        "condition": "When the temple curtain is torn in two (Mk 15:38) or a garment is the object of a proposed or prohibited act of tearing (Jn 19:24)."
       }
     ],
     "reason": "",
@@ -66044,7 +66962,8 @@
       "Mk 1:10",
       "Mk 15:38",
       "Mt 27:51",
-      "Lu 5:36"
+      "Lu 5:36",
+      "Jn 19:24"
     ],
     "source_forms": {
       "Ac 14:4": [
@@ -66062,6 +66981,9 @@
       "Lu 5:36": [
         "σχίσας",
         "σχίσει"
+      ],
+      "Jn 19:24": [
+        "σχίσωμεν"
       ]
     }
   },
@@ -66727,7 +67649,9 @@
     "source_examples": [
       "Ac 15:38",
       "Mt 1:18",
-      "Lu 23:55"
+      "Lu 23:55",
+      "Jn 11:33",
+      "Jn 18:20"
     ],
     "source_forms": {
       "Ac 15:38": [
@@ -66738,6 +67662,12 @@
       ],
       "Lu 23:55": [
         "συνεληλυθυῖαι"
+      ],
+      "Jn 11:33": [
+        "συνελθόντας"
+      ],
+      "Jn 18:20": [
+        "συνέρχονται"
       ]
     }
   },
@@ -66765,7 +67695,8 @@
       "Mt 27:27",
       "Lu 17:34",
       "Lu 17:35",
-      "Jn 1:11"
+      "Jn 1:11",
+      "Jn 14:3"
     ],
     "source_forms": {
       "Ac 15:39": [
@@ -66803,6 +67734,9 @@
       ],
       "Jn 1:11": [
         "παρέλαβον"
+      ],
+      "Jn 14:3": [
+        "παραλήμψομαι"
       ]
     }
   },
@@ -68367,7 +69301,8 @@
     "reason": "",
     "source_examples": [
       "Ac 20:29",
-      "Mt 10:16"
+      "Mt 10:16",
+      "Jn 10:12"
     ],
     "source_forms": {
       "Ac 20:29": [
@@ -68375,6 +69310,10 @@
       ],
       "Mt 10:16": [
         "λύκων"
+      ],
+      "Jn 10:12": [
+        "λύκον",
+        "λύκος"
       ]
     }
   },
@@ -69524,7 +70463,8 @@
       "Lu 16:27",
       "Lu 20:11",
       "Lu 20:12",
-      "Lu 20:13"
+      "Lu 20:13",
+      "Jn 20:21"
     ],
     "source_forms": {
       "Ac 23:30": [
@@ -69562,6 +70502,9 @@
       ],
       "Lu 20:13": [
         "πέμψω"
+      ],
+      "Jn 20:21": [
+        "πέμπω"
       ]
     }
   },
@@ -69592,7 +70535,9 @@
       "Lu 18:40",
       "Lu 24:21",
       "Jn 1:42",
-      "Jn 7:45"
+      "Jn 7:45",
+      "Jn 9:13",
+      "Jn 10:16"
     ],
     "source_forms": {
       "Ac 23:31": [
@@ -69615,6 +70560,12 @@
       ],
       "Jn 7:45": [
         "ἠγάγετε"
+      ],
+      "Jn 9:13": [
+        "Ἄγουσιν"
+      ],
+      "Jn 10:16": [
+        "ἀγαγεῖν"
       ]
     }
   },
@@ -69629,7 +70580,9 @@
       "Ac 23:31",
       "Mt 4:2",
       "Lu 12:20",
-      "Lu 17:34"
+      "Lu 17:34",
+      "Jn 9:4",
+      "Jn 13:30"
     ],
     "source_forms": {
       "Ac 23:31": [
@@ -69643,6 +70596,12 @@
       ],
       "Lu 17:34": [
         "νυκτὶ"
+      ],
+      "Jn 9:4": [
+        "νὺξ"
+      ],
+      "Jn 13:30": [
+        "νύξ"
       ]
     }
   },
@@ -69671,6 +70630,10 @@
       {
         "english": "go",
         "condition": "When the direction or accompaniment is stated without emphasis on departure (Ac 23:32)."
+      },
+      {
+        "english": "go back",
+        "condition": "When πάλιν and πρὸς αὑτούς together express a return home (Jn 20:10), or when εἰς τὰ ὀπίσω states backward movement (Jn 6:66, Jn 18:6)."
       }
     ],
     "reason": "",
@@ -69685,7 +70648,9 @@
       "Lu 9:57",
       "Lu 9:59",
       "Lu 9:60",
-      "Lu 17:23"
+      "Lu 17:23",
+      "Jn 16:7",
+      "Jn 20:10"
     ],
     "source_forms": {
       "Ac 23:32": [
@@ -69720,6 +70685,12 @@
       ],
       "Lu 17:23": [
         "ἀπέλθητε"
+      ],
+      "Jn 16:7": [
+        "ἀπέλθω"
+      ],
+      "Jn 20:10": [
+        "ἀπῆλθον"
       ]
     }
   },
@@ -69838,7 +70809,8 @@
     "reason": "",
     "source_examples": [
       "Ac 23:34",
-      "Jn 4:52"
+      "Jn 4:52",
+      "Jn 13:24"
     ],
     "source_forms": {
       "Ac 23:34": [
@@ -69846,6 +70818,9 @@
       ],
       "Jn 4:52": [
         "ἐπύθετο"
+      ],
+      "Jn 13:24": [
+        "πυθέσθαι"
       ]
     }
   },
@@ -71355,11 +72330,15 @@
     ],
     "reason": "",
     "source_examples": [
-      "Ac 27:39"
+      "Ac 27:39",
+      "Jn 13:23"
     ],
     "source_forms": {
       "Ac 27:39": [
         "κόλπον"
+      ],
+      "Jn 13:23": [
+        "κόλπῳ"
       ]
     }
   },
@@ -72004,16 +72983,16 @@
         "condition": "When sending workers into the harvest (Mt 9:38)."
       },
       {
-        "english": "bring out",
-        "condition": "When used in the phrase ἐκβάλλω εἰς νῖκος ('bring out to victory') or when taking things from a treasure or storehouse (Mt 12:20, Mt 12:35)."
-      },
-      {
-        "english": "bring out",
-        "condition": "When taking items out of a storeroom or treasure (Mt 13:52)."
-      },
-      {
         "english": "take out",
         "condition": "When the object is a speck or beam removed from an eye (Lu 6:42)."
+      },
+      {
+        "english": "throw",
+        "condition": "When ἔξω separately expresses the direction of removal (Jn 12:31)."
+      },
+      {
+        "english": "bring out",
+        "condition": "When used in the phrase ἐκβάλλω εἰς νῖκος ('bring out to victory') (Mt 12:20), when taking things from a treasure, storehouse or storeroom (Mt 12:35, Mt 13:52), or when a shepherd brings his own sheep out of the enclosure (Jn 10:4)."
       }
     ],
     "reason": "",
@@ -72031,7 +73010,8 @@
       "Mt 12:20",
       "Mt 12:35",
       "Mt 13:52",
-      "Lu 6:42"
+      "Lu 6:42",
+      "Jn 12:31"
     ],
     "source_forms": {
       "Mk 1:12": [
@@ -72077,6 +73057,9 @@
         "ἐκβάλω",
         "ἔκβαλε",
         "ἐκβαλεῖν"
+      ],
+      "Jn 12:31": [
+        "ἐκβληθήσεται"
       ]
     }
   },
@@ -72414,11 +73397,18 @@
     "lemma": "ἐμβριμάομαι",
     "transliteration": "embrimaomai",
     "default_english": "sternly warn",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be indignant",
+        "condition": "When the verb describes an inward reaction in the spirit or within oneself without identifying a person being warned (Jn 11:33, Jn 11:38)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 1:43",
-      "Mk 14:5"
+      "Mk 14:5",
+      "Jn 11:33",
+      "Jn 11:38"
     ],
     "source_forms": {
       "Mk 1:43": [
@@ -72426,6 +73416,12 @@
       ],
       "Mk 14:5": [
         "ἐνεβριμῶντο"
+      ],
+      "Jn 11:33": [
+        "ἐνεβριμήσατο"
+      ],
+      "Jn 11:38": [
+        "ἐμβριμώμενος"
       ]
     }
   },
@@ -73433,7 +74429,16 @@
     "reason": "",
     "source_examples": [
       "Mk 7:3",
-      "Mt 15:2"
+      "Mt 15:2",
+      "Jn 9:7",
+      "Jn 9:11",
+      "Jn 9:15",
+      "Jn 13:5",
+      "Jn 13:6",
+      "Jn 13:8",
+      "Jn 13:10",
+      "Jn 13:12",
+      "Jn 13:14"
     ],
     "source_forms": {
       "Mk 7:3": [
@@ -73441,6 +74446,37 @@
       ],
       "Mt 15:2": [
         "νίπτονται"
+      ],
+      "Jn 9:7": [
+        "νίψαι",
+        "ἐνίψατο"
+      ],
+      "Jn 9:11": [
+        "νίψαι",
+        "νιψάμενος"
+      ],
+      "Jn 9:15": [
+        "ἐνιψάμην"
+      ],
+      "Jn 13:5": [
+        "νίπτειν"
+      ],
+      "Jn 13:6": [
+        "νίπτεις"
+      ],
+      "Jn 13:8": [
+        "νίψῃς",
+        "νίψω"
+      ],
+      "Jn 13:10": [
+        "νίψασθαι"
+      ],
+      "Jn 13:12": [
+        "ἔνιψεν"
+      ],
+      "Jn 13:14": [
+        "ἔνιψα",
+        "νίπτειν"
       ]
     }
   },
@@ -73738,7 +74774,8 @@
     "reason": "",
     "source_examples": [
       "Mk 7:33",
-      "Mk 8:23"
+      "Mk 8:23",
+      "Jn 9:6"
     ],
     "source_forms": {
       "Mk 7:33": [
@@ -73746,6 +74783,9 @@
       ],
       "Mk 8:23": [
         "πτύσας"
+      ],
+      "Jn 9:6": [
+        "ἔπτυσεν"
       ]
     }
   },
@@ -73835,13 +74875,19 @@
     "lemma": "ἀναπίπτω",
     "transliteration": "anapiptō",
     "default_english": "recline",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lean back",
+        "condition": "When someone already reclining at a meal moves back against another person's chest (Jn 13:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 8:6",
       "Lu 11:37",
       "Lu 14:10",
-      "Lu 17:7"
+      "Lu 17:7",
+      "Jn 13:25"
     ],
     "source_forms": {
       "Mk 8:6": [
@@ -73855,6 +74901,9 @@
       ],
       "Lu 17:7": [
         "ἀνάπεσε"
+      ],
+      "Jn 13:25": [
+        "ἀναπεσὼν"
       ]
     }
   },
@@ -74517,7 +75566,8 @@
       "Lu 16:6",
       "Lu 16:7",
       "Lu 18:31",
-      "Lu 22:37"
+      "Lu 22:37",
+      "Jn 15:25"
     ],
     "source_forms": {
       "Mk 10:4": [
@@ -74546,6 +75596,9 @@
       ],
       "Lu 22:37": [
         "γεγραμμένον"
+      ],
+      "Jn 15:25": [
+        "γεγραμμένος"
       ]
     }
   },
@@ -74650,13 +75703,19 @@
     "lemma": "ἐκπορεύομαι",
     "transliteration": "ekporeuomai",
     "default_english": "go out",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "come from",
+        "condition": "When παρά identifies the Father as the source of the Spirit of truth (Jn 15:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 10:17",
       "Mk 10:46",
       "Mk 11:19",
-      "Jn 5:29"
+      "Jn 5:29",
+      "Jn 15:26"
     ],
     "source_forms": {
       "Mk 10:17": [
@@ -74670,6 +75729,9 @@
       ],
       "Jn 5:29": [
         "ἐκπορεύσονται"
+      ],
+      "Jn 15:26": [
+        "ἐκπορεύεται"
       ]
     }
   },
@@ -74694,7 +75756,9 @@
       "Lu 4:34",
       "Lu 4:41",
       "Lu 5:24",
-      "Lu 6:8"
+      "Lu 6:8",
+      "Jn 10:4",
+      "Jn 10:5"
     ],
     "source_forms": {
       "Mk 10:19": [
@@ -74738,6 +75802,12 @@
       ],
       "Lu 6:8": [
         "ᾔδει"
+      ],
+      "Jn 10:4": [
+        "οἴδασιν"
+      ],
+      "Jn 10:5": [
+        "οἴδασι"
       ]
     }
   },
@@ -74771,7 +75841,12 @@
     "lemma": "ὑπάγω",
     "transliteration": "hypagō",
     "default_english": "go",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "go away",
+        "condition": "When the verb describes people leaving without an expressed destination as they begin believing in Jesus (Jn 12:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 10:21",
@@ -74780,7 +75855,9 @@
       "Lu 8:42",
       "Lu 12:58",
       "Lu 17:14",
-      "Jn 3:8"
+      "Jn 3:8",
+      "Jn 12:11",
+      "Jn 21:3"
     ],
     "source_forms": {
       "Mk 10:21": [
@@ -74803,6 +75880,12 @@
       ],
       "Jn 3:8": [
         "ὑπάγει"
+      ],
+      "Jn 12:11": [
+        "ὑπῆγον"
+      ],
+      "Jn 21:3": [
+        "Ὑπάγω"
       ]
     }
   },
@@ -75199,7 +76282,8 @@
       "Mt 20:22",
       "Mt 24:6",
       "Lu 7:2",
-      "Lu 13:9"
+      "Lu 13:9",
+      "Jn 14:22"
     ],
     "source_forms": {
       "Mk 10:32": [
@@ -75228,6 +76312,9 @@
       ],
       "Lu 13:9": [
         "μέλλον"
+      ],
+      "Jn 14:22": [
+        "μέλλεις"
       ]
     }
   },
@@ -75542,7 +76629,11 @@
       "Lu 12:3",
       "Jn 3:8",
       "Jn 3:29",
-      "Jn 3:32"
+      "Jn 3:32",
+      "Jn 14:24",
+      "Jn 14:28",
+      "Jn 15:15",
+      "Jn 16:13"
     ],
     "source_forms": {
       "Mk 10:41": [
@@ -75589,6 +76680,18 @@
       ],
       "Jn 3:32": [
         "ἤκουσεν"
+      ],
+      "Jn 14:24": [
+        "ἀκούετε"
+      ],
+      "Jn 14:28": [
+        "ἠκούσατε"
+      ],
+      "Jn 15:15": [
+        "ἤκουσα"
+      ],
+      "Jn 16:13": [
+        "ἀκούσει"
       ]
     }
   },
@@ -75617,7 +76720,9 @@
       "Mt 24:44",
       "Mt 26:66",
       "Lu 1:3",
-      "Lu 24:37"
+      "Lu 24:37",
+      "Jn 16:2",
+      "Jn 20:15"
     ],
     "source_forms": {
       "Mk 10:42": [
@@ -75646,6 +76751,12 @@
       ],
       "Lu 24:37": [
         "ἐδόκουν"
+      ],
+      "Jn 16:2": [
+        "δόξῃ"
+      ],
+      "Jn 20:15": [
+        "δοκοῦσα"
       ]
     }
   },
@@ -75851,7 +76962,11 @@
       "Lu 16:2",
       "Lu 16:24",
       "Lu 19:15",
-      "Jn 4:16"
+      "Jn 4:16",
+      "Jn 9:18",
+      "Jn 9:24",
+      "Jn 13:13",
+      "Jn 13:38"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -75882,6 +76997,18 @@
       ],
       "Jn 4:16": [
         "φώνησον"
+      ],
+      "Jn 9:18": [
+        "ἐφώνησαν"
+      ],
+      "Jn 9:24": [
+        "Ἐφώνησαν"
+      ],
+      "Jn 13:13": [
+        "φωνεῖτέ"
+      ],
+      "Jn 13:38": [
+        "φωνήσῃ"
       ]
     }
   },
@@ -75942,7 +77069,8 @@
       "Mt 8:31",
       "Lu 1:19",
       "Lu 1:26",
-      "Lu 13:34"
+      "Lu 13:34",
+      "Jn 20:21"
     ],
     "source_forms": {
       "Mk 11:1": [
@@ -75983,6 +77111,9 @@
       ],
       "Lu 13:34": [
         "ἀπεσταλμένους"
+      ],
+      "Jn 20:21": [
+        "ἀπέσταλκέν"
       ]
     }
   },
@@ -76048,7 +77179,8 @@
       "Mt 1:18",
       "Mt 2:8",
       "Lu 1:30",
-      "Lu 5:19"
+      "Lu 5:19",
+      "Jn 9:35"
     ],
     "source_forms": {
       "Mk 11:2": [
@@ -76072,6 +77204,9 @@
       ],
       "Lu 5:19": [
         "εὑρόντες"
+      ],
+      "Jn 9:35": [
+        "εὑρὼν"
       ]
     }
   },
@@ -76347,7 +77482,12 @@
     "lemma": "ζητέω",
     "transliteration": "zēteō",
     "default_english": "seek",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "discuss",
+        "condition": "When περὶ τούτου identifies the subject and μετʼ ἀλλήλων describes people seeking an explanation together (Jn 16:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 11:18",
@@ -76355,7 +77495,10 @@
       "Mk 16:6",
       "Mt 2:13",
       "Mt 2:20",
-      "Mt 18:12"
+      "Mt 18:12",
+      "Jn 13:33",
+      "Jn 16:19",
+      "Jn 20:15"
     ],
     "source_forms": {
       "Mk 11:18": [
@@ -76375,6 +77518,15 @@
       ],
       "Mt 18:12": [
         "ζητεῖ"
+      ],
+      "Jn 13:33": [
+        "ζητήσετέ"
+      ],
+      "Jn 16:19": [
+        "ζητεῖτε"
+      ],
+      "Jn 20:15": [
+        "ζητεῖς"
       ]
     },
     "status": "draft"
@@ -76447,10 +77599,6 @@
     "default_english": "lift up",
     "alternatives": [
       {
-        "english": "take",
-        "condition": "When a person takes an object to have it or carry it off (Mk 13:15, Mk 13:16, Mk 15:24)."
-      },
-      {
         "english": "carry",
         "condition": "When a person carries a load such as a cross (Mk 15:21)."
       },
@@ -76465,6 +77613,14 @@
       {
         "english": "take away",
         "condition": "When an imperative demands the removal of a person from the speaker's presence (Lu 23:18)."
+      },
+      {
+        "english": "keep suspended",
+        "condition": "When the object is τὴν ψυχὴν ἡμῶν in a question about prolonged uncertainty (Jn 10:24)."
+      },
+      {
+        "english": "take",
+        "condition": "When a person takes an object to have it or carry it off (Mk 13:15, Mk 13:16, Mk 15:24), or when ἐκ identifies the place from which people would be removed (Jn 17:15)."
       }
     ],
     "reason": "",
@@ -76489,7 +77645,9 @@
       "Lu 9:3",
       "Lu 9:17",
       "Lu 9:23",
-      "Lu 23:18"
+      "Lu 23:18",
+      "Jn 10:24",
+      "Jn 17:15"
     ],
     "source_forms": {
       "Mk 11:23": [
@@ -76554,6 +77712,12 @@
       ],
       "Lu 23:18": [
         "Αἶρε"
+      ],
+      "Jn 10:24": [
+        "αἴρεις"
+      ],
+      "Jn 17:15": [
+        "ἄρῃς"
       ]
     },
     "status": "draft"
@@ -76616,7 +77780,9 @@
       "Mt 26:12",
       "Lu 16:20",
       "Jn 3:24",
-      "Jn 5:7"
+      "Jn 5:7",
+      "Jn 8:59",
+      "Jn 12:6"
     ],
     "source_forms": {
       "Mk 11:23": [
@@ -76700,6 +77866,12 @@
       ],
       "Jn 5:7": [
         "βάλῃ"
+      ],
+      "Jn 8:59": [
+        "βάλωσιν"
+      ],
+      "Jn 12:6": [
+        "βαλλόμενα"
       ]
     },
     "status": "draft"
@@ -76789,7 +77961,12 @@
     "lemma": "πάλιν",
     "transliteration": "palin",
     "default_english": "again",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "back",
+        "condition": "When a verb of movement describes a return to a previous location (Jn 20:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 12:4"
@@ -77054,6 +78231,26 @@
       {
         "english": "become known",
         "condition": "When the passive describes something concealed becoming known (Lu 8:17)."
+      },
+      {
+        "english": "understand",
+        "condition": "When the object is someone's speech and the question concerns comprehension (Jn 8:43)."
+      },
+      {
+        "english": "come to know",
+        "condition": "When the aorist subjunctive introduces the acquisition of knowledge before a present subjunctive of the same verb (Jn 10:38)."
+      },
+      {
+        "english": "continue to know",
+        "condition": "When the present subjunctive describes continuing knowledge after an aorist subjunctive of the same verb (Jn 10:38)."
+      },
+      {
+        "english": "come to know",
+        "condition": "When the aorist describes a crowd learning that someone is present at a particular place (Jn 12:9)."
+      },
+      {
+        "english": "come to know",
+        "condition": "When the perfect with νῦν emphasizes knowledge that people have acquired and now possess (Jn 17:7)."
       }
     ],
     "reason": "",
@@ -77065,7 +78262,12 @@
       "Lu 8:17",
       "Lu 8:46",
       "Lu 24:18",
-      "Lu 24:35"
+      "Lu 24:35",
+      "Jn 8:43",
+      "Jn 10:38",
+      "Jn 12:9",
+      "Jn 17:7",
+      "Jn 19:4"
     ],
     "source_forms": {
       "Mk 12:12": [
@@ -77091,6 +78293,22 @@
       ],
       "Lu 24:35": [
         "ἐγνώσθη"
+      ],
+      "Jn 8:43": [
+        "γινώσκετε"
+      ],
+      "Jn 10:38": [
+        "γνῶτε",
+        "γινώσκητε"
+      ],
+      "Jn 12:9": [
+        "Ἔγνω"
+      ],
+      "Jn 17:7": [
+        "ἔγνωκαν"
+      ],
+      "Jn 19:4": [
+        "γνῶτε"
       ]
     },
     "status": "draft"
@@ -77119,11 +78337,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 12:14"
+      "Mk 12:14",
+      "Jn 12:6"
     ],
     "source_forms": {
       "Mk 12:14": [
         "μέλει"
+      ],
+      "Jn 12:6": [
+        "ἔμελεν"
       ]
     }
   },
@@ -77611,6 +78833,14 @@
       {
         "english": "wholly",
         "condition": "When the adjective emphasizes the extent to which the body is illuminated in the predicate (Lu 11:36)."
+      },
+      {
+        "english": "throughout",
+        "condition": "When διʼ ὅλου describes weaving that extends through the entire garment (Jn 19:23)."
+      },
+      {
+        "english": "entirely",
+        "condition": "When the predicate adjective applies to the whole person (Jn 9:34, Jn 13:10)."
       }
     ],
     "reason": "",
@@ -77620,7 +78850,10 @@
       "Mk 12:44",
       "Mt 9:26",
       "Mt 9:31",
-      "Lu 11:36"
+      "Lu 11:36",
+      "Jn 9:34",
+      "Jn 13:10",
+      "Jn 19:23"
     ],
     "source_forms": {
       "Mk 12:30": [
@@ -77640,6 +78873,15 @@
       ],
       "Lu 11:36": [
         "ὅλον"
+      ],
+      "Jn 9:34": [
+        "ὅλος"
+      ],
+      "Jn 13:10": [
+        "ὅλος"
+      ],
+      "Jn 19:23": [
+        "ὅλου"
       ]
     }
   },
@@ -77765,14 +79007,23 @@
     "lemma": "πρόφασις",
     "transliteration": "prophasis",
     "default_english": "pretense",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "excuse",
+        "condition": "When the noun refers to a reason offered to avoid responsibility for sin (Jn 15:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mk 12:40"
+      "Mk 12:40",
+      "Jn 15:22"
     ],
     "source_forms": {
       "Mk 12:40": [
         "προφάσει"
+      ],
+      "Jn 15:22": [
+        "πρόφασιν"
       ]
     }
   },
@@ -77789,6 +79040,10 @@
       {
         "english": "at length",
         "condition": "When the neuter plural is used adverbially to describe the duration of prayer (Lu 20:47)."
+      },
+      {
+        "english": "far",
+        "condition": "When μακράν is used adverbially with ἀπό to express distance from a place (Jn 21:8)."
       }
     ],
     "reason": "",
@@ -77854,7 +79109,7 @@
     "alternatives": [
       {
         "english": "see",
-        "condition": "When a ὅτι clause states the fact that is perceived (Mk 16:4)."
+        "condition": "When a ὅτι clause states the fact that is perceived (Mk 16:4), when the object is the glory of Jesus that those with him may perceive (Jn 17:24), or when referring to physically seeing a person, including Jesus (Jn 16:10-19, Jn 20:6-14)."
       }
     ],
     "reason": "",
@@ -77866,7 +79121,8 @@
       "Lu 23:35",
       "Lu 23:48",
       "Jn 2:23",
-      "Jn 4:19"
+      "Jn 4:19",
+      "Jn 17:24"
     ],
     "source_forms": {
       "Mk 12:41": [
@@ -77892,6 +79148,9 @@
       ],
       "Jn 4:19": [
         "θεωρῶ"
+      ],
+      "Jn 17:24": [
+        "θεωρῶσιν"
       ]
     },
     "status": "draft"
@@ -78741,7 +80000,8 @@
     "reason": "",
     "source_examples": [
       "Mk 15:20",
-      "Lu 24:50"
+      "Lu 24:50",
+      "Jn 10:3"
     ],
     "source_forms": {
       "Mk 15:20": [
@@ -78749,6 +80009,9 @@
       ],
       "Lu 24:50": [
         "Ἐξήγαγεν"
+      ],
+      "Jn 10:3": [
+        "ἐξάγει"
       ]
     }
   },
@@ -79001,7 +80264,8 @@
     "reason": "",
     "source_examples": [
       "Mk 15:34",
-      "Mk 15:37"
+      "Mk 15:37",
+      "Jn 18:37"
     ],
     "source_forms": {
       "Mk 15:34": [
@@ -79009,6 +80273,9 @@
       ],
       "Mk 15:37": [
         "φωνὴν"
+      ],
+      "Jn 18:37": [
+        "φωνῆς"
       ]
     }
   },
@@ -79387,7 +80654,8 @@
     "source_examples": [
       "Mk 15:44",
       "Mt 2:20",
-      "Lu 7:12"
+      "Lu 7:12",
+      "Jn 19:33"
     ],
     "source_forms": {
       "Mk 15:44": [
@@ -79398,6 +80666,9 @@
       ],
       "Lu 7:12": [
         "τεθνηκὼς"
+      ],
+      "Jn 19:33": [
+        "τεθνηκότα"
       ]
     }
   },
@@ -79505,11 +80776,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 16:1"
+      "Mk 16:1",
+      "Jn 19:40"
     ],
     "source_forms": {
       "Mk 16:1": [
         "ἀρώματα"
+      ],
+      "Jn 19:40": [
+        "ἀρωμάτων"
       ]
     }
   },
@@ -79606,7 +80881,9 @@
       "Mt 3:7",
       "Mt 10:23",
       "Mt 23:33",
-      "Mt 24:16"
+      "Mt 24:16",
+      "Jn 10:5",
+      "Jn 10:12"
     ],
     "source_forms": {
       "Mk 16:8": [
@@ -79626,6 +80903,12 @@
       ],
       "Mt 24:16": [
         "φευγέτωσαν"
+      ],
+      "Jn 10:5": [
+        "φεύξονται"
+      ],
+      "Jn 10:12": [
+        "φεύγει"
       ]
     }
   },
@@ -79940,7 +81223,8 @@
     "source_examples": [
       "Mk 16:17",
       "Mt 27:60",
-      "Lu 22:20"
+      "Lu 22:20",
+      "Jn 13:34"
     ],
     "source_forms": {
       "Mk 16:17": [
@@ -79951,6 +81235,9 @@
       ],
       "Lu 22:20": [
         "καινὴ"
+      ],
+      "Jn 13:34": [
+        "καινὴν"
       ]
     }
   },
@@ -80242,7 +81529,8 @@
     "source_examples": [
       "Mt 2:7",
       "Mt 2:16",
-      "Lu 23:8"
+      "Lu 23:8",
+      "Jn 14:9"
     ],
     "source_forms": {
       "Mt 2:7": [
@@ -80253,6 +81541,9 @@
       ],
       "Lu 23:8": [
         "χρόνων"
+      ],
+      "Jn 14:9": [
+        "χρόνῳ"
       ]
     }
   },
@@ -80313,7 +81604,8 @@
       "Lu 10:18",
       "Lu 14:5",
       "Lu 16:21",
-      "Lu 23:30"
+      "Lu 23:30",
+      "Jn 18:6"
     ],
     "source_forms": {
       "Mt 2:11": [
@@ -80360,6 +81652,9 @@
       ],
       "Lu 23:30": [
         "Πέσετε"
+      ],
+      "Jn 18:6": [
+        "ἔπεσαν"
       ]
     },
     "status": "draft"
@@ -80503,6 +81798,14 @@
       {
         "english": "piece",
         "condition": "When the noun denotes a portion of food identified by a partitive genitive (Lu 24:42)."
+      },
+      {
+        "english": "share",
+        "condition": "When ἔχω with μέρος and μετά describes participation with another person (Jn 13:8)."
+      },
+      {
+        "english": "side",
+        "condition": "When the plural with δεξιός identifies the right side of a boat (Jn 21:6)."
       }
     ],
     "reason": "",
@@ -80510,7 +81813,9 @@
       "Mt 2:22",
       "Mt 24:51",
       "Lu 11:36",
-      "Lu 24:42"
+      "Lu 24:42",
+      "Jn 13:8",
+      "Jn 21:6"
     ],
     "source_forms": {
       "Mt 2:22": [
@@ -80524,6 +81829,12 @@
       ],
       "Lu 24:42": [
         "μέρος"
+      ],
+      "Jn 13:8": [
+        "μέρος"
+      ],
+      "Jn 21:6": [
+        "μέρη"
       ]
     }
   },
@@ -80778,7 +82089,8 @@
       "Mt 4:10",
       "Mt 12:4",
       "Mt 14:23",
-      "Jn 5:44"
+      "Jn 5:44",
+      "Jn 17:3"
     ],
     "source_forms": {
       "Mt 4:4": [
@@ -80795,6 +82107,9 @@
       ],
       "Jn 5:44": [
         "μόνου"
+      ],
+      "Jn 17:3": [
+        "μόνον"
       ]
     },
     "status": "draft"
@@ -80827,7 +82142,8 @@
       "Mt 8:4",
       "Lu 4:5",
       "Lu 20:24",
-      "Lu 22:12"
+      "Lu 22:12",
+      "Jn 10:32"
     ],
     "source_forms": {
       "Mt 4:8": [
@@ -80844,6 +82160,9 @@
       ],
       "Lu 22:12": [
         "δείξει"
+      ],
+      "Jn 10:32": [
+        "ἔδειξα"
       ]
     },
     "status": "draft"
@@ -80943,14 +82262,27 @@
     "lemma": "ἄλλος",
     "transliteration": "allos",
     "default_english": "other",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "another",
+        "condition": "When the singular without the article introduces an additional person or thing of the same kind (Jn 14:16, Jn 18:15)."
+      },
+      {
+        "english": "else",
+        "condition": "When modifying οὐδείς in the phrase οὐδεὶς ἄλλος ('no one else') (Jn 15:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 4:21"
+      "Mt 4:21",
+      "Jn 18:15"
     ],
     "source_forms": {
       "Mt 4:21": [
         "ἄλλους"
+      ],
+      "Jn 18:15": [
+        "ἄλλος"
       ]
     }
   },
@@ -80996,6 +82328,10 @@
       {
         "english": "in a terrible way",
         "condition": "When modifying ἀπόλλυμι to describe the manner of someone's destruction (Mt 21:41)."
+      },
+      {
+        "english": "wrongly",
+        "condition": "When the adverb modifies a verb of speaking and the speaker asks whether his speech was wrong (Jn 18:23)."
       }
     ],
     "reason": "",
@@ -81005,7 +82341,8 @@
       "Mt 9:12",
       "Mt 15:22",
       "Mt 17:15",
-      "Mt 21:41"
+      "Mt 21:41",
+      "Jn 18:23"
     ],
     "source_forms": {
       "Mt 4:24": [
@@ -81024,6 +82361,9 @@
         "κακῶς"
       ],
       "Mt 21:41": [
+        "κακῶς"
+      ],
+      "Jn 18:23": [
         "κακῶς"
       ]
     },
@@ -81707,7 +83047,10 @@
       "Mt 7:6",
       "Mt 9:22",
       "Mt 18:3",
-      "Mt 27:3"
+      "Mt 27:3",
+      "Jn 12:40",
+      "Jn 20:14",
+      "Jn 20:16"
     ],
     "source_forms": {
       "Mt 7:6": [
@@ -81721,6 +83064,15 @@
       ],
       "Mt 27:3": [
         "ἔστρεψεν"
+      ],
+      "Jn 12:40": [
+        "στραφῶσιν"
+      ],
+      "Jn 20:14": [
+        "ἐστράφη"
+      ],
+      "Jn 20:16": [
+        "στραφεῖσα"
       ]
     }
   },
@@ -82199,7 +83551,7 @@
       },
       {
         "english": "bow",
-        "condition": "When the object is the face and the action directs it toward the ground (Lu 24:5)."
+        "condition": "When the object is the face and the action directs it toward the ground (Lu 24:5), or when the object is the head and the action lowers it (Jn 19:30)."
       }
     ],
     "reason": "",
@@ -82207,7 +83559,8 @@
       "Mt 8:20",
       "Lu 9:12",
       "Lu 24:5",
-      "Lu 24:29"
+      "Lu 24:29",
+      "Jn 19:30"
     ],
     "source_forms": {
       "Mt 8:20": [
@@ -82221,6 +83574,9 @@
       ],
       "Lu 24:29": [
         "κέκλικεν"
+      ],
+      "Jn 19:30": [
+        "κλίνας"
       ]
     }
   },
@@ -82413,7 +83769,9 @@
     "source_examples": [
       "Mt 8:30",
       "Mt 8:33",
-      "Lu 15:15"
+      "Lu 15:15",
+      "Jn 21:15",
+      "Jn 21:17"
     ],
     "source_forms": {
       "Mt 8:30": [
@@ -82424,6 +83782,12 @@
       ],
       "Lu 15:15": [
         "βόσκειν"
+      ],
+      "Jn 21:15": [
+        "Βόσκε"
+      ],
+      "Jn 21:17": [
+        "Βόσκε"
       ]
     }
   },
@@ -82609,7 +83973,7 @@
     "alternatives": [
       {
         "english": "now",
-        "condition": "When used in the phrase ἕως ἄρτι ('until now') or when it marks the present time in contrast with later time (Mt 3:15, Mt 11:12)."
+        "condition": "When used in the phrase ἕως ἄρτι ('until now') or when it marks the present time in contrast with later time (Mt 3:15, Mt 11:12), or when used in the phrase ἀπʼ ἄρτι ('from now [on]') (Jn 14:7)."
       }
     ],
     "reason": "",
@@ -82992,14 +84356,23 @@
     "lemma": "θρηνέω",
     "transliteration": "thrēneō",
     "default_english": "sing a lament",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mourn",
+        "condition": "When the verb is paired with κλαίω to describe grief without specifying a lament sung by the mourners (Jn 16:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 11:17"
+      "Mt 11:17",
+      "Jn 16:20"
     ],
     "source_forms": {
       "Mt 11:17": [
         "ἐθρηνήσαμεν"
+      ],
+      "Jn 16:20": [
+        "θρηνήσετε"
       ]
     }
   },
@@ -83224,11 +84597,23 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 12:20"
+      "Mt 12:20",
+      "Jn 19:31",
+      "Jn 19:32",
+      "Jn 19:33"
     ],
     "source_forms": {
       "Mt 12:20": [
         "κατεάξει"
+      ],
+      "Jn 19:31": [
+        "κατεαγῶσιν"
+      ],
+      "Jn 19:32": [
+        "κατέαξαν"
+      ],
+      "Jn 19:33": [
+        "κατέαξαν"
       ]
     }
   },
@@ -84227,6 +85612,10 @@
       {
         "english": "happen",
         "condition": "When the future singular verb has a neuter plural subject referring to anticipated events (Mt 24:3), or when a neuter future participle refers to coming events (Lu 22:49)."
+      },
+      {
+        "english": "exist",
+        "condition": "When the infinitive describes the existence of the world in a temporal clause introduced by πρὸ τοῦ (Jn 17:5)."
       }
     ],
     "reason": "",
@@ -84257,7 +85646,8 @@
       "Mt 24:3",
       "Lu 1:7",
       "Lu 1:14",
-      "Lu 12:15"
+      "Lu 12:15",
+      "Jn 17:5"
     ],
     "source_forms": {
       "Mt 18:1": [
@@ -84342,6 +85732,9 @@
       ],
       "Lu 12:15": [
         "ἐστιν"
+      ],
+      "Jn 17:5": [
+        "εἶναι"
       ]
     },
     "status": "draft"
@@ -84685,7 +86078,8 @@
     "source_examples": [
       "Mt 21:2",
       "Mt 21:5",
-      "Mt 21:7"
+      "Mt 21:7",
+      "Jn 12:15"
     ],
     "source_forms": {
       "Mt 21:2": [
@@ -84696,6 +86090,9 @@
       ],
       "Mt 21:7": [
         "ὄνον"
+      ],
+      "Jn 12:15": [
+        "ὄνου"
       ]
     }
   },
@@ -85143,7 +86540,9 @@
     "reason": "",
     "source_examples": [
       "Mt 23:13",
-      "Lu 11:7"
+      "Lu 11:7",
+      "Jn 20:19",
+      "Jn 20:26"
     ],
     "source_forms": {
       "Mt 23:13": [
@@ -85151,6 +86550,12 @@
       ],
       "Lu 11:7": [
         "κέκλεισται"
+      ],
+      "Jn 20:19": [
+        "κεκλεισμένων"
+      ],
+      "Jn 20:26": [
+        "κεκλεισμένων"
       ]
     }
   },
@@ -85506,7 +86911,8 @@
     "reason": "",
     "source_examples": [
       "Mt 23:27",
-      "Lu 24:39"
+      "Lu 24:39",
+      "Jn 19:36"
     ],
     "source_forms": {
       "Mt 23:27": [
@@ -85514,6 +86920,9 @@
       ],
       "Lu 24:39": [
         "ὀστέα"
+      ],
+      "Jn 19:36": [
+        "Ὀστοῦν"
       ]
     }
   },
@@ -86524,14 +87933,23 @@
     "lemma": "ἐντυλίσσω",
     "transliteration": "entylissō",
     "default_english": "wrap",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "roll up",
+        "condition": "When the perfect passive describes the separate head cloth in the tomb (Jn 20:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 27:59"
+      "Mt 27:59",
+      "Jn 20:7"
     ],
     "source_forms": {
       "Mt 27:59": [
         "ἐνετύλιξεν"
+      ],
+      "Jn 20:7": [
+        "ἐντετυλιγμένον"
       ]
     }
   },
@@ -87343,7 +88761,8 @@
     "reason": "",
     "source_examples": [
       "Lu 2:27",
-      "Lu 22:54"
+      "Lu 22:54",
+      "Jn 18:16"
     ],
     "source_forms": {
       "Lu 2:27": [
@@ -87351,6 +88770,9 @@
       ],
       "Lu 22:54": [
         "εἰσήγαγον"
+      ],
+      "Jn 18:16": [
+        "εἰσήγαγεν"
       ]
     }
   },
@@ -87656,18 +89078,27 @@
       {
         "english": "here",
         "condition": "When the verb leave already expresses departure from the location (Jn 7:3)."
+      },
+      {
+        "english": "on each side",
+        "condition": "When the repeated expression ἐντεῦθεν καὶ ἐντεῦθεν places two people on opposite sides of a third person (Jn 19:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lu 4:9",
-      "Jn 7:3"
+      "Jn 7:3",
+      "Jn 19:18"
     ],
     "source_forms": {
       "Lu 4:9": [
         "ἐντεῦθεν"
       ],
       "Jn 7:3": [
+        "ἐντεῦθεν"
+      ],
+      "Jn 19:18": [
+        "ἐντεῦθεν",
         "ἐντεῦθεν"
       ]
     }
@@ -87876,11 +89307,28 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 4:40"
+      "Lu 4:40",
+      "Jn 17:11",
+      "Jn 17:21",
+      "Jn 17:22",
+      "Jn 17:23"
     ],
     "source_forms": {
       "Lu 4:40": [
         "ἑνὶ"
+      ],
+      "Jn 17:11": [
+        "ἓν"
+      ],
+      "Jn 17:21": [
+        "ἓν"
+      ],
+      "Jn 17:22": [
+        "ἓν",
+        "ἕν"
+      ],
+      "Jn 17:23": [
+        "ἕν"
       ]
     }
   },
@@ -87893,12 +89341,17 @@
       {
         "english": "result",
         "condition": "When the subject is an event and εἰς states the outcome that the event leads to (Lu 21:13)."
+      },
+      {
+        "english": "step onto",
+        "condition": "When εἰς τὴν γῆν identifies the land reached on leaving a boat (Jn 21:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lu 5:2",
-      "Lu 21:13"
+      "Lu 21:13",
+      "Jn 21:9"
     ],
     "source_forms": {
       "Lu 5:2": [
@@ -87906,6 +89359,9 @@
       ],
       "Lu 21:13": [
         "ἀποβήσεται"
+      ],
+      "Jn 21:9": [
+        "ἀπέβησαν"
       ]
     }
   },
@@ -89910,14 +91366,23 @@
     "lemma": "ἀριστάω",
     "transliteration": "aristaō",
     "default_english": "have the morning meal",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "finish the morning meal",
+        "condition": "When the aorist in a temporal clause identifies the completion of the meal before the next conversation (Jn 21:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lu 11:37"
+      "Lu 11:37",
+      "Jn 21:15"
     ],
     "source_forms": {
       "Lu 11:37": [
         "ἀριστήσῃ"
+      ],
+      "Jn 21:15": [
+        "ἠρίστησαν"
       ]
     }
   },
@@ -90424,11 +91889,24 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 13:19"
+      "Lu 13:19",
+      "Jn 18:1",
+      "Jn 18:26",
+      "Jn 19:41"
     ],
     "source_forms": {
       "Lu 13:19": [
         "κῆπον"
+      ],
+      "Jn 18:1": [
+        "κῆπος"
+      ],
+      "Jn 18:26": [
+        "κήπῳ"
+      ],
+      "Jn 19:41": [
+        "κῆπος",
+        "κήπῳ"
       ]
     }
   },
@@ -90580,7 +92058,8 @@
     "source_examples": [
       "Lu 14:12",
       "Lu 15:6",
-      "Lu 15:9"
+      "Lu 15:9",
+      "Jn 9:8"
     ],
     "source_forms": {
       "Lu 14:12": [
@@ -90591,6 +92070,9 @@
       ],
       "Lu 15:9": [
         "γείτονας"
+      ],
+      "Jn 9:8": [
+        "γείτονες"
       ]
     },
     "status": "draft"
@@ -92576,11 +94058,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 22:61"
+      "Lu 22:61",
+      "Jn 14:26"
     ],
     "source_forms": {
       "Lu 22:61": [
         "ὑπεμνήσθη"
+      ],
+      "Jn 14:26": [
+        "ὑπομνήσει"
       ]
     }
   },
@@ -93713,7 +95199,12 @@
     "lemma": "πότε",
     "transliteration": "pote",
     "default_english": "when",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "how long",
+        "condition": "When ἕως πότε asks how long an ongoing situation will continue (Jn 10:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Jn 6:25"
@@ -93732,11 +95223,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Jn 6:44"
+      "Jn 6:44",
+      "Jn 12:32"
     ],
     "source_forms": {
       "Jn 6:44": [
         "ἑλκύσῃ"
+      ],
+      "Jn 12:32": [
+        "ἑλκύσω"
       ]
     }
   },
@@ -93885,6 +95380,1213 @@
     "source_forms": {
       "Jn 7:49": [
         "ἐπάρατοί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γενετή",
+    "transliteration": "genetē",
+    "default_english": "birth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:1"
+    ],
+    "source_forms": {
+      "Jn 9:1": [
+        "γενετῆς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χαμαί",
+    "transliteration": "chamai",
+    "default_english": "on the ground",
+    "alternatives": [
+      {
+        "english": "to the ground",
+        "condition": "When a verb of falling describes movement to the ground (Jn 18:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:6",
+      "Jn 18:6"
+    ],
+    "source_forms": {
+      "Jn 9:6": [
+        "χαμαὶ"
+      ],
+      "Jn 18:6": [
+        "χαμαί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτύσμα",
+    "transliteration": "ptysma",
+    "default_english": "saliva",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:6"
+    ],
+    "source_forms": {
+      "Jn 9:6": [
+        "πτύσματος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιχρίω",
+    "transliteration": "epichriō",
+    "default_english": "spread on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:6",
+      "Jn 9:11"
+    ],
+    "source_forms": {
+      "Jn 9:6": [
+        "ἐπέχρισεν"
+      ],
+      "Jn 9:11": [
+        "ἐπέχρισέν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσαιτέω",
+    "transliteration": "prosaiteō",
+    "default_english": "beg",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:8"
+    ],
+    "source_forms": {
+      "Jn 9:8": [
+        "προσαιτῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ποτέ",
+    "transliteration": "pote",
+    "default_english": "once",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:13"
+    ],
+    "source_forms": {
+      "Jn 9:13": [
+        "ποτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συντίθεμαι",
+    "transliteration": "syntithemai",
+    "default_english": "agree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:22"
+    ],
+    "source_forms": {
+      "Jn 9:22": [
+        "συνετέθειντο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποσυνάγωγος",
+    "transliteration": "aposynagōgos",
+    "default_english": "excluded from the synagogue",
+    "alternatives": [
+      {
+        "english": "exclude from the synagogues",
+        "condition": "When the plural predicate adjective occurs with ποιέω and a plural personal object (Jn 16:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:22",
+      "Jn 12:42",
+      "Jn 16:2"
+    ],
+    "source_forms": {
+      "Jn 9:22": [
+        "ἀποσυνάγωγος"
+      ],
+      "Jn 12:42": [
+        "ἀποσυνάγωγοι"
+      ],
+      "Jn 16:2": [
+        "ἀποσυναγώγους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θεοσεβής",
+    "transliteration": "theosebēs",
+    "default_english": "devout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 9:31"
+    ],
+    "source_forms": {
+      "Jn 9:31": [
+        "θεοσεβὴς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλλαχόθεν",
+    "transliteration": "allachothen",
+    "default_english": "from elsewhere",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 10:1"
+    ],
+    "source_forms": {
+      "Jn 10:1": [
+        "ἀλλαχόθεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νομή",
+    "transliteration": "nomē",
+    "default_english": "pasture",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 10:9"
+    ],
+    "source_forms": {
+      "Jn 10:9": [
+        "νομὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐγκαίνια",
+    "transliteration": "enkainia",
+    "default_english": "Feast of Dedication",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 10:22"
+    ],
+    "source_forms": {
+      "Jn 10:22": [
+        "ἐγκαίνια"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξυπνίζω",
+    "transliteration": "exypnizō",
+    "default_english": "wake up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:11"
+    ],
+    "source_forms": {
+      "Jn 11:11": [
+        "ἐξυπνίσω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοίμησις",
+    "transliteration": "koimēsis",
+    "default_english": "resting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:13"
+    ],
+    "source_forms": {
+      "Jn 11:13": [
+        "κοιμήσεως"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμμαθητής",
+    "transliteration": "symmathētēs",
+    "default_english": "fellow disciple",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:16"
+    ],
+    "source_forms": {
+      "Jn 11:16": [
+        "συμμαθηταῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεκαπέντε",
+    "transliteration": "dekapente",
+    "default_english": "15",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:18"
+    ],
+    "source_forms": {
+      "Jn 11:18": [
+        "δεκαπέντε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παραμυθέομαι",
+    "transliteration": "paramytheomai",
+    "default_english": "comfort",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:19",
+      "Jn 11:31"
+    ],
+    "source_forms": {
+      "Jn 11:19": [
+        "παραμυθήσωνται"
+      ],
+      "Jn 11:31": [
+        "παραμυθούμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δακρύω",
+    "transliteration": "dakryō",
+    "default_english": "shed tears",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:35"
+    ],
+    "source_forms": {
+      "Jn 11:35": [
+        "ἐδάκρυσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄζω",
+    "transliteration": "ozō",
+    "default_english": "smell bad",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:39"
+    ],
+    "source_forms": {
+      "Jn 11:39": [
+        "ὄζει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τεταρταῖος",
+    "transliteration": "tetartaios",
+    "default_english": "[in his] fourth day",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:39"
+    ],
+    "source_forms": {
+      "Jn 11:39": [
+        "τεταρταῖος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιΐστημι",
+    "transliteration": "periistēmi",
+    "default_english": "stand around",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:42"
+    ],
+    "source_forms": {
+      "Jn 11:42": [
+        "περιεστῶτα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κειρία",
+    "transliteration": "keiria",
+    "default_english": "strip of cloth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:44"
+    ],
+    "source_forms": {
+      "Jn 11:44": [
+        "κειρίαις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιδέω",
+    "transliteration": "perideō",
+    "default_english": "wrap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 11:44"
+    ],
+    "source_forms": {
+      "Jn 11:44": [
+        "περιεδέδετο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λίτρα",
+    "transliteration": "litra",
+    "default_english": "litra",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 12:3",
+      "Jn 19:39"
+    ],
+    "source_forms": {
+      "Jn 12:3": [
+        "λίτραν"
+      ],
+      "Jn 19:39": [
+        "λίτρας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τριακόσιοι",
+    "transliteration": "triakosioi",
+    "default_english": "300",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 12:5"
+    ],
+    "source_forms": {
+      "Jn 12:5": [
+        "τριακοσίων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γλωσσόκομον",
+    "transliteration": "glōssokomon",
+    "default_english": "money box",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 12:6",
+      "Jn 13:29"
+    ],
+    "source_forms": {
+      "Jn 12:6": [
+        "γλωσσόκομον"
+      ],
+      "Jn 13:29": [
+        "γλωσσόκομον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βαΐον",
+    "transliteration": "baion",
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 12:13"
+    ],
+    "source_forms": {
+      "Jn 12:13": [
+        "βαΐα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀνάριον",
+    "transliteration": "onarion",
+    "default_english": "young donkey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 12:14"
+    ],
+    "source_forms": {
+      "Jn 12:14": [
+        "ὀνάριον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λέντιον",
+    "transliteration": "lention",
+    "default_english": "towel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:4",
+      "Jn 13:5"
+    ],
+    "source_forms": {
+      "Jn 13:4": [
+        "λέντιον"
+      ],
+      "Jn 13:5": [
+        "λεντίῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαζώννυμι",
+    "transliteration": "diazōnnymi",
+    "default_english": "tie around",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:4",
+      "Jn 13:5",
+      "Jn 21:7"
+    ],
+    "source_forms": {
+      "Jn 13:4": [
+        "διέζωσεν"
+      ],
+      "Jn 13:5": [
+        "διεζωσμένος"
+      ],
+      "Jn 21:7": [
+        "διεζώσατο"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νιπτήρ",
+    "transliteration": "niptēr",
+    "default_english": "washbasin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:5"
+    ],
+    "source_forms": {
+      "Jn 13:5": [
+        "νιπτῆρα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτέρνα",
+    "transliteration": "pterna",
+    "default_english": "heel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:18"
+    ],
+    "source_forms": {
+      "Jn 13:18": [
+        "πτέρναν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νεύω",
+    "transliteration": "neuō",
+    "default_english": "signal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:24"
+    ],
+    "source_forms": {
+      "Jn 13:24": [
+        "νεύει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψωμίον",
+    "transliteration": "psōmion",
+    "default_english": "morsel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:26",
+      "Jn 13:27",
+      "Jn 13:30"
+    ],
+    "source_forms": {
+      "Jn 13:26": [
+        "ψωμίον"
+      ],
+      "Jn 13:27": [
+        "ψωμίον"
+      ],
+      "Jn 13:30": [
+        "ψωμίον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταχύς",
+    "transliteration": "tachys",
+    "default_english": "quick",
+    "alternatives": [
+      {
+        "english": "more quickly",
+        "condition": "When the comparative τάχιον modifies an imperative describing how soon an action is to be done (Jn 13:27)."
+      },
+      {
+        "english": "faster",
+        "condition": "When the comparative adverb describes the relative speed of two runners (Jn 20:4)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jn 13:27",
+      "Jn 20:4"
+    ],
+    "source_forms": {
+      "Jn 13:27": [
+        "τάχιον"
+      ],
+      "Jn 20:4": [
+        "τάχιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μονή",
+    "transliteration": "monē",
+    "default_english": "dwelling place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 14:2",
+      "Jn 14:23"
+    ],
+    "source_forms": {
+      "Jn 14:2": [
+        "μοναὶ"
+      ],
+      "Jn 14:23": [
+        "μονὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δειλιάω",
+    "transliteration": "deiliaō",
+    "default_english": "be afraid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 14:27"
+    ],
+    "source_forms": {
+      "Jn 14:27": [
+        "δειλιάτω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κλῆμα",
+    "transliteration": "klēma",
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 15:2",
+      "Jn 15:4",
+      "Jn 15:5",
+      "Jn 15:6"
+    ],
+    "source_forms": {
+      "Jn 15:2": [
+        "κλῆμα"
+      ],
+      "Jn 15:4": [
+        "κλῆμα"
+      ],
+      "Jn 15:5": [
+        "κλήματα"
+      ],
+      "Jn 15:6": [
+        "κλῆμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καθαίρω",
+    "transliteration": "kathairō",
+    "default_english": "prune",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 15:2"
+    ],
+    "source_forms": {
+      "Jn 15:2": [
+        "καθαίρει"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χείμαρρος",
+    "transliteration": "cheimarros",
+    "default_english": "stream",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:1"
+    ],
+    "source_forms": {
+      "Jn 18:1": [
+        "χειμάρρου"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φανός",
+    "transliteration": "phanos",
+    "default_english": "lantern",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:3"
+    ],
+    "source_forms": {
+      "Jn 18:3": [
+        "φανῶν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θήκη",
+    "transliteration": "thēkē",
+    "default_english": "sheath",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:11"
+    ],
+    "source_forms": {
+      "Jn 18:11": [
+        "θήκην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πενθερός",
+    "transliteration": "pentheros",
+    "default_english": "father-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:13"
+    ],
+    "source_forms": {
+      "Jn 18:13": [
+        "πενθερὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνθρακιά",
+    "transliteration": "anthrakia",
+    "default_english": "charcoal fire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:18",
+      "Jn 21:9"
+    ],
+    "source_forms": {
+      "Jn 18:18": [
+        "ἀνθρακιὰν"
+      ],
+      "Jn 21:9": [
+        "ἀνθρακιὰν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θερμαίνω",
+    "transliteration": "thermainō",
+    "default_english": "warm",
+    "alternatives": [
+      {
+        "english": "warm oneself",
+        "condition": "When the middle voice describes people warming themselves at a fire (Jn 18:18, Jn 18:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:18",
+      "Jn 18:25"
+    ],
+    "source_forms": {
+      "Jn 18:18": [
+        "ἐθερμαίνοντο",
+        "θερμαινόμενος"
+      ],
+      "Jn 18:25": [
+        "θερμαινόμενος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μιαίνω",
+    "transliteration": "miainō",
+    "default_english": "defile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 18:28"
+    ],
+    "source_forms": {
+      "Jn 18:28": [
+        "μιανθῶσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τίτλος",
+    "transliteration": "titlos",
+    "default_english": "inscription",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:19",
+      "Jn 19:20"
+    ],
+    "source_forms": {
+      "Jn 19:19": [
+        "τίτλον"
+      ],
+      "Jn 19:20": [
+        "τίτλον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ῥωμαϊστί",
+    "transliteration": "Rhōmaisti",
+    "default_english": "in Latin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:20"
+    ],
+    "source_forms": {
+      "Jn 19:20": [
+        "Ῥωμαϊστί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "Ἑλληνιστί",
+    "transliteration": "Hellēnisti",
+    "default_english": "in Greek",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:20"
+    ],
+    "source_forms": {
+      "Jn 19:20": [
+        "Ἑλληνιστί"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἄραφος",
+    "transliteration": "araphos",
+    "default_english": "seamless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:23"
+    ],
+    "source_forms": {
+      "Jn 19:23": [
+        "ἄραφος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑφαντός",
+    "transliteration": "hyphantos",
+    "default_english": "woven",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:23"
+    ],
+    "source_forms": {
+      "Jn 19:23": [
+        "ὑφαντὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σκέλος",
+    "transliteration": "skelos",
+    "default_english": "leg",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:31",
+      "Jn 19:32",
+      "Jn 19:33"
+    ],
+    "source_forms": {
+      "Jn 19:31": [
+        "σκέλη"
+      ],
+      "Jn 19:32": [
+        "σκέλη"
+      ],
+      "Jn 19:33": [
+        "σκέλη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λόγχη",
+    "transliteration": "lonchē",
+    "default_english": "spear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:34"
+    ],
+    "source_forms": {
+      "Jn 19:34": [
+        "λόγχῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλευρά",
+    "transliteration": "pleura",
+    "default_english": "side",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:34",
+      "Jn 20:20",
+      "Jn 20:25",
+      "Jn 20:27"
+    ],
+    "source_forms": {
+      "Jn 19:34": [
+        "πλευρὰν"
+      ],
+      "Jn 20:20": [
+        "πλευρὰν"
+      ],
+      "Jn 20:25": [
+        "πλευρὰν"
+      ],
+      "Jn 20:27": [
+        "πλευράν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νύσσω",
+    "transliteration": "nyssō",
+    "default_english": "pierce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:34"
+    ],
+    "source_forms": {
+      "Jn 19:34": [
+        "ἔνυξεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μίγμα",
+    "transliteration": "migma",
+    "default_english": "mixture",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:39"
+    ],
+    "source_forms": {
+      "Jn 19:39": [
+        "μίγμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλόη",
+    "transliteration": "aloē",
+    "default_english": "aloes",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 19:39"
+    ],
+    "source_forms": {
+      "Jn 19:39": [
+        "ἀλόης"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προτρέχω",
+    "transliteration": "protrechō",
+    "default_english": "run ahead",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:4"
+    ],
+    "source_forms": {
+      "Jn 20:4": [
+        "προέδραμεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χωρίς",
+    "transliteration": "chōris",
+    "default_english": "separately",
+    "alternatives": [
+      {
+        "english": "apart from",
+        "condition": "When used as a preposition with a genitive referring to a person (Jn 15:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:7"
+    ],
+    "source_forms": {
+      "Jn 20:7": [
+        "χωρὶς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κηπουρός",
+    "transliteration": "kēpouros",
+    "default_english": "gardener",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:15"
+    ],
+    "source_forms": {
+      "Jn 20:15": [
+        "κηπουρός"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀγγέλλω",
+    "transliteration": "angellō",
+    "default_english": "announce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:18"
+    ],
+    "source_forms": {
+      "Jn 20:18": [
+        "ἀγγέλλουσα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμφυσάω",
+    "transliteration": "emphysaō",
+    "default_english": "breathe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:22"
+    ],
+    "source_forms": {
+      "Jn 20:22": [
+        "ἐνεφύσησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἧλος",
+    "transliteration": "hēlos",
+    "default_english": "nail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 20:25"
+    ],
+    "source_forms": {
+      "Jn 20:25": [
+        "ἥλων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἁλιεύω",
+    "transliteration": "halieuō",
+    "default_english": "fish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 21:3"
+    ],
+    "source_forms": {
+      "Jn 21:3": [
+        "ἁλιεύειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσφάγιον",
+    "transliteration": "prosphagion",
+    "default_english": "fish [to eat]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 21:5"
+    ],
+    "source_forms": {
+      "Jn 21:5": [
+        "προσφάγιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπενδύτης",
+    "transliteration": "ependytēs",
+    "default_english": "outer garment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 21:7"
+    ],
+    "source_forms": {
+      "Jn 21:7": [
+        "ἐπενδύτην"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἴομαι",
+    "transliteration": "oiomai",
+    "default_english": "think",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jn 21:25"
+    ],
+    "source_forms": {
+      "Jn 21:25": [
+        "οἶμαι"
       ]
     }
   }
