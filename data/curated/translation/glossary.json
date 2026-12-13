@@ -169,11 +169,21 @@
       {
         "english": "army or armies",
         "condition": "When the context identifies human military forces."
+      },
+      {
+        "english": "service",
+        "condition": "When the noun identifies the organized service of the Levites in the tent of meeting (Num 4:3, 4:23, 4:30, 4:35, 4:39, 4:43)."
       }
     ],
     "reason": "Keep the title LORD of hosts distinct from ordinary references to armies. The plural title uses a form of the headword tsava.",
     "source_examples": [
-      "1Sa 1:3"
+      "1Sa 1:3",
+      "Num 4:3",
+      "Num 4:23",
+      "Num 4:30",
+      "Num 4:35",
+      "Num 4:39",
+      "Num 4:43"
     ]
   },
   {
@@ -5633,6 +5643,10 @@
       {
         "english": "one man from each",
         "condition": "When the repeated noun אִישׁ אִישׁ followed by לַמַּטֶּה specifies one representative from each tribe (Num 1:4)."
+      },
+      {
+        "english": "each man",
+        "condition": "When the repeated noun איש איש distributes an assigned task and load to each individual (Num 4:19, 4:49)."
       }
     ],
     "reason": "Retain the literal form under the pilot wording rule.",
@@ -5640,7 +5654,9 @@
       "Num 5:6",
       "Gen 7:2",
       "Gen 15:10",
-      "Num 1:4"
+      "Num 1:4",
+      "Num 4:19",
+      "Num 4:49"
     ]
   },
   {
@@ -5904,10 +5920,16 @@
       "H1323"
     ],
     "default_english": "daughter",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "a year old",
+        "condition": "When בת שנה expresses the age of a female animal (Num 6:14)."
+      }
+    ],
     "reason": "Keep the family relationship.",
     "source_examples": [
-      "Exo 20:10"
+      "Exo 20:10",
+      "Num 6:14"
     ]
   },
   {
@@ -6429,10 +6451,6 @@
     "default_english": "lift",
     "alternatives": [
       {
-        "english": "bear",
-        "condition": "When the object is guilt."
-      },
-      {
         "english": "show favor",
         "condition": "For lifting someone's face in the idiom about partial judgment."
       },
@@ -6459,6 +6477,10 @@
       {
         "english": "lift away",
         "condition": "When God removes guilt, transgression and sin (Exo 34:7)."
+      },
+      {
+        "english": "bear",
+        "condition": "When the object is guilt. When the object is sin (חֵטְא) and the subject bears responsibility for that sin (Lev 24:15)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -6635,6 +6657,10 @@
       {
         "english": "commit",
         "condition": "When the object is sin. When the object is a perversion or an abomination (Lev 20:12)."
+      },
+      {
+        "english": "apply",
+        "condition": "When the object is the entire law and ל identifies the person to whom the priest administers its prescribed actions (Num 5:30)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -6657,7 +6683,8 @@
       "Exo 18:14",
       "Exo 18:17",
       "Lev 7:24",
-      "Lev 18:30"
+      "Lev 18:30",
+      "Num 5:30"
     ]
   },
   {
@@ -21386,6 +21413,14 @@
       {
         "english": "holy [thing]",
         "condition": "When the singular noun identifies sacred property for which repayment is required (Lev 5:16)."
+      },
+      {
+        "english": "holy [portion]",
+        "condition": "When the singular noun identifies the priest's share of a wave offering (Num 6:20)."
+      },
+      {
+        "english": "sanctuary",
+        "condition": "When שקל הקדש identifies the standard shekel used for sacred offerings (Num 7:61, 7:67, 7:73, 7:79, 7:85, 7:86)."
       }
     ],
     "reason": "The plural names things offered to the priest.",
@@ -21400,7 +21435,14 @@
       "Exo 30:10",
       "Exo 30:29",
       "Exo 30:36",
-      "Lev 5:16"
+      "Lev 5:16",
+      "Num 6:20",
+      "Num 7:61",
+      "Num 7:67",
+      "Num 7:73",
+      "Num 7:79",
+      "Num 7:85",
+      "Num 7:86"
     ]
   },
   {
@@ -22517,6 +22559,46 @@
       {
         "english": "157,600",
         "condition": "When the numeral identifies the thousands in the total for the camp of Dan (Num 2:31)."
+      },
+      {
+        "english": "7,500",
+        "condition": "When the plural specifies the thousands in the Gershonite census total (Num 3:22)."
+      },
+      {
+        "english": "8,600",
+        "condition": "When the plural specifies the thousands in the Kohathite census total (Num 3:28)."
+      },
+      {
+        "english": "6,200",
+        "condition": "When the plural specifies the thousands in the Merarite census total (Num 3:34)."
+      },
+      {
+        "english": "22,000",
+        "condition": "When the singular specifies the thousands in the total number of Levites (Num 3:39)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the singular specifies the thousands in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "1,365",
+        "condition": "When the singular specifies the thousands in the weight of the ransom silver (Num 3:50)."
+      },
+      {
+        "english": "2,750",
+        "condition": "When the dual specifies the thousands in the count of Kohathites eligible for service (Num 4:36)."
+      },
+      {
+        "english": "2,630",
+        "condition": "When the dual specifies the thousands in the count of Gershonites eligible for service (Num 4:40)."
+      },
+      {
+        "english": "3,200",
+        "condition": "When the plural specifies the thousands in the count of Merarites eligible for service (Num 4:44)."
+      },
+      {
+        "english": "8,580",
+        "condition": "When the plural specifies the thousands in the total count of Levites eligible for service (Num 4:48)."
       }
     ],
     "reason": "The verse has a plural numeral without a counted noun.",
@@ -22557,7 +22639,17 @@
       "Num 2:26",
       "Num 2:28",
       "Num 2:30",
-      "Num 2:31"
+      "Num 2:31",
+      "Num 3:22",
+      "Num 3:28",
+      "Num 3:34",
+      "Num 3:39",
+      "Num 3:43",
+      "Num 3:50",
+      "Num 4:36",
+      "Num 4:40",
+      "Num 4:44",
+      "Num 4:48"
     ]
   },
   {
@@ -22582,10 +22674,22 @@
       "H0899"
     ],
     "default_english": "garment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cloth",
+        "condition": "When the noun identifies a textile used to cover the furnishings or utensils of the tent of meeting during transport (Num 4:6-9, 4:11-13)."
+      }
+    ],
     "reason": "The law describes clothing of two kinds of material.",
     "source_examples": [
-      "Lev 19:19"
+      "Lev 19:19",
+      "Num 4:6",
+      "Num 4:7",
+      "Num 4:8",
+      "Num 4:9",
+      "Num 4:11",
+      "Num 4:12",
+      "Num 4:13"
     ]
   },
   {
@@ -98510,6 +98614,10 @@
       {
         "english": "kill",
         "condition": "When the active causative form describes an ox causing a person's death (Exo 21:29)."
+      },
+      {
+        "english": "someone",
+        "condition": "When the substantival participle is the subject of the cognate verb describing an unexpected death beside another person (Num 6:9)."
       }
     ],
     "reason": "",
@@ -98521,7 +98629,8 @@
       "Rut 4:10",
       "Gen 18:25",
       "Exo 12:33",
-      "Exo 21:29"
+      "Exo 21:29",
+      "Num 6:9"
     ]
   },
   {
@@ -99186,6 +99295,10 @@
       {
         "english": "grow greater",
         "condition": "When the verb with מן compares the future greatness of two brothers (Gen 48:19)."
+      },
+      {
+        "english": "let grow",
+        "condition": "When the intensive form instructs a person to allow the locks of hair on the head to grow (Num 6:5)."
       }
     ],
     "reason": "",
@@ -99194,7 +99307,8 @@
       "Gen 12:2",
       "Gen 24:35",
       "Gen 41:40",
-      "Gen 48:19"
+      "Gen 48:19",
+      "Num 6:5"
     ]
   },
   {
@@ -101349,6 +101463,10 @@
       {
         "english": "put up",
         "condition": "When the verb describes installing a screen or veil or erecting the courtyard enclosure (Exo 40:5, 40:8, 40:21, 40:28)."
+      },
+      {
+        "english": "grant",
+        "condition": "When peace is the benefit requested for someone in a blessing (Num 6:26)."
       }
     ],
     "reason": "",
@@ -101364,7 +101482,8 @@
       "Exo 40:5",
       "Exo 40:8",
       "Exo 40:21",
-      "Exo 40:28"
+      "Exo 40:28",
+      "Num 6:26"
     ]
   },
   {
@@ -102827,6 +102946,18 @@
       {
         "english": "62,700",
         "condition": "When the numeral specifies the units of thousands in Dan's census total (Num 1:39, 2:26)."
+      },
+      {
+        "english": "22,000",
+        "condition": "When the numeral specifies the units of thousands in the total number of Levites (Num 3:39)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the numeral specifies the units of thousands in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "12th",
+        "condition": "When the numeral combines with עשר to identify the 12th day in a sequence of offerings (Num 7:78)."
       }
     ],
     "reason": "",
@@ -102839,7 +102970,10 @@
       "Num 1:35",
       "Num 1:39",
       "Num 2:21",
-      "Num 2:26"
+      "Num 2:26",
+      "Num 3:39",
+      "Num 3:43",
+      "Num 7:78"
     ]
   },
   {
@@ -103817,6 +103951,10 @@
       {
         "english": "151,450",
         "condition": "When the numeral specifies the hundreds in the total for the camp of Reuben (Num 2:16)."
+      },
+      {
+        "english": "24",
+        "condition": "When the numeral combines with עשרים to express a total of 24 bulls (Num 7:88)."
       }
     ],
     "reason": "",
@@ -103837,7 +103975,8 @@
       "Num 2:9",
       "Num 2:16",
       "Num 2:23",
-      "Num 2:30"
+      "Num 2:30",
+      "Num 7:88"
     ]
   },
   {
@@ -104409,14 +104548,24 @@
       "H0779"
     ],
     "default_english": "curse",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bring a curse",
+        "condition": "When the causative participle describes the water used in the oath of jealousy (Num 5:18, 5:19, 5:22, 5:24, 5:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 3:14",
       "Gen 4:11",
       "Gen 5:29",
       "Gen 9:25",
-      "Gen 12:3"
+      "Gen 12:3",
+      "Num 5:18",
+      "Num 5:19",
+      "Num 5:22",
+      "Num 5:24",
+      "Num 5:27"
     ],
     "status": "draft"
   },
@@ -105173,10 +105322,16 @@
       "H5641"
     ],
     "default_english": "hide",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "remain hidden",
+        "condition": "When the passive form describes a woman whose unfaithfulness remains undiscovered (Num 5:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 4:14"
+      "Gen 4:14",
+      "Num 5:13"
     ]
   },
   {
@@ -105255,11 +105410,16 @@
       {
         "english": "play",
         "condition": "When the objects are musical instruments (Gen 4:21)."
+      },
+      {
+        "english": "be caught",
+        "condition": "When the passive form describes a person caught in an act of unfaithfulness (Num 5:13)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 4:21"
+      "Gen 4:21",
+      "Num 5:13"
     ]
   },
   {
@@ -111748,11 +111908,19 @@
       "H0423"
     ],
     "default_english": "oath",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "curse",
+        "condition": "When the noun identifies the curse invoked in an oath, its written words, or the person who becomes an example of that curse (Num 5:21, 5:23, 5:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 24:41",
-      "Gen 26:28"
+      "Gen 26:28",
+      "Num 5:21",
+      "Num 5:23",
+      "Num 5:27"
     ]
   },
   {
@@ -111966,10 +112134,6 @@
         "condition": "When the adverb accompanies a further period of seven years (Gen 29:27, 29:30). When בְּעוֹד introduces a further period of days (Gen 40:13, 40:19)."
       },
       {
-        "english": "no longer",
-        "condition": "When a negative with עוֹד marks the end of the use of a former name (Gen 32:28). When a negative verb with עוד discontinues the use of a previous name (Gen 35:10)."
-      },
-      {
         "english": "more",
         "condition": "When the adverb identifies the remaining years of famine after an elapsed period (Gen 45:11)."
       },
@@ -111988,6 +112152,10 @@
       {
         "english": "any more",
         "condition": "When a prohibition with אל ends further work on a contribution (Exo 36:6)."
+      },
+      {
+        "english": "no longer",
+        "condition": "When a negative with עוֹד marks the end of the use of a former name (Gen 32:28). When a negative verb with עוד discontinues the use of a previous name (Gen 35:10). When a negative with עוֹד marks the end of a right or a state (Lev 27:20)."
       }
     ],
     "reason": "",
@@ -112410,11 +112578,18 @@
       "H7065"
     ],
     "default_english": "envy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be jealous of",
+        "condition": "When the object is a wife whose faithfulness is in question (Num 5:14, 5:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 26:14",
-      "Gen 30:1"
+      "Gen 30:1",
+      "Num 5:14",
+      "Num 5:30"
     ]
   },
   {
@@ -112891,10 +113066,17 @@
       "H4751"
     ],
     "default_english": "bitter",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bitterness",
+        "condition": "When the plural with ל expresses the bitter effects of the water (Num 5:24, 5:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 27:34"
+      "Gen 27:34",
+      "Num 5:24",
+      "Num 5:27"
     ]
   },
   {
@@ -114865,6 +115047,50 @@
       {
         "english": "157,600",
         "condition": "When the numeral specifies the hundred thousand or the hundreds in the total for the camp of Dan (Num 2:31)."
+      },
+      {
+        "english": "7,500",
+        "condition": "When the plural specifies the hundreds in the Gershonite census total (Num 3:22)."
+      },
+      {
+        "english": "8,600",
+        "condition": "When the plural specifies the hundreds in the Kohathite census total (Num 3:28)."
+      },
+      {
+        "english": "6,200",
+        "condition": "When the dual specifies the hundreds in the Merarite census total (Num 3:34)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the dual specifies the hundreds in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "273",
+        "condition": "When the dual specifies the hundreds in the number of firstborn males exceeding the number of Levites (Num 3:46)."
+      },
+      {
+        "english": "1,365",
+        "condition": "When the plural specifies the hundreds in the weight of the ransom silver (Num 3:50)."
+      },
+      {
+        "english": "2,750",
+        "condition": "When the plural specifies the hundreds in the count of Kohathites eligible for service (Num 4:36)."
+      },
+      {
+        "english": "2,630",
+        "condition": "When the plural specifies the hundreds in the count of Gershonites eligible for service (Num 4:40)."
+      },
+      {
+        "english": "3,200",
+        "condition": "When the dual specifies the hundreds in the count of Merarites eligible for service (Num 4:44)."
+      },
+      {
+        "english": "8,580",
+        "condition": "When the plural specifies the hundreds in the total count of Levites eligible for service (Num 4:48)."
+      },
+      {
+        "english": "120",
+        "condition": "When the numeral combines with עשרים to express a total of 120 shekels (Num 7:86)."
       }
     ],
     "reason": "",
@@ -114917,7 +115143,18 @@
       "Num 2:26",
       "Num 2:28",
       "Num 2:30",
-      "Num 2:31"
+      "Num 2:31",
+      "Num 3:22",
+      "Num 3:28",
+      "Num 3:34",
+      "Num 3:43",
+      "Num 3:46",
+      "Num 3:50",
+      "Num 4:36",
+      "Num 4:40",
+      "Num 4:44",
+      "Num 4:48",
+      "Num 7:86"
     ]
   },
   {
@@ -115003,6 +115240,22 @@
       {
         "english": "29",
         "condition": "When the numeral combines with תשע to express 29 (Exo 38:24)."
+      },
+      {
+        "english": "22,000",
+        "condition": "When the numeral specifies the tens of thousands in the total number of Levites (Num 3:39)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the numeral specifies the tens of thousands in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "120",
+        "condition": "When the numeral combines with מאה to express a total of 120 shekels (Num 7:86)."
+      },
+      {
+        "english": "24",
+        "condition": "When the numeral combines with ארבעה to express a total of 24 bulls (Num 7:88)."
       }
     ],
     "reason": "",
@@ -115011,7 +115264,11 @@
       "Gen 32:15",
       "Exo 12:18",
       "Exo 26:2",
-      "Exo 38:24"
+      "Exo 38:24",
+      "Num 3:39",
+      "Num 3:43",
+      "Num 7:86",
+      "Num 7:88"
     ]
   },
   {
@@ -115050,6 +115307,10 @@
       {
         "english": "35,400",
         "condition": "When the numeral specifies the tens of thousands in Benjamin's census total (Num 1:37, 2:23)."
+      },
+      {
+        "english": "2,630",
+        "condition": "When the numeral specifies the tens in the count of Gershonites eligible for service (Num 4:40)."
       }
     ],
     "reason": "",
@@ -115064,7 +115325,8 @@
       "Num 1:35",
       "Num 1:37",
       "Num 2:21",
-      "Num 2:23"
+      "Num 2:23",
+      "Num 4:40"
     ]
   },
   {
@@ -115349,6 +115611,14 @@
       {
         "english": "157,600",
         "condition": "When the numeral specifies the units of thousands in the total for the camp of Dan (Num 2:31)."
+      },
+      {
+        "english": "7,500",
+        "condition": "When the numeral specifies the units of thousands in the Gershonite census total (Num 3:22)."
+      },
+      {
+        "english": "2,750",
+        "condition": "When the numeral specifies the hundreds in the count of Kohathites eligible for service (Num 4:36)."
       }
     ],
     "reason": "",
@@ -115365,7 +115635,9 @@
       "Num 1:39",
       "Num 2:8",
       "Num 2:26",
-      "Num 2:31"
+      "Num 2:31",
+      "Num 3:22",
+      "Num 4:36"
     ]
   },
   {
@@ -117780,16 +118052,32 @@
         "condition": "When the numeral specifies the thousands in the census total of 603,550 people (Exo 38:26)."
       },
       {
-        "english": "3",
-        "condition": "When the numeral specifies a measurement in cubits (Exo 38:1)."
-      },
-      {
         "english": "59,300",
         "condition": "When the numeral specifies the hundreds in Simeon's census total (Num 1:23, 2:13)."
       },
       {
         "english": "53,400",
         "condition": "When the numeral specifies the units of thousands in Naphtali's census total (Num 1:43, 2:30)."
+      },
+      {
+        "english": "3",
+        "condition": "When the numeral specifies a measurement in cubits (Exo 38:1). When the numeral specifies a weight of silver in shekels (Lev 27:6)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the numeral specifies the units in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "273",
+        "condition": "When the numeral specifies the units in the number of firstborn males exceeding the number of Levites (Num 3:46)."
+      },
+      {
+        "english": "1,365",
+        "condition": "When the numeral specifies the hundreds in the weight of the ransom silver (Num 3:50)."
+      },
+      {
+        "english": "3,200",
+        "condition": "When the numeral specifies the units of thousands in the count of Merarites eligible for service (Num 4:44)."
       }
     ],
     "reason": "",
@@ -117803,7 +118091,11 @@
       "Num 1:23",
       "Num 1:43",
       "Num 2:13",
-      "Num 2:30"
+      "Num 2:30",
+      "Num 3:43",
+      "Num 3:46",
+      "Num 3:50",
+      "Num 4:44"
     ],
     "status": "draft"
   },
@@ -118211,10 +118503,6 @@
         "condition": "When the numeral specifies the hundreds in the census total of 603,550 people (Exo 38:26)."
       },
       {
-        "english": "5",
-        "condition": "When the numeral specifies a measurement in cubits (Exo 38:1, 38:18)."
-      },
-      {
         "english": "46,500",
         "condition": "When the numeral specifies the hundreds in Reuben's census total (Num 1:21, 2:11)."
       },
@@ -118233,6 +118521,22 @@
       {
         "english": "41,500",
         "condition": "When the numeral specifies the hundreds in Asher's census total (Num 1:41, 2:28)."
+      },
+      {
+        "english": "5",
+        "condition": "When the numeral specifies a measurement in cubits (Exo 38:1, 38:18). When the numeral specifies a weight of silver in shekels (Lev 27:6)."
+      },
+      {
+        "english": "7,500",
+        "condition": "When the numeral specifies the hundreds in the Gershonite census total (Num 3:22)."
+      },
+      {
+        "english": "1,365",
+        "condition": "When the numeral specifies the units in the weight of the ransom silver (Num 3:50)."
+      },
+      {
+        "english": "8,580",
+        "condition": "When the numeral specifies the hundreds in the total count of Levites eligible for service (Num 4:48)."
       }
     ],
     "reason": "",
@@ -118255,7 +118559,10 @@
       "Num 2:15",
       "Num 2:19",
       "Num 2:23",
-      "Num 2:28"
+      "Num 2:28",
+      "Num 3:22",
+      "Num 3:50",
+      "Num 4:48"
     ]
   },
   {
@@ -118288,13 +118595,18 @@
       {
         "english": "light up",
         "condition": "When the causative form takes the night as its direct object (Exo 14:20)."
+      },
+      {
+        "english": "make shine",
+        "condition": "When the causative form takes the LORD's face as its object in a blessing (Num 6:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 44:3",
       "Exo 13:21",
-      "Exo 14:20"
+      "Exo 14:20",
+      "Num 6:25"
     ]
   },
   {
@@ -118577,6 +118889,18 @@
       {
         "english": "157,600",
         "condition": "When the numeral specifies the hundreds in the total for the camp of Dan (Num 2:31)."
+      },
+      {
+        "english": "8,600",
+        "condition": "When the numeral specifies the hundreds in the Kohathite census total (Num 3:28)."
+      },
+      {
+        "english": "6,200",
+        "condition": "When the numeral specifies the units of thousands in the Merarite census total (Num 3:34)."
+      },
+      {
+        "english": "2,630",
+        "condition": "When the numeral specifies the hundreds in the count of Gershonites eligible for service (Num 4:40)."
       }
     ],
     "reason": "",
@@ -118593,7 +118917,10 @@
       "Num 2:9",
       "Num 2:11",
       "Num 2:15",
-      "Num 2:31"
+      "Num 2:31",
+      "Num 3:28",
+      "Num 3:34",
+      "Num 4:40"
     ]
   },
   {
@@ -118636,6 +118963,14 @@
       {
         "english": "15",
         "condition": "When the numeral combines with חמש to express 15 (Exo 27:14-15)."
+      },
+      {
+        "english": "11th",
+        "condition": "When the numeral combines with עשתי to identify the 11th day in a sequence of offerings (Num 7:72)."
+      },
+      {
+        "english": "12th",
+        "condition": "When the numeral combines with שנים to identify the 12th day in a sequence of offerings (Num 7:78)."
       }
     ],
     "reason": "",
@@ -118649,7 +118984,9 @@
       "Exo 26:7",
       "Exo 26:8",
       "Exo 27:14",
-      "Exo 27:15"
+      "Exo 27:15",
+      "Num 7:72",
+      "Num 7:78"
     ]
   },
   {
@@ -118668,13 +119005,18 @@
       {
         "english": "62,700",
         "condition": "When the numeral specifies the tens of thousands in Dan's census total (Num 1:39, 2:26)."
+      },
+      {
+        "english": "1,365",
+        "condition": "When the numeral specifies the tens in the weight of the ransom silver (Num 3:50)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 46:26",
       "Num 1:39",
-      "Num 2:26"
+      "Num 2:26",
+      "Num 3:50"
     ]
   },
   {
@@ -118693,6 +119035,14 @@
       {
         "english": "74,600",
         "condition": "When the numeral specifies the tens of thousands in Judah's census total (Num 1:27, 2:4)."
+      },
+      {
+        "english": "22,273",
+        "condition": "When the numeral specifies the tens in the total number of firstborn males (Num 3:43)."
+      },
+      {
+        "english": "273",
+        "condition": "When the numeral specifies the tens in the number of firstborn males exceeding the number of Levites (Num 3:46)."
       }
     ],
     "reason": "",
@@ -118702,7 +119052,9 @@
       "Exo 38:25",
       "Exo 38:28",
       "Num 1:27",
-      "Num 2:4"
+      "Num 2:4",
+      "Num 3:43",
+      "Num 3:46"
     ]
   },
   {
@@ -119877,10 +120229,16 @@
       "H2220"
     ],
     "default_english": "arm",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "foreleg",
+        "condition": "When the noun identifies the limb of a sacrificial ram (Num 6:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:24"
+      "Gen 49:24",
+      "Num 6:19"
     ]
   },
   {
@@ -120079,6 +120437,14 @@
       {
         "english": "part of",
         "condition": "When the preposition introduces the category of land in which village houses are counted (Lev 25:31)."
+      },
+      {
+        "english": "around",
+        "condition": "When repeated על with סביב identifies the objects enclosed by the courtyard (Num 3:26, 4:26)."
+      },
+      {
+        "english": "in addition to",
+        "condition": "When the preposition identifies further portions assigned to the priest or requirements additional to the law of separation (Num 6:20, 6:21)."
       }
     ],
     "reason": "",
@@ -120120,7 +120486,11 @@
       "Lev 18:18",
       "Lev 21:11",
       "Lev 22:9",
-      "Lev 25:31"
+      "Lev 25:31",
+      "Num 3:26",
+      "Num 4:26",
+      "Num 6:20",
+      "Num 6:21"
     ]
   },
   {
@@ -121345,12 +121715,17 @@
       {
         "english": "186,400",
         "condition": "When the numeral specifies the tens of thousands in the total for the camp of Judah (Num 2:9)."
+      },
+      {
+        "english": "8,580",
+        "condition": "When the numeral specifies the tens in the total count of Levites eligible for service (Num 4:48)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 7:7",
-      "Num 2:9"
+      "Num 2:9",
+      "Num 4:48"
     ]
   },
   {
@@ -123986,6 +124361,10 @@
       {
         "english": "157,600",
         "condition": "When the numeral specifies the tens of thousands in the total for the camp of Dan (Num 2:31)."
+      },
+      {
+        "english": "2,750",
+        "condition": "When the numeral specifies the tens in the count of Kohathites eligible for service (Num 4:36)."
       }
     ],
     "reason": "",
@@ -124007,7 +124386,8 @@
       "Num 2:15",
       "Num 2:16",
       "Num 2:30",
-      "Num 2:31"
+      "Num 2:31",
+      "Num 4:36"
     ],
     "status": "draft"
   },
@@ -124884,10 +125264,26 @@
       "H4853"
     ],
     "default_english": "load",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "carry loads",
+        "condition": "When the noun with ל describes the task of transporting the tabernacle furnishings (Num 4:24)."
+      },
+      {
+        "english": "carry",
+        "condition": "When the noun with a possessive suffix identifies the responsibility to transport individually assigned objects (Num 4:32)."
+      },
+      {
+        "english": "carrying loads",
+        "condition": "When the noun qualifies עבודה and distinguishes transport from other service (Num 4:47)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 23:5"
+      "Exo 23:5",
+      "Num 4:24",
+      "Num 4:32",
+      "Num 4:47"
     ]
   },
   {
@@ -125777,13 +126173,23 @@
       {
         "english": "108,100",
         "condition": "When the numeral specifies the units of thousands in the total for the camp of Ephraim (Num 2:24)."
+      },
+      {
+        "english": "8,600",
+        "condition": "When the numeral specifies the units of thousands in the Kohathite census total (Num 3:28)."
+      },
+      {
+        "english": "8,580",
+        "condition": "When the numeral specifies the units of thousands in the total count of Levites eligible for service (Num 4:48)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 26:2",
       "Exo 26:25",
-      "Num 2:24"
+      "Num 2:24",
+      "Num 3:28",
+      "Num 4:48"
     ]
   },
   {
@@ -125903,10 +126309,16 @@
       "H6249"
     ],
     "default_english": "11",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "11th",
+        "condition": "When the numeral combines with עשר to identify the 11th day in a sequence of offerings (Num 7:72)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 26:7"
+      "Exo 26:7",
+      "Num 7:72"
     ]
   },
   {
@@ -127090,10 +127502,24 @@
       "H5145"
     ],
     "default_english": "crown",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "separation",
+        "condition": "When the noun identifies the period, commitment, or status of the vow of one set apart, including the commitment marked by uncut hair (Num 6:4, 6:5, 6:8, 6:9, 6:12, 6:13, 6:18, 6:19, 6:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 29:6"
+      "Exo 29:6",
+      "Num 6:4",
+      "Num 6:5",
+      "Num 6:8",
+      "Num 6:9",
+      "Num 6:12",
+      "Num 6:13",
+      "Num 6:18",
+      "Num 6:19",
+      "Num 6:21"
     ]
   },
   {
@@ -129987,10 +130413,16 @@
       "H6632"
     ],
     "default_english": "great lizard",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "covered",
+        "condition": "When the noun qualifies carts as having a covering (Num 7:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 11:29"
+      "Lev 11:29",
+      "Num 7:3"
     ]
   },
   {
@@ -131700,8 +132132,7 @@
     "source_examples": [
       "Lev 24:6",
       "Lev 24:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131715,8 +132146,7 @@
     "reason": "",
     "source_examples": [
       "Lev 24:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131731,8 +132161,7 @@
     "source_examples": [
       "Lev 25:3",
       "Lev 25:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131752,8 +132181,7 @@
     "source_examples": [
       "Lev 25:5",
       "Lev 25:11"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131786,8 +132214,7 @@
       "Lev 25:29",
       "Lev 25:33",
       "Lev 25:50"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131802,8 +132229,7 @@
     "source_examples": [
       "Lev 25:22",
       "Lev 26:10"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131817,8 +132243,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131838,8 +132263,7 @@
     "source_examples": [
       "Lev 25:23",
       "Lev 25:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131862,8 +132286,7 @@
       "Lev 25:39",
       "Lev 25:47",
       "Lev 27:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131877,8 +132300,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131892,8 +132314,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131912,8 +132333,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131927,8 +132347,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:42"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131942,8 +132361,7 @@
     "reason": "",
     "source_examples": [
       "Lev 25:47"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131957,8 +132375,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131973,8 +132390,7 @@
     "source_examples": [
       "Lev 26:4",
       "Lev 26:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -131988,8 +132404,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132003,8 +132418,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132022,8 +132436,7 @@
       "Lev 26:30",
       "Lev 26:43",
       "Lev 26:44"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132037,8 +132450,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132052,8 +132464,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132069,8 +132480,7 @@
       "Lev 26:15",
       "Lev 26:43",
       "Lev 26:44"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132084,8 +132494,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132099,8 +132508,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132114,8 +132522,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132134,8 +132541,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132155,8 +132561,7 @@
     "source_examples": [
       "Lev 26:16",
       "Lev 26:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132177,8 +132582,7 @@
       "Lev 26:18",
       "Lev 26:23",
       "Lev 26:28"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132192,8 +132596,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132213,8 +132616,7 @@
       "Lev 26:28",
       "Lev 26:40",
       "Lev 26:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132228,8 +132630,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:21"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132269,8 +132670,7 @@
       "Lev 26:34",
       "Lev 26:35",
       "Lev 26:43"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132284,8 +132684,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132299,8 +132698,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132314,8 +132712,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132329,8 +132726,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132350,8 +132746,7 @@
     "source_examples": [
       "Lev 26:31",
       "Lev 26:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132365,8 +132760,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132385,8 +132779,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132400,8 +132793,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132415,8 +132807,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132430,8 +132821,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132445,8 +132835,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132465,8 +132854,7 @@
     "reason": "",
     "source_examples": [
       "Lev 26:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132481,8 +132869,7 @@
     "source_examples": [
       "Lev 27:10",
       "Lev 27:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132507,8 +132894,7 @@
       "Lev 27:21",
       "Lev 27:28",
       "Lev 27:29"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132522,8 +132908,7 @@
     "reason": "",
     "source_examples": [
       "Lev 27:26"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132537,8 +132922,7 @@
     "reason": "",
     "source_examples": [
       "Num 1:51"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132560,8 +132944,7 @@
       "Num 2:25",
       "Num 2:31",
       "Num 2:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132575,8 +132958,7 @@
     "reason": "",
     "source_examples": [
       "Num 1:53"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -132595,6 +132977,349 @@
     "reason": "",
     "source_examples": [
       "Num 2:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּקֻדָּה",
+    "transliteration": "pequddah",
+    "strong_numbers": [
+      "H6486"
+    ],
+    "default_english": "oversight",
+    "alternatives": [
+      {
+        "english": "assigned",
+        "condition": "When פקדת משמרת identifies the charge assigned to the sons of Merari (Num 3:36)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Num 3:32",
+      "Num 3:36",
+      "Num 4:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּדוּיִם",
+    "transliteration": "paduy",
+    "strong_numbers": [
+      "H6302"
+    ],
+    "default_english": "ransom",
+    "alternatives": [
+      {
+        "english": "redeemed",
+        "condition": "When the construct plural identifies the firstborn redeemed by the Levites (Num 3:49)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Num 3:46",
+      "Num 3:48",
+      "Num 3:49",
+      "Num 3:51"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּסוּי",
+    "transliteration": "kesuy",
+    "strong_numbers": [
+      "H3681"
+    ],
+    "default_english": "covering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 4:6",
+      "Num 4:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹט",
+    "transliteration": "mot",
+    "strong_numbers": [
+      "H4132"
+    ],
+    "default_english": "carrying frame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 4:10",
+      "Num 4:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁרֵת",
+    "transliteration": "sharet",
+    "strong_numbers": [
+      "H8335"
+    ],
+    "default_english": "service",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 4:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂטָה",
+    "transliteration": "satah",
+    "strong_numbers": [
+      "H7847"
+    ],
+    "default_english": "turn aside",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 5:12",
+      "Num 5:19",
+      "Num 5:20",
+      "Num 5:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִנְאָה",
+    "transliteration": "qin'ah",
+    "strong_numbers": [
+      "H7068"
+    ],
+    "default_english": "jealousy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 5:14",
+      "Num 5:15",
+      "Num 5:18",
+      "Num 5:25",
+      "Num 5:29",
+      "Num 5:30"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַרְקַע",
+    "transliteration": "qarqa'",
+    "strong_numbers": [
+      "H7172"
+    ],
+    "default_english": "floor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 5:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָבֶה",
+    "transliteration": "tsaveh",
+    "strong_numbers": [
+      "H6639"
+    ],
+    "default_english": "swollen",
+    "alternatives": [
+      {
+        "english": "swell",
+        "condition": "When the adjective describes the resulting condition of the womb after a causative verb (Num 5:21)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Num 5:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָבָה",
+    "transliteration": "tsavah",
+    "strong_numbers": [
+      "H6638"
+    ],
+    "default_english": "swell",
+    "alternatives": [
+      {
+        "english": "make swell",
+        "condition": "When the causative infinitive describes the effect of the water on the womb (Num 5:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Num 5:22",
+      "Num 5:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁרָה",
+    "transliteration": "mishrah",
+    "strong_numbers": [
+      "H4952"
+    ],
+    "default_english": "juice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָבֵשׁ",
+    "transliteration": "yavesh",
+    "strong_numbers": [
+      "H3002"
+    ],
+    "default_english": "dry",
+    "alternatives": [
+      {
+        "english": "dried",
+        "condition": "When grapes are contrasted with fresh grapes (Num 6:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Num 6:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַרְצַנִּים",
+    "transliteration": "chartsan",
+    "strong_numbers": [
+      "H2785"
+    ],
+    "default_english": "seed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָג",
+    "transliteration": "zag",
+    "strong_numbers": [
+      "H2085"
+    ],
+    "default_english": "skin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּעַר",
+    "transliteration": "ta'ar",
+    "strong_numbers": [
+      "H8593"
+    ],
+    "default_english": "razor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּרַע",
+    "transliteration": "pera'",
+    "strong_numbers": [
+      "H6545"
+    ],
+    "default_english": "locks",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּתַע",
+    "transliteration": "peta'",
+    "strong_numbers": [
+      "H6621"
+    ],
+    "default_english": "instant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּתְאֹם",
+    "transliteration": "pit'om",
+    "strong_numbers": [
+      "H6597"
+    ],
+    "default_english": "suddenly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּשֵׁל",
+    "transliteration": "bashel",
+    "strong_numbers": [
+      "H1311"
+    ],
+    "default_english": "boiled",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 6:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲנֻכָּה",
+    "transliteration": "chanukkah",
+    "strong_numbers": [
+      "H2598"
+    ],
+    "default_english": "dedication",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Num 7:10",
+      "Num 7:11",
+      "Num 7:84",
+      "Num 7:88"
     ],
     "status": "draft"
   }
