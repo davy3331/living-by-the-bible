@@ -227,11 +227,16 @@
       {
         "english": "kindness",
         "condition": "When the context stresses an act of kindness and gives no clear indication of loyalty."
+      },
+      {
+        "english": "disgrace",
+        "condition": "When the noun condemns sexual relations between siblings (Lev 20:17)."
       }
     ],
     "reason": "Keep the relation between kindness and fidelity where the context supports it.",
     "source_examples": [
-      "Rut 1:8"
+      "Rut 1:8",
+      "Lev 20:17"
     ]
   },
   {
@@ -265,11 +270,16 @@
       {
         "english": "justice",
         "condition": "When the context calls for a fair judgment."
+      },
+      {
+        "english": "honest",
+        "condition": "When the noun qualifies balances, stones or measures used in trade (Lev 19:36)."
       }
     ],
     "reason": "Keep the justice sense available for judicial language.",
     "source_examples": [
-      "Lev 19:15"
+      "Lev 19:15",
+      "Lev 19:36"
     ]
   },
   {
@@ -364,6 +374,18 @@
       {
         "english": "self",
         "condition": "When the possessive form serves as the object of a reflexive expression describing defilement (Lev 11:43, 11:44). When the plural with a possessive suffix identifies the people themselves as the object of affliction (Lev 16:29, 16:31)."
+      },
+      {
+        "english": "dead [person]",
+        "condition": "When the noun identifies the deceased person for whom a mourning cut is made (Lev 19:28). When the noun alone identifies a dead person as a source of ritual uncleanness (Lev 21:1, 22:4)."
+      },
+      {
+        "english": "dead person",
+        "condition": "When נפש with מת identifies a dead person whom a priest must not approach (Lev 21:11)."
+      },
+      {
+        "english": "yourselves",
+        "condition": "When the plural noun with a second-person plural possessive suffix serves as the reflexive object of a command against making oneself detestable (Lev 20:25) or a command to afflict oneself (Lev 23:27, 23:32)."
       }
     ],
     "reason": "Preserve the sense required by the context.",
@@ -378,7 +400,11 @@
       "Lev 11:43",
       "Lev 11:44",
       "Lev 16:29",
-      "Lev 16:31"
+      "Lev 16:31",
+      "Lev 19:28",
+      "Lev 21:1",
+      "Lev 21:11",
+      "Lev 22:4"
     ]
   },
   {
@@ -5950,11 +5976,16 @@
       {
         "english": "promise",
         "condition": "When the words give an assurance of future action."
+      },
+      {
+        "english": "declare",
+        "condition": "When the verb takes the appointed times of the LORD as its direct object and identifies the people who hear the declaration (Lev 23:44)."
       }
     ],
     "reason": "Show the force of the speech when clear.",
     "source_examples": [
-      "Deu 15:6"
+      "Deu 15:6",
+      "Lev 23:44"
     ]
   },
   {
@@ -6569,6 +6600,10 @@
       {
         "english": "be used",
         "condition": "When the passive form describes the permitted use of animal fat for work (Lev 7:24)."
+      },
+      {
+        "english": "practice",
+        "condition": "When the passive form describes abominable customs observed by earlier inhabitants (Lev 18:30)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -6590,7 +6625,8 @@
       "Exo 14:31",
       "Exo 18:14",
       "Exo 18:17",
-      "Lev 7:24"
+      "Lev 7:24",
+      "Lev 18:30"
     ]
   },
   {
@@ -21670,10 +21706,16 @@
       "H8267"
     ],
     "default_english": "false",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "falsely",
+        "condition": "When the noun with ל describes how an oath is sworn (Lev 19:12)."
+      }
+    ],
     "reason": "The noun of falsehood characterizes the witness.",
     "source_examples": [
-      "Exo 20:16"
+      "Exo 20:16",
+      "Lev 19:12"
     ]
   },
   {
@@ -97949,10 +97991,6 @@
         "condition": "When the verb describes the onset of a flood upon the earth (Gen 7:6). When the word of the LORD reaches a person (Gen 15:1)."
       },
       {
-        "english": "have",
-        "condition": "When the verb with ל expresses possession of property or members of a household (Gen 12:16). When the verb with ל expresses possession of property (Gen 13:5). When the verb with ל expresses that someone experiences something (Gen 18:12)."
-      },
-      {
         "english": "come from",
         "condition": "When the verb with מן identifies the person from whom nations will descend (Gen 35:11)."
       },
@@ -97963,6 +98001,10 @@
       {
         "english": "become",
         "condition": "When the verb describes entering a marital relationship (Rut 1:11). When the verb with לְ describes entry into a new relationship or role (Rut 4:13, 16). When the verb with לְ describes something changing into a new state, form, or event (Gen 2:7, 2:10, 9:15). When the verb without לְ describes land changing into a wasteland (Exo 23:29)."
+      },
+      {
+        "english": "have",
+        "condition": "When the verb with ל expresses possession of property or members of a household (Gen 12:16). When the verb with ל expresses possession of property (Gen 13:5). When the verb with ל expresses that someone experiences something (Gen 18:12). When the verb with בְּ introduces a skin condition or plague on a person (Lev 13:2, 13:29, 13:38)."
       }
     ],
     "reason": "",
@@ -99802,10 +99844,6 @@
     "default_english": "stand",
     "alternatives": [
       {
-        "english": "remain",
-        "condition": "When the verb describes continuing at a place over a stated period (Rut 2:7)."
-      },
-      {
         "english": "stop",
         "condition": "When the verb with מן and an infinitive describes ceasing an activity (Gen 29:35, 30:9)."
       },
@@ -99820,6 +99858,10 @@
       {
         "english": "be made to stand",
         "condition": "When the passive causative form describes positioning a living animal before the LORD (Lev 16:10)."
+      },
+      {
+        "english": "remain",
+        "condition": "When the verb describes continuing at a place over a stated period (Rut 2:7). When the verb describes a bright spot staying in its place without spreading (Lev 13:23, 13:28)."
       }
     ],
     "reason": "",
@@ -100235,13 +100277,18 @@
       {
         "english": "offspring",
         "condition": "When the noun identifies children fathered by a person (Gen 48:6)."
+      },
+      {
+        "english": "born",
+        "condition": "When the noun identifies whether a person was born in the house or outside (Lev 18:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:11",
       "Gen 12:1",
-      "Gen 48:6"
+      "Gen 48:6",
+      "Lev 18:9"
     ]
   },
   {
@@ -101564,6 +101611,10 @@
       {
         "english": "legal matter",
         "condition": "When the plural in בעל דברים identifies a dispute requiring a decision (Exo 24:14)."
+      },
+      {
+        "english": "requirement",
+        "condition": "When דבר יום identifies the offerings prescribed for a particular day (Lev 23:37)."
       }
     ],
     "reason": "",
@@ -101579,7 +101630,8 @@
       "Exo 5:13",
       "Exo 5:19",
       "Exo 16:4",
-      "Exo 24:14"
+      "Exo 24:14",
+      "Lev 23:37"
     ]
   },
   {
@@ -102187,6 +102239,10 @@
       {
         "english": "each",
         "condition": "When הקרש האחד identifies an individual frame in an arrangement that applies to every frame (Exo 36:22, 36:30)."
+      },
+      {
+        "english": "1",
+        "condition": "When the numeral specifies a quantity with a unit of measurement (Lev 14:10)."
       }
     ],
     "reason": "",
@@ -102730,6 +102786,10 @@
       {
         "english": "move",
         "condition": "When the participle describes the movement of living creatures generally, including aquatic creatures (Gen 1:21, 1:28, 1:30). When the verb describes movement across a broad category of creatures, including birds or humankind (Gen 7:21, 8:19, 9:2)."
+      },
+      {
+        "english": "teem",
+        "condition": "When the ground is the grammatical subject and the relative clause identifies the creatures moving on it (Lev 20:25)."
       }
     ],
     "reason": "",
@@ -102737,7 +102797,8 @@
       "Gen 1:21",
       "Gen 7:8",
       "Gen 7:21",
-      "Gen 8:19"
+      "Gen 8:19",
+      "Lev 20:25"
     ]
   },
   {
@@ -104379,11 +104440,19 @@
       "H1644"
     ],
     "default_english": "drive out",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "divorced",
+        "condition": "When the feminine passive participle describes a woman whose marriage has ended in divorce (Lev 21:7, 21:14, 22:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 3:24",
-      "Gen 4:14"
+      "Gen 4:14",
+      "Lev 21:7",
+      "Lev 21:14",
+      "Lev 22:13"
     ]
   },
   {
@@ -105272,6 +105341,10 @@
       {
         "english": "whole",
         "condition": "When the adjective describes the entire fat tail to be removed from a sacrificial animal (Lev 3:9)."
+      },
+      {
+        "english": "complete",
+        "condition": "When the adjective describes the full periods that must be counted between observances (Lev 23:15)."
       }
     ],
     "reason": "",
@@ -105279,7 +105352,8 @@
       "Gen 6:9",
       "Gen 17:1",
       "Exo 12:5",
-      "Lev 3:9"
+      "Lev 3:9",
+      "Lev 23:15"
     ],
     "status": "draft"
   },
@@ -105982,6 +106056,10 @@
       {
         "english": "paw",
         "condition": "When the noun identifies the part of an animal's foot on which it walks (Lev 11:27)."
+      },
+      {
+        "english": "frond",
+        "condition": "When the noun identifies a leaf of a palm tree (Lev 23:40)."
       }
     ],
     "reason": "",
@@ -105990,7 +106068,8 @@
       "Gen 32:25",
       "Gen 32:32",
       "Exo 25:29",
-      "Lev 11:27"
+      "Lev 11:27",
+      "Lev 23:40"
     ]
   },
   {
@@ -106371,10 +106450,16 @@
       "H6049"
     ],
     "default_english": "bring a cloud",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "practice soothsaying",
+        "condition": "When the verb names a forbidden practice alongside divination (Lev 19:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 9:14"
+      "Gen 9:14",
+      "Lev 19:26"
     ]
   },
   {
@@ -109101,12 +109186,17 @@
       {
         "english": "extraordinary",
         "condition": "When the plural passive participle identifies extraordinary deeds performed by God (Exo 3:20)."
+      },
+      {
+        "english": "fulfill",
+        "condition": "When the intensive infinitive with נדר describes presenting a sacrifice in fulfillment of a vow (Lev 22:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 18:14",
-      "Exo 3:20"
+      "Exo 3:20",
+      "Lev 22:21"
     ]
   },
   {
@@ -109515,11 +109605,16 @@
       {
         "english": "aside",
         "condition": "When a command directs someone out of the speakers' way (Gen 19:9)."
+      },
+      {
+        "english": "onward",
+        "condition": "When the adverb follows a specified day and describes the time beginning on that day (Lev 22:27)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 19:9"
+      "Gen 19:9",
+      "Lev 22:27"
     ]
   },
   {
@@ -109884,10 +109979,18 @@
       "H4283"
     ],
     "default_english": "next day",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "day after",
+        "condition": "When the construct noun identifies the day following a specified Sabbath (Lev 23:11, 23:15, 23:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 19:34"
+      "Gen 19:34",
+      "Lev 23:11",
+      "Lev 23:15",
+      "Lev 23:16"
     ]
   },
   {
@@ -111059,10 +111162,17 @@
       "H6168"
     ],
     "default_english": "empty",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "expose",
+        "condition": "When the causative form describes exposing the source of menstrual blood or the flesh of a close relative (Lev 20:18, 20:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 24:20"
+      "Gen 24:20",
+      "Lev 20:18",
+      "Lev 20:19"
     ]
   },
   {
@@ -112222,6 +112332,10 @@
       {
         "english": "male goat",
         "condition": "When the noun in the expression שְׂעִיר עִזִּים identifies a male goat (Gen 37:31)."
+      },
+      {
+        "english": "goat idol",
+        "condition": "When the plural identifies recipients of sacrifices pursued in religious unfaithfulness (Lev 17:7)."
       }
     ],
     "reason": "",
@@ -113038,6 +113152,10 @@
       {
         "english": "service",
         "condition": "When the noun identifies a prescribed religious observance (Exo 12:25-26). When the noun identifies a prescribed religious observance (Exo 13:5)."
+      },
+      {
+        "english": "ordinary",
+        "condition": "When the noun qualifies מלאכה in a prohibition of ordinary work on a festival day (Lev 23:7, 23:8, 23:21, 23:25, 23:35, 23:36)."
       }
     ],
     "reason": "",
@@ -113046,7 +113164,13 @@
       "Gen 30:26",
       "Exo 12:25",
       "Exo 12:26",
-      "Exo 13:5"
+      "Exo 13:5",
+      "Lev 23:7",
+      "Lev 23:8",
+      "Lev 23:21",
+      "Lev 23:25",
+      "Lev 23:35",
+      "Lev 23:36"
     ]
   },
   {
@@ -115045,10 +115169,17 @@
       "H2491"
     ],
     "default_english": "slain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "profaned",
+        "condition": "When the feminine form describes a woman whom a priest must not marry (Lev 21:7, 21:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 34:27"
+      "Gen 34:27",
+      "Lev 21:7",
+      "Lev 21:14"
     ]
   },
   {
@@ -118398,10 +118529,21 @@
       "H4904"
     ],
     "default_english": "bed",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lying",
+        "condition": "When the plural construct with אשה describes sexual intercourse (Lev 18:22)."
+      },
+      {
+        "english": "lies with",
+        "condition": "When the plural construct משכבי אשה describes the manner of sexual intercourse with a woman (Lev 20:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:4"
+      "Gen 49:4",
+      "Lev 18:22",
+      "Lev 20:13"
     ]
   },
   {
@@ -119335,6 +119477,18 @@
       {
         "english": "beyond",
         "condition": "When the preposition indicates that a discharge continues past the menstrual period (Lev 15:25)."
+      },
+      {
+        "english": "alongside",
+        "condition": "When the preposition describes a second wife taken during the lifetime of her sister (Lev 18:18)."
+      },
+      {
+        "english": "near",
+        "condition": "When the preposition with בוא describes approaching a dead person (Lev 21:11)."
+      },
+      {
+        "english": "on account of",
+        "condition": "When the preposition identifies the matter for which the priests bear sin (Lev 22:9)."
       }
     ],
     "reason": "",
@@ -119372,7 +119526,10 @@
       "Exo 34:12",
       "Lev 6:3",
       "Lev 6:5",
-      "Lev 15:25"
+      "Lev 15:25",
+      "Lev 18:18",
+      "Lev 21:11",
+      "Lev 22:9"
     ]
   },
   {
@@ -121160,11 +121317,16 @@
       {
         "english": "deal ruthlessly with",
         "condition": "When the reflexive form with ב describes the LORD's treatment of Egypt through the plagues (Exo 10:2)."
+      },
+      {
+        "english": "glean",
+        "condition": "When the object is a vineyard from which grapes are gathered after the main harvest (Lev 19:10)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 10:2"
+      "Exo 10:2",
+      "Lev 19:10"
     ]
   },
   {
@@ -121207,10 +121369,16 @@
       "H0006"
     ],
     "default_english": "perish",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "destroy",
+        "condition": "When the causative form describes God causing a person to perish as punishment (Lev 23:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 10:7"
+      "Exo 10:7",
+      "Lev 23:30"
     ]
   },
   {
@@ -121794,12 +121962,17 @@
       {
         "english": "oppose",
         "condition": "When the verb describes hostility toward enemies in parallel with איב (Exo 23:22)."
+      },
+      {
+        "english": "make a rival",
+        "condition": "When the infinitive describes the rivalry created by taking two sisters as wives (Lev 18:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 12:34",
-      "Exo 23:22"
+      "Exo 23:22",
+      "Lev 18:18"
     ]
   },
   {
@@ -123870,10 +124043,16 @@
       "H2763"
     ],
     "default_english": "devote to destruction",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "with a slit nose",
+        "condition": "When the passive participle identifies a facial defect in the list of priestly blemishes (Lev 21:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 22:20"
+      "Exo 22:20",
+      "Lev 21:18"
     ]
   },
   {
@@ -128047,12 +128226,18 @@
       "H0819"
     ],
     "default_english": "guilt",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "offense",
+        "condition": "When the noun follows עון and identifies the offense that incurs guilt through eating holy things (Lev 22:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Lev 4:3",
       "Lev 6:5",
-      "Lev 6:7"
+      "Lev 6:7",
+      "Lev 22:16"
     ]
   },
   {
@@ -128596,8 +128781,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128611,8 +128795,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128626,8 +128809,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128641,8 +128823,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128656,8 +128837,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128671,8 +128851,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128691,8 +128870,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128706,8 +128884,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128721,8 +128898,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128742,8 +128918,7 @@
     "source_examples": [
       "Lev 11:11",
       "Lev 11:43"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128757,8 +128932,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128772,8 +128946,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128787,8 +128960,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:14"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128802,8 +128974,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:14"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128817,8 +128988,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128832,8 +129002,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128847,8 +129016,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128862,8 +129030,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128877,8 +129044,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128898,8 +129064,7 @@
     "source_examples": [
       "Lev 11:18",
       "Lev 11:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128913,8 +129078,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128928,8 +129092,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128943,8 +129106,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128958,8 +129120,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128973,8 +129134,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -128988,8 +129148,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129003,8 +129162,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:21"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129018,8 +129176,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129033,8 +129190,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129048,8 +129204,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129063,8 +129218,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:29"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129078,8 +129232,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:29"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129093,8 +129246,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:29"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129108,8 +129260,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129123,8 +129274,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129138,8 +129288,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129153,8 +129302,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129168,8 +129316,7 @@
     "reason": "",
     "source_examples": [
       "Lev 11:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129183,15 +129330,19 @@
       {
         "english": "menstrual period",
         "condition": "When the noun follows טֻמְאָה and identifies the period associated with that uncleanness (Lev 15:26)."
+      },
+      {
+        "english": "impurity",
+        "condition": "When the noun describes a prohibited sexual union without reference to menstruation (Lev 20:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 12:2",
       "Lev 15:19",
-      "Lev 15:26"
-    ],
-    "status": "draft"
+      "Lev 15:26",
+      "Lev 20:21"
+    ]
   },
   {
     "source_language": "he",
@@ -129205,8 +129356,7 @@
     "reason": "",
     "source_examples": [
       "Lev 12:2"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129223,8 +129373,7 @@
       "Lev 14:2",
       "Lev 14:23",
       "Lev 15:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129238,8 +129387,7 @@
     "reason": "",
     "source_examples": [
       "Lev 12:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129254,8 +129402,7 @@
     "source_examples": [
       "Lev 13:2",
       "Lev 14:56"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129270,8 +129417,7 @@
     "source_examples": [
       "Lev 13:2",
       "Lev 14:56"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129299,8 +129445,7 @@
       "Lev 14:3",
       "Lev 14:34",
       "Lev 14:57"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129319,8 +129464,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129336,8 +129480,7 @@
       "Lev 13:5",
       "Lev 13:51",
       "Lev 14:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129351,8 +129494,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129367,8 +129509,7 @@
     "source_examples": [
       "Lev 13:19",
       "Lev 14:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129392,8 +129533,7 @@
     "source_examples": [
       "Lev 13:20",
       "Lev 14:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129407,8 +129547,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:21"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129422,8 +129561,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129437,8 +129575,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:24"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129453,8 +129590,7 @@
     "source_examples": [
       "Lev 13:29",
       "Lev 14:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129468,8 +129604,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129484,8 +129619,7 @@
     "source_examples": [
       "Lev 13:30",
       "Lev 14:54"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129499,8 +129633,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:31"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129514,8 +129647,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129529,8 +129661,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129549,8 +129680,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129564,8 +129694,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129579,8 +129708,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129595,8 +129723,7 @@
     "source_examples": [
       "Lev 13:42",
       "Lev 13:55"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129611,8 +129738,7 @@
     "source_examples": [
       "Lev 13:42",
       "Lev 13:55"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129626,8 +129752,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:45"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129641,8 +129766,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:45"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129656,8 +129780,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:46"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129672,8 +129795,7 @@
     "source_examples": [
       "Lev 13:47",
       "Lev 13:52"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129693,8 +129815,7 @@
     "source_examples": [
       "Lev 13:47",
       "Lev 13:52"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129709,8 +129830,7 @@
     "source_examples": [
       "Lev 13:48",
       "Lev 13:51"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129725,8 +129845,7 @@
     "source_examples": [
       "Lev 13:49",
       "Lev 14:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129741,8 +129860,7 @@
     "source_examples": [
       "Lev 13:51",
       "Lev 14:44"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129756,8 +129874,7 @@
     "reason": "",
     "source_examples": [
       "Lev 13:55"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129771,8 +129888,7 @@
     "reason": "",
     "source_examples": [
       "Lev 14:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129791,8 +129907,7 @@
     "reason": "",
     "source_examples": [
       "Lev 14:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129807,8 +129922,7 @@
     "source_examples": [
       "Lev 14:10",
       "Lev 14:15"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129823,8 +129937,7 @@
     "source_examples": [
       "Lev 14:15",
       "Lev 14:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129838,8 +129951,7 @@
     "reason": "",
     "source_examples": [
       "Lev 14:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129854,8 +129966,7 @@
     "source_examples": [
       "Lev 14:40",
       "Lev 14:43"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129869,8 +129980,7 @@
     "reason": "",
     "source_examples": [
       "Lev 14:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129894,8 +130004,7 @@
     "source_examples": [
       "Lev 14:41",
       "Lev 14:43"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129910,8 +130019,7 @@
     "source_examples": [
       "Lev 14:42",
       "Lev 14:43"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129926,8 +130034,7 @@
     "source_examples": [
       "Lev 15:2",
       "Lev 15:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129941,8 +130048,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129961,8 +130067,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129976,8 +130081,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -129991,8 +130095,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130011,8 +130114,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:31"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130031,8 +130133,7 @@
     "reason": "",
     "source_examples": [
       "Lev 15:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130046,8 +130147,7 @@
     "reason": "",
     "source_examples": [
       "Lev 16:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130062,8 +130162,7 @@
     "source_examples": [
       "Lev 16:8",
       "Lev 16:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130077,8 +130176,7 @@
     "reason": "",
     "source_examples": [
       "Lev 16:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130092,8 +130190,7 @@
     "reason": "",
     "source_examples": [
       "Lev 16:21"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -130107,6 +130204,782 @@
     "reason": "",
     "source_examples": [
       "Lev 16:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁאֲרָה",
+    "transliteration": "sha'arah",
+    "strong_numbers": [
+      "H7608"
+    ],
+    "default_english": "close relative",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 18:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "זִמָּה",
+    "transliteration": "zimmah",
+    "strong_numbers": [
+      "H2154"
+    ],
+    "default_english": "wickedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 18:17",
+      "Lev 19:29",
+      "Lev 20:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁכֹבֶת",
+    "transliteration": "shekhavah",
+    "strong_numbers": [
+      "H7903"
+    ],
+    "default_english": "emission",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 18:20",
+      "Lev 18:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֶּבֶל",
+    "transliteration": "tevel",
+    "strong_numbers": [
+      "H8397"
+    ],
+    "default_english": "confusion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 18:23",
+      "Lev 20:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִיא",
+    "transliteration": "qo'",
+    "strong_numbers": [
+      "H6958"
+    ],
+    "default_english": "vomit out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 18:25",
+      "Lev 18:28",
+      "Lev 20:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֱלִיל",
+    "transliteration": "elil",
+    "strong_numbers": [
+      "H0457"
+    ],
+    "default_english": "idol",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֶקֶט",
+    "transliteration": "leqet",
+    "strong_numbers": [
+      "H3951"
+    ],
+    "default_english": "gleanings",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:9",
+      "Lev 23:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּרֶט",
+    "transliteration": "peret",
+    "strong_numbers": [
+      "H6528"
+    ],
+    "default_english": "fallen grapes",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָרַל",
+    "transliteration": "aral",
+    "strong_numbers": [
+      "H6188"
+    ],
+    "default_english": "regard as uncircumcised",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "הִלּוּל",
+    "transliteration": "hillul",
+    "strong_numbers": [
+      "H1974"
+    ],
+    "default_english": "praise",
+    "alternatives": [
+      {
+        "english": "offering of praise",
+        "condition": "When the plural identifies fruit set apart for the LORD in the fourth year (Lev 19:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָקַף",
+    "transliteration": "naqaf",
+    "strong_numbers": [
+      "H5362"
+    ],
+    "default_english": "go around",
+    "alternatives": [
+      {
+        "english": "round off",
+        "condition": "When the causative form describes shaping the edge of the hair on the head (Lev 19:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׂרֶט",
+    "transliteration": "seret",
+    "strong_numbers": [
+      "H8296"
+    ],
+    "default_english": "cut",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּתֹבֶת",
+    "transliteration": "ketovet",
+    "strong_numbers": [
+      "H3793"
+    ],
+    "default_english": "inscription",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַעֲקַע",
+    "transliteration": "qa'aqa'",
+    "strong_numbers": [
+      "H7085"
+    ],
+    "default_english": "incision",
+    "alternatives": [
+      {
+        "english": "incised",
+        "condition": "When the noun qualifies an inscription made on the body (Lev 19:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אוֹב",
+    "transliteration": "ov",
+    "strong_numbers": [
+      "H0178"
+    ],
+    "default_english": "medium",
+    "alternatives": [
+      {
+        "english": "spirit of the dead",
+        "condition": "When the construction היה ב describes a spirit present in a person (Lev 20:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:31",
+      "Lev 20:6",
+      "Lev 20:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יִדְּעֹנִי",
+    "transliteration": "yidde'oni",
+    "strong_numbers": [
+      "H3049"
+    ],
+    "default_english": "one who consults spirits",
+    "alternatives": [
+      {
+        "english": "spirit of divination",
+        "condition": "When the construction היה ב describes a spirit present in a person (Lev 20:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:31",
+      "Lev 20:6",
+      "Lev 20:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְשׂוּרָה",
+    "transliteration": "mesurah",
+    "strong_numbers": [
+      "H4884"
+    ],
+    "default_english": "volume",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹאזֵן",
+    "transliteration": "moznayim",
+    "strong_numbers": [
+      "H3976"
+    ],
+    "default_english": "balances",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 19:36"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָגַם",
+    "transliteration": "ragam",
+    "strong_numbers": [
+      "H7275"
+    ],
+    "default_english": "stone",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 20:2",
+      "Lev 20:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרַח",
+    "transliteration": "qarach",
+    "strong_numbers": [
+      "H7139"
+    ],
+    "default_english": "make bald",
+    "alternatives": [
+      {
+        "english": "make",
+        "condition": "When the cognate noun קרחה supplies the description of the bald patch (Lev 21:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קׇרְחָה",
+    "transliteration": "qorchah",
+    "strong_numbers": [
+      "H7144"
+    ],
+    "default_english": "bald patch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרַט",
+    "transliteration": "sarat",
+    "strong_numbers": [
+      "H8295"
+    ],
+    "default_english": "make cuts",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּתוּלִים",
+    "transliteration": "betulim",
+    "strong_numbers": [
+      "H1331"
+    ],
+    "default_english": "virginity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוּם",
+    "transliteration": "mum",
+    "strong_numbers": [
+      "H3971"
+    ],
+    "default_english": "blemish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:17",
+      "Lev 21:18",
+      "Lev 21:21",
+      "Lev 21:23",
+      "Lev 22:20",
+      "Lev 22:21",
+      "Lev 22:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּסֵּחַ",
+    "transliteration": "pisseach",
+    "strong_numbers": [
+      "H6455"
+    ],
+    "default_english": "lame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:18"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרַע",
+    "transliteration": "sara",
+    "strong_numbers": [
+      "H8311"
+    ],
+    "default_english": "enlarged",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:18",
+      "Lev 22:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁבֶר",
+    "transliteration": "shever",
+    "strong_numbers": [
+      "H7667"
+    ],
+    "default_english": "fracture",
+    "alternatives": [
+      {
+        "english": "with a fracture",
+        "condition": "When the passive participle identifies a sacrificial animal with a broken bone (Lev 22:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:19",
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גִּבֵּן",
+    "transliteration": "gibben",
+    "strong_numbers": [
+      "H1384"
+    ],
+    "default_english": "hunchbacked",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּבַלֻּל",
+    "transliteration": "tevallul",
+    "strong_numbers": [
+      "H8400"
+    ],
+    "default_english": "defect",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּרָב",
+    "transliteration": "garav",
+    "strong_numbers": [
+      "H1618"
+    ],
+    "default_english": "eczema",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20",
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַלֶּפֶת",
+    "transliteration": "yallefet",
+    "strong_numbers": [
+      "H3217"
+    ],
+    "default_english": "scabs",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20",
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְרוֹחַ",
+    "transliteration": "marach",
+    "strong_numbers": [
+      "H4790"
+    ],
+    "default_english": "crush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶשֶׁךְ",
+    "transliteration": "eshekh",
+    "strong_numbers": [
+      "H0810"
+    ],
+    "default_english": "testicle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 21:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַוֶּרֶת",
+    "transliteration": "avveret",
+    "strong_numbers": [
+      "H5788"
+    ],
+    "default_english": "blindness",
+    "alternatives": [
+      {
+        "english": "blind",
+        "condition": "When the noun identifies an animal by its physical condition in a list of excluded offerings (Lev 22:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרוּץ",
+    "transliteration": "charats",
+    "strong_numbers": [
+      "H2742"
+    ],
+    "default_english": "cut",
+    "alternatives": [
+      {
+        "english": "mutilation",
+        "condition": "When the passive participle identifies physical damage that excludes an animal from sacrifice (Lev 22:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַבָּל",
+    "transliteration": "yabbelet",
+    "strong_numbers": [
+      "H2990"
+    ],
+    "default_english": "wart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלַט",
+    "transliteration": "qalat",
+    "strong_numbers": [
+      "H7038"
+    ],
+    "default_english": "stunted",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָעַךְ",
+    "transliteration": "maakh",
+    "strong_numbers": [
+      "H4600"
+    ],
+    "default_english": "bruise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּתַת",
+    "transliteration": "katat",
+    "strong_numbers": [
+      "H3807"
+    ],
+    "default_english": "crush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָתַק",
+    "transliteration": "nataq",
+    "strong_numbers": [
+      "H5423"
+    ],
+    "default_english": "tear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָשְׁחָת",
+    "transliteration": "mashchat",
+    "strong_numbers": [
+      "H4893"
+    ],
+    "default_english": "disfigurement",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 22:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּרוּעָה",
+    "transliteration": "teruah",
+    "strong_numbers": [
+      "H8643"
+    ],
+    "default_english": "loud blast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲצָרָה",
+    "transliteration": "atseret",
+    "strong_numbers": [
+      "H6116"
+    ],
+    "default_english": "solemn assembly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:36"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָדָר",
+    "transliteration": "hadar",
+    "strong_numbers": [
+      "H1926"
+    ],
+    "default_english": "splendor",
+    "alternatives": [
+      {
+        "english": "splendid",
+        "condition": "When the noun qualifies a tree whose fruit is taken for a festival (Lev 23:40)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָנָף",
+    "transliteration": "anaf",
+    "strong_numbers": [
+      "H6057"
+    ],
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָבוֹת",
+    "transliteration": "avot",
+    "strong_numbers": [
+      "H5687"
+    ],
+    "default_english": "leafy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲרָבָה",
+    "transliteration": "aravah",
+    "strong_numbers": [
+      "H6155"
+    ],
+    "default_english": "willow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lev 23:40"
     ],
     "status": "draft"
   }
