@@ -30670,7 +30670,12 @@
     "lemma": "ταράσσω",
     "transliteration": "tarassō",
     "default_english": "trouble",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "disturb",
+        "condition": "When the passive verb describes the physical movement of water (Jn 5:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gal 1:7",
@@ -53541,7 +53546,12 @@
     "lemma": "βοῦς",
     "transliteration": "bous",
     "default_english": "ox",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cattle",
+        "condition": "When the plural identifies bovine animals collectively among livestock sold on the temple grounds without specifying their sex or use (Jn 2:14, Jn 2:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Co 9:9",
@@ -57852,6 +57862,10 @@
       {
         "english": "go",
         "condition": "When used intransitively for movement into a place (Mt 15:17)."
+      },
+      {
+        "english": "hold",
+        "condition": "When the subject is a container and the object states its measured capacity (Jn 2:6)."
       }
     ],
     "reason": "",
@@ -66252,7 +66266,7 @@
     "alternatives": [
       {
         "english": "be full",
-        "condition": "When the perfect passive participle describes people who have eaten enough (Lu 6:25)."
+        "condition": "When a passive form describes people who have eaten enough (Lu 6:25, Jn 6:12)."
       }
     ],
     "reason": "",
@@ -66732,7 +66746,12 @@
     "lemma": "παραλαμβάνω",
     "transliteration": "paralambano",
     "default_english": "take",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "receive",
+        "condition": "When the verb describes accepting someone who comes to his own people (Jn 1:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 15:39",
@@ -76546,10 +76565,6 @@
     "default_english": "throw",
     "alternatives": [
       {
-        "english": "put",
-        "condition": "When placing coins into a treasury (Mk 12:41, Mk 12:42, Mk 12:43, Mk 12:44)."
-      },
-      {
         "english": "lie",
         "condition": "For the perfect passive of a sick person lying on a bed or in a house (Mk 7:30, Mt 8:6, Mt 8:14, Mt 9:2)."
       },
@@ -76568,6 +76583,10 @@
       {
         "english": "cast",
         "condition": "When the passive describes imprisonment with εἰς τὴν φυλακήν (Jn 3:24)."
+      },
+      {
+        "english": "put",
+        "condition": "When placing a person or thing into a place, including coins into a treasury or a sick person into a pool (Mk 12:41, Mk 12:42, Mk 12:43, Mk 12:44, Jn 5:7)."
       }
     ],
     "reason": "",
@@ -79651,6 +79670,10 @@
       {
         "english": "seem",
         "condition": "When describing how statements are perceived by their hearers (Lu 24:11)."
+      },
+      {
+        "english": "shine",
+        "condition": "When the subject is a light or a lamp that gives light (Jn 1:5, Jn 5:35)."
       }
     ],
     "reason": "",
@@ -80743,7 +80766,12 @@
     "lemma": "μόνος",
     "transliteration": "monos",
     "default_english": "alone",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "only",
+        "condition": "When the adjective modifies θεός attributively to express that there is only one God (Jn 5:44)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mt 4:4",
@@ -82461,6 +82489,10 @@
       {
         "english": "move",
         "condition": "When a thing such as a mountain changes its place (Mt 17:20)."
+      },
+      {
+        "english": "pass",
+        "condition": "When the verb describes a transition from death into life with ἐκ and εἰς (Jn 5:24)."
       }
     ],
     "reason": "",
@@ -93027,8 +93059,7 @@
       "Jn 1:23": [
         "Εὐθύνατε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93052,8 +93083,7 @@
       "Jn 3:8": [
         "ποῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93069,8 +93099,7 @@
       "Jn 1:41": [
         "Μεσσίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93116,8 +93145,7 @@
       "Jn 2:6": [
         "μετρητὰς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93138,8 +93166,7 @@
       "Jn 2:7": [
         "ἄνω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93188,8 +93215,7 @@
       "Jn 2:9": [
         "ἀρχιτρίκλινος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93205,8 +93231,7 @@
       "Jn 2:14": [
         "κερματιστὰς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93222,8 +93247,7 @@
       "Jn 2:15": [
         "φραγέλλιον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93239,8 +93263,7 @@
       "Jn 2:15": [
         "κέρματα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93256,8 +93279,7 @@
       "Jn 2:16": [
         "ἐμπορίου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93273,8 +93295,7 @@
       "Jn 3:4": [
         "γέρων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93290,8 +93311,7 @@
       "Jn 3:8": [
         "ὅπου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93308,8 +93328,7 @@
         "Σαμαρῖτις",
         "Σαμαρίτιδος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93325,8 +93344,7 @@
       "Jn 4:9": [
         "συγχρῶνται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93342,8 +93360,7 @@
       "Jn 4:11": [
         "ἄντλημα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93359,8 +93376,7 @@
       "Jn 4:12": [
         "θρέμματα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93376,8 +93392,7 @@
       "Jn 4:23": [
         "προσκυνηταὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93398,8 +93413,7 @@
       "Jn 4:31": [
         "μεταξὺ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93415,8 +93429,7 @@
       "Jn 4:35": [
         "τετράμηνός"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93432,8 +93445,7 @@
       "Jn 4:36": [
         "ὁμοῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93458,8 +93470,7 @@
       "Jn 4:49": [
         "βασιλικός"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93475,8 +93486,7 @@
       "Jn 4:52": [
         "κομψότερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93492,8 +93502,7 @@
       "Jn 4:52": [
         "Ἐχθὲς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93509,8 +93518,7 @@
       "Jn 4:52": [
         "ἑβδόμην"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93526,8 +93534,7 @@
       "Jn 5:2": [
         "προβατικῇ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93547,8 +93554,7 @@
       "Jn 5:7": [
         "κολυμβήθραν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93564,8 +93570,7 @@
       "Jn 5:2": [
         "Ἑβραϊστὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93581,8 +93586,7 @@
       "Jn 5:13": [
         "ἐξένευσεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93598,8 +93602,7 @@
       "Jn 6:7": [
         "Διακοσίων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93615,8 +93618,7 @@
       "Jn 6:9": [
         "παιδάριον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93636,8 +93638,7 @@
       "Jn 6:13": [
         "κριθίνων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93657,8 +93658,7 @@
       "Jn 6:11": [
         "ὀψαρίων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93674,8 +93674,7 @@
       "Jn 6:13": [
         "βεβρωκόσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93691,8 +93690,7 @@
       "Jn 6:19": [
         "εἴκοσι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93708,8 +93706,7 @@
       "Jn 6:22": [
         "συνεισῆλθεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93725,8 +93722,7 @@
       "Jn 6:25": [
         "πότε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93742,8 +93738,7 @@
       "Jn 6:44": [
         "ἑλκύσῃ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93759,8 +93754,7 @@
       "Jn 6:45": [
         "διδακτοὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93780,8 +93774,7 @@
       "Jn 7:50": [
         "πρότερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93797,8 +93790,7 @@
       "Jn 7:2": [
         "σκηνοπηγία"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93814,8 +93806,7 @@
       "Jn 7:10": [
         "φανερῶς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93831,8 +93822,7 @@
       "Jn 7:14": [
         "μεσούσης"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93848,8 +93838,7 @@
       "Jn 7:23": [
         "χολᾶτε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93865,8 +93854,7 @@
       "Jn 7:38": [
         "ῥεύσουσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93882,8 +93870,7 @@
       "Jn 7:39": [
         "οὐδέπω"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -93899,7 +93886,6 @@
       "Jn 7:49": [
         "ἐπάρατοί"
       ]
-    },
-    "status": "draft"
+    }
   }
 ]

@@ -97,3 +97,26 @@ Size of a 5-hour window. The provider does not publish the window size in tokens
 | **Total** | about 35,100 | **about 65 (range 55 to 80)** |
 
 These numbers are estimates from a lower bound, not measurements of the window. If a window is larger than the lower bound, fewer windows are needed. The next rounds record the groups completed per window and correct this table. The agy reviews need about 3 calls per 150 groups (about 150 calls for P2 and about 560 calls for P3) on the agy quota. A human sample check (section 3) is not included.
+
+## 8. Measured throughput with Codex and shared review, and updated estimate (round 23, 2026-12-13)
+
+Workflow from round 23 (north star version 2.2): Codex (`gpt-6.3-astra`, low effort) writes the draft, the comparison step, and the fixes. A deterministic lint runs before the review, and Codex fixes its findings first (pre-review lint pass). The independent review of each batch is done either by a Claude Code review subagent or by `agy` (`gemini-4-neon-medium`); Claude Code checks every `agy` finding against the original before the fix and checks every fix.
+
+Measured in rounds 22-23:
+
+| Item | Value |
+| --- | --- |
+| Codex tokens per group (draft, comparison, lint fix, fix) | about 1,200 to 1,850 |
+| `agy` review, per part of about 60 records | about 150 s; about 55,000-60,000 tokens; about 0.3 percentage points of the weekly Gemini limit |
+| Claude Code review subagent, per batch of about 120 records | about 110,000 tokens |
+| Batches finished in the round-23 Claude Code window | 7 Luke batches (P2-46 to P2-52, 885 groups) reviewed and committed; 7 John batches (860 groups) drafted |
+| Pre-review lint pass, first use (P2-50 to P2-52) | 8 to 13 records per batch corrected before the review; review MAJOR findings fell from 13-19 glossary verses per batch to about 5 |
+
+Estimate in 5-hour Claude Code windows (an estimate, not a measurement of the window):
+
+| Phase | Groups still without a reviewed record (2026-12-13) | Windows |
+| --- | --- | --- |
+| P2 New Testament (John) | 860 (in progress) | about 1 |
+| P3 tooling (Hebrew and Greek Old Testament prep, glossary with Strong numbers, lint and review sheet for Hebrew) | - | 1 to 2 |
+| P3 Old Testament and deuterocanon | about 27,750 | about 35 (range 28 to 45), at about 800 groups per window with shared review |
+| **Total** | about 28,600 | **about 38 (range 30 to 48)** |
