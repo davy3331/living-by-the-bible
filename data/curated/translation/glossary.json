@@ -88,6 +88,10 @@
       {
         "english": "a god",
         "condition": "When the noun describes the role Moses will have in relation to Aaron (Exo 4:16). When the noun describes the role assigned to Moses in relation to Pharaoh (Exo 7:1)."
+      },
+      {
+        "english": "judges",
+        "condition": "When the noun identifies the authority hearing a property dispute and the plural verb ירשיען describes its members declaring a person guilty (Exo 22:8-9)."
       }
     ],
     "reason": "Preserve the referent indicated by the context.",
@@ -96,7 +100,9 @@
       "Psa 82:1",
       "Gen 33:20",
       "Exo 4:16",
-      "Exo 7:1"
+      "Exo 7:1",
+      "Exo 22:8",
+      "Exo 22:9"
     ]
   },
   {
@@ -286,12 +292,17 @@
       {
         "english": "custom",
         "condition": "When the noun describes the established practice of a royal office (Gen 40:13)."
+      },
+      {
+        "english": "plan",
+        "condition": "When the noun identifies the prescribed construction plan shown for the tabernacle (Exo 26:30)."
       }
     ],
     "reason": "Distinguish a judgment from a rule or standard.",
     "source_examples": [
       "Lev 19:15",
-      "Gen 40:13"
+      "Gen 40:13",
+      "Exo 26:30"
     ]
   },
   {
@@ -448,6 +459,10 @@
       {
         "english": "old",
         "condition": "When used as an adjective of age."
+      },
+      {
+        "english": "eldest",
+        "condition": "When the adjective identifies the oldest member of a household group (Gen 24:2)."
       }
     ],
     "reason": "Distinguish community office from age.",
@@ -543,12 +558,18 @@
       {
         "english": "livestock",
         "condition": "When the property described is a group of animals whose walking speed determines the pace of a journey (Gen 33:14)."
+      },
+      {
+        "english": "property",
+        "condition": "When the noun identifies goods or an animal entrusted to a neighbor for safekeeping (Exo 22:8, 22:11)."
       }
     ],
     "reason": "Keep the ordinary word in the Sabbath instruction.",
     "source_examples": [
       "Exo 20:9-10",
-      "Gen 33:14"
+      "Gen 33:14",
+      "Exo 22:8",
+      "Exo 22:11"
     ]
   },
   {
@@ -571,12 +592,22 @@
       {
         "english": "leave",
         "condition": "When the causative form describes leaving a person with someone else (Gen 42:33)."
+      },
+      {
+        "english": "leave alone",
+        "condition": "When the causative imperative asks someone to refrain from intervening (Exo 32:10)."
+      },
+      {
+        "english": "give rest",
+        "condition": "When the causative form describes providing rest for someone (Exo 33:14)."
       }
     ],
     "reason": "Distinguish rest from physical placement.",
     "source_examples": [
       "Exo 20:11",
-      "Gen 42:33"
+      "Gen 42:33",
+      "Exo 32:10",
+      "Exo 33:14"
     ]
   },
   {
@@ -5645,12 +5676,20 @@
       {
         "english": "female",
         "condition": "When the noun identifies the female mate of an animal (Gen 7:2)."
+      },
+      {
+        "english": "each",
+        "condition": "When אשה אל אחותה distributes a relation among corresponding objects (Exo 26:3, 26:5, 26:6, 26:17)."
       }
     ],
     "reason": "Keep the distinction that the law states.",
     "source_examples": [
       "Num 5:6",
-      "Gen 7:2"
+      "Gen 7:2",
+      "Exo 26:3",
+      "Exo 26:5",
+      "Exo 26:6",
+      "Exo 26:17"
     ]
   },
   {
@@ -5708,6 +5747,10 @@
       {
         "english": "a year old",
         "condition": "When בן שנה expresses the age of an animal (Exo 12:5)."
+      },
+      {
+        "english": "years old",
+        "condition": "When בן with a numeral and שנה expresses the age of a person eligible for a census (Exo 30:14)."
       }
     ],
     "reason": "Keep the literal kinship expression when it carries a group image.",
@@ -5720,7 +5763,8 @@
       "Gen 18:7",
       "Gen 18:8",
       "Gen 32:15",
-      "Exo 12:5"
+      "Exo 12:5",
+      "Exo 30:14"
     ]
   },
   {
@@ -5747,13 +5791,18 @@
       {
         "english": "master",
         "condition": "When the construct with dreams identifies a person mockingly by his repeated dreams (Gen 37:19)."
+      },
+      {
+        "english": "has",
+        "condition": "When בעל דברים identifies someone who has a legal matter to settle (Exo 24:14)."
       }
     ],
     "reason": "Keep the legal role clear.",
     "source_examples": [
       "Deu 15:2",
       "Gen 14:13",
-      "Gen 37:19"
+      "Gen 37:19",
+      "Exo 24:14"
     ]
   },
   {
@@ -5924,19 +5973,24 @@
     "default_english": "remember",
     "alternatives": [
       {
-        "english": "mention",
-        "condition": "When the causative form describes bringing someone to another person's attention (Gen 40:14)."
-      },
-      {
         "english": "bring to remembrance",
         "condition": "When the causative form describes recalling past offenses (Gen 41:9)."
+      },
+      {
+        "english": "cause to be remembered",
+        "condition": "When the causative form describes God causing his name to be remembered at a place of worship (Exo 20:24)."
+      },
+      {
+        "english": "mention",
+        "condition": "When the causative form describes bringing someone to another person's attention (Gen 40:14). When the causative form describes speaking the name of other gods (Exo 23:13)."
       }
     ],
     "reason": "Keep the verb of the commandment.",
     "source_examples": [
       "Exo 20:8",
       "Gen 40:14",
-      "Gen 41:9"
+      "Gen 41:9",
+      "Exo 20:24"
     ]
   },
   {
@@ -6146,11 +6200,21 @@
       {
         "english": "deed",
         "condition": "When a particular action is in view."
+      },
+      {
+        "english": "as they do",
+        "condition": "When כמעשיהם describes imitating the practices of other peoples (Exo 23:24)."
+      },
+      {
+        "english": "pavement",
+        "condition": "When the noun describes the worked surface beneath God's feet in a comparison with sapphire brickwork (Exo 24:10)."
       }
     ],
     "reason": "Keep labor and conduct distinct where needed.",
     "source_examples": [
-      "Deu 15:10"
+      "Deu 15:10",
+      "Exo 23:24",
+      "Exo 24:10"
     ]
   },
   {
@@ -6161,10 +6225,16 @@
       "H4910"
     ],
     "default_english": "rule",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "have authority",
+        "condition": "When the law specifies whether someone has the right to sell another person (Exo 21:8)."
+      }
+    ],
     "reason": "State the relation between ruler and subject.",
     "source_examples": [
-      "Deu 15:6"
+      "Deu 15:6",
+      "Exo 21:8"
     ]
   },
   {
@@ -6258,6 +6328,10 @@
       {
         "english": "plunder",
         "condition": "When the intensive form describes taking valuable possessions from a country (Exo 3:22). When the intensive form describes stripping a country of its valuables (Exo 12:36)."
+      },
+      {
+        "english": "strip oneself of",
+        "condition": "When the reflexive form describes removing one's own ornaments (Exo 33:6)."
       }
     ],
     "reason": "Preserve the action of removing someone from danger.",
@@ -6266,7 +6340,8 @@
       "Gen 31:9",
       "Gen 31:16",
       "Exo 3:22",
-      "Exo 12:36"
+      "Exo 12:36",
+      "Exo 33:6"
     ]
   },
   {
@@ -6304,7 +6379,11 @@
       },
       {
         "english": "forgive",
-        "condition": "When someone is asked to lift away a transgression or sin (Gen 50:17)."
+        "condition": "When someone is asked to lift away a transgression or sin (Gen 50:17). When a warning states that someone will not lift away a transgression (Exo 23:21)."
+      },
+      {
+        "english": "lift away",
+        "condition": "When God removes guilt, transgression and sin (Exo 34:7)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -6316,7 +6395,8 @@
       "Gen 18:24",
       "Gen 18:26",
       "Gen 37:25",
-      "Gen 50:17"
+      "Gen 50:17",
+      "Exo 34:7"
     ]
   },
   {
@@ -6327,7 +6407,12 @@
       "H5383"
     ],
     "default_english": "lend",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "creditor",
+        "condition": "When the participle identifies a person to whom a borrower owes repayment (Exo 22:25)."
+      }
+    ],
     "reason": "Keep the direction of the loan explicit.",
     "source_examples": [
       "Deu 15:2"
@@ -6463,6 +6548,10 @@
       {
         "english": "use",
         "condition": "When the object is a hand representing the power exercised against an enemy (Exo 14:31)."
+      },
+      {
+        "english": "attend to",
+        "condition": "When the object is the matter of judging the people that Moses handles personally (Exo 18:14, 18:17)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -6481,7 +6570,9 @@
       "Exo 12:12",
       "Exo 12:48",
       "Exo 14:13",
-      "Exo 14:31"
+      "Exo 14:31",
+      "Exo 18:14",
+      "Exo 18:17"
     ]
   },
   {
@@ -6542,12 +6633,17 @@
       {
         "english": "justify oneself",
         "condition": "When the reflexive form describes defending oneself against an accusation (Gen 44:16)."
+      },
+      {
+        "english": "declare righteous",
+        "condition": "When the causative form describes a judicial declaration concerning an accused person (Exo 23:7)."
       }
     ],
     "reason": "Distinguish the just decision from personal righteousness.",
     "source_examples": [
       "Psa 82:3",
-      "Gen 44:16"
+      "Gen 44:16",
+      "Exo 23:7"
     ]
   },
   {
@@ -6583,12 +6679,23 @@
       {
         "english": "set apart as holy",
         "condition": "When the context emphasizes making a day distinct."
+      },
+      {
+        "english": "be holy",
+        "condition": "When the simple form describes the resulting holy status of priests and their garments (Exo 29:21)."
+      },
+      {
+        "english": "become holy",
+        "condition": "When the simple form describes the effect of touching a consecrated altar or furnishing (Exo 29:37, 30:29)."
       }
     ],
     "reason": "Preserve the relation to holiness.",
     "source_examples": [
       "Exo 20:8",
-      "Exo 20:11"
+      "Exo 20:11",
+      "Exo 29:21",
+      "Exo 29:37",
+      "Exo 30:29"
     ]
   },
   {
@@ -6627,6 +6734,10 @@
       {
         "english": "make rise",
         "condition": "When the causative form describes causing a resting lion to rise (Gen 49:9)."
+      },
+      {
+        "english": "set up",
+        "condition": "When the causative form describes erecting a structure (Exo 26:30)."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
@@ -6644,7 +6755,8 @@
       "Gen 17:21",
       "Gen 23:17",
       "Gen 23:20",
-      "Gen 49:9"
+      "Gen 49:9",
+      "Exo 26:30"
     ]
   },
   {
@@ -6671,6 +6783,10 @@
       {
         "english": "give",
         "condition": "When the verb with לְ and שֵׁם describes giving someone a name (Rut 4:17)."
+      },
+      {
+        "english": "read aloud",
+        "condition": "When the verb takes a written book as its understood object and identifies the people who hear it (Exo 24:7)."
       }
     ],
     "reason": "Keep the direction and purpose of speech clear.",
@@ -6693,11 +6809,21 @@
       {
         "english": "principal",
         "condition": "When the context specifies the basic amount of repayment without the additional fifth."
+      },
+      {
+        "english": "top",
+        "condition": "When the noun identifies the highest part of a mountain (Exo 19:20)."
+      },
+      {
+        "english": "finest",
+        "condition": "When the noun identifies the highest quality of spices (Exo 30:23)."
       }
     ],
     "reason": "Distinguish the amount owed from the additional payment.",
     "source_examples": [
-      "Num 5:7"
+      "Num 5:7",
+      "Exo 19:20",
+      "Exo 30:23"
     ]
   },
   {
@@ -12100,6 +12226,10 @@
       {
         "english": "place",
         "condition": "When מִתַּחַת with a possessive suffix identifies the position from which someone rises (Exo 10:23)."
+      },
+      {
+        "english": "in his place",
+        "condition": "When תחתיו identifies the position where each person must stay (Exo 16:29)."
       }
     ],
     "reason": "Keep the relation of correspondence in the injury law.",
@@ -12107,7 +12237,8 @@
       "Exo 21:23-25",
       "Gen 30:15",
       "Gen 35:8",
-      "Exo 10:23"
+      "Exo 10:23",
+      "Exo 16:29"
     ]
   },
   {
@@ -20320,10 +20451,17 @@
       "H2040"
     ],
     "default_english": "tear down",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "break through",
+        "condition": "When people cross a forbidden boundary to approach the LORD (Exo 19:21, 19:24)."
+      }
+    ],
     "reason": "A city's destruction is set against its being lifted up.",
     "source_examples": [
-      "Pro 11:11"
+      "Pro 11:11",
+      "Exo 19:21",
+      "Exo 19:24"
     ]
   },
   {
@@ -20334,10 +20472,16 @@
       "H2114"
     ],
     "default_english": "stranger",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "strange",
+        "condition": "When the participle qualifies incense outside the prescribed kind (Exo 30:9)."
+      }
+    ],
     "reason": "This is the outsider for whom the guarantee is made.",
     "source_examples": [
-      "Pro 11:15"
+      "Pro 11:15",
+      "Exo 30:9"
     ]
   },
   {
@@ -20582,10 +20726,24 @@
       "H3372"
     ],
     "default_english": "fear",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fearsome",
+        "condition": "When the passive participle describes a place that causes fear (Gen 28:17)."
+      },
+      {
+        "english": "awesome",
+        "condition": "When the Niphal participle describes God as inspiring awe in praise (Exo 15:11)."
+      },
+      {
+        "english": "be feared",
+        "condition": "When the passive participle describes a work that inspires fear (Exo 34:10)."
+      }
+    ],
     "reason": "God is the object of the command to fear.",
     "source_examples": [
-      "Lev 19:14"
+      "Lev 19:14",
+      "Exo 34:10"
     ]
   },
   {
@@ -20624,7 +20782,24 @@
       "H3513"
     ],
     "default_english": "honor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be heavy",
+        "condition": "When the verb expresses the seriousness of sin through its weight (Gen 18:20). When the verb describes the burden of assigned labor (Exo 5:9)."
+      },
+      {
+        "english": "grow heavy",
+        "condition": "When the verb describes eyes affected by old age (Gen 48:10). When the simple verb describes Pharaoh's heart becoming unresponsive (Exo 9:7)."
+      },
+      {
+        "english": "make heavy",
+        "condition": "When the causative verb has a person's heart as its object (Exo 8:15, 8:32). When the causative verb describes making a heart unresponsive (Exo 9:34, 10:1)."
+      },
+      {
+        "english": "gain honor",
+        "condition": "When the Niphal with ב describes gaining honor through what happens to someone (Exo 14:4, 14:17, 14:18)."
+      }
+    ],
     "reason": "The intensive imperative commands honor for father and mother.",
     "source_examples": [
       "Exo 20:12"
@@ -20913,13 +21088,26 @@
       {
         "english": "answer",
         "condition": "When introducing a spoken response to another person (Rut 2:6, 2:11)."
+      },
+      {
+        "english": "give an answer",
+        "condition": "When the verb takes the content of an answer as its direct object (Gen 41:16)."
+      },
+      {
+        "english": "cry",
+        "condition": "When the simple infinitive identifies cries of victory or defeat in battle (Exo 32:18)."
+      },
+      {
+        "english": "sing",
+        "condition": "When the intensive infinitive identifies the sound heard from the camp in contrast to cries of battle (Exo 32:18)."
       }
     ],
     "reason": "The context concerns a false witness against a neighbor.",
     "source_examples": [
       "Exo 20:16",
       "Rut 2:6",
-      "Rut 2:11"
+      "Rut 2:11",
+      "Exo 32:18"
     ]
   },
   {
@@ -20979,10 +21167,16 @@
       "H6299"
     ],
     "default_english": "redeem",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "let be redeemed",
+        "condition": "When the causative form requires a lord to permit the redemption of a female slave (Exo 21:8)."
+      }
+    ],
     "reason": "The verb describes a way in which the woman could have been freed.",
     "source_examples": [
-      "Lev 19:20"
+      "Lev 19:20",
+      "Exo 21:8"
     ]
   },
   {
@@ -21034,6 +21228,14 @@
       {
         "english": "holiness",
         "condition": "When the noun identifies the divine quality in which the LORD is majestic (Exo 15:11)."
+      },
+      {
+        "english": "holy [place]",
+        "condition": "When the noun with בְּ identifies the sacred place where the priests serve (Exo 28:43)."
+      },
+      {
+        "english": "most holy",
+        "condition": "When קדש קדשים expresses the highest degree of holiness of an altar, sanctuary furnishings, or incense (Exo 29:37, 30:10, 30:29, 30:36)."
       }
     ],
     "reason": "The plural names things offered to the priest.",
@@ -21042,7 +21244,12 @@
       "Exo 3:5",
       "Exo 12:16",
       "Exo 15:11",
-      "Exo 15:13"
+      "Exo 15:13",
+      "Exo 28:43",
+      "Exo 29:37",
+      "Exo 30:10",
+      "Exo 30:29",
+      "Exo 30:36"
     ]
   },
   {
@@ -21061,6 +21268,10 @@
       {
         "english": "become light",
         "condition": "When the simple form with בְּעֵינֵי describes a person losing another person's respect (Gen 16:4, 16:5)."
+      },
+      {
+        "english": "lighten",
+        "condition": "When the causative form describes reducing the burden of judging the people (Exo 18:22)."
       }
     ],
     "reason": "This is the action prohibited against the deaf.",
@@ -21069,7 +21280,8 @@
       "Gen 8:8",
       "Gen 8:11",
       "Gen 16:4",
-      "Gen 16:5"
+      "Gen 16:5",
+      "Exo 18:22"
     ]
   },
   {
@@ -21102,6 +21314,10 @@
       {
         "english": "exalt",
         "condition": "When the intensive form describes praising God (Exo 15:2)."
+      },
+      {
+        "english": "breed",
+        "condition": "When the subject is food and the following noun identifies the worms that develop in it (Exo 16:20)."
       }
     ],
     "reason": "A city's being lifted up is contrasted with being torn down.",
@@ -21161,10 +21377,16 @@
       "H7723"
     ],
     "default_english": "falsehood",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "false",
+        "condition": "When the noun qualifies a report as untrue (Exo 23:1)."
+      }
+    ],
     "reason": "The term qualifies lifting up the divine name and can also denote emptiness.",
     "source_examples": [
-      "Exo 20:7"
+      "Exo 20:7",
+      "Exo 23:1"
     ]
   },
   {
@@ -21191,6 +21413,10 @@
       {
         "english": "destroyer",
         "condition": "When the definite causative participle identifies the agent prevented from entering the houses (Exo 12:23)."
+      },
+      {
+        "english": "act corruptly",
+        "condition": "When the intensive form describes the people's conduct without an expressed object (Exo 32:7)."
       }
     ],
     "reason": "The object is the slave's injured eye.",
@@ -21199,7 +21425,8 @@
       "Gen 6:11",
       "Gen 6:12",
       "Gen 38:9",
-      "Exo 12:23"
+      "Exo 12:23",
+      "Exo 32:7"
     ]
   },
   {
@@ -21210,10 +21437,16 @@
       "H7916"
     ],
     "default_english": "hired worker",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hired",
+        "condition": "When the adjective describes an animal obtained for payment (Exo 22:15)."
+      }
+    ],
     "reason": "The worker is named as the one owed wages.",
     "source_examples": [
-      "Lev 19:13"
+      "Lev 19:13",
+      "Exo 22:15"
     ]
   },
   {
@@ -22024,12 +22257,23 @@
       {
         "english": "600,000",
         "condition": "When the noun combines with שש מאות to express 600,000 (Exo 12:37)."
+      },
+      {
+        "english": "1,000",
+        "condition": "When the plural identifies groups of 1,000 people assigned to officials (Exo 18:21, 18:25)."
+      },
+      {
+        "english": "3,000",
+        "condition": "When the noun combines with שלש to express 3,000 (Exo 32:28)."
       }
     ],
     "reason": "The verse has a plural numeral without a counted noun.",
     "source_examples": [
       "Exo 20:6",
-      "Exo 12:37"
+      "Exo 12:37",
+      "Exo 18:21",
+      "Exo 18:25",
+      "Exo 32:28"
     ]
   },
   {
@@ -22074,14 +22318,19 @@
         "condition": "When a causative form has an object that someone brings out, as with the tithe."
       },
       {
+        "english": "break out",
+        "condition": "When fire is the subject and spreads to combustible material (Exo 22:6)."
+      },
+      {
         "english": "go out",
-        "condition": "When the subject leaves a place and the text views the movement from the place of departure, in speech or in narration (Rut 2:22; Gen 4:16, 10:11, 11:31, 12:5)."
+        "condition": "When the subject leaves a place and the text views the movement from the place of departure, in speech or in narration (Rut 2:22; Gen 4:16, 10:11, 11:31, 12:5). When a period of time comes to its end (Exo 23:16)."
       }
     ],
     "reason": "The verb describes the children coming out after the strike.",
     "source_examples": [
       "Exo 21:22",
-      "Rut 2:22"
+      "Rut 2:22",
+      "Exo 22:6"
     ]
   },
   {
@@ -22127,6 +22376,10 @@
       {
         "english": "depart",
         "condition": "When the subject is a symbol of continuing authority (Gen 49:10)."
+      },
+      {
+        "english": "be removed",
+        "condition": "When the subject is a set of poles that must remain in the rings of the chest (Exo 25:15)."
       }
     ],
     "reason": "The purpose clause describes turning away from Sheol.",
@@ -22135,7 +22388,8 @@
       "Rut 4:1",
       "Gen 8:13",
       "Gen 48:17",
-      "Gen 49:10"
+      "Gen 49:10",
+      "Exo 25:15"
     ]
   },
   {
@@ -22162,6 +22416,10 @@
       {
         "english": "bring up",
         "condition": "When the causative form describes raising someone from a lower place (Gen 37:28)."
+      },
+      {
+        "english": "set up",
+        "condition": "When the causative form describes raising lamps into position on the lampstand (Exo 25:37)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -22169,7 +22427,8 @@
       "Lev 19:19",
       "Gen 8:20",
       "Gen 19:15",
-      "Gen 37:28"
+      "Gen 37:28",
+      "Exo 25:37"
     ]
   },
   {
@@ -97575,10 +97834,6 @@
         "condition": "When the verb describes continuing to be in a location (Rut 1:2)."
       },
       {
-        "english": "become",
-        "condition": "When the verb describes entering a marital relationship (Rut 1:11). When the verb with לְ describes entry into a new relationship or role (Rut 4:13, 16). When the verb with לְ describes something changing into a new state, form, or event (Gen 2:7, 2:10, 9:15)."
-      },
-      {
         "english": "belong",
         "condition": "When the verb with ל expresses the marital relationship from the woman's perspective (Rut 1:12, 1:13)."
       },
@@ -97593,6 +97848,14 @@
       {
         "english": "come from",
         "condition": "When the verb with מן identifies the person from whom nations will descend (Gen 35:11)."
+      },
+      {
+        "english": "follow",
+        "condition": "When היה אחרי describes conforming to the conduct of a group (Exo 23:2)."
+      },
+      {
+        "english": "become",
+        "condition": "When the verb describes entering a marital relationship (Rut 1:11). When the verb with לְ describes entry into a new relationship or role (Rut 4:13, 16). When the verb with לְ describes something changing into a new state, form, or event (Gen 2:7, 2:10, 9:15). When the verb without לְ describes land changing into a wasteland (Exo 23:29)."
       }
     ],
     "reason": "",
@@ -97613,7 +97876,8 @@
       "Gen 12:16",
       "Gen 13:5",
       "Gen 15:1",
-      "Gen 35:11"
+      "Gen 35:11",
+      "Exo 23:2"
     ]
   },
   {
@@ -97658,10 +97922,16 @@
       "H7458"
     ],
     "default_english": "famine",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hunger",
+        "condition": "When the noun identifies the physical condition causing death through lack of food (Exo 16:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:1"
+      "Rut 1:1",
+      "Exo 16:3"
     ]
   },
   {
@@ -97754,6 +98024,10 @@
       {
         "english": "make go",
         "condition": "When the causative form describes causing the sea to move (Exo 14:21)."
+      },
+      {
+        "english": "grow",
+        "condition": "When the participle with a following expression of intensity describes a progressive increase in sound (Exo 19:19)."
       }
     ],
     "reason": "",
@@ -97770,7 +98044,8 @@
       "Gen 17:1",
       "Gen 35:3",
       "Exo 2:9",
-      "Exo 14:21"
+      "Exo 14:21",
+      "Exo 19:19"
     ]
   },
   {
@@ -97899,6 +98174,10 @@
       {
         "english": "be about to die",
         "condition": "When living speakers use the participle to express their expectation of imminent death (Exo 12:33)."
+      },
+      {
+        "english": "kill",
+        "condition": "When the active causative form describes an ox causing a person's death (Exo 21:29)."
       }
     ],
     "reason": "",
@@ -97909,7 +98188,8 @@
       "Rut 4:5",
       "Rut 4:10",
       "Gen 18:25",
-      "Exo 12:33"
+      "Exo 12:33",
+      "Exo 21:29"
     ]
   },
   {
@@ -97965,6 +98245,10 @@
       {
         "english": "remain",
         "condition": "When the verb describes a bow continuing in a firm position (Gen 49:24)."
+      },
+      {
+        "english": "inhabited",
+        "condition": "When the passive participle describes a land where people live (Exo 16:35)."
       }
     ],
     "reason": "",
@@ -97981,7 +98265,8 @@
       "Gen 47:6",
       "Gen 47:11",
       "Gen 48:2",
-      "Gen 49:24"
+      "Gen 49:24",
+      "Exo 16:35"
     ]
   },
   {
@@ -98034,6 +98319,10 @@
       {
         "english": "take note of",
         "condition": "When God directs his attention to people and their treatment (Exo 3:16)."
+      },
+      {
+        "english": "count",
+        "condition": "When the verb or its passive participle describes counting people in a census (Exo 30:12-14)."
       }
     ],
     "reason": "",
@@ -98042,7 +98331,10 @@
       "Gen 39:4",
       "Gen 39:5",
       "Gen 40:4",
-      "Exo 3:16"
+      "Exo 3:16",
+      "Exo 30:12",
+      "Exo 30:13",
+      "Exo 30:14"
     ]
   },
   {
@@ -98085,6 +98377,18 @@
       {
         "english": "treat",
         "condition": "When a personal object and a comparison describe how someone deals with people assigned to a particular category (Gen 42:30)."
+      },
+      {
+        "english": "if only",
+        "condition": "When מי יתן introduces an unrealized wish (Exo 16:3)."
+      },
+      {
+        "english": "appoint",
+        "condition": "When the verb assigns people to positions of authority (Exo 18:25)."
+      },
+      {
+        "english": "make turn",
+        "condition": "When נתן with עורף describes causing enemies to turn their necks toward someone as they flee (Exo 23:27)."
       }
     ],
     "reason": "",
@@ -98103,7 +98407,10 @@
       "Gen 31:7",
       "Gen 38:28",
       "Gen 39:20",
-      "Gen 42:30"
+      "Gen 42:30",
+      "Exo 16:3",
+      "Exo 18:25",
+      "Exo 23:27"
     ]
   },
   {
@@ -98224,6 +98531,14 @@
       {
         "english": "household",
         "condition": "When the noun identifies the people belonging to someone's house (Gen 35:2, 36:6)."
+      },
+      {
+        "english": "holder",
+        "condition": "When the plural describes rings that receive and hold carrying poles (Exo 25:27)."
+      },
+      {
+        "english": "inward",
+        "condition": "When the directional form ביתה indicates orientation toward the interior of the breastpiece facing the ephod (Exo 28:26)."
       }
     ],
     "reason": "",
@@ -98234,7 +98549,8 @@
       "Rut 4:12",
       "Gen 6:14",
       "Gen 35:2",
-      "Gen 36:6"
+      "Gen 36:6",
+      "Exo 25:27"
     ]
   },
   {
@@ -98352,12 +98668,7 @@
       "H2204"
     ],
     "default_english": "grow old",
-    "alternatives": [
-      {
-        "english": "eldest",
-        "condition": "When the adjective identifies the oldest member of a household group (Gen 24:2)."
-      }
-    ],
+    "alternatives": [],
     "reason": "",
     "source_examples": [
       "Rut 1:12"
@@ -98688,13 +98999,18 @@
       {
         "english": "abandon",
         "condition": "When the object is faithful kindness that someone continues to show (Rut 2:20)."
+      },
+      {
+        "english": "free",
+        "condition": "When the verb describes releasing a donkey from the load under which it lies (Exo 23:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:16",
       "Rut 2:16",
-      "Rut 2:20"
+      "Rut 2:20",
+      "Exo 23:5"
     ]
   },
   {
@@ -98709,13 +99025,18 @@
       {
         "english": "grumble",
         "condition": "When the verb with על describes a people's complaint against someone (Exo 15:24)."
+      },
+      {
+        "english": "remain overnight",
+        "condition": "When the subject is sacrificial fat that must not be left until morning (Exo 23:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:16",
       "Rut 3:13",
-      "Exo 15:24"
+      "Exo 15:24",
+      "Exo 23:18"
     ]
   },
   {
@@ -98836,6 +99157,10 @@
       {
         "english": "look upon",
         "condition": "When the verb with על asks God to examine another person's conduct (Exo 5:21)."
+      },
+      {
+        "english": "be shown",
+        "condition": "When the passive causative form describes receiving a visual demonstration of the construction plan (Exo 26:30)."
       }
     ],
     "reason": "",
@@ -98849,7 +99174,8 @@
       "Gen 41:33",
       "Gen 42:1",
       "Exo 1:16",
-      "Exo 5:21"
+      "Exo 5:21",
+      "Exo 26:30"
     ]
   },
   {
@@ -98864,12 +99190,17 @@
       {
         "english": "leave alone",
         "condition": "When the imperative with מן and a personal suffix requests an end to interference (Exo 14:12)."
+      },
+      {
+        "english": "refrain",
+        "condition": "When the verb with מן and an infinitive describes withholding assistance (Exo 23:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:18",
-      "Exo 14:12"
+      "Exo 14:12",
+      "Exo 23:5"
     ]
   },
   {
@@ -99264,11 +99595,22 @@
       "H6016"
     ],
     "default_english": "sheaf",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "omer",
+        "condition": "When the noun identifies a measure of dry volume equal to one tenth of an ephah (Exo 16:16, 16:18, 16:22, 16:32-33, 16:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 2:7",
-      "Rut 2:15"
+      "Rut 2:15",
+      "Exo 16:16",
+      "Exo 16:18",
+      "Exo 16:22",
+      "Exo 16:32",
+      "Exo 16:33",
+      "Exo 16:36"
     ]
   },
   {
@@ -99485,6 +99827,14 @@
       {
         "english": "instrument",
         "condition": "When the noun identifies something used to commit violence (Gen 49:5)."
+      },
+      {
+        "english": "furnishings",
+        "condition": "When the plural collectively identifies the objects made for the tabernacle (Exo 25:9)."
+      },
+      {
+        "english": "utensil",
+        "condition": "When the plural includes tools and vessels used at the altar or in the tabernacle (Exo 27:3, 27:19)."
       }
     ],
     "reason": "",
@@ -99493,7 +99843,10 @@
       "Gen 24:53",
       "Gen 27:3",
       "Gen 31:37",
-      "Gen 49:5"
+      "Gen 49:5",
+      "Exo 25:9",
+      "Exo 27:3",
+      "Exo 27:19"
     ]
   },
   {
@@ -99565,6 +99918,22 @@
       {
         "english": "from before",
         "condition": "When מִלִּפְנֵי describes leaving the presence of a human ruler (Gen 47:10)."
+      },
+      {
+        "english": "before my face",
+        "condition": "When פני without a prefixed preposition identifies the divine face before which people appear (Exo 23:15)."
+      },
+      {
+        "english": "in his presence",
+        "condition": "When מפניו follows a warning to exercise caution in the presence of a messenger (Exo 23:21)."
+      },
+      {
+        "english": "Presence",
+        "condition": "When the noun identifies the divine presence in the expression לחם פנים (Exo 25:30)."
+      },
+      {
+        "english": "front",
+        "condition": "When the noun identifies the front of the lampstand toward which its light shines (Exo 25:37)."
       }
     ],
     "reason": "",
@@ -99586,7 +99955,11 @@
       "Gen 32:21",
       "Gen 33:3",
       "Gen 33:14",
-      "Gen 47:10"
+      "Gen 47:10",
+      "Exo 23:15",
+      "Exo 23:21",
+      "Exo 25:30",
+      "Exo 25:37"
     ]
   },
   {
@@ -99844,10 +100217,16 @@
       "H0113"
     ],
     "default_english": "lord",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Lord",
+        "condition": "When the noun is a divine title immediately preceding the name יהוה (Exo 23:17)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 2:13"
+      "Rut 2:13",
+      "Exo 23:17"
     ]
   },
   {
@@ -99862,13 +100241,19 @@
       {
         "english": "regret",
         "condition": "When the Niphal describes sorrow over a past action (Gen 6:6-7)."
+      },
+      {
+        "english": "relent",
+        "condition": "When the Niphal concerns threatened harm that has not yet occurred (Exo 32:12, 32:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:13",
       "Gen 6:6",
-      "Gen 6:7"
+      "Gen 6:7",
+      "Exo 32:12",
+      "Exo 32:14"
     ]
   },
   {
@@ -99901,7 +100286,7 @@
       },
       {
         "english": "how much each man eats",
-        "condition": "When איש לפי אכלו specifies individual consumption as the basis for calculating a group size (Exo 12:4)."
+        "condition": "When איש לפי אכלו specifies individual consumption as the basis for calculating a group size (Exo 12:4). When איש לפי אכלו or איש כפי אכלו specifies individual consumption as the basis for determining the amount of food gathered (Exo 16:16, 16:18, 16:21)."
       }
     ],
     "reason": "",
@@ -99960,6 +100345,14 @@
       {
         "english": "be consumed",
         "condition": "When the passive form describes the effect of fire on a bush (Exo 3:2)."
+      },
+      {
+        "english": "cause to eat",
+        "condition": "When the causative form takes the people as its object and identifies the food provided for them (Exo 16:32)."
+      },
+      {
+        "english": "consume",
+        "condition": "When the active participle describes the destructive action of fire (Exo 24:17)."
       }
     ],
     "reason": "",
@@ -99968,7 +100361,9 @@
       "Rut 3:7",
       "Gen 31:15",
       "Gen 31:40",
-      "Exo 3:2"
+      "Exo 3:2",
+      "Exo 16:32",
+      "Exo 24:17"
     ]
   },
   {
@@ -100240,12 +100635,33 @@
       "H3615"
     ],
     "default_english": "finish",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be used up",
+        "condition": "When a supply of water is exhausted (Gen 21:15)."
+      },
+      {
+        "english": "consume",
+        "condition": "When famine brings destruction to a land (Gen 41:30)."
+      },
+      {
+        "english": "end",
+        "condition": "When a period of time reaches its conclusion (Gen 41:53)."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the intensive form describes bringing a people to an end (Exo 32:10, 32:12, 33:3, 33:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 2:21",
       "Rut 3:3",
-      "Rut 3:18"
+      "Rut 3:18",
+      "Exo 32:10",
+      "Exo 32:12",
+      "Exo 33:3",
+      "Exo 33:5"
     ]
   },
   {
@@ -100350,6 +100766,10 @@
       {
         "english": "be good",
         "condition": "When the simple form with בְּעֵינֵי expresses approval of a proposal (Gen 34:18)."
+      },
+      {
+        "english": "tend",
+        "condition": "When the causative form describes putting the lamps in good condition (Exo 30:7)."
       }
     ],
     "reason": "",
@@ -100359,7 +100779,8 @@
       "Rut 3:10",
       "Gen 4:7",
       "Gen 12:16",
-      "Gen 34:18"
+      "Gen 34:18",
+      "Exo 30:7"
     ]
   },
   {
@@ -100384,10 +100805,16 @@
       "H2219"
     ],
     "default_english": "winnow",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "scatter",
+        "condition": "When material ground into fine particles is spread over water (Exo 32:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 3:2"
+      "Rut 3:2",
+      "Exo 32:20"
     ]
   },
   {
@@ -100461,6 +100888,10 @@
       {
         "english": "perform",
         "condition": "When the object is signs that the LORD causes among people (Exo 10:2)."
+      },
+      {
+        "english": "appoint",
+        "condition": "When God designates a place to which a person who caused an unintended death may flee (Exo 21:13)."
       }
     ],
     "reason": "",
@@ -100471,7 +100902,8 @@
       "Gen 43:31",
       "Gen 43:32",
       "Gen 45:7",
-      "Exo 10:2"
+      "Exo 10:2",
+      "Exo 21:13"
     ]
   },
   {
@@ -100516,6 +100948,10 @@
       {
         "english": "come down",
         "condition": "When the speaker describes or requests descent to his own location (Gen 44:23, 45:9)."
+      },
+      {
+        "english": "take off",
+        "condition": "When the causative form directs someone to remove ornaments (Exo 33:5)."
       }
     ],
     "reason": "",
@@ -100527,7 +100963,8 @@
       "Gen 37:25",
       "Gen 39:1",
       "Gen 44:23",
-      "Gen 45:9"
+      "Gen 45:9",
+      "Exo 33:5"
     ]
   },
   {
@@ -100620,11 +101057,16 @@
       {
         "english": "middle",
         "condition": "When the expression identifies the midpoint of the night (Rut 3:8)."
+      },
+      {
+        "english": "halfway up",
+        "condition": "When עד חצי specifies half the height of the altar (Exo 27:5)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Rut 3:8"
+      "Rut 3:8",
+      "Exo 27:5"
     ]
   },
   {
@@ -100894,6 +101336,14 @@
       {
         "english": "quota",
         "condition": "When דבר יום identifies the amount of work required for a day (Exo 5:13, 5:19)."
+      },
+      {
+        "english": "portion",
+        "condition": "When דבר יום identifies the amount of food allotted for a day (Exo 16:4)."
+      },
+      {
+        "english": "legal matter",
+        "condition": "When the plural in בעל דברים identifies a dispute requiring a decision (Exo 24:14)."
       }
     ],
     "reason": "",
@@ -100907,7 +101357,9 @@
       "Gen 20:18",
       "Exo 5:11",
       "Exo 5:13",
-      "Exo 5:19"
+      "Exo 5:19",
+      "Exo 16:4",
+      "Exo 24:14"
     ]
   },
   {
@@ -101124,12 +101576,17 @@
       {
         "english": "cut",
         "condition": "When the verb takes בְּרִית as its object in the expression for establishing a covenant (Gen 15:18)."
+      },
+      {
+        "english": "cut down",
+        "condition": "When the objects are upright wooden objects of worship (Exo 34:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 4:10",
-      "Gen 15:18"
+      "Gen 15:18",
+      "Exo 34:13"
     ]
   },
   {
@@ -101321,11 +101778,17 @@
       "H7225"
     ],
     "default_english": "beginning",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "first",
+        "condition": "When the construct noun identifies the initial portion of the firstfruits (Exo 23:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 1:1",
-      "Gen 10:10"
+      "Gen 10:10",
+      "Exo 23:19"
     ],
     "status": "draft"
   },
@@ -101479,6 +101942,22 @@
       {
         "english": "21st",
         "condition": "When the numeral combines with עשרים to identify the 21st day of a month (Exo 12:18)."
+      },
+      {
+        "english": "the other",
+        "condition": "When the repeated definite numeral identifies the second of two previously mentioned sons (Exo 18:4)."
+      },
+      {
+        "english": "another",
+        "condition": "When the repeated expression הקנה האחד identifies a second branch in a sequence of parallel descriptions (Exo 25:33)."
+      },
+      {
+        "english": "first",
+        "condition": "When the numeral identifies the first row in a numbered sequence of gemstone rows (Exo 28:17)."
+      },
+      {
+        "english": "once",
+        "condition": "When the feminine numeral with בשנה expresses annual frequency (Exo 30:10)."
       }
     ],
     "reason": "",
@@ -101487,7 +101966,11 @@
       "Gen 11:1",
       "Gen 27:44",
       "Gen 29:20",
-      "Exo 12:18"
+      "Exo 12:18",
+      "Exo 18:4",
+      "Exo 25:33",
+      "Exo 28:17",
+      "Exo 30:10"
     ],
     "status": "draft"
   },
@@ -101785,12 +102268,19 @@
       "H4150"
     ],
     "default_english": "appointed time",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "meeting",
+        "condition": "When אהל מועד names the tent where God meets his people (Exo 27:21). When אֹהֶל מוֹעֵד names the tent where God meets with his people (Exo 28:43)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 1:14",
       "Gen 17:21",
-      "Gen 18:14"
+      "Gen 18:14",
+      "Exo 27:21",
+      "Exo 28:43"
     ],
     "status": "draft"
   },
@@ -101810,12 +102300,19 @@
       {
         "english": "12",
         "condition": "When שְׁנֵים combines with עָשָׂר to express 12 (Gen 35:22)."
+      },
+      {
+        "english": "double",
+        "condition": "When the numeral specifies repayment of twice the amount or value of stolen or disputed property (Exo 22:4, 22:7, 22:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 1:16",
-      "Gen 2:25"
+      "Gen 2:25",
+      "Exo 22:4",
+      "Exo 22:7",
+      "Exo 22:9"
     ]
   },
   {
@@ -102011,6 +102508,10 @@
       {
         "english": "make fruitful",
         "condition": "When the causative form describes giving someone numerous descendants (Gen 17:6, 17:20)."
+      },
+      {
+        "english": "fruitful",
+        "condition": "When the participle describes a plant in the image of Joseph's abundant growth (Gen 49:22)."
       }
     ],
     "reason": "",
@@ -102051,6 +102552,14 @@
       {
         "english": "be as large as",
         "condition": "When a numerical multiple specifies the relative size of portions of food (Gen 43:34)."
+      },
+      {
+        "english": "gather much",
+        "condition": "When the causative participle describes a person collecting a large amount of food (Exo 16:17-18)."
+      },
+      {
+        "english": "give more",
+        "condition": "When the causative form describes increasing the amount of a required contribution (Exo 30:15)."
       }
     ],
     "reason": "",
@@ -102065,7 +102574,10 @@
       "Gen 17:20",
       "Gen 21:20",
       "Gen 34:12",
-      "Gen 43:34"
+      "Gen 43:34",
+      "Exo 16:17",
+      "Exo 16:18",
+      "Exo 30:15"
     ],
     "status": "draft"
   },
@@ -102409,6 +102921,10 @@
       {
         "english": "cause rain",
         "condition": "When the causative form describes God causing rain on the land (Gen 2:5)."
+      },
+      {
+        "english": "rain down",
+        "condition": "When the causative form describes the LORD bringing hail down from the heavens (Exo 9:18)."
       }
     ],
     "reason": "",
@@ -102697,6 +103213,10 @@
       {
         "english": "14th",
         "condition": "When the numeral combines with עשר to identify the 14th day of a month (Exo 12:6, 12:18)."
+      },
+      {
+        "english": "4",
+        "condition": "When the numeral specifies a measurement in cubits (Exo 26:2, 26:8)."
       }
     ],
     "reason": "",
@@ -102731,6 +103251,10 @@
       {
         "english": "make go around",
         "condition": "When the causative form describes directing a people along an indirect route (Exo 13:18)."
+      },
+      {
+        "english": "be surrounded",
+        "condition": "When the passive participle describes stones enclosed by gold settings (Exo 28:11)."
       }
     ],
     "reason": "",
@@ -102739,7 +103263,8 @@
       "Gen 19:4",
       "Gen 37:7",
       "Gen 42:24",
-      "Exo 13:18"
+      "Exo 13:18",
+      "Exo 28:11"
     ]
   },
   {
@@ -102837,6 +103362,14 @@
       {
         "english": "apart from",
         "condition": "When מִלְּבַד excludes people from a count (Gen 46:26)."
+      },
+      {
+        "english": "pole",
+        "condition": "When the plural noun identifies carrying poles inserted into rings on the chest, table, or altar (Exo 25:15, 25:27, 27:7)."
+      },
+      {
+        "english": "in equal parts",
+        "condition": "When בד בבד specifies equal proportions of the ingredients of incense (Exo 30:34)."
       }
     ],
     "reason": "",
@@ -102845,7 +103378,8 @@
       "Gen 21:28",
       "Gen 21:29",
       "Gen 26:1",
-      "Gen 46:26"
+      "Gen 46:26",
+      "Exo 30:34"
     ]
   },
   {
@@ -102950,7 +103484,12 @@
       "H1320"
     ],
     "default_english": "flesh",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "meat",
+        "condition": "When the noun identifies flesh eaten as food (Exo 16:3, 16:8, 16:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 2:21",
@@ -102961,7 +103500,10 @@
       "Gen 17:14",
       "Gen 17:23",
       "Gen 17:24",
-      "Gen 17:25"
+      "Gen 17:25",
+      "Exo 16:3",
+      "Exo 16:8",
+      "Exo 16:12"
     ],
     "status": "draft"
   },
@@ -102977,13 +103519,18 @@
       {
         "english": "now",
         "condition": "When הַפָּעַם identifies the present occasion for fulfilling a wish (Gen 46:30)."
+      },
+      {
+        "english": "foot",
+        "condition": "When the plural identifies the four supports of the chest (Exo 25:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 2:23",
       "Gen 18:32",
-      "Gen 46:30"
+      "Gen 46:30",
+      "Exo 25:12"
     ],
     "status": "draft"
   },
@@ -102999,6 +103546,10 @@
       {
         "english": "very",
         "condition": "When בעצם emphasizes the exact day on which an event happened (Gen 7:13). When בעצם היום הזה emphasizes the precise day of an event (Gen 17:23, 17:26)."
+      },
+      {
+        "english": "themselves",
+        "condition": "When the construct noun emphasizes the heavens as the object of comparison (Exo 24:10)."
       }
     ],
     "reason": "",
@@ -103006,7 +103557,8 @@
       "Gen 2:23",
       "Gen 7:13",
       "Gen 17:23",
-      "Gen 17:26"
+      "Gen 17:26",
+      "Exo 24:10"
     ],
     "status": "draft"
   },
@@ -103032,10 +103584,16 @@
       "H0954"
     ],
     "default_english": "be ashamed",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "delay",
+        "condition": "When the intensive form describes someone taking longer than expected to return (Exo 32:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 2:25"
+      "Gen 2:25",
+      "Exo 32:1"
     ]
   },
   {
@@ -103377,10 +103935,18 @@
       "H3801"
     ],
     "default_english": "garment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tunic",
+        "condition": "When the noun identifies a specific garment distinguished from a robe, sash, and headdress (Exo 28:4, 28:39-40)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:21"
+      "Gen 3:21",
+      "Exo 28:4",
+      "Exo 28:39",
+      "Exo 28:40"
     ]
   },
   {
@@ -103435,10 +104001,6 @@
         "condition": "When the causative form describes preserving the lives of creatures (Gen 6:19-20). When the intensive form describes preserving offspring alive (Gen 7:3). When the causative form describes keeping people alive (Gen 50:20)."
       },
       {
-        "english": "let live",
-        "condition": "When the intensive form describes preserving a person's life in contrast to killing another person (Gen 12:12)."
-      },
-      {
         "english": "preserve",
         "condition": "When the causative form takes a person's life as its object and describes saving it from danger (Gen 19:19)."
       },
@@ -103449,6 +104011,10 @@
       {
         "english": "come to life",
         "condition": "When a person's spirit regains its vitality after receiving reassuring news (Gen 45:27)."
+      },
+      {
+        "english": "let live",
+        "condition": "When the intensive form describes preserving a person's life in contrast to killing another person (Gen 12:12). When the intensive form describes allowing a person to remain alive in a prohibition (Exo 22:18)."
       }
     ],
     "reason": "",
@@ -103572,10 +104138,16 @@
       "H2719"
     ],
     "default_english": "sword",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tool",
+        "condition": "When the prohibition against cut altar stones identifies the implement used to work the stone (Exo 20:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:24"
+      "Gen 3:24",
+      "Exo 20:25"
     ]
   },
   {
@@ -103631,7 +104203,7 @@
     "alternatives": [
       {
         "english": "sheep",
-        "condition": "When identifying the animals a herder tends (Gen 4:2). When the collective noun identifies livestock in a list with cattle and other animals (Gen 12:16)."
+        "condition": "When identifying the animals a herder tends (Gen 4:2). When the collective noun identifies livestock in a list with cattle and other animals (Gen 12:16). When the collective noun with a numeral identifies individual sheep paid in restitution (Exo 22:1)."
       }
     ],
     "reason": "",
@@ -103673,6 +104245,10 @@
       {
         "english": "gift",
         "condition": "When someone gives property to another person as a gesture of goodwill or reconciliation (Gen 32:13, 32:18, 32:20, 32:21, 33:10)."
+      },
+      {
+        "english": "grain offering",
+        "condition": "When the offering consists of fine flour mixed with oil or is distinguished from burnt offerings and drink offerings (Exo 29:40-41, 30:9)."
       }
     ],
     "reason": "",
@@ -103682,7 +104258,9 @@
       "Gen 32:18",
       "Gen 32:20",
       "Gen 32:21",
-      "Gen 33:10"
+      "Gen 33:10",
+      "Exo 29:41",
+      "Exo 30:9"
     ]
   },
   {
@@ -103874,12 +104452,17 @@
       {
         "english": "wanderer",
         "condition": "When the participle describes a person without a settled home (Gen 4:12, 14)."
+      },
+      {
+        "english": "tremble",
+        "condition": "When the verb describes the people's physical reaction to the manifestations at Sinai (Exo 20:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 4:12",
-      "Gen 4:14"
+      "Gen 4:14",
+      "Exo 20:18"
     ]
   },
   {
@@ -104338,12 +104921,18 @@
       "H4229"
     ],
     "default_english": "wipe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wipe away",
+        "condition": "When the object is the memory of a people (Exo 17:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 6:7",
       "Gen 7:4",
-      "Gen 7:23"
+      "Gen 7:23",
+      "Exo 17:14"
     ]
   },
   {
@@ -104422,12 +105011,17 @@
       {
         "english": "wrong",
         "condition": "When the speaker holds someone responsible for unjust treatment suffered by the speaker (Gen 16:5)."
+      },
+      {
+        "english": "injustice",
+        "condition": "When the noun characterizes testimony that wrongs another person (Exo 23:1)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 6:11",
-      "Gen 16:5"
+      "Gen 16:5",
+      "Exo 23:1"
     ],
     "status": "draft"
   },
@@ -104608,12 +105202,17 @@
       {
         "english": "higher",
         "condition": "When מלמעלה follows a measurement of an increase in height (Gen 7:20)."
+      },
+      {
+        "english": "upward",
+        "condition": "When למעלה describes the direction in which wings are spread (Exo 25:20)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 6:16",
-      "Gen 7:20"
+      "Gen 7:20",
+      "Exo 25:20"
     ]
   },
   {
@@ -104677,11 +105276,27 @@
       "H2889"
     ],
     "default_english": "clean",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pure",
+        "condition": "When the adjective describes the purity of gold used for sanctuary furnishings (Exo 25:11, 25:17, 25:24, 25:29, 25:31, 25:36, 25:38, 25:39). When the adjective describes gold free of impurities (Exo 28:14, 28:22, 28:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 7:2",
-      "Gen 8:20"
+      "Gen 8:20",
+      "Exo 25:11",
+      "Exo 25:17",
+      "Exo 25:24",
+      "Exo 25:29",
+      "Exo 25:31",
+      "Exo 25:36",
+      "Exo 25:38",
+      "Exo 25:39",
+      "Exo 28:14",
+      "Exo 28:22",
+      "Exo 28:36"
     ]
   },
   {
@@ -104772,13 +105387,20 @@
       {
         "english": "unharness",
         "condition": "When the object is a group of camels after a journey (Gen 24:32)."
+      },
+      {
+        "english": "engrave",
+        "condition": "When the intensive form describes cutting names or an inscription into stone or metal (Exo 28:9, 28:11, 28:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 7:11",
       "Gen 8:6",
-      "Gen 24:32"
+      "Gen 24:32",
+      "Exo 28:9",
+      "Exo 28:11",
+      "Exo 28:36"
     ]
   },
   {
@@ -104831,6 +105453,10 @@
       {
         "english": "grow stronger",
         "condition": "When על introduces the blessings exceeded by other blessings (Gen 49:26)."
+      },
+      {
+        "english": "prevail",
+        "condition": "When the verb identifies which side has the advantage in battle (Exo 17:11)."
       }
     ],
     "reason": "",
@@ -104838,7 +105464,8 @@
       "Gen 7:18",
       "Gen 7:20",
       "Gen 7:24",
-      "Gen 49:26"
+      "Gen 49:26",
+      "Exo 17:11"
     ]
   },
   {
@@ -104853,6 +105480,10 @@
       {
         "english": "hill country",
         "condition": "When the singular describes a geographical region of hills (Gen 10:30, 12:8). When the noun denotes a mountainous region or a place of refuge in the hills (Gen 14:6, 14:10)."
+      },
+      {
+        "english": "Mount",
+        "condition": "When the noun directly precedes the name Sinai (Exo 19:11, 19:18, 19:20, 19:23). When the noun directly precedes the proper name Sinai (Exo 24:16)."
       }
     ],
     "reason": "",
@@ -104861,7 +105492,12 @@
       "Gen 10:30",
       "Gen 12:8",
       "Gen 14:6",
-      "Gen 14:10"
+      "Gen 14:10",
+      "Exo 19:11",
+      "Exo 19:18",
+      "Exo 19:20",
+      "Exo 19:23",
+      "Exo 24:16"
     ],
     "status": "draft"
   },
@@ -104943,10 +105579,16 @@
       "H6224"
     ],
     "default_english": "10th",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "one tenth",
+        "condition": "When the feminine ordinal expresses a fraction of a measure (Exo 16:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 8:5"
+      "Gen 8:5",
+      "Exo 16:36"
     ]
   },
   {
@@ -105027,13 +105669,18 @@
       {
         "english": "socket",
         "condition": "When joined to יָרֵךְ to identify the hip joint (Gen 32:25, 32:32)."
+      },
+      {
+        "english": "pan",
+        "condition": "When the plural identifies vessels among the gold articles of the table (Exo 25:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 8:9",
       "Gen 32:25",
-      "Gen 32:32"
+      "Gen 32:32",
+      "Exo 25:29"
     ]
   },
   {
@@ -105044,11 +105691,17 @@
       "H7272"
     ],
     "default_english": "foot",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "time",
+        "condition": "When the plural with a numeral counts occasions for celebrating a festival (Exo 23:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 8:9",
-      "Gen 18:4"
+      "Gen 18:4",
+      "Exo 23:14"
     ],
     "status": "draft"
   },
@@ -105803,10 +106456,16 @@
       "H3843"
     ],
     "default_english": "brick",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "brickwork",
+        "condition": "When the construct noun describes the material of a paved surface (Exo 24:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 11:3"
+      "Gen 11:3",
+      "Exo 24:10"
     ]
   },
   {
@@ -106091,6 +106750,10 @@
       {
         "english": "bend",
         "condition": "When someone lowers his shoulder to carry a load (Gen 49:15)."
+      },
+      {
+        "english": "distort",
+        "condition": "When the causative form describes causing justice to deviate in a legal proceeding (Exo 23:2, 23:6)."
       }
     ],
     "reason": "",
@@ -106100,7 +106763,9 @@
       "Gen 38:1",
       "Gen 38:16",
       "Gen 39:21",
-      "Gen 49:15"
+      "Gen 49:15",
+      "Exo 23:2",
+      "Exo 23:6"
     ]
   },
   {
@@ -106134,28 +106799,12 @@
     "default_english": "heavy",
     "alternatives": [
       {
-        "english": "be heavy",
-        "condition": "When the verb expresses the seriousness of sin through its weight (Gen 18:20). When the verb describes the burden of assigned labor (Exo 5:9)."
-      },
-      {
-        "english": "grow heavy",
-        "condition": "When the verb describes eyes affected by old age (Gen 48:10). When the simple verb describes Pharaoh's heart becoming unresponsive (Exo 9:7)."
-      },
-      {
         "english": "large",
         "condition": "When the adjective describes the size of a traveling company (Gen 50:9)."
       },
       {
-        "english": "make heavy",
-        "condition": "When the causative verb has a person's heart as its object (Exo 8:15, 8:32). When the causative verb describes making a heart unresponsive (Exo 9:34, 10:1)."
-      },
-      {
         "english": "numerous",
         "condition": "When the adjective describes the size of a swarm of locusts (Exo 10:14)."
-      },
-      {
-        "english": "gain honor",
-        "condition": "When the Niphal with ב describes gaining honor through what happens to someone (Exo 14:4, 14:17, 14:18)."
       }
     ],
     "reason": "",
@@ -106174,10 +106823,16 @@
       "H7126"
     ],
     "default_english": "draw near",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bring near",
+        "condition": "When the causative form describes bringing a person near for priestly service (Exo 28:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 12:11"
+      "Gen 12:11",
+      "Exo 28:1"
     ]
   },
   {
@@ -106353,7 +107008,12 @@
       "H7379"
     ],
     "default_english": "quarrel",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "case",
+        "condition": "When the noun identifies a dispute being decided in a legal proceeding (Exo 23:2, 23:3, 23:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 13:7"
@@ -106471,10 +107131,21 @@
       "H3603"
     ],
     "default_english": "plain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "talent",
+        "condition": "When the noun specifies a unit of weight for gold (Exo 25:39)."
+      },
+      {
+        "english": "round loaf",
+        "condition": "When the noun identifies a round portion of bread (Exo 29:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 13:10"
+      "Gen 13:10",
+      "Exo 25:39",
+      "Exo 29:23"
     ]
   },
   {
@@ -106596,7 +107267,12 @@
       "H2266"
     ],
     "default_english": "join together",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "join",
+        "condition": "When the participle with אֶל describes shoulder pieces attached to the ends of a garment (Exo 28:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 14:3"
@@ -106939,6 +107615,10 @@
       {
         "english": "wages",
         "condition": "When the noun describes agreed compensation for work (Gen 30:28, 30:32-33). When the noun identifies agreed compensation for work (Gen 31:8)."
+      },
+      {
+        "english": "hire",
+        "condition": "When the noun refers to payment for the use of an animal (Exo 22:15)."
       }
     ],
     "reason": "",
@@ -106947,7 +107627,8 @@
       "Gen 30:28",
       "Gen 30:32",
       "Gen 30:33",
-      "Gen 31:8"
+      "Gen 31:8",
+      "Exo 22:15"
     ]
   },
   {
@@ -107016,12 +107697,25 @@
       {
         "english": "plan",
         "condition": "When the verb describes the purpose someone intends for an action (Gen 50:20)."
+      },
+      {
+        "english": "skilled designer",
+        "condition": "When the active participle identifies the worker who designs patterns in fabric (Exo 26:1, 26:31, 28:6, 28:15)."
+      },
+      {
+        "english": "devise",
+        "condition": "When the object is a plan for making something (Exo 31:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 15:6",
-      "Gen 50:20"
+      "Gen 50:20",
+      "Exo 26:1",
+      "Exo 26:31",
+      "Exo 28:6",
+      "Exo 28:15",
+      "Exo 31:4"
     ]
   },
   {
@@ -107231,10 +107925,6 @@
         "condition": "When the intensive form describes the sexual harm inflicted on a woman by lying with her (Gen 34:2)."
       },
       {
-        "english": "give an answer",
-        "condition": "When the verb takes the content of an answer as its direct object (Gen 41:16)."
-      },
-      {
         "english": "humble oneself",
         "condition": "When the reflexive form describes submitting to another person's authority (Gen 16:9). When the Niphal describes submitting to the LORD (Exo 10:3)."
       }
@@ -107331,10 +108021,16 @@
       "H3940"
     ],
     "default_english": "torch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "flash of lightning",
+        "condition": "When the plural describes visible flashes accompanying thunder at Sinai (Exo 20:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 15:17"
+      "Gen 15:17",
+      "Exo 20:18"
     ]
   },
   {
@@ -107401,10 +108097,16 @@
       "H1272"
     ],
     "default_english": "flee",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pass through",
+        "condition": "When the causative participle describes a bar extending through the frames from end to end (Exo 26:28)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 16:6"
+      "Gen 16:6",
+      "Exo 26:28"
     ]
   },
   {
@@ -108103,18 +108805,6 @@
       {
         "english": "entirely",
         "condition": "When the noun functions adverbially with עשה to express the full extent of an action (Gen 18:21)."
-      },
-      {
-        "english": "be used up",
-        "condition": "When a supply of water is exhausted (Gen 21:15)."
-      },
-      {
-        "english": "consume",
-        "condition": "When famine brings destruction to a land (Gen 41:30)."
-      },
-      {
-        "english": "end",
-        "condition": "When a period of time reaches its conclusion (Gen 41:53)."
       }
     ],
     "reason": "",
@@ -108927,13 +109617,23 @@
       {
         "english": "bear the loss",
         "condition": "When the intensive form describes a shepherd assuming responsibility for a lost animal (Gen 31:39)."
+      },
+      {
+        "english": "cause to sin",
+        "condition": "When the causative form describes leading someone into sin against God (Exo 23:33)."
+      },
+      {
+        "english": "purify",
+        "condition": "When the intensive form describes removing impurity from an altar in the atonement ritual (Exo 29:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:6",
       "Gen 20:9",
-      "Gen 31:39"
+      "Gen 31:39",
+      "Exo 23:33",
+      "Exo 29:36"
     ]
   },
   {
@@ -109045,12 +109745,17 @@
       {
         "english": "physician",
         "condition": "When the participle identifies someone whose occupation is healing (Gen 50:2)."
+      },
+      {
+        "english": "have healed",
+        "condition": "When the person responsible for an injury must arrange for the injured person to be healed (Exo 21:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:17",
-      "Gen 50:2"
+      "Gen 50:2",
+      "Exo 21:19"
     ]
   },
   {
@@ -109229,13 +109934,18 @@
       {
         "english": "go very far away",
         "condition": "When the causative infinitive absolute and finite verb occur together with הָלַךְ to emphasize the distance of travel (Exo 8:28)."
+      },
+      {
+        "english": "keep far away",
+        "condition": "When the verb with מן commands avoidance of falsehood (Exo 23:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 21:16",
       "Gen 44:4",
-      "Exo 8:28"
+      "Exo 8:28",
+      "Exo 23:7"
     ]
   },
   {
@@ -109553,10 +110263,16 @@
       "H7819"
     ],
     "default_english": "slaughter",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shed",
+        "condition": "When the direct object is the blood of a slaughtered sacrifice (Exo 34:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 22:10"
+      "Gen 22:10",
+      "Exo 34:25"
     ]
   },
   {
@@ -109567,16 +110283,7 @@
       "H3373"
     ],
     "default_english": "fear",
-    "alternatives": [
-      {
-        "english": "fearsome",
-        "condition": "When the passive participle describes a place that causes fear (Gen 28:17)."
-      },
-      {
-        "english": "awesome",
-        "condition": "When the Niphal participle describes God as inspiring awe in praise (Exo 15:11)."
-      }
-    ],
+    "alternatives": [],
     "reason": "",
     "source_examples": [
       "Gen 22:12"
@@ -109791,11 +110498,18 @@
       {
         "english": "surrounding",
         "condition": "When the word describes the border enclosing a field (Gen 23:17)."
+      },
+      {
+        "english": "all around",
+        "condition": "When the adverb describes blood scattered around an altar or features extending around its perimeter (Exo 29:16, 29:20, 30:3)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 23:17"
+      "Gen 23:17",
+      "Exo 29:16",
+      "Exo 29:20",
+      "Exo 30:3"
     ]
   },
   {
@@ -109806,11 +110520,17 @@
       "H3409"
     ],
     "default_english": "thigh",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "base",
+        "condition": "When the noun identifies the lower supporting part of the lampstand (Exo 25:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 24:2",
-      "Gen 24:9"
+      "Gen 24:9",
+      "Exo 25:31"
     ]
   },
   {
@@ -110220,6 +110940,10 @@
       {
         "english": "grant a request",
         "condition": "When the causative form describes giving people what they asked for (Exo 12:36)."
+      },
+      {
+        "english": "borrow",
+        "condition": "When a person obtains an animal from a neighbor for temporary use and is responsible for its loss (Exo 22:14)."
       }
     ],
     "reason": "",
@@ -110227,7 +110951,8 @@
       "Gen 24:47",
       "Gen 24:57",
       "Gen 26:7",
-      "Exo 12:36"
+      "Exo 12:36",
+      "Exo 22:14"
     ]
   },
   {
@@ -110625,11 +111350,16 @@
       {
         "english": "quiet",
         "condition": "When the description of a man's disposition contrasts his life in tents with his brother's life in the field (Gen 25:27)."
+      },
+      {
+        "english": "complete",
+        "condition": "When the adjective describes the joined parts of a structure (Exo 26:24)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 25:27"
+      "Gen 25:27",
+      "Exo 26:24"
     ]
   },
   {
@@ -110754,10 +111484,19 @@
       "H4931"
     ],
     "default_english": "charge",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "safekeeping",
+        "condition": "When the noun identifies the purpose of preserving food for later use or remembrance (Exo 16:23, 16:32-34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 26:5"
+      "Gen 26:5",
+      "Exo 16:23",
+      "Exo 16:32",
+      "Exo 16:33",
+      "Exo 16:34"
     ]
   },
   {
@@ -110921,11 +111660,16 @@
       {
         "english": "make room",
         "condition": "When the causative form describes providing people with space to live (Gen 26:22)."
+      },
+      {
+        "english": "widen",
+        "condition": "When the causative form describes the extension of a border (Exo 34:24)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 26:22"
+      "Gen 26:22",
+      "Exo 34:24"
     ]
   },
   {
@@ -111334,10 +112078,18 @@
       "H5564"
     ],
     "default_english": "sustain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lay",
+        "condition": "When the object is hands placed on the head of a sacrificial animal (Exo 29:10, 29:15, 29:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 27:37"
+      "Gen 27:37",
+      "Exo 29:10",
+      "Exo 29:15",
+      "Exo 29:19"
     ]
   },
   {
@@ -111641,10 +112393,17 @@
       "H3332"
     ],
     "default_english": "pour",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cast",
+        "condition": "When the verb describes pouring metal into a specified form (Exo 25:12). When molten metal is poured to form objects of a specified shape (Exo 26:37)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 28:18"
+      "Gen 28:18",
+      "Exo 25:12",
+      "Exo 26:37"
     ]
   },
   {
@@ -111884,11 +112643,16 @@
       {
         "english": "join himself",
         "condition": "When the passive or reflexive form describes a husband becoming attached to his wife (Gen 29:34)."
+      },
+      {
+        "english": "lend",
+        "condition": "When the causative form describes providing silver on loan to another person (Exo 22:25)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 29:34"
+      "Gen 29:34",
+      "Exo 22:25"
     ]
   },
   {
@@ -112594,10 +113358,16 @@
       "H4886"
     ],
     "default_english": "anoint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "spread",
+        "condition": "When the passive participle describes oil applied to unleavened wafers (Exo 29:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 31:13"
+      "Gen 31:13",
+      "Exo 29:2"
     ]
   },
   {
@@ -112743,11 +113513,16 @@
       {
         "english": "let",
         "condition": "When the verb takes a personal object followed by an infinitive expressing an action someone is permitted to perform (Gen 31:28)."
+      },
+      {
+        "english": "leave uncultivated",
+        "condition": "When the object is agricultural land during the seventh year (Exo 23:11)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 31:28"
+      "Gen 31:28",
+      "Exo 23:11"
     ]
   },
   {
@@ -112999,6 +113774,10 @@
       {
         "english": "teach",
         "condition": "When the causative form describes God instructing someone about what to say or do (Exo 4:12, 4:15)."
+      },
+      {
+        "english": "shoot",
+        "condition": "When the passive form describes the execution of an offender (Exo 19:13)."
       }
     ],
     "reason": "",
@@ -113107,6 +113886,14 @@
       {
         "english": "600",
         "condition": "When the plural combines with שש to express 600 (Exo 14:7)."
+      },
+      {
+        "english": "500",
+        "condition": "When the plural combines with חמש to express 500 (Exo 30:23-24)."
+      },
+      {
+        "english": "250",
+        "condition": "When the dual combines with חמשים to express 250 (Exo 30:23)."
       }
     ],
     "reason": "",
@@ -113124,7 +113911,9 @@
       "Exo 6:18",
       "Exo 6:20",
       "Exo 12:37",
-      "Exo 14:7"
+      "Exo 14:7",
+      "Exo 30:23",
+      "Exo 30:24"
     ]
   },
   {
@@ -113202,13 +113991,18 @@
       {
         "english": "21st",
         "condition": "When the numeral combines with אחד to identify the 21st day of a month (Exo 12:18)."
+      },
+      {
+        "english": "28",
+        "condition": "When the numeral combines with שמנה to express 28 (Exo 26:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 32:14",
       "Gen 32:15",
-      "Exo 12:18"
+      "Exo 12:18",
+      "Exo 26:2"
     ]
   },
   {
@@ -113255,12 +114049,7 @@
       "H6510"
     ],
     "default_english": "cow",
-    "alternatives": [
-      {
-        "english": "fruitful",
-        "condition": "When the participle describes a plant in the image of Joseph's abundant growth (Gen 49:22)."
-      }
-    ],
+    "alternatives": [],
     "reason": "",
     "source_examples": [
       "Gen 32:15"
@@ -113661,10 +114450,16 @@
       "H2836"
     ],
     "default_english": "long for",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fitted with bands",
+        "condition": "When the passive participle describes pillars furnished with silver bands (Exo 27:17)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 34:8"
+      "Gen 34:8",
+      "Exo 27:17"
     ]
   },
   {
@@ -114361,10 +115156,16 @@
       "H1215"
     ],
     "default_english": "profit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dishonest profit",
+        "condition": "When the noun describes gain that would compromise a judge's integrity (Exo 18:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 37:26"
+      "Gen 37:26",
+      "Exo 18:21"
     ]
   },
   {
@@ -114379,11 +115180,16 @@
       {
         "english": "draw out",
         "condition": "When someone is pulled out of a pit (Gen 37:28)."
+      },
+      {
+        "english": "sound a long blast",
+        "condition": "When the subject is a horn producing a sustained sound (Exo 19:13)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 37:28"
+      "Gen 37:28",
+      "Exo 19:13"
     ]
   },
   {
@@ -114640,11 +115446,18 @@
       "H4294"
     ],
     "default_english": "staff",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tribe",
+        "condition": "When the noun identifies the tribal group to which a person belongs (Exo 31:2, 31:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 38:18",
-      "Gen 38:25"
+      "Gen 38:25",
+      "Exo 31:2",
+      "Exo 31:6"
     ]
   },
   {
@@ -114727,10 +115540,16 @@
       "H8334"
     ],
     "default_english": "serve",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "attendant",
+        "condition": "When the participle with a possessive suffix identifies Joshua by his service to Moses (Exo 24:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 39:4"
+      "Gen 39:4",
+      "Exo 24:13"
     ]
   },
   {
@@ -115126,11 +115945,24 @@
       {
         "english": "stalk",
         "condition": "When the noun identifies the stem bearing ears of grain (Gen 41:5, 41:22)."
+      },
+      {
+        "english": "shaft",
+        "condition": "When the singular identifies the central stem of the lampstand (Exo 25:31)."
+      },
+      {
+        "english": "branch",
+        "condition": "When the noun identifies one or more of the six stems extending from the sides of the lampstand (Exo 25:32, 25:33, 25:35, 25:36)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 41:5"
+      "Gen 41:5",
+      "Exo 25:31",
+      "Exo 25:32",
+      "Exo 25:33",
+      "Exo 25:35",
+      "Exo 25:36"
     ]
   },
   {
@@ -115323,6 +116155,10 @@
       {
         "english": "right",
         "condition": "When the passive participle describes whether an action is proper (Exo 8:26)."
+      },
+      {
+        "english": "ready",
+        "condition": "When the passive participle describes people prepared for an approaching event (Exo 19:11, 19:15)."
       }
     ],
     "reason": "",
@@ -115330,7 +116166,9 @@
       "Gen 41:32",
       "Gen 43:16",
       "Gen 43:25",
-      "Exo 8:26"
+      "Exo 8:26",
+      "Exo 19:11",
+      "Exo 19:15"
     ]
   },
   {
@@ -115693,11 +116531,24 @@
       {
         "english": "harshly",
         "condition": "When the feminine plural describes how someone speaks (Gen 42:7, 42:30)."
+      },
+      {
+        "english": "difficult",
+        "condition": "When the adjective describes a matter requiring judgment by a higher authority (Exo 18:26)."
+      },
+      {
+        "english": "stiff",
+        "condition": "When the adjective describes the neck of a people who refuse to obey (Exo 32:9, 33:3, 33:5). When the adjective describes the neck as an image of stubbornness (Exo 34:9)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 42:7"
+      "Gen 42:7",
+      "Exo 18:26",
+      "Exo 32:9",
+      "Exo 33:3",
+      "Exo 33:5",
+      "Exo 34:9"
     ]
   },
   {
@@ -115754,6 +116605,10 @@
       {
         "english": "83",
         "condition": "When the numeral combines with 80 to express 83 (Exo 7:7)."
+      },
+      {
+        "english": "3,000",
+        "condition": "When the numeral combines with אלף to express 3,000 (Exo 32:28)."
       }
     ],
     "reason": "",
@@ -115761,7 +116616,8 @@
       "Gen 42:17",
       "Gen 46:15",
       "Exo 6:18",
-      "Exo 7:7"
+      "Exo 7:7",
+      "Exo 32:28"
     ],
     "status": "draft"
   },
@@ -116147,10 +117003,28 @@
       "H2568"
     ],
     "default_english": "five",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "15th",
+        "condition": "When the numeral combines with עשר to identify the 15th day of a month (Exo 16:1)."
+      },
+      {
+        "english": "15",
+        "condition": "When the numeral combines with עשרה to express 15 (Exo 27:14-15)."
+      },
+      {
+        "english": "500",
+        "condition": "When the numeral combines with מאות to express 500 (Exo 30:23-24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 43:34"
+      "Gen 43:34",
+      "Exo 16:1",
+      "Exo 27:14",
+      "Exo 27:15",
+      "Exo 30:23",
+      "Exo 30:24"
     ]
   },
   {
@@ -116474,6 +117348,18 @@
       {
         "english": "14th",
         "condition": "When the numeral combines with ארבעה to identify the 14th day of a month (Exo 12:6, 12:18)."
+      },
+      {
+        "english": "15th",
+        "condition": "When the numeral combines with חמשה to identify the 15th day of a month (Exo 16:1)."
+      },
+      {
+        "english": "11",
+        "condition": "When the numeral combines with עשתי to express 11 (Exo 26:7-8)."
+      },
+      {
+        "english": "15",
+        "condition": "When the numeral combines with חמש to express 15 (Exo 27:14-15)."
       }
     ],
     "reason": "",
@@ -116482,7 +117368,12 @@
       "Gen 46:22",
       "Gen 47:28",
       "Exo 12:6",
-      "Exo 12:18"
+      "Exo 12:18",
+      "Exo 16:1",
+      "Exo 26:7",
+      "Exo 26:8",
+      "Exo 27:14",
+      "Exo 27:15"
     ]
   },
   {
@@ -116624,12 +117515,17 @@
       {
         "english": "be destroyed",
         "condition": "When the passive form with מִן describes a person disappearing from the earth through destruction (Exo 9:15)."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the causative form describes the destruction of a people (Exo 23:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 47:18",
-      "Exo 9:15"
+      "Exo 9:15",
+      "Exo 23:23"
     ]
   },
   {
@@ -116723,10 +117619,16 @@
       "H2470"
     ],
     "default_english": "be sick",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "plead with",
+        "condition": "When the intensive form takes someone's face as its object in a request for favor (Exo 32:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 48:1"
+      "Gen 48:1",
+      "Exo 32:11"
     ]
   },
   {
@@ -116765,10 +117667,16 @@
       "H8551"
     ],
     "default_english": "grasp",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "support",
+        "condition": "When the verb describes holding up another person's hands (Exo 17:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 48:17"
+      "Gen 48:17",
+      "Exo 17:12"
     ]
   },
   {
@@ -116960,10 +117868,16 @@
       "H7522"
     ],
     "default_english": "pleasure",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "acceptance",
+        "condition": "When the noun describes acceptance before the LORD in connection with holy gifts (Exo 28:38)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:6"
+      "Gen 49:6",
+      "Exo 28:38"
     ]
   },
   {
@@ -117105,13 +118019,18 @@
       {
         "english": "scepter",
         "condition": "When the noun is paired with a ruler's staff as a symbol of authority (Gen 49:10)."
+      },
+      {
+        "english": "rod",
+        "condition": "When the noun identifies an object used to strike someone (Exo 21:20)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 49:10",
       "Gen 49:16",
-      "Gen 49:28"
+      "Gen 49:28",
+      "Exo 21:20"
     ]
   },
   {
@@ -117277,10 +118196,18 @@
       "H3411"
     ],
     "default_english": "flank",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rear",
+        "condition": "When the noun identifies the western end of the tabernacle opposite its entrance (Exo 26:22-23, 26:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:13"
+      "Gen 49:13",
+      "Exo 26:22",
+      "Exo 26:23",
+      "Exo 26:27"
     ]
   },
   {
@@ -117399,10 +118326,16 @@
       "H0268"
     ],
     "default_english": "backward",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "back",
+        "condition": "When the noun identifies the rear of a structure (Exo 26:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:17"
+      "Gen 49:17",
+      "Exo 26:12"
     ]
   },
   {
@@ -117760,6 +118693,50 @@
       {
         "english": "by",
         "condition": "When עַל שֵׁם identifies the name by which people are called or the preposition indicates a position beside a spring (Gen 48:6, Gen 49:22). When the preposition indicates a position beside the sea (Exo 14:2, 14:9)."
+      },
+      {
+        "english": "beside",
+        "condition": "When the preposition describes people standing near a seated judge (Exo 18:13-14)."
+      },
+      {
+        "english": "before",
+        "condition": "When על פני describes the presence of God in the prohibition of other gods (Exo 20:3)."
+      },
+      {
+        "english": "in",
+        "condition": "When the preposition introduces the class of legal disputes to which a rule applies (Exo 22:9). When the preposition introduces a legal case in which a person testifies (Exo 23:2)."
+      },
+      {
+        "english": "on the basis of",
+        "condition": "When the preposition introduces the words that establish the terms of a covenant (Exo 24:8)."
+      },
+      {
+        "english": "in front of",
+        "condition": "When the preposition locates the veil in relation to the testimony behind it (Exo 27:21)."
+      },
+      {
+        "english": "correspond to",
+        "condition": "When the preposition after היה expresses correspondence between stones and the names of the sons of Israel (Exo 28:21)."
+      },
+      {
+        "english": "as much as",
+        "condition": "When משנה על introduces a comparison of amounts and English expresses the comparison as double the amount without a separate preposition (Exo 16:5)."
+      },
+      {
+        "english": "indirect object",
+        "condition": "When the preposition identifies the recipients of a blessing and English expresses them as an indirect object (Exo 32:29)."
+      },
+      {
+        "english": "because",
+        "condition": "When על אשר introduces the reason for punishment (Exo 32:35)."
+      },
+      {
+        "english": "off",
+        "condition": "When מעל with a personal suffix identifies the person from whom ornaments are removed (Exo 33:5)."
+      },
+      {
+        "english": "into",
+        "condition": "When the preposition identifies the land that someone is entering (Exo 34:12)."
       }
     ],
     "reason": "",
@@ -117782,7 +118759,19 @@
       "Exo 12:8",
       "Exo 12:9",
       "Exo 12:33",
-      "Exo 14:9"
+      "Exo 14:9",
+      "Exo 18:13",
+      "Exo 18:14",
+      "Exo 20:3",
+      "Exo 22:9",
+      "Exo 23:2",
+      "Exo 24:8",
+      "Exo 27:21",
+      "Exo 28:21",
+      "Exo 32:29",
+      "Exo 32:35",
+      "Exo 33:5",
+      "Exo 34:12"
     ]
   },
   {
@@ -117972,11 +118961,18 @@
       "H5676"
     ],
     "default_english": "other side",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "side",
+        "condition": "When the construct noun identifies the side in front of the lampstand (Exo 25:37). When אל עבר identifies the side toward which the edge of a garment faces (Exo 28:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 50:10",
-      "Gen 50:11"
+      "Gen 50:11",
+      "Exo 25:37",
+      "Exo 28:26"
     ]
   },
   {
@@ -118429,12 +119425,26 @@
       {
         "english": "burn up",
         "condition": "When the question concerns the complete consumption of something already burning (Exo 3:3)."
+      },
+      {
+        "english": "let graze",
+        "condition": "When the causative form describes an owner causing an animal to feed in a field or vineyard (Exo 22:5)."
+      },
+      {
+        "english": "graze",
+        "condition": "When the intensive form describes an animal feeding in another person's field (Exo 22:5)."
+      },
+      {
+        "english": "start",
+        "condition": "When the causative participle identifies the person who started a fire (Exo 22:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 3:2",
-      "Exo 3:3"
+      "Exo 3:3",
+      "Exo 22:5",
+      "Exo 22:6"
     ]
   },
   {
@@ -118518,10 +119528,16 @@
       "H2143"
     ],
     "default_english": "memorial",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "memory",
+        "condition": "When the noun identifies the remembrance of a people that is to be wiped away (Exo 17:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 3:15"
+      "Exo 3:15",
+      "Exo 17:14"
     ]
   },
   {
@@ -118532,13 +119548,19 @@
       "H2389"
     ],
     "default_english": "strong",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "loud",
+        "condition": "When the adjective describes the intensity of a sound (Exo 19:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 3:19",
       "Exo 6:1",
       "Exo 10:19",
-      "Exo 13:9"
+      "Exo 13:9",
+      "Exo 19:16"
     ],
     "status": "draft"
   },
@@ -118734,11 +119756,16 @@
       {
         "english": "keep from",
         "condition": "When the causative form with מן describes preventing people from doing their work (Exo 5:4)."
+      },
+      {
+        "english": "run wild",
+        "condition": "When the passive participle describes a people without restraint (Exo 32:25)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 5:4"
+      "Exo 5:4",
+      "Exo 32:25"
     ]
   },
   {
@@ -118791,11 +119818,17 @@
       {
         "english": "quota",
         "condition": "When the noun identifies the required quantity of bricks (Exo 5:8)."
+      },
+      {
+        "english": "proportions",
+        "condition": "When the noun specifies the relative quantities of ingredients in an aromatic mixture (Exo 30:32, 30:37)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 5:8"
+      "Exo 5:8",
+      "Exo 30:32",
+      "Exo 30:37"
     ]
   },
   {
@@ -119470,12 +120503,7 @@
       "H4306"
     ],
     "default_english": "rain",
-    "alternatives": [
-      {
-        "english": "rain down",
-        "condition": "When the causative form describes the LORD bringing hail down from the heavens (Exo 9:18)."
-      }
-    ],
+    "alternatives": [],
     "reason": "",
     "source_examples": [
       "Exo 9:33",
@@ -119740,11 +120768,22 @@
       {
         "english": "be too small",
         "condition": "When the verb with מן describes a household too small to consume an animal (Exo 12:4)."
+      },
+      {
+        "english": "gather little",
+        "condition": "When the causative participle describes a person collecting a small amount of food (Exo 16:17-18)."
+      },
+      {
+        "english": "give less",
+        "condition": "When the causative form describes reducing the amount of a required contribution (Exo 30:15)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 12:4"
+      "Exo 12:4",
+      "Exo 16:17",
+      "Exo 16:18",
+      "Exo 30:15"
     ]
   },
   {
@@ -120126,11 +121165,16 @@
       {
         "english": "wrapped",
         "condition": "When the passive participle describes kneading bowls enclosed in garments (Exo 12:34)."
+      },
+      {
+        "english": "oppose",
+        "condition": "When the verb describes hostility toward enemies in parallel with איב (Exo 23:22)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 12:34"
+      "Exo 12:34",
+      "Exo 23:22"
     ]
   },
   {
@@ -120932,5 +121976,4793 @@
     "source_examples": [
       "Exo 15:27"
     ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סִיר",
+    "transliteration": "sir",
+    "strong_numbers": [
+      "H5518"
+    ],
+    "default_english": "pot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:3",
+      "Exo 27:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּלֻנָּה",
+    "transliteration": "telunah",
+    "strong_numbers": [
+      "H8519"
+    ],
+    "default_english": "grumbling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂלָו",
+    "transliteration": "selav",
+    "strong_numbers": [
+      "H7958"
+    ],
+    "default_english": "quail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁכָבָה",
+    "transliteration": "shikhvah",
+    "strong_numbers": [
+      "H7902"
+    ],
+    "default_english": "layer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַסְפַּס",
+    "transliteration": "chaspas",
+    "strong_numbers": [
+      "H2636"
+    ],
+    "default_english": "flaky",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּפוֹר",
+    "transliteration": "kefor",
+    "strong_numbers": [
+      "H3713"
+    ],
+    "default_english": "frost",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֻּלְגֹּלֶת",
+    "transliteration": "gulgoleth",
+    "strong_numbers": [
+      "H1538"
+    ],
+    "default_english": "skull",
+    "alternatives": [
+      {
+        "english": "head",
+        "condition": "When the noun identifies an individual for calculating a food allowance (Exo 16:16)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָדַף",
+    "transliteration": "adaf",
+    "strong_numbers": [
+      "H5736"
+    ],
+    "default_english": "remain",
+    "alternatives": [
+      {
+        "english": "have a surplus",
+        "condition": "When the causative form describes having more than the required amount (Exo 16:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:18",
+      "Exo 16:23",
+      "Exo 26:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תּוֹלָע",
+    "transliteration": "tola",
+    "strong_numbers": [
+      "H8438"
+    ],
+    "default_english": "worm",
+    "alternatives": [
+      {
+        "english": "scarlet",
+        "condition": "When תולעת שני identifies a dyed material among textile contributions (Exo 25:4). When תולעת שני identifies material dyed scarlet (Exo 26:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:20",
+      "Exo 25:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמַם",
+    "transliteration": "chamam",
+    "strong_numbers": [
+      "H2552"
+    ],
+    "default_english": "grow hot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָסַס",
+    "transliteration": "masas",
+    "strong_numbers": [
+      "H4549"
+    ],
+    "default_english": "melt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁבָּתוֹן",
+    "transliteration": "shabbathon",
+    "strong_numbers": [
+      "H7677"
+    ],
+    "default_english": "day of rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִמָּה",
+    "transliteration": "rimmah",
+    "strong_numbers": [
+      "H7415"
+    ],
+    "default_english": "maggot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָן",
+    "transliteration": "man",
+    "strong_numbers": [
+      "H4478"
+    ],
+    "default_english": "manna",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּד",
+    "transliteration": "gad",
+    "strong_numbers": [
+      "H1407"
+    ],
+    "default_english": "coriander",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טַעַם",
+    "transliteration": "taam",
+    "strong_numbers": [
+      "H2940"
+    ],
+    "default_english": "taste",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְפִיחִת",
+    "transliteration": "tsappichith",
+    "strong_numbers": [
+      "H6838"
+    ],
+    "default_english": "wafer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִנְצֶנֶת",
+    "transliteration": "tsintseneth",
+    "strong_numbers": [
+      "H6803"
+    ],
+    "default_english": "jar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵדוּת",
+    "transliteration": "eduth",
+    "strong_numbers": [
+      "H5715"
+    ],
+    "default_english": "testimony",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 16:34",
+      "Exo 25:16",
+      "Exo 25:21",
+      "Exo 25:22",
+      "Exo 26:33"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָמָא",
+    "transliteration": "tsama",
+    "strong_numbers": [
+      "H6772"
+    ],
+    "default_english": "thirst",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צוּר",
+    "transliteration": "tsur",
+    "strong_numbers": [
+      "H6697"
+    ],
+    "default_english": "rock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֱמוּנָה",
+    "transliteration": "emunah",
+    "strong_numbers": [
+      "H0530"
+    ],
+    "default_english": "faithfulness",
+    "alternatives": [
+      {
+        "english": "steady",
+        "condition": "When the noun describes hands remaining in a fixed position (Exo 17:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָלַשׁ",
+    "transliteration": "chalash",
+    "strong_numbers": [
+      "H2522"
+    ],
+    "default_english": "be weak",
+    "alternatives": [
+      {
+        "english": "defeat",
+        "condition": "When the verb takes the opposing people as its direct object in battle (Exo 17:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּתַב",
+    "transliteration": "kathav",
+    "strong_numbers": [
+      "H3789"
+    ],
+    "default_english": "write",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:14",
+      "Exo 24:4",
+      "Exo 24:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵס",
+    "transliteration": "nes",
+    "strong_numbers": [
+      "H5251"
+    ],
+    "default_english": "banner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֵּס",
+    "transliteration": "kes",
+    "strong_numbers": [
+      "H3676"
+    ],
+    "default_english": "throne",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 17:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁלּוּחִים",
+    "transliteration": "shilluach",
+    "strong_numbers": [
+      "H7964"
+    ],
+    "default_english": "sending away",
+    "alternatives": [
+      {
+        "english": "she had been sent away",
+        "condition": "When the plural noun with a feminine singular suffix describes the earlier dismissal of Moses' wife (Exo 18:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּלָאָה",
+    "transliteration": "telaah",
+    "strong_numbers": [
+      "H8513"
+    ],
+    "default_english": "hardship",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָדָה",
+    "transliteration": "chadah",
+    "strong_numbers": [
+      "H2302"
+    ],
+    "default_english": "rejoice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָבֵל",
+    "transliteration": "navel",
+    "strong_numbers": [
+      "H5034"
+    ],
+    "default_english": "wither",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָהַר",
+    "transliteration": "zahar",
+    "strong_numbers": [
+      "H2094"
+    ],
+    "default_english": "warn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָזָה",
+    "transliteration": "chazah",
+    "strong_numbers": [
+      "H2372"
+    ],
+    "default_english": "see",
+    "alternatives": [
+      {
+        "english": "select",
+        "condition": "When the verb describes identifying qualified men from among the people for appointment (Exo 18:21)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:21",
+      "Exo 24:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲמִשִּׁים",
+    "transliteration": "chamishshim",
+    "strong_numbers": [
+      "H2572"
+    ],
+    "default_english": "50",
+    "alternatives": [
+      {
+        "english": "250",
+        "condition": "When the numeral combines with ומאתים to express 250 (Exo 30:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 18:21",
+      "Exo 26:5",
+      "Exo 30:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶשֶׁר",
+    "transliteration": "nesher",
+    "strong_numbers": [
+      "H5404"
+    ],
+    "default_english": "eagle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סְגֻלָּה",
+    "transliteration": "segullah",
+    "strong_numbers": [
+      "H5459"
+    ],
+    "default_english": "treasured possession",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָדוֹשׁ",
+    "transliteration": "qadosh",
+    "strong_numbers": [
+      "H6918"
+    ],
+    "default_english": "holy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָב",
+    "transliteration": "av",
+    "strong_numbers": [
+      "H5645"
+    ],
+    "default_english": "thick cloud",
+    "alternatives": [
+      {
+        "english": "thickness",
+        "condition": "When the construct form describes the density of a cloud (Exo 19:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּבַל",
+    "transliteration": "gaval",
+    "strong_numbers": [
+      "H1379"
+    ],
+    "default_english": "set a boundary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:12",
+      "Exo 19:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יוֹבֵל",
+    "transliteration": "yovel",
+    "strong_numbers": [
+      "H3104"
+    ],
+    "default_english": "ram's horn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּרָק",
+    "transliteration": "baraq",
+    "strong_numbers": [
+      "H1300"
+    ],
+    "default_english": "lightning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׁפָר",
+    "transliteration": "shofar",
+    "strong_numbers": [
+      "H7782"
+    ],
+    "default_english": "ram's horn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:16",
+      "Exo 19:19",
+      "Exo 20:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשַׁן",
+    "transliteration": "ashan",
+    "strong_numbers": [
+      "H6225"
+    ],
+    "default_english": "smoke",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָזֵק",
+    "transliteration": "chazaq",
+    "strong_numbers": [
+      "H2390"
+    ],
+    "default_english": "grow strong",
+    "alternatives": [
+      {
+        "english": "grow louder",
+        "condition": "When the sound of a horn increases in intensity (Exo 19:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 19:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּסֶל",
+    "transliteration": "pesel",
+    "strong_numbers": [
+      "H6459"
+    ],
+    "default_english": "carved image",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּמוּנָה",
+    "transliteration": "temunah",
+    "strong_numbers": [
+      "H8544"
+    ],
+    "default_english": "likeness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַנָּא",
+    "transliteration": "qanna",
+    "strong_numbers": [
+      "H7067"
+    ],
+    "default_english": "jealous",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִבֵּעַ",
+    "transliteration": "ribbea",
+    "strong_numbers": [
+      "H7256"
+    ],
+    "default_english": "fourth generation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשֵׁן",
+    "transliteration": "ashen",
+    "strong_numbers": [
+      "H6226"
+    ],
+    "default_english": "smoking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲרָפֶל",
+    "transliteration": "arafel",
+    "strong_numbers": [
+      "H6205"
+    ],
+    "default_english": "thick darkness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁלֶם",
+    "transliteration": "shelem",
+    "strong_numbers": [
+      "H8002"
+    ],
+    "default_english": "peace offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:24",
+      "Exo 24:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּזִית",
+    "transliteration": "gazit",
+    "strong_numbers": [
+      "H1496"
+    ],
+    "default_english": "cut stone",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נוּף",
+    "transliteration": "nuf",
+    "strong_numbers": [
+      "H5130"
+    ],
+    "default_english": "wave",
+    "alternatives": [
+      {
+        "english": "raise",
+        "condition": "When a person lifts a tool over a stone (Exo 20:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲלָה",
+    "transliteration": "maalah",
+    "strong_numbers": [
+      "H4609"
+    ],
+    "default_english": "step",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 20:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּף",
+    "transliteration": "gaf",
+    "strong_numbers": [
+      "H1610"
+    ],
+    "default_english": "body",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:3",
+      "Exo 21:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָצַע",
+    "transliteration": "ratsa",
+    "strong_numbers": [
+      "H7527"
+    ],
+    "default_english": "pierce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְצֵעַ",
+    "transliteration": "martsea",
+    "strong_numbers": [
+      "H4836"
+    ],
+    "default_english": "awl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָעַד",
+    "transliteration": "yaad",
+    "strong_numbers": [
+      "H3259"
+    ],
+    "default_english": "designate",
+    "alternatives": [
+      {
+        "english": "meet with",
+        "condition": "When the passive form describes a meeting between God and Moses at an appointed place (Exo 25:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:8",
+      "Exo 21:9",
+      "Exo 25:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּגַד",
+    "transliteration": "bagad",
+    "strong_numbers": [
+      "H0898"
+    ],
+    "default_english": "deal treacherously",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאֵר",
+    "transliteration": "sheer",
+    "strong_numbers": [
+      "H7607"
+    ],
+    "default_english": "flesh",
+    "alternatives": [
+      {
+        "english": "food",
+        "condition": "When the noun identifies material provision owed to a woman alongside her covering and marital rights (Exo 21:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֹנָה",
+    "transliteration": "onah",
+    "strong_numbers": [
+      "H5772"
+    ],
+    "default_english": "right to sexual relations",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָדָה",
+    "transliteration": "tsadah",
+    "strong_numbers": [
+      "H6658"
+    ],
+    "default_english": "lie in wait",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָנָה",
+    "transliteration": "anah",
+    "strong_numbers": [
+      "H0579"
+    ],
+    "default_english": "cause to happen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עׇרְמָה",
+    "transliteration": "ormah",
+    "strong_numbers": [
+      "H6195"
+    ],
+    "default_english": "cunning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶגְרֹף",
+    "transliteration": "egrof",
+    "strong_numbers": [
+      "H0106"
+    ],
+    "default_english": "fist",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁעֶנֶת",
+    "transliteration": "mishenet",
+    "strong_numbers": [
+      "H4938"
+    ],
+    "default_english": "staff",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁבֶת",
+    "transliteration": "shevet",
+    "strong_numbers": [
+      "H7674"
+    ],
+    "default_english": "inactivity",
+    "alternatives": [
+      {
+        "english": "lost time",
+        "condition": "When the noun identifies the period of incapacity for which an injured person receives compensation (Exo 21:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָגַח",
+    "transliteration": "nagach",
+    "strong_numbers": [
+      "H5055"
+    ],
+    "default_english": "gore",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:28",
+      "Exo 21:31",
+      "Exo 21:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַגָּח",
+    "transliteration": "naggach",
+    "strong_numbers": [
+      "H5056"
+    ],
+    "default_english": "prone to gore",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:29",
+      "Exo 21:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּדְיוֹן",
+    "transliteration": "pidyon",
+    "strong_numbers": [
+      "H6306"
+    ],
+    "default_english": "redemption price",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 21:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחְתֶּרֶת",
+    "transliteration": "machteret",
+    "strong_numbers": [
+      "H4290"
+    ],
+    "default_english": "breaking in",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּנָּב",
+    "transliteration": "gannav",
+    "strong_numbers": [
+      "H1590"
+    ],
+    "default_english": "thief",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:2",
+      "Exo 22:7",
+      "Exo 22:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּנֵבָה",
+    "transliteration": "genevah",
+    "strong_numbers": [
+      "H1591"
+    ],
+    "default_english": "theft",
+    "alternatives": [
+      {
+        "english": "stolen [animal]",
+        "condition": "When the noun identifies the stolen animal found alive in the thief's possession (Exo 22:4)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:3",
+      "Exo 22:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּדִישׁ",
+    "transliteration": "gadish",
+    "strong_numbers": [
+      "H1430"
+    ],
+    "default_english": "heap of sheaves",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָמָה",
+    "transliteration": "qamah",
+    "strong_numbers": [
+      "H7054"
+    ],
+    "default_english": "standing grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּעֵרָה",
+    "transliteration": "be'erah",
+    "strong_numbers": [
+      "H1200"
+    ],
+    "default_english": "fire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׂלְמָה",
+    "transliteration": "salmah",
+    "strong_numbers": [
+      "H8008"
+    ],
+    "default_english": "garment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:9",
+      "Exo 22:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲבֵדָה",
+    "transliteration": "avedah",
+    "strong_numbers": [
+      "H0009"
+    ],
+    "default_english": "lost [item]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָשַׁע",
+    "transliteration": "rasha",
+    "strong_numbers": [
+      "H7561"
+    ],
+    "default_english": "be wicked",
+    "alternatives": [
+      {
+        "english": "declare guilty",
+        "condition": "When the causative form describes a judicial decision against a party to a dispute (Exo 22:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרַשׂ",
+    "transliteration": "aras",
+    "strong_numbers": [
+      "H0781"
+    ],
+    "default_english": "betroth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָהַר",
+    "transliteration": "mahar",
+    "strong_numbers": [
+      "H4117"
+    ],
+    "default_english": "pay the bride price",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַם",
+    "transliteration": "charam",
+    "strong_numbers": [
+      "H2763"
+    ],
+    "default_english": "devote to destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָנָה",
+    "transliteration": "yanah",
+    "strong_numbers": [
+      "H3238"
+    ],
+    "default_english": "mistreat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶשֶׁךְ",
+    "transliteration": "neshekh",
+    "strong_numbers": [
+      "H5392"
+    ],
+    "default_english": "interest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָבַל",
+    "transliteration": "chaval",
+    "strong_numbers": [
+      "H2254"
+    ],
+    "default_english": "take as a pledge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַנּוּן",
+    "transliteration": "channun",
+    "strong_numbers": [
+      "H2587"
+    ],
+    "default_english": "gracious",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְלֵאָה",
+    "transliteration": "mele'ah",
+    "strong_numbers": [
+      "H4395"
+    ],
+    "default_english": "full produce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֶּמַע",
+    "transliteration": "dema",
+    "strong_numbers": [
+      "H1831"
+    ],
+    "default_english": "juice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמִינִי",
+    "transliteration": "shemini",
+    "strong_numbers": [
+      "H8066"
+    ],
+    "default_english": "eighth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 22:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשָּׂא",
+    "transliteration": "massa",
+    "strong_numbers": [
+      "H4853"
+    ],
+    "default_english": "load",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׁחַד",
+    "transliteration": "shochad",
+    "strong_numbers": [
+      "H7810"
+    ],
+    "default_english": "bribe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָוַר",
+    "transliteration": "avar",
+    "strong_numbers": [
+      "H5786"
+    ],
+    "default_english": "blind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָלַף",
+    "transliteration": "salaph",
+    "strong_numbers": [
+      "H5557"
+    ],
+    "default_english": "distort",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָפַשׁ",
+    "transliteration": "naphash",
+    "strong_numbers": [
+      "H5314"
+    ],
+    "default_english": "refresh oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּכּוּרִים",
+    "transliteration": "bikkur",
+    "strong_numbers": [
+      "H1061"
+    ],
+    "default_english": "firstfruits",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:16",
+      "Exo 23:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָסִיף",
+    "transliteration": "asiph",
+    "strong_numbers": [
+      "H0614"
+    ],
+    "default_english": "ingathering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָכוּר",
+    "transliteration": "zekhur",
+    "strong_numbers": [
+      "H2138"
+    ],
+    "default_english": "male",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמֵץ",
+    "transliteration": "chamets",
+    "strong_numbers": [
+      "H2557"
+    ],
+    "default_english": "leavened",
+    "alternatives": [
+      {
+        "english": "anything leavened",
+        "condition": "When the adjective stands alone for anything containing leaven (Exo 23:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָיַב",
+    "transliteration": "ayav",
+    "strong_numbers": [
+      "H0340"
+    ],
+    "default_english": "be an enemy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִרְעָה",
+    "transliteration": "tsirah",
+    "strong_numbers": [
+      "H6880"
+    ],
+    "default_english": "hornet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמָמָה",
+    "transliteration": "shemamah",
+    "strong_numbers": [
+      "H8077"
+    ],
+    "default_english": "wasteland",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָחַל",
+    "transliteration": "nachal",
+    "strong_numbers": [
+      "H5157"
+    ],
+    "default_english": "take possession of",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 23:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַגָּן",
+    "transliteration": "aggan",
+    "strong_numbers": [
+      "H0101"
+    ],
+    "default_english": "bowl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 24:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַפִּיר",
+    "transliteration": "sappir",
+    "strong_numbers": [
+      "H5601"
+    ],
+    "default_english": "sapphire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 24:10",
+      "Exo 28:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טֹהַר",
+    "transliteration": "tohar",
+    "strong_numbers": [
+      "H2892"
+    ],
+    "default_english": "purity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 24:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָצִיל",
+    "transliteration": "atsil",
+    "strong_numbers": [
+      "H0678"
+    ],
+    "default_english": "noble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 24:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לוּחַ",
+    "transliteration": "luach",
+    "strong_numbers": [
+      "H3871"
+    ],
+    "default_english": "tablet",
+    "alternatives": [
+      {
+        "english": "board",
+        "condition": "When wooden pieces form the sides of a hollow altar (Exo 27:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 24:12",
+      "Exo 27:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָדַב",
+    "transliteration": "nadav",
+    "strong_numbers": [
+      "H5068"
+    ],
+    "default_english": "give willingly",
+    "alternatives": [
+      {
+        "english": "move",
+        "condition": "When a person's heart is the subject and prompts a voluntary contribution (Exo 25:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּכֵלֶת",
+    "transliteration": "tekheleth",
+    "strong_numbers": [
+      "H8504"
+    ],
+    "default_english": "violet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:4",
+      "Exo 26:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְגָּמָן",
+    "transliteration": "argaman",
+    "strong_numbers": [
+      "H0713"
+    ],
+    "default_english": "purple",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:4",
+      "Exo 26:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָדֹם",
+    "transliteration": "adam",
+    "strong_numbers": [
+      "H0119"
+    ],
+    "default_english": "be red",
+    "alternatives": [
+      {
+        "english": "dyed red",
+        "condition": "When the passive participle describes treated ram skins (Exo 25:5). When the passive form describes prepared ram skins (Exo 26:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:5",
+      "Exo 26:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּחַשׁ",
+    "transliteration": "tachash",
+    "strong_numbers": [
+      "H8476"
+    ],
+    "default_english": "dolphin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:5",
+      "Exo 26:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁטָּה",
+    "transliteration": "shittah",
+    "strong_numbers": [
+      "H7848"
+    ],
+    "default_english": "acacia",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:5",
+      "Exo 25:10",
+      "Exo 25:13",
+      "Exo 25:23",
+      "Exo 25:28",
+      "Exo 26:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּשֶׂם",
+    "transliteration": "bosem",
+    "strong_numbers": [
+      "H1314"
+    ],
+    "default_english": "spice",
+    "alternatives": [
+      {
+        "english": "fragrant",
+        "condition": "When the noun qualifies cinnamon or reed as aromatic (Exo 30:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:6",
+      "Exo 30:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁחָה",
+    "transliteration": "mishchah",
+    "strong_numbers": [
+      "H4888"
+    ],
+    "default_english": "anointing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְטֹרֶת",
+    "transliteration": "qetoreth",
+    "strong_numbers": [
+      "H7004"
+    ],
+    "default_english": "incense",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַם",
+    "transliteration": "sam",
+    "strong_numbers": [
+      "H5561"
+    ],
+    "default_english": "fragrant spice",
+    "alternatives": [
+      {
+        "english": "fragrant",
+        "condition": "When the plural modifies incense in the expression קטרת הסמים (Exo 25:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵפוֹד",
+    "transliteration": "ephod",
+    "strong_numbers": [
+      "H0646"
+    ],
+    "default_english": "ephod",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:7",
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹשֶׁן",
+    "transliteration": "choshen",
+    "strong_numbers": [
+      "H2833"
+    ],
+    "default_english": "breastpiece",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:7",
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּבְנִית",
+    "transliteration": "tavnith",
+    "strong_numbers": [
+      "H8403"
+    ],
+    "default_english": "pattern",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:9",
+      "Exo 25:40"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁכָּן",
+    "transliteration": "mishkan",
+    "strong_numbers": [
+      "H4908"
+    ],
+    "default_english": "tabernacle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:9",
+      "Exo 26:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָפָה",
+    "transliteration": "tsaphah",
+    "strong_numbers": [
+      "H6823"
+    ],
+    "default_english": "overlay",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:11",
+      "Exo 25:13",
+      "Exo 25:24",
+      "Exo 25:28",
+      "Exo 26:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֵר",
+    "transliteration": "zer",
+    "strong_numbers": [
+      "H2213"
+    ],
+    "default_english": "molding",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:11",
+      "Exo 25:24",
+      "Exo 25:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּפֹּרֶת",
+    "transliteration": "kapporeth",
+    "strong_numbers": [
+      "H3727"
+    ],
+    "default_english": "atonement cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:17",
+      "Exo 25:18",
+      "Exo 25:19",
+      "Exo 25:20",
+      "Exo 25:21",
+      "Exo 25:22",
+      "Exo 26:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִקְשָׁה",
+    "transliteration": "miqshah",
+    "strong_numbers": [
+      "H4749"
+    ],
+    "default_english": "hammered work",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:18",
+      "Exo 25:31",
+      "Exo 25:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצָה",
+    "transliteration": "qatsah",
+    "strong_numbers": [
+      "H7098"
+    ],
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:18",
+      "Exo 25:19",
+      "Exo 27:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָכַךְ",
+    "transliteration": "sakhakh",
+    "strong_numbers": [
+      "H5526"
+    ],
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֻׁלְחָן",
+    "transliteration": "shulchan",
+    "strong_numbers": [
+      "H7979"
+    ],
+    "default_english": "table",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:23",
+      "Exo 25:27",
+      "Exo 25:28",
+      "Exo 25:30",
+      "Exo 26:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִסְגֶּרֶת",
+    "transliteration": "misgereth",
+    "strong_numbers": [
+      "H4526"
+    ],
+    "default_english": "rim",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:25",
+      "Exo 25:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טֹפַח",
+    "transliteration": "tophach",
+    "strong_numbers": [
+      "H2948"
+    ],
+    "default_english": "handbreadth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֵּאָה",
+    "transliteration": "peah",
+    "strong_numbers": [
+      "H6285"
+    ],
+    "default_english": "corner",
+    "alternatives": [
+      {
+        "english": "side",
+        "condition": "When the noun identifies a side of the tabernacle or courtyard by its direction or length (Exo 26:18, 26:20, 27:9, 27:11, 27:12, 27:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:26",
+      "Exo 26:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְעָרָה",
+    "transliteration": "qearah",
+    "strong_numbers": [
+      "H7086"
+    ],
+    "default_english": "dish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַשְׂוָה",
+    "transliteration": "qasah",
+    "strong_numbers": [
+      "H7184"
+    ],
+    "default_english": "jug",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְנַקִּיָּה",
+    "transliteration": "menaqqith",
+    "strong_numbers": [
+      "H4518"
+    ],
+    "default_english": "bowl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּמִיד",
+    "transliteration": "tamid",
+    "strong_numbers": [
+      "H8548"
+    ],
+    "default_english": "continually",
+    "alternatives": [
+      {
+        "english": "continual",
+        "condition": "When the word qualifies a burnt offering or incense offered regularly throughout the generations (Exo 29:42, 30:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:30",
+      "Exo 27:20",
+      "Exo 29:42",
+      "Exo 30:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְנוֹרָה",
+    "transliteration": "menorah",
+    "strong_numbers": [
+      "H4501"
+    ],
+    "default_english": "lampstand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:31",
+      "Exo 25:32",
+      "Exo 25:33",
+      "Exo 25:34",
+      "Exo 25:35",
+      "Exo 26:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּפְתּוֹר",
+    "transliteration": "kaphtor",
+    "strong_numbers": [
+      "H3730"
+    ],
+    "default_english": "bulb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:31",
+      "Exo 25:33",
+      "Exo 25:34",
+      "Exo 25:35",
+      "Exo 25:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּרַח",
+    "transliteration": "perach",
+    "strong_numbers": [
+      "H6525"
+    ],
+    "default_english": "blossom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:31",
+      "Exo 25:33",
+      "Exo 25:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁקַד",
+    "transliteration": "shaqad",
+    "strong_numbers": [
+      "H8246"
+    ],
+    "default_english": "be shaped like almond blossoms",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:33",
+      "Exo 25:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵר",
+    "transliteration": "ner",
+    "strong_numbers": [
+      "H5216"
+    ],
+    "default_english": "lamp",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:37",
+      "Exo 27:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֶלְקָחַיִם",
+    "transliteration": "melqach",
+    "strong_numbers": [
+      "H4457"
+    ],
+    "default_english": "tongs",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:38"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחְתָּה",
+    "transliteration": "machtah",
+    "strong_numbers": [
+      "H4289"
+    ],
+    "default_english": "fire pan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 25:38",
+      "Exo 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְרִיעָה",
+    "transliteration": "yeriah",
+    "strong_numbers": [
+      "H3407"
+    ],
+    "default_english": "curtain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁזַר",
+    "transliteration": "shazar",
+    "strong_numbers": [
+      "H7806"
+    ],
+    "default_english": "twist",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמֹנֶה",
+    "transliteration": "shemoneh",
+    "strong_numbers": [
+      "H8083"
+    ],
+    "default_english": "eight",
+    "alternatives": [
+      {
+        "english": "28",
+        "condition": "When the numeral combines with עשרים to express 28 (Exo 26:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:2",
+      "Exo 26:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִדָּה",
+    "transliteration": "middah",
+    "strong_numbers": [
+      "H4060"
+    ],
+    "default_english": "measure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לוּלַי",
+    "transliteration": "lulaah",
+    "strong_numbers": [
+      "H3924"
+    ],
+    "default_english": "loop",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹבֶרֶת",
+    "transliteration": "choveret",
+    "strong_numbers": [
+      "H2279"
+    ],
+    "default_english": "joined set",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִיצוֹן",
+    "transliteration": "qitson",
+    "strong_numbers": [
+      "H7020"
+    ],
+    "default_english": "outermost",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחְבֶּרֶת",
+    "transliteration": "machberet",
+    "strong_numbers": [
+      "H4225"
+    ],
+    "default_english": "joined set",
+    "alternatives": [
+      {
+        "english": "joint",
+        "condition": "When the noun identifies the point where parts of the ephod are joined (Exo 28:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:4",
+      "Exo 28:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָבַל",
+    "transliteration": "qaval",
+    "strong_numbers": [
+      "H6901"
+    ],
+    "default_english": "receive",
+    "alternatives": [
+      {
+        "english": "be opposite",
+        "condition": "When the causative participle describes corresponding loops facing one another (Exo 26:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶרֶס",
+    "transliteration": "qeres",
+    "strong_numbers": [
+      "H7165"
+    ],
+    "default_english": "clasp",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַשְׁתֵּי",
+    "transliteration": "ashtei",
+    "strong_numbers": [
+      "H6249"
+    ],
+    "default_english": "11",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּפַל",
+    "transliteration": "kaphal",
+    "strong_numbers": [
+      "H3717"
+    ],
+    "default_english": "fold double",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֶרַח",
+    "transliteration": "serach",
+    "strong_numbers": [
+      "H5629"
+    ],
+    "default_english": "overhang",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָרַח",
+    "transliteration": "sarach",
+    "strong_numbers": [
+      "H5628"
+    ],
+    "default_english": "hang over",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶרֶשׁ",
+    "transliteration": "qeresh",
+    "strong_numbers": [
+      "H7175"
+    ],
+    "default_english": "frame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלַב",
+    "transliteration": "shalav",
+    "strong_numbers": [
+      "H7947"
+    ],
+    "default_english": "fit together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֵּימָן",
+    "transliteration": "teman",
+    "strong_numbers": [
+      "H8486"
+    ],
+    "default_english": "south",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶדֶן",
+    "transliteration": "eden",
+    "strong_numbers": [
+      "H0134"
+    ],
+    "default_english": "base",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְקֻצְעָה",
+    "transliteration": "miqtsoa",
+    "strong_numbers": [
+      "H4742"
+    ],
+    "default_english": "corner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטָּה",
+    "transliteration": "mattah",
+    "strong_numbers": [
+      "H4295"
+    ],
+    "default_english": "below",
+    "alternatives": [
+      {
+        "english": "at the bottom",
+        "condition": "When the directional expression identifies the bottom of a frame (Exo 26:24)."
+      },
+      {
+        "english": "lower",
+        "condition": "When the directional expression identifies the lower part of a shoulder piece (Exo 28:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:24",
+      "Exo 27:5",
+      "Exo 28:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּרִיחַ",
+    "transliteration": "beriach",
+    "strong_numbers": [
+      "H1280"
+    ],
+    "default_english": "bar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תִּיכוֹן",
+    "transliteration": "tikhon",
+    "strong_numbers": [
+      "H8484"
+    ],
+    "default_english": "middle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרֹכֶת",
+    "transliteration": "parokhet",
+    "strong_numbers": [
+      "H6532"
+    ],
+    "default_english": "veil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "וָו",
+    "transliteration": "vav",
+    "strong_numbers": [
+      "H2053"
+    ],
+    "default_english": "hook",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָסָךְ",
+    "transliteration": "masakh",
+    "strong_numbers": [
+      "H4539"
+    ],
+    "default_english": "screen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקַם",
+    "transliteration": "raqam",
+    "strong_numbers": [
+      "H7551"
+    ],
+    "default_english": "embroider",
+    "alternatives": [
+      {
+        "english": "embroiderer",
+        "condition": "When the active participle names the person who does the embroidery (Exo 26:36)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 26:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָבַע",
+    "transliteration": "rava",
+    "strong_numbers": [
+      "H7251"
+    ],
+    "default_english": "be square",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּנָּה",
+    "transliteration": "pinnah",
+    "strong_numbers": [
+      "H6438"
+    ],
+    "default_english": "corner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּשֵׁן",
+    "transliteration": "dashen",
+    "strong_numbers": [
+      "H1878"
+    ],
+    "default_english": "be fat",
+    "alternatives": [
+      {
+        "english": "remove ashes",
+        "condition": "When the intensive form describes clearing ashes from the altar (Exo 27:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָע",
+    "transliteration": "ya",
+    "strong_numbers": [
+      "H3257"
+    ],
+    "default_english": "shovel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִזְרָק",
+    "transliteration": "mizraq",
+    "strong_numbers": [
+      "H4219"
+    ],
+    "default_english": "bowl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִזְלָגָה",
+    "transliteration": "mizlag",
+    "strong_numbers": [
+      "H4207"
+    ],
+    "default_english": "fork",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְבָּר",
+    "transliteration": "mikhbar",
+    "strong_numbers": [
+      "H4345"
+    ],
+    "default_english": "grating",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶשֶׁת",
+    "transliteration": "reshet",
+    "strong_numbers": [
+      "H7568"
+    ],
+    "default_english": "net",
+    "alternatives": [
+      {
+        "english": "mesh",
+        "condition": "When the noun describes the bronze network of the altar grating (Exo 27:4-5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּרְכֹּב",
+    "transliteration": "karkov",
+    "strong_numbers": [
+      "H3749"
+    ],
+    "default_english": "ledge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָבַב",
+    "transliteration": "navav",
+    "strong_numbers": [
+      "H5014"
+    ],
+    "default_english": "be hollow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶלַע",
+    "transliteration": "qela",
+    "strong_numbers": [
+      "H7050"
+    ],
+    "default_english": "hanging",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָשׁוּק",
+    "transliteration": "chashuq",
+    "strong_numbers": [
+      "H2838"
+    ],
+    "default_english": "band",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִזְרָח",
+    "transliteration": "mizrach",
+    "strong_numbers": [
+      "H4217"
+    ],
+    "default_english": "east",
+    "alternatives": [
+      {
+        "english": "sunrise",
+        "condition": "When the directional form follows קדמה and specifies the direction of sunrise (Exo 27:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּתֵף",
+    "transliteration": "katef",
+    "strong_numbers": [
+      "H3802"
+    ],
+    "default_english": "shoulder",
+    "alternatives": [
+      {
+        "english": "side",
+        "condition": "When the noun identifies a section beside the courtyard gate (Exo 27:14-15)."
+      },
+      {
+        "english": "shoulder piece",
+        "condition": "When the noun identifies part of the ephod (Exo 28:7, 28:12, 28:25, 28:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:14",
+      "Exo 28:7",
+      "Exo 28:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָתֵד",
+    "transliteration": "yated",
+    "strong_numbers": [
+      "H3489"
+    ],
+    "default_english": "tent peg",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זַךְ",
+    "transliteration": "zakh",
+    "strong_numbers": [
+      "H2134"
+    ],
+    "default_english": "pure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּתִית",
+    "transliteration": "katit",
+    "strong_numbers": [
+      "H3795"
+    ],
+    "default_english": "beaten",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 27:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּהַן",
+    "transliteration": "kahan",
+    "strong_numbers": [
+      "H3547"
+    ],
+    "default_english": "serve as priest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תִּפְאָרָה",
+    "transliteration": "tifarah",
+    "strong_numbers": [
+      "H8597"
+    ],
+    "default_english": "beauty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חׇכְמָה",
+    "transliteration": "chokhmah",
+    "strong_numbers": [
+      "H2451"
+    ],
+    "default_english": "wisdom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְעִיל",
+    "transliteration": "meil",
+    "strong_numbers": [
+      "H4598"
+    ],
+    "default_english": "robe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּשְׁבֵּץ",
+    "transliteration": "tashbets",
+    "strong_numbers": [
+      "H8665"
+    ],
+    "default_english": "checkered",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִצְנֶפֶת",
+    "transliteration": "mitsnefet",
+    "strong_numbers": [
+      "H4701"
+    ],
+    "default_english": "turban",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַבְנֵט",
+    "transliteration": "avnet",
+    "strong_numbers": [
+      "H0073"
+    ],
+    "default_english": "sash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵשֶׁב",
+    "transliteration": "cheshev",
+    "strong_numbers": [
+      "H2805"
+    ],
+    "default_english": "woven band",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲפֻדָּה",
+    "transliteration": "afuddah",
+    "strong_numbers": [
+      "H0642"
+    ],
+    "default_english": "ephod",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרָשׁ",
+    "transliteration": "charash",
+    "strong_numbers": [
+      "H2796"
+    ],
+    "default_english": "craftsman",
+    "alternatives": [
+      {
+        "english": "engraver",
+        "condition": "When the craftsman cuts names into stones like the engravings of a seal (Exo 28:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּתּוּחַ",
+    "transliteration": "pittuach",
+    "strong_numbers": [
+      "H6603"
+    ],
+    "default_english": "engraving",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁבְּצוֹת",
+    "transliteration": "mishbetsah",
+    "strong_numbers": [
+      "H4865"
+    ],
+    "default_english": "filigree setting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁרְשְׁרָה",
+    "transliteration": "sharsherah",
+    "strong_numbers": [
+      "H8333"
+    ],
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִגְבָּלֹת",
+    "transliteration": "migbalah",
+    "strong_numbers": [
+      "H4020"
+    ],
+    "default_english": "twisted cord",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲבֹת",
+    "transliteration": "avot",
+    "strong_numbers": [
+      "H5688"
+    ],
+    "default_english": "cord",
+    "alternatives": [
+      {
+        "english": "cordage",
+        "condition": "When מעשה עבת describes the construction of gold chains (Exo 28:14, 28:22)."
+      },
+      {
+        "english": "twisted cords",
+        "condition": "When the plural identifies the cords forming the chains (Exo 28:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:14",
+      "Exo 28:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֶרֶת",
+    "transliteration": "zeret",
+    "strong_numbers": [
+      "H2239"
+    ],
+    "default_english": "span",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִלֻּאָה",
+    "transliteration": "milluah",
+    "strong_numbers": [
+      "H4396"
+    ],
+    "default_english": "setting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טוּר",
+    "transliteration": "tur",
+    "strong_numbers": [
+      "H2905"
+    ],
+    "default_english": "row",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹדֶם",
+    "transliteration": "odem",
+    "strong_numbers": [
+      "H0124"
+    ],
+    "default_english": "ruby",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּטְדָה",
+    "transliteration": "pitdah",
+    "strong_numbers": [
+      "H6357"
+    ],
+    "default_english": "topaz",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּרֶקֶת",
+    "transliteration": "bareqet",
+    "strong_numbers": [
+      "H1304"
+    ],
+    "default_english": "beryl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹפֶךְ",
+    "transliteration": "nofekh",
+    "strong_numbers": [
+      "H5306"
+    ],
+    "default_english": "turquoise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַהֲלֹם",
+    "transliteration": "yahalom",
+    "strong_numbers": [
+      "H3095"
+    ],
+    "default_english": "emerald",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֶשֶׁם",
+    "transliteration": "leshem",
+    "strong_numbers": [
+      "H3958"
+    ],
+    "default_english": "jacinth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁבוֹ",
+    "transliteration": "shevo",
+    "strong_numbers": [
+      "H7618"
+    ],
+    "default_english": "agate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַחְלָמָה",
+    "transliteration": "achlamah",
+    "strong_numbers": [
+      "H0306"
+    ],
+    "default_english": "amethyst",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּרְשִׁישׁ",
+    "transliteration": "tarshish",
+    "strong_numbers": [
+      "H8658"
+    ],
+    "default_english": "chrysolite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָשְׁפֶה",
+    "transliteration": "yashfeh",
+    "strong_numbers": [
+      "H3471"
+    ],
+    "default_english": "jasper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁבַץ",
+    "transliteration": "shavats",
+    "strong_numbers": [
+      "H7660"
+    ],
+    "default_english": "set",
+    "alternatives": [
+      {
+        "english": "weave",
+        "condition": "When the object is a linen tunic with a checkered pattern (Exo 28:39)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:20",
+      "Exo 28:39"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁרְשָׁה",
+    "transliteration": "sharshah",
+    "strong_numbers": [
+      "H8331"
+    ],
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּבְלֻת",
+    "transliteration": "gavlut",
+    "strong_numbers": [
+      "H1383"
+    ],
+    "default_english": "twisted",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָכַס",
+    "transliteration": "rakhas",
+    "strong_numbers": [
+      "H7405"
+    ],
+    "default_english": "bind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָחַח",
+    "transliteration": "zachach",
+    "strong_numbers": [
+      "H2118"
+    ],
+    "default_english": "come loose",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּלִיל",
+    "transliteration": "kalil",
+    "strong_numbers": [
+      "H3632"
+    ],
+    "default_english": "entirely",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרַג",
+    "transliteration": "arag",
+    "strong_numbers": [
+      "H0707"
+    ],
+    "default_english": "weave",
+    "alternatives": [
+      {
+        "english": "weaver",
+        "condition": "When the active participle names the person who weaves the border (Exo 28:32)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּחְרָא",
+    "transliteration": "tachra",
+    "strong_numbers": [
+      "H8473"
+    ],
+    "default_english": "collar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוּל",
+    "transliteration": "shul",
+    "strong_numbers": [
+      "H7757"
+    ],
+    "default_english": "hem",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִמּוֹן",
+    "transliteration": "rimmon",
+    "strong_numbers": [
+      "H7416"
+    ],
+    "default_english": "pomegranate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּעֲמֹן",
+    "transliteration": "paamon",
+    "strong_numbers": [
+      "H6472"
+    ],
+    "default_english": "bell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִיץ",
+    "transliteration": "tsits",
+    "strong_numbers": [
+      "H6731"
+    ],
+    "default_english": "blossom",
+    "alternatives": [
+      {
+        "english": "plate",
+        "condition": "When the noun identifies the engraved gold ornament attached to the priest's turban (Exo 28:36)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵצַח",
+    "transliteration": "metsach",
+    "strong_numbers": [
+      "H4696"
+    ],
+    "default_english": "forehead",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:38"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִגְבָּעוֹת",
+    "transliteration": "migbaah",
+    "strong_numbers": [
+      "H4021"
+    ],
+    "default_english": "headdress",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:40"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְנָס",
+    "transliteration": "mikhnasayim",
+    "strong_numbers": [
+      "H4370"
+    ],
+    "default_english": "undergarments",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 28:42"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַלָּה",
+    "transliteration": "challah",
+    "strong_numbers": [
+      "H2471"
+    ],
+    "default_english": "cake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:2",
+      "Exo 29:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקִיק",
+    "transliteration": "raqiq",
+    "strong_numbers": [
+      "H7550"
+    ],
+    "default_english": "wafer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:2",
+      "Exo 29:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָפַד",
+    "transliteration": "aphad",
+    "strong_numbers": [
+      "H0640"
+    ],
+    "default_english": "fasten",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָסָה",
+    "transliteration": "nezer",
+    "strong_numbers": [
+      "H5145"
+    ],
+    "default_english": "crown",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּהֻנָּה",
+    "transliteration": "kehunnah",
+    "strong_numbers": [
+      "H3550"
+    ],
+    "default_english": "priesthood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְסוֹד",
+    "transliteration": "yesod",
+    "strong_numbers": [
+      "H3247"
+    ],
+    "default_english": "foundation",
+    "alternatives": [
+      {
+        "english": "base",
+        "condition": "When the noun identifies the bottom of the altar where blood is poured out (Exo 29:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יֹתֶרֶת",
+    "transliteration": "yoteret",
+    "strong_numbers": [
+      "H3508"
+    ],
+    "default_english": "lobe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:13",
+      "Exo 29:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּבֵד",
+    "transliteration": "kaved",
+    "strong_numbers": [
+      "H3516"
+    ],
+    "default_english": "liver",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:13",
+      "Exo 29:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּלְיָה",
+    "transliteration": "kilyah",
+    "strong_numbers": [
+      "H3629"
+    ],
+    "default_english": "kidney",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:13",
+      "Exo 29:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָטַר",
+    "transliteration": "qatar",
+    "strong_numbers": [
+      "H6999"
+    ],
+    "default_english": "make go up in smoke",
+    "alternatives": [
+      {
+        "english": "burn",
+        "condition": "When the causative form describes burning incense on the incense altar (Exo 30:7-8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:13",
+      "Exo 29:18",
+      "Exo 29:25",
+      "Exo 30:7",
+      "Exo 30:8",
+      "Exo 30:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֶּרֶשׁ",
+    "transliteration": "peresh",
+    "strong_numbers": [
+      "H6569"
+    ],
+    "default_english": "dung",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָתַח",
+    "transliteration": "natach",
+    "strong_numbers": [
+      "H5408"
+    ],
+    "default_english": "cut into pieces",
+    "alternatives": [
+      {
+        "english": "cut",
+        "condition": "When the following noun explicitly identifies the pieces into which the animal is cut (Exo 29:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵתַח",
+    "transliteration": "netach",
+    "strong_numbers": [
+      "H5409"
+    ],
+    "default_english": "piece",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אִשֶּׁה",
+    "transliteration": "ishsheh",
+    "strong_numbers": [
+      "H0801"
+    ],
+    "default_english": "fire offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:18",
+      "Exo 29:25",
+      "Exo 29:41",
+      "Exo 30:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּנוּךְ",
+    "transliteration": "tenukh",
+    "strong_numbers": [
+      "H8571"
+    ],
+    "default_english": "lobe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְמָנִי",
+    "transliteration": "yemani",
+    "strong_numbers": [
+      "H3233"
+    ],
+    "default_english": "right",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֹּהֶן",
+    "transliteration": "bohen",
+    "strong_numbers": [
+      "H0931"
+    ],
+    "default_english": "thumb",
+    "alternatives": [
+      {
+        "english": "big toe",
+        "condition": "When the noun is joined to רגל and identifies the largest toe of the foot (Exo 29:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָזָה",
+    "transliteration": "nazah",
+    "strong_numbers": [
+      "H5137"
+    ],
+    "default_english": "sprinkle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלְיָה",
+    "transliteration": "alyah",
+    "strong_numbers": [
+      "H0451"
+    ],
+    "default_english": "fat tail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוֹק",
+    "transliteration": "shoq",
+    "strong_numbers": [
+      "H7785"
+    ],
+    "default_english": "thigh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:22",
+      "Exo 29:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִלֻּא",
+    "transliteration": "milluim",
+    "strong_numbers": [
+      "H4394"
+    ],
+    "default_english": "installation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:22",
+      "Exo 29:26",
+      "Exo 29:27",
+      "Exo 29:31",
+      "Exo 29:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּנוּפָה",
+    "transliteration": "tenuphah",
+    "strong_numbers": [
+      "H8573"
+    ],
+    "default_english": "wave offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:24",
+      "Exo 29:26",
+      "Exo 29:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָזֶה",
+    "transliteration": "chazeh",
+    "strong_numbers": [
+      "H2373"
+    ],
+    "default_english": "breast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:26",
+      "Exo 29:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָנָה",
+    "transliteration": "manah",
+    "strong_numbers": [
+      "H4490"
+    ],
+    "default_english": "portion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּכָה",
+    "transliteration": "kakhah",
+    "strong_numbers": [
+      "H3602"
+    ],
+    "default_english": "thus",
+    "alternatives": [
+      {
+        "english": "this",
+        "condition": "When the adverb with עשה refers to the procedure just prescribed (Exo 29:35)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִשָּׂרוֹן",
+    "transliteration": "issaron",
+    "strong_numbers": [
+      "H6241"
+    ],
+    "default_english": "tenth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶבַע",
+    "transliteration": "reva",
+    "strong_numbers": [
+      "H7253"
+    ],
+    "default_english": "fourth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "הִין",
+    "transliteration": "hin",
+    "strong_numbers": [
+      "H1969"
+    ],
+    "default_english": "hin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 29:40",
+      "Exo 30:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִקְטָר",
+    "transliteration": "miqtar",
+    "strong_numbers": [
+      "H4729"
+    ],
+    "default_english": "burning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּג",
+    "transliteration": "gag",
+    "strong_numbers": [
+      "H1406"
+    ],
+    "default_english": "roof",
+    "alternatives": [
+      {
+        "english": "top",
+        "condition": "When the noun identifies the upper surface of an altar (Exo 30:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִיר",
+    "transliteration": "qir",
+    "strong_numbers": [
+      "H7023"
+    ],
+    "default_english": "wall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחֲצִית",
+    "transliteration": "machatsit",
+    "strong_numbers": [
+      "H4276"
+    ],
+    "default_english": "half",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:13",
+      "Exo 30:15",
+      "Exo 30:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּרָה",
+    "transliteration": "gerah",
+    "strong_numbers": [
+      "H1626"
+    ],
+    "default_english": "gerah",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּיֹּר",
+    "transliteration": "kiyyor",
+    "strong_numbers": [
+      "H3595"
+    ],
+    "default_english": "basin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:18",
+      "Exo 30:28",
+      "Exo 31:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֵּן",
+    "transliteration": "ken",
+    "strong_numbers": [
+      "H3653"
+    ],
+    "default_english": "base",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:18",
+      "Exo 30:28",
+      "Exo 31:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹר",
+    "transliteration": "mor",
+    "strong_numbers": [
+      "H4753"
+    ],
+    "default_english": "myrrh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דְּרוֹר",
+    "transliteration": "deror",
+    "strong_numbers": [
+      "H1865"
+    ],
+    "default_english": "liberty",
+    "alternatives": [
+      {
+        "english": "flowing",
+        "condition": "When the noun qualifies myrrh that flows freely (Exo 30:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִנָּמוֹן",
+    "transliteration": "qinnamon",
+    "strong_numbers": [
+      "H7076"
+    ],
+    "default_english": "cinnamon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִדָּה",
+    "transliteration": "qiddah",
+    "strong_numbers": [
+      "H6916"
+    ],
+    "default_english": "cassia",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹקֵחַ",
+    "transliteration": "roqach",
+    "strong_numbers": [
+      "H7545"
+    ],
+    "default_english": "perfume",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִרְקַחַת",
+    "transliteration": "mirqachat",
+    "strong_numbers": [
+      "H4842"
+    ],
+    "default_english": "blend",
+    "alternatives": [
+      {
+        "english": "blended",
+        "condition": "When the noun qualifies a perfume prepared by a perfumer (Exo 30:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקַח",
+    "transliteration": "raqach",
+    "strong_numbers": [
+      "H7543"
+    ],
+    "default_english": "blend",
+    "alternatives": [
+      {
+        "english": "perfumer",
+        "condition": "When the active participle identifies the person who prepares aromatic mixtures (Exo 30:25, 30:35)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:33",
+      "Exo 30:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָסַךְ",
+    "transliteration": "sukh",
+    "strong_numbers": [
+      "H3251"
+    ],
+    "default_english": "anoint",
+    "alternatives": [
+      {
+        "english": "be poured",
+        "condition": "When the passive form describes applying oil to human flesh (Exo 30:32)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:32"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָטָף",
+    "transliteration": "nataf",
+    "strong_numbers": [
+      "H5198"
+    ],
+    "default_english": "stacte",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁחֵלֶת",
+    "transliteration": "shechelet",
+    "strong_numbers": [
+      "H7827"
+    ],
+    "default_english": "onycha",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶלְבְּנָה",
+    "transliteration": "chelbenah",
+    "strong_numbers": [
+      "H2464"
+    ],
+    "default_english": "galbanum",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "לְבֹנָה",
+    "transliteration": "levonah",
+    "strong_numbers": [
+      "H3828"
+    ],
+    "default_english": "frankincense",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָלַח",
+    "transliteration": "malach",
+    "strong_numbers": [
+      "H4414"
+    ],
+    "default_english": "salt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחַק",
+    "transliteration": "shachaq",
+    "strong_numbers": [
+      "H7833"
+    ],
+    "default_english": "grind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:36"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּקַק",
+    "transliteration": "daqaq",
+    "strong_numbers": [
+      "H1854"
+    ],
+    "default_english": "crush fine",
+    "alternatives": [
+      {
+        "english": "very fine",
+        "condition": "When the causative infinitive absolute modifies the grinding of incense (Exo 30:36)."
+      },
+      {
+        "english": "fine",
+        "condition": "When the Qal perfect describes the resulting state of material after grinding (Exo 32:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 30:36",
+      "Exo 32:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲרֹשֶׁת",
+    "transliteration": "charosheth",
+    "strong_numbers": [
+      "H2799"
+    ],
+    "default_english": "carving",
+    "alternatives": [
+      {
+        "english": "cutting",
+        "condition": "When the material being worked is stone for settings (Exo 31:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 31:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂרָד",
+    "transliteration": "serad",
+    "strong_numbers": [
+      "H8278"
+    ],
+    "default_english": "woven material",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 31:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָהַל",
+    "transliteration": "qahal",
+    "strong_numbers": [
+      "H6950"
+    ],
+    "default_english": "assemble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צוּר",
+    "transliteration": "tsur",
+    "strong_numbers": [
+      "H6696"
+    ],
+    "default_english": "shape",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶרֶט",
+    "transliteration": "cheret",
+    "strong_numbers": [
+      "H2747"
+    ],
+    "default_english": "engraving tool",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵגֶל",
+    "transliteration": "egel",
+    "strong_numbers": [
+      "H5695"
+    ],
+    "default_english": "calf",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:4",
+      "Exo 32:8",
+      "Exo 32:19",
+      "Exo 32:20",
+      "Exo 32:24",
+      "Exo 32:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַסֵּכָה",
+    "transliteration": "massekhah",
+    "strong_numbers": [
+      "H4541"
+    ],
+    "default_english": "cast metal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:4",
+      "Exo 32:8",
+      "Exo 34:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַהֵר",
+    "transliteration": "maher",
+    "strong_numbers": [
+      "H4118"
+    ],
+    "default_english": "quickly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:8"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְתָּב",
+    "transliteration": "mikhtav",
+    "strong_numbers": [
+      "H4385"
+    ],
+    "default_english": "writing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַת",
+    "transliteration": "charath",
+    "strong_numbers": [
+      "H2801"
+    ],
+    "default_english": "engrave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֵעַ",
+    "transliteration": "rua",
+    "strong_numbers": [
+      "H7452"
+    ],
+    "default_english": "shout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּבוּרָה",
+    "transliteration": "gevurah",
+    "strong_numbers": [
+      "H1369"
+    ],
+    "default_english": "strength",
+    "alternatives": [
+      {
+        "english": "victory",
+        "condition": "When the noun identifies the successful outcome of battle in contrast to defeat (Exo 32:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:18"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲלוּשָׁה",
+    "transliteration": "chalushah",
+    "strong_numbers": [
+      "H2476"
+    ],
+    "default_english": "defeat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:18"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָחַן",
+    "transliteration": "tachan",
+    "strong_numbers": [
+      "H2912"
+    ],
+    "default_english": "grind",
+    "alternatives": [
+      {
+        "english": "ground",
+        "condition": "When the verb describes grinding in past-tense narration (Exo 32:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁמְצָה",
+    "transliteration": "shimtsah",
+    "strong_numbers": [
+      "H8103"
+    ],
+    "default_english": "object of ridicule",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 32:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲדִי",
+    "transliteration": "adi",
+    "strong_numbers": [
+      "H5716"
+    ],
+    "default_english": "ornament",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 33:4",
+      "Exo 33:5",
+      "Exo 33:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶגַע",
+    "transliteration": "rega",
+    "strong_numbers": [
+      "H7281"
+    ],
+    "default_english": "moment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 33:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָחַם",
+    "transliteration": "racham",
+    "strong_numbers": [
+      "H7355"
+    ],
+    "default_english": "have compassion on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 33:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְקָרָה",
+    "transliteration": "neq arah",
+    "strong_numbers": [
+      "H5366"
+    ],
+    "default_english": "cleft",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 33:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּסַל",
+    "transliteration": "pasal",
+    "strong_numbers": [
+      "H6458"
+    ],
+    "default_english": "cut out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:1",
+      "Exo 34:4"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַחוּם",
+    "transliteration": "rachum",
+    "strong_numbers": [
+      "H7349"
+    ],
+    "default_english": "compassionate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרֵךְ",
+    "transliteration": "arekh",
+    "strong_numbers": [
+      "H0750"
+    ],
+    "default_english": "long",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָצַר",
+    "transliteration": "natsar",
+    "strong_numbers": [
+      "H5341"
+    ],
+    "default_english": "keep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָלַח",
+    "transliteration": "salach",
+    "strong_numbers": [
+      "H5545"
+    ],
+    "default_english": "forgive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָתַץ",
+    "transliteration": "natats",
+    "strong_numbers": [
+      "H5422"
+    ],
+    "default_english": "tear down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲשֵׁרָה",
+    "transliteration": "asherah",
+    "strong_numbers": [
+      "H0842"
+    ],
+    "default_english": "Asherah pole",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּקוּפָה",
+    "transliteration": "tequfah",
+    "strong_numbers": [
+      "H8622"
+    ],
+    "default_english": "turn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרַן",
+    "transliteration": "qaran",
+    "strong_numbers": [
+      "H7160"
+    ],
+    "default_english": "shine",
+    "alternatives": [
+      {
+        "english": "shone",
+        "condition": "When the perfect verb describes the shining of the skin of Moses' face in past-tense narration (Exo 34:29, Exo 34:30, Exo 34:35)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:29",
+      "Exo 34:30",
+      "Exo 34:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַסְוֶה",
+    "transliteration": "masveh",
+    "strong_numbers": [
+      "H4533"
+    ],
+    "default_english": "veil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 34:33",
+      "Exo 34:34",
+      "Exo 34:35"
+    ],
+    "status": "draft"
   }
 ]
