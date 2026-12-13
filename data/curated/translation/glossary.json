@@ -59323,7 +59323,12 @@
     "lemma": "ἐσθής",
     "transliteration": "esthēs",
     "default_english": "garment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "clothing",
+        "condition": "When the singular noun describes collectively what several people wear (Lu 24:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 1:10",
@@ -63277,7 +63282,12 @@
     "lemma": "κοιμάομαι",
     "transliteration": "koimaomai",
     "default_english": "fall asleep",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sleep",
+        "condition": "When the present participle describes the continuing state of people found asleep (Lu 22:45)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 7:60",
@@ -75048,16 +75058,16 @@
     "default_english": "stand",
     "alternatives": [
       {
-        "english": "stop",
-        "condition": "When an aorist participle denotes halting while walking (Mk 10:49)."
-      },
-      {
         "english": "set",
         "condition": "For the transitive form with a person or thing as object placed somewhere (Mt 4:5, Mk 9:36)."
       },
       {
         "english": "weigh out",
         "condition": "When the object is an amount of silver paid to a person (Mt 26:15)."
+      },
+      {
+        "english": "stop",
+        "condition": "When an aorist participle or a finite aorist passive form denotes halting while walking (Mk 10:49, Lu 24:17)."
       }
     ],
     "reason": "",
@@ -81386,6 +81396,10 @@
       {
         "english": "decline",
         "condition": "When the subject is the day approaching its end (Lu 9:12)."
+      },
+      {
+        "english": "bow",
+        "condition": "When the object is the face and the action directs it toward the ground (Lu 24:5)."
       }
     ],
     "reason": "",
@@ -83353,16 +83367,16 @@
         "condition": "When a predicate genitive identifies those to whom the kingdom belongs (Mt 19:14)."
       },
       {
-        "english": "happen",
-        "condition": "When the future singular verb has a neuter plural subject referring to anticipated events (Mt 24:3)."
-      },
-      {
         "english": "have",
         "condition": "When a dative identifies the possessor of a child, joy, or rejoicing (Lu 1:7, 1:14)."
       },
       {
         "english": "come from",
         "condition": "When ἐκ introduces the supposed source of someone's life (Lu 12:15)."
+      },
+      {
+        "english": "happen",
+        "condition": "When the future singular verb has a neuter plural subject referring to anticipated events (Mt 24:3), or when a neuter future participle refers to coming events (Lu 22:49)."
       }
     ],
     "reason": "",
@@ -91354,8 +91368,7 @@
       "Lu 22:3": [
         "ἀριθμοῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91371,8 +91384,7 @@
       "Lu 22:5": [
         "συνέθεντο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91388,8 +91400,7 @@
       "Lu 22:24": [
         "φιλονεικία"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91405,8 +91416,7 @@
       "Lu 22:25": [
         "εὐεργέται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91428,8 +91438,7 @@
         "διατίθεμαι",
         "διέθετό"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91445,8 +91454,7 @@
       "Lu 22:31": [
         "ἐξῃτήσατο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91462,8 +91470,7 @@
       "Lu 22:31": [
         "σινιάσαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91479,8 +91486,7 @@
       "Lu 22:41": [
         "βολήν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91496,8 +91502,7 @@
       "Lu 22:44": [
         "ἀγωνίᾳ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91513,8 +91518,7 @@
       "Lu 22:44": [
         "ἱδρὼς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91530,8 +91534,7 @@
       "Lu 22:44": [
         "θρόμβοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91547,8 +91550,7 @@
       "Lu 22:55": [
         "περιαψάντων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91564,8 +91566,7 @@
       "Lu 22:58": [
         "βραχὺ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91607,8 +91608,7 @@
       "Lu 22:59": [
         "διϊσχυρίζετο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91624,8 +91624,7 @@
       "Lu 22:61": [
         "ὑπεμνήσθη"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91641,8 +91640,7 @@
       "Lu 23:5": [
         "ἐπίσχυον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91658,8 +91656,7 @@
       "Lu 23:10": [
         "εὐτόνως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91680,8 +91677,7 @@
       "Lu 23:12": [
         "προϋπῆρχον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91697,8 +91693,7 @@
       "Lu 23:18": [
         "παμπληθεὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91714,8 +91709,7 @@
       "Lu 23:24": [
         "ἐπέκρινεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91731,8 +91725,7 @@
       "Lu 23:31": [
         "ὑγρῷ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91756,8 +91749,7 @@
       "Lu 23:39": [
         "κακούργων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91773,8 +91765,7 @@
       "Lu 23:48": [
         "συμπαραγενόμενοι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91790,8 +91781,7 @@
       "Lu 23:48": [
         "θεωρίαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91807,8 +91797,7 @@
       "Lu 23:49": [
         "συνακολουθοῦσαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91824,8 +91813,7 @@
       "Lu 23:51": [
         "συγκατατεθειμένος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91841,8 +91829,7 @@
       "Lu 23:51": [
         "πράξει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91858,8 +91845,7 @@
       "Lu 23:53": [
         "λαξευτῷ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91875,8 +91861,7 @@
       "Lu 23:55": [
         "κατακολουθήσασαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91892,8 +91877,7 @@
       "Lu 24:1": [
         "ὄρθρου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91909,8 +91893,7 @@
       "Lu 24:11": [
         "λῆρος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91926,8 +91909,7 @@
       "Lu 24:12": [
         "ὀθόνια"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91943,8 +91925,7 @@
       "Lu 24:13": [
         "ἑξήκοντα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91960,8 +91941,7 @@
       "Lu 24:17": [
         "ἀντιβάλλετε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91977,8 +91957,7 @@
       "Lu 24:22": [
         "ὀρθριναὶ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -91994,8 +91973,7 @@
       "Lu 24:25": [
         "βραδεῖς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92011,8 +91989,7 @@
       "Lu 24:28": [
         "πορρώτερον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92028,8 +92005,7 @@
       "Lu 24:29": [
         "ἑσπέραν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92045,8 +92021,7 @@
       "Lu 24:31": [
         "ἄφαντος"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92062,8 +92037,7 @@
       "Lu 24:33": [
         "ἠθροισμένους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92079,8 +92053,7 @@
       "Lu 24:41": [
         "βρώσιμον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92096,8 +92069,7 @@
       "Lu 24:41": [
         "ἐνθάδε"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -92113,7 +92085,6 @@
       "Lu 24:42": [
         "ὀπτοῦ"
       ]
-    },
-    "status": "draft"
+    }
   }
 ]
