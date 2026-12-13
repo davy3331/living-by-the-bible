@@ -121,3 +121,25 @@ Estimate in 5-hour Claude Code windows (an estimate, not a measurement of the wi
 | P3 tooling (Hebrew and Greek Old Testament prep, glossary with Strong numbers, lint and review sheet for Hebrew) | - | 1 to 2 |
 | P3 Old Testament and deuterocanon | about 27,750 | about 35 (range 28 to 45), at about 800 groups per window with shared review |
 | **Total** | about 27,750 | **about 37 (range 29 to 47)** |
+
+## 9. P3 (Old Testament) with routine review by agy: measured cost and updated estimate (round 24, 2026-12-13)
+
+Workflow from round 24 (north star version 2.3): Codex (`gpt-6.3-astra`, low effort) writes the draft, the comparison step, the lint fix, and the review fix. `agy` (`gemini-4-neon-medium`) does every routine batch review. Claude Code verifies each `agy` finding against the Hebrew, decides disputed cases (often by widening a glossary condition instead of adding a `term exception` note), checks every fix, and integrates. Claude Code no longer runs routine review subagents.
+
+P3 tooling (round 24): source profile by corpus source; Hebrew prompts; Hebrew glossary entries keyed by the TAHOT Strong number and headword (the same data that `check-data` uses); divine-name lint as an error; the TAHOT word glosses as a reading aid in the draft.
+
+| Item | Value (P3-01 to P3-04: Ruth, Genesis 1-25; 778 groups) |
+| --- | --- |
+| Codex tokens per group (draft, comparison, review fix; lint fix not included) | about 1,260 to 1,900 |
+| `agy` review per part of about 60-65 Hebrew records | about 3 minutes; about 50,000-55,000 tokens |
+| `agy` review findings per batch of about 230 groups | about 7-14 MAJOR, about 8-13 MINOR; about half of the MAJOR findings were glossary conditions that were too narrow in the new Hebrew glossary (resolved by Claude Code) |
+| New Hebrew glossary entries | about 150-250 per batch at the start; the number falls as the glossary grows |
+
+Estimate in 5-hour Claude Code windows (an estimate, not a measurement of the window). With routine review by `agy`, Claude Code work per batch of about 230 groups is a short verification and integration. The expected throughput is about 2,000-2,500 groups per window. The weekly `agy` limit is a second limit: about 0.3-0.5 percentage points per review part, so about 15,000-20,000 groups per week.
+
+| Phase | Groups still without a reviewed record (after P3-04) | Windows |
+| --- | --- | --- |
+| P3 Hebrew Old Testament (TAHOT) | about 22,400 | about 10 (range 8 to 14) |
+| P3 deuterocanon and Greek additions (Swete), including its tooling | about 4,500 | about 3 (range 2 to 4) |
+| Open-item cleanup and S11 question index | - | about 2 |
+| **Total** | about 26,900 | **about 15 (range 12 to 20)** |
