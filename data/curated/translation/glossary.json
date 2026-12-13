@@ -80,12 +80,17 @@
       {
         "english": "gods",
         "condition": "When the context clearly refers to multiple deities."
+      },
+      {
+        "english": "Elohe",
+        "condition": "When the construct form is retained in the altar name El Elohe Israel (Gen 33:20)."
       }
     ],
     "reason": "Preserve the referent indicated by the context.",
     "source_examples": [
       "Exo 20:10",
-      "Psa 82:1"
+      "Psa 82:1",
+      "Gen 33:20"
     ]
   },
   {
@@ -100,12 +105,21 @@
       {
         "english": "god",
         "condition": "When the context refers to another deity."
+      },
+      {
+        "english": "El",
+        "condition": "When retained as the first element of the altar name El Elohe Israel (Gen 33:20)."
+      },
+      {
+        "english": "power",
+        "condition": "In the expression יֵשׁ לְאֵל יָד, 'it is in the power of [one's] hand' (Gen 31:29)."
       }
     ],
     "reason": "Distinguish the divine referent from other uses.",
     "source_examples": [
       "Gen 35:3",
-      "Gen 31:29"
+      "Gen 31:29",
+      "Gen 33:20"
     ]
   },
   {
@@ -262,11 +276,16 @@
       {
         "english": "justice",
         "condition": "When the text refers to fair legal practice."
+      },
+      {
+        "english": "custom",
+        "condition": "When the noun describes the established practice of a royal office (Gen 40:13)."
       }
     ],
     "reason": "Distinguish a judgment from a rule or standard.",
     "source_examples": [
-      "Lev 19:15"
+      "Lev 19:15",
+      "Gen 40:13"
     ]
   },
   {
@@ -514,10 +533,16 @@
       "H4399"
     ],
     "default_english": "work",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "livestock",
+        "condition": "When the property described is a group of animals whose walking speed determines the pace of a journey (Gen 33:14)."
+      }
+    ],
     "reason": "Keep the ordinary word in the Sabbath instruction.",
     "source_examples": [
-      "Exo 20:9-10"
+      "Exo 20:9-10",
+      "Gen 33:14"
     ]
   },
   {
@@ -536,11 +561,16 @@
       {
         "english": "set down",
         "condition": "When someone places an object."
+      },
+      {
+        "english": "leave",
+        "condition": "When the causative form describes leaving a person with someone else (Gen 42:33)."
       }
     ],
     "reason": "Distinguish rest from physical placement.",
     "source_examples": [
-      "Exo 20:11"
+      "Exo 20:11",
+      "Gen 42:33"
     ]
   },
   {
@@ -580,11 +610,17 @@
       {
         "english": "fellow",
         "condition": "When a defined group relationship is explicit."
+      },
+      {
+        "english": "friend",
+        "condition": "When the noun identifies a personal companion with whom someone travels or whom someone entrusts with a private errand (Gen 38:12, 38:20)."
       }
     ],
     "reason": "The standard term links the law to the neighbor passages.",
     "source_examples": [
-      "Lev 19:16-18"
+      "Lev 19:16-18",
+      "Gen 38:12",
+      "Gen 38:20"
     ]
   },
   {
@@ -5514,13 +5550,23 @@
       {
         "english": "believe in",
         "condition": "When the causative form with ב expresses trust in the LORD (Gen 15:6)."
+      },
+      {
+        "english": "be confirmed",
+        "condition": "When the passive form describes words being established as true (Gen 42:20)."
+      },
+      {
+        "english": "believe",
+        "condition": "When the causative form with ל describes accepting what someone says as true (Gen 45:26)."
       }
     ],
     "reason": "Keep the contrast with disclosing a confidence.",
     "source_examples": [
       "Pro 11:13",
       "Rut 4:16",
-      "Gen 15:6"
+      "Gen 15:6",
+      "Gen 42:20",
+      "Gen 45:26"
     ]
   },
   {
@@ -5637,6 +5683,10 @@
       {
         "english": "calf",
         "condition": "When בן בקר identifies a young animal of the herd (Gen 18:7, 18:8)."
+      },
+      {
+        "english": "young",
+        "condition": "When the plural refers collectively to the offspring of nursing animals (Gen 32:15)."
       }
     ],
     "reason": "Keep the literal kinship expression when it carries a group image.",
@@ -5647,7 +5697,8 @@
       "Gen 17:12",
       "Gen 17:27",
       "Gen 18:7",
-      "Gen 18:8"
+      "Gen 18:8",
+      "Gen 32:15"
     ]
   },
   {
@@ -5670,12 +5721,17 @@
       {
         "english": "partner",
         "condition": "When the plural construct with בְּרִית identifies parties to an agreement (Gen 14:13)."
+      },
+      {
+        "english": "master",
+        "condition": "When the construct with dreams identifies a person mockingly by his repeated dreams (Gen 37:19)."
       }
     ],
     "reason": "Keep the legal role clear.",
     "source_examples": [
       "Deu 15:2",
-      "Gen 14:13"
+      "Gen 14:13",
+      "Gen 37:19"
     ]
   },
   {
@@ -5733,6 +5789,14 @@
       {
         "english": "elder",
         "condition": "When the adjective compares the ages of brothers (Gen 10:21)."
+      },
+      {
+        "english": "loud",
+        "condition": "When the adjective describes the volume of a voice (Gen 39:14)."
+      },
+      {
+        "english": "eldest",
+        "condition": "When the definite adjective identifies the oldest of several brothers in order of age (Gen 44:12)."
       }
     ],
     "reason": "Keep greatness as the default. Leviticus 19:15 uses this form for social standing, but its TAHOT tag gives a different headword. Joshua 1:4 attests the matching TAHOT headword.",
@@ -5832,10 +5896,21 @@
       "H2142"
     ],
     "default_english": "remember",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mention",
+        "condition": "When the causative form describes bringing someone to another person's attention (Gen 40:14)."
+      },
+      {
+        "english": "bring to remembrance",
+        "condition": "When the causative form describes recalling past offenses (Gen 41:9)."
+      }
+    ],
     "reason": "Keep the verb of the commandment.",
     "source_examples": [
-      "Exo 20:8"
+      "Exo 20:8",
+      "Gen 40:14",
+      "Gen 41:9"
     ]
   },
   {
@@ -5926,11 +6001,16 @@
       {
         "english": "inherit",
         "condition": "When inheritance is the means of taking possession."
+      },
+      {
+        "english": "become impoverished",
+        "condition": "When the passive form describes losing one's possessions during a famine (Gen 45:11)."
       }
     ],
     "reason": "Preserve the connection between the land and the inheritance.",
     "source_examples": [
-      "Deu 15:4"
+      "Deu 15:4",
+      "Gen 45:11"
     ]
   },
   {
@@ -6161,6 +6241,10 @@
       {
         "english": "spare",
         "condition": "When the object introduced by ל is a place threatened with destruction (Gen 18:24, 18:26)."
+      },
+      {
+        "english": "carry",
+        "condition": "When animals transport goods (Gen 37:25)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -6170,7 +6254,8 @@
       "Rut 1:4",
       "Gen 13:6",
       "Gen 18:24",
-      "Gen 18:26"
+      "Gen 18:26",
+      "Gen 37:25"
     ]
   },
   {
@@ -6265,6 +6350,18 @@
       {
         "english": "prepare",
         "condition": "When the object is an animal being prepared for a meal (Gen 18:7, 18:8)."
+      },
+      {
+        "english": "treat",
+        "condition": "When the verb takes a personal object and a comparison describing how someone deals with that person (Gen 34:31)."
+      },
+      {
+        "english": "act",
+        "condition": "When the verb calls for action without an expressed object (Gen 41:34)."
+      },
+      {
+        "english": "produce",
+        "condition": "When the subject is land yielding a crop (Gen 41:47)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -6275,7 +6372,10 @@
       "Gen 12:5",
       "Gen 14:2",
       "Gen 18:7",
-      "Gen 18:8"
+      "Gen 18:8",
+      "Gen 34:31",
+      "Gen 41:34",
+      "Gen 41:47"
     ]
   },
   {
@@ -6332,11 +6432,16 @@
       {
         "english": "vindicate",
         "condition": "When the verb concerns giving a just decision for another person."
+      },
+      {
+        "english": "justify oneself",
+        "condition": "When the reflexive form describes defending oneself against an accusation (Gen 44:16)."
       }
     ],
     "reason": "Distinguish the just decision from personal righteousness.",
     "source_examples": [
-      "Psa 82:3"
+      "Psa 82:3",
+      "Gen 44:16"
     ]
   },
   {
@@ -6568,6 +6673,10 @@
       {
         "english": "turn back",
         "condition": "When anger or fury is the subject and the emotion subsides (Gen 27:44, 27:45)."
+      },
+      {
+        "english": "draw back",
+        "condition": "When the causative form describes withdrawing an extended hand (Gen 38:29)."
       }
     ],
     "reason": "Distinguish returning from repaying an obligation.",
@@ -6581,7 +6690,8 @@
       "Gen 24:8",
       "Gen 26:18",
       "Gen 27:44",
-      "Gen 27:45"
+      "Gen 27:45",
+      "Gen 38:29"
     ]
   },
   {
@@ -6604,6 +6714,10 @@
       {
         "english": "listen",
         "condition": "When the participle describes someone attending to an ongoing conversation (Gen 18:10)."
+      },
+      {
+        "english": "understand",
+        "condition": "When the presence of an interpreter concerns comprehension of another language (Gen 42:23)."
       }
     ],
     "reason": "Distinguish auditory attention from obedience.",
@@ -6611,7 +6725,8 @@
       "Deu 15:5",
       "Gen 3:17",
       "Gen 16:2",
-      "Gen 18:10"
+      "Gen 18:10",
+      "Gen 42:23"
     ]
   },
   {
@@ -11860,12 +11975,17 @@
       {
         "english": "in exchange for",
         "condition": "When the preposition identifies what is given in an exchange (Gen 30:15)."
+      },
+      {
+        "english": "below",
+        "condition": "When מתחת ל describes a location lower than a named settlement (Gen 35:8)."
       }
     ],
     "reason": "Keep the relation of correspondence in the injury law.",
     "source_examples": [
       "Exo 21:23-25",
-      "Gen 30:15"
+      "Gen 30:15",
+      "Gen 35:8"
     ]
   },
   {
@@ -20641,10 +20761,16 @@
       "H5945"
     ],
     "default_english": "Most High",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "uppermost",
+        "condition": "When the adjective identifies the highest of several objects (Gen 40:17)."
+      }
+    ],
     "reason": "The adjective is used as a title in the phrase sons of the Most High.",
     "source_examples": [
-      "Psa 82:6"
+      "Psa 82:6",
+      "Gen 40:17"
     ]
   },
   {
@@ -20690,10 +20816,17 @@
       "H6148"
     ],
     "default_english": "guarantee a debt for",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "guarantee",
+        "condition": "When the verb takes a person as its object and the speaker assumes responsibility for his return (Gen 43:9). When a person assumes responsibility for another person's safe return (Gen 44:32)."
+      }
+    ],
     "reason": "The proverb warns about taking responsibility for a stranger's debt.",
     "source_examples": [
-      "Pro 11:15"
+      "Pro 11:15",
+      "Gen 43:9",
+      "Gen 44:32"
     ]
   },
   {
@@ -20904,13 +21037,18 @@
       {
         "english": "corrupt",
         "condition": "When the causative form takes a person's or creature's conduct as its object (Gen 6:12)."
+      },
+      {
+        "english": "spill",
+        "condition": "When the verb with אַרְצָה describes deliberately wasting semen to avoid fathering offspring (Gen 38:9)."
       }
     ],
     "reason": "The object is the slave's injured eye.",
     "source_examples": [
       "Exo 21:26",
       "Gen 6:11",
-      "Gen 6:12"
+      "Gen 6:12",
+      "Gen 38:9"
     ]
   },
   {
@@ -20983,6 +21121,14 @@
       {
         "english": "send",
         "condition": "When the simple form describes commissioning messengers or dispatching someone to bring another person (Gen 19:13, 20:2). When dispatching a messenger on a mission (Gen 24:7, 24:40). When the simple form describes dispatching an unnamed messenger to call or retrieve another person (Gen 27:42, 27:45). When someone is sent to summon other people (Gen 31:4)."
+      },
+      {
+        "english": "let go",
+        "condition": "When the intensive form describes releasing someone from a physical hold (Gen 32:26)."
+      },
+      {
+        "english": "release",
+        "condition": "When the intensive form describes allowing a detained person to leave (Gen 43:14)."
       }
     ],
     "reason": "The verb describes sending a slave away free, or sending people outside the camp.",
@@ -20996,7 +21142,9 @@
       "Gen 24:40",
       "Gen 27:42",
       "Gen 27:45",
-      "Gen 31:4"
+      "Gen 31:4",
+      "Gen 32:26",
+      "Gen 43:14"
     ]
   },
   {
@@ -21529,6 +21677,14 @@
       {
         "english": "set",
         "condition": "When the causative form describes placing animals in a particular position (Gen 21:28, 21:29). When the passive causative participle describes a stairway positioned on the earth (Gen 28:12)."
+      },
+      {
+        "english": "set up",
+        "condition": "When the causative form describes erecting an altar (Gen 33:20). When the causative form describes erecting a pillar (Gen 35:14, 35:20)."
+      },
+      {
+        "english": "stand upright",
+        "condition": "When the subject is a sheaf that has risen in a dream (Gen 37:7)."
       }
     ],
     "reason": "God takes his stand in the assembly and judges there.",
@@ -21539,7 +21695,11 @@
       "Gen 18:2",
       "Gen 21:28",
       "Gen 21:29",
-      "Gen 28:12"
+      "Gen 28:12",
+      "Gen 33:20",
+      "Gen 35:14",
+      "Gen 35:20",
+      "Gen 37:7"
     ]
   },
   {
@@ -21805,13 +21965,18 @@
       {
         "english": "come up",
         "condition": "When dawn is the subject and the verb describes its appearance (Gen 19:15)."
+      },
+      {
+        "english": "bring up",
+        "condition": "When the causative form describes raising someone from a lower place (Gen 37:28)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
     "source_examples": [
       "Lev 19:19",
       "Gen 8:20",
-      "Gen 19:15"
+      "Gen 19:15",
+      "Gen 37:28"
     ]
   },
   {
@@ -21884,6 +22049,22 @@
       {
         "english": "displeasing",
         "condition": "When the adjective with בעיני expresses someone's unfavorable judgment (Gen 28:8)."
+      },
+      {
+        "english": "fierce",
+        "condition": "When the adjective describes an animal that attacks and kills a person (Gen 37:20, 37:33)."
+      },
+      {
+        "english": "sad",
+        "condition": "When the adjective describes the expression on a distressed person's face (Gen 40:7)."
+      },
+      {
+        "english": "ugly",
+        "condition": "When the adjective describes an animal's physical appearance (Gen 41:3-4, 41:19-21, 41:27)."
+      },
+      {
+        "english": "misery",
+        "condition": "When the noun with ב describes the distress in which an elderly person dies (Gen 44:29)."
       }
     ],
     "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
@@ -21899,7 +22080,11 @@
       "Gen 24:50",
       "Gen 28:8",
       "Gen 31:24",
-      "Gen 31:29"
+      "Gen 31:29",
+      "Gen 37:20",
+      "Gen 37:33",
+      "Gen 40:7",
+      "Gen 41:3"
     ]
   },
   {
@@ -97185,6 +97370,10 @@
       {
         "english": "have",
         "condition": "When the verb with ל expresses possession of property or members of a household (Gen 12:16). When the verb with ל expresses possession of property (Gen 13:5). When the verb with ל expresses that someone experiences something (Gen 18:12)."
+      },
+      {
+        "english": "come from",
+        "condition": "When the verb with מן identifies the person from whom nations will descend (Gen 35:11)."
       }
     ],
     "reason": "",
@@ -97204,7 +97393,8 @@
       "Gen 7:6",
       "Gen 12:16",
       "Gen 13:5",
-      "Gen 15:1"
+      "Gen 15:1",
+      "Gen 35:11"
     ]
   },
   {
@@ -97219,6 +97409,10 @@
       {
         "english": "today",
         "condition": "When the definite singular refers to the current day (Rut 2:19, 3:18). When the definite form refers to the current day (Rut 4:9-10, 14)."
+      },
+      {
+        "english": "full",
+        "condition": "When יָמִים follows a stated number of years and indicates complete years (Gen 41:1)."
       }
     ],
     "reason": "",
@@ -97228,7 +97422,8 @@
       "Rut 3:18",
       "Rut 4:5",
       "Rut 4:9",
-      "Rut 4:14"
+      "Rut 4:14",
+      "Gen 41:1"
     ]
   },
   {
@@ -97323,6 +97518,10 @@
       {
         "english": "continue",
         "condition": "When the infinitive absolute with היה and a second infinitive expresses an ongoing process (Gen 8:5)."
+      },
+      {
+        "english": "travel",
+        "condition": "When the verb describes movement along a road identified by a relative clause (Gen 35:3)."
       }
     ],
     "reason": "",
@@ -97336,7 +97535,8 @@
       "Gen 8:3",
       "Gen 8:5",
       "Gen 13:17",
-      "Gen 17:1"
+      "Gen 17:1",
+      "Gen 35:3"
     ]
   },
   {
@@ -97412,6 +97612,10 @@
       {
         "english": "come in",
         "condition": "When the verb with אל describes sexual relations from the perspective of the woman addressing the man (Gen 30:16)."
+      },
+      {
+        "english": "be brought",
+        "condition": "When the passive causative form describes people being taken into a place (Gen 43:18)."
       }
     ],
     "reason": "",
@@ -97432,7 +97636,8 @@
       "Gen 18:11",
       "Gen 18:19",
       "Gen 19:31",
-      "Gen 30:16"
+      "Gen 30:16",
+      "Gen 43:18"
     ]
   },
   {
@@ -97551,10 +97756,22 @@
       "H6485"
     ],
     "default_english": "visit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "appoint",
+        "condition": "When the causative form describes assigning someone authority over a house or property (Gen 39:4, 39:5)."
+      },
+      {
+        "english": "assign",
+        "condition": "When the simple form assigns a person to attend to prisoners (Gen 40:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:6"
+      "Rut 1:6",
+      "Gen 39:4",
+      "Gen 39:5",
+      "Gen 40:4"
     ]
   },
   {
@@ -97585,6 +97802,18 @@
       {
         "english": "allow",
         "condition": "When the verb takes a person and an infinitive describing an action permitted or prevented (Gen 20:6). When a personal object and an infinitive express permission to perform an action (Gen 31:7)."
+      },
+      {
+        "english": "put out",
+        "condition": "When a child extends a hand during birth (Gen 38:28)."
+      },
+      {
+        "english": "put",
+        "condition": "When the verb describes placing a person in prison (Gen 39:20)."
+      },
+      {
+        "english": "treat",
+        "condition": "When a personal object and a comparison describe how someone deals with people assigned to a particular category (Gen 42:30)."
       }
     ],
     "reason": "",
@@ -97600,7 +97829,10 @@
       "Gen 15:10",
       "Gen 18:8",
       "Gen 20:6",
-      "Gen 31:7"
+      "Gen 31:7",
+      "Gen 38:28",
+      "Gen 39:20",
+      "Gen 42:30"
     ]
   },
   {
@@ -97681,6 +97913,10 @@
       {
         "english": "speak",
         "condition": "When the verb is the first of two successive introductions to the same speech (Gen 22:7). When the verb introduces speech followed by לאמר (Gen 27:6)."
+      },
+      {
+        "english": "be called",
+        "condition": "When the passive form states a name (Gen 32:28)."
       }
     ],
     "reason": "",
@@ -97708,6 +97944,10 @@
       {
         "english": "inside",
         "condition": "When prefixed with מן and contrasted with the outside of a structure (Gen 6:14)."
+      },
+      {
+        "english": "household",
+        "condition": "When the noun identifies the people belonging to someone's house (Gen 35:2, 36:6)."
       }
     ],
     "reason": "",
@@ -97716,7 +97956,9 @@
       "Rut 2:7",
       "Rut 4:11",
       "Rut 4:12",
-      "Gen 6:14"
+      "Gen 6:14",
+      "Gen 35:2",
+      "Gen 36:6"
     ]
   },
   {
@@ -97774,6 +98016,10 @@
       {
         "english": "sound",
         "condition": "When the word identifies the audible movement of the LORD God in the garden or the man's recollection of it (Gen 3:8, 3:10)."
+      },
+      {
+        "english": "report",
+        "condition": "When the noun introduces news heard by a household and followed by its content (Gen 45:16)."
       }
     ],
     "reason": "",
@@ -97781,7 +98027,8 @@
       "Rut 1:9",
       "Rut 1:14",
       "Gen 3:8",
-      "Gen 3:10"
+      "Gen 3:10",
+      "Gen 45:16"
     ]
   },
   {
@@ -97886,6 +98133,14 @@
       {
         "english": "give birth",
         "condition": "When the simple infinitive describes a mother's delivery without a stated object (Gen 25:24)."
+      },
+      {
+        "english": "begin to give birth",
+        "condition": "When the narrative introduces a delivery that is still in progress in the following clauses (Gen 35:16)."
+      },
+      {
+        "english": "midwife",
+        "condition": "When the feminine intensive participle identifies a woman assisting at a birth (Gen 35:17). When the feminine intensive participle identifies the woman assisting a birth (Gen 38:28)."
       }
     ],
     "reason": "",
@@ -97900,7 +98155,10 @@
       "Rut 4:20",
       "Rut 4:21",
       "Rut 4:22",
-      "Gen 25:24"
+      "Gen 25:24",
+      "Gen 35:16",
+      "Gen 35:17",
+      "Gen 38:28"
     ]
   },
   {
@@ -97937,13 +98195,18 @@
       {
         "english": "grow great",
         "condition": "When the simple form describes a person's increase in wealth and standing (Gen 24:35). When an outcry or a matter increases in size or seriousness (Gen 19:13)."
+      },
+      {
+        "english": "be greater",
+        "condition": "When the verb with מן compares one person's authority with another person's authority (Gen 41:40)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:13",
       "Gen 12:2",
-      "Gen 24:35"
+      "Gen 24:35",
+      "Gen 41:40"
     ]
   },
   {
@@ -98008,12 +98271,18 @@
       "H3027"
     ],
     "default_english": "hand",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "time",
+        "condition": "When the plural with a numeral expresses a multiple of an amount (Gen 43:34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 1:13",
       "Rut 4:5",
-      "Rut 4:9"
+      "Rut 4:9",
+      "Gen 43:34"
     ]
   },
   {
@@ -98168,6 +98437,10 @@
       {
         "english": "no longer",
         "condition": "When negated and followed by an infinitive describing an action that will cease (Gen 4:12)."
+      },
+      {
+        "english": "more",
+        "condition": "When the verb with עוֹד and an infinitive expresses an increase in the intensity of hatred (Gen 37:5, 37:8)."
       }
     ],
     "reason": "",
@@ -98178,7 +98451,9 @@
       "Gen 8:10",
       "Gen 8:12",
       "Gen 8:21",
-      "Gen 18:29"
+      "Gen 18:29",
+      "Gen 37:5",
+      "Gen 37:8"
     ]
   },
   {
@@ -98225,6 +98500,18 @@
       {
         "english": "appear",
         "condition": "When the passive form describes someone becoming visible to another person (Gen 12:7). When the passive form describes God making himself visible to someone (Gen 17:1, 18:1)."
+      },
+      {
+        "english": "see to",
+        "condition": "When the verb describes overseeing matters entrusted to someone (Gen 39:23)."
+      },
+      {
+        "english": "look for",
+        "condition": "When someone seeks a suitable person for an office (Gen 41:33)."
+      },
+      {
+        "english": "look at one another",
+        "condition": "When the reflexive plural describes people looking at each other (Gen 42:1)."
       }
     ],
     "reason": "",
@@ -98233,7 +98520,10 @@
       "Gen 12:1",
       "Gen 12:7",
       "Gen 17:1",
-      "Gen 18:1"
+      "Gen 18:1",
+      "Gen 39:23",
+      "Gen 41:33",
+      "Gen 42:1"
     ]
   },
   {
@@ -98640,13 +98930,18 @@
       {
         "english": "stop",
         "condition": "When the verb with מן and an infinitive describes ceasing an activity (Gen 29:35, 30:9)."
+      },
+      {
+        "english": "delay",
+        "condition": "When a prohibition urges someone to depart promptly (Gen 45:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:7",
       "Gen 29:35",
-      "Gen 30:9"
+      "Gen 30:9",
+      "Gen 45:9"
     ]
   },
   {
@@ -98700,12 +98995,18 @@
       {
         "english": "following",
         "condition": "When the adjective identifies the next year in a sequence (Gen 17:21)."
+      },
+      {
+        "english": "other",
+        "condition": "When the adjective distinguishes a particular brother or an additional amount of silver from one already identified (Gen 43:14, 43:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:8",
-      "Gen 17:21"
+      "Gen 17:21",
+      "Gen 43:14",
+      "Gen 43:22"
     ]
   },
   {
@@ -98862,6 +99163,10 @@
       {
         "english": "in the presence of",
         "condition": "When על פני introduces the relatives in whose presence a person fell (Gen 25:18)."
+      },
+      {
+        "english": "ahead of",
+        "condition": "When לִפְנֵי describes the order of travelers or animals moving in the same direction, or עַל־פָּנָיו describes a gift passing a traveler and continuing ahead of him (Gen 32:3, 32:16, 32:17, 32:20, 32:21, 33:3, 33:14)."
       }
     ],
     "reason": "",
@@ -98875,7 +99180,14 @@
       "Gen 23:17",
       "Gen 23:19",
       "Gen 25:9",
-      "Gen 25:18"
+      "Gen 25:18",
+      "Gen 32:3",
+      "Gen 32:16",
+      "Gen 32:17",
+      "Gen 32:20",
+      "Gen 32:21",
+      "Gen 33:3",
+      "Gen 33:14"
     ]
   },
   {
@@ -98904,13 +99216,24 @@
       {
         "english": "take notice of",
         "condition": "When recognizing someone involves giving that person favorable attention (Rut 2:10, 2:19)."
+      },
+      {
+        "english": "examine",
+        "condition": "When the imperative asks someone to inspect an object or objects to establish identity or ownership (Gen 37:32, 38:25)."
+      },
+      {
+        "english": "act as a stranger",
+        "condition": "When the reflexive form describes someone concealing his identity from people he recognizes (Gen 42:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:10",
       "Rut 2:19",
-      "Rut 3:14"
+      "Rut 3:14",
+      "Gen 37:32",
+      "Gen 38:25",
+      "Gen 42:7"
     ]
   },
   {
@@ -98965,6 +99288,10 @@
       {
         "english": "make oneself known",
         "condition": "When the reflexive sense concerns revealing one's presence to someone (Rut 3:3)."
+      },
+      {
+        "english": "make known",
+        "condition": "When the causative form describes God revealing something to a person (Gen 41:39)."
       }
     ],
     "reason": "",
@@ -98972,7 +99299,8 @@
       "Rut 2:11",
       "Rut 3:3",
       "Rut 3:4",
-      "Rut 4:4"
+      "Rut 4:4",
+      "Gen 41:39"
     ]
   },
   {
@@ -99058,10 +99386,21 @@
       "H8003"
     ],
     "default_english": "complete",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "safely",
+        "condition": "When the adjective describes a traveler's condition on arrival (Gen 33:18)."
+      },
+      {
+        "english": "at peace",
+        "condition": "When the adjective with אִתָּנוּ describes peaceful relations between groups (Gen 34:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 2:12"
+      "Rut 2:12",
+      "Gen 33:18",
+      "Gen 34:21"
     ]
   },
   {
@@ -99182,13 +99521,18 @@
       {
         "english": "bring near",
         "condition": "When the causative form describes presenting food to someone (Gen 27:25)."
+      },
+      {
+        "english": "come close",
+        "condition": "When the imperative requests that people move closer to the speaker who is already addressing them (Gen 45:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:14",
       "Gen 19:9",
-      "Gen 27:25"
+      "Gen 27:25",
+      "Gen 45:4"
     ]
   },
   {
@@ -99314,12 +99658,17 @@
       {
         "english": "have left over",
         "condition": "When the causative form describes food remaining after someone has eaten (Rut 2:14, 2:18)."
+      },
+      {
+        "english": "be left",
+        "condition": "When the passive form describes someone remaining alone after others have departed (Gen 32:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:14",
-      "Rut 2:18"
+      "Rut 2:18",
+      "Gen 32:24"
     ]
   },
   {
@@ -99523,10 +99872,16 @@
       "H1245"
     ],
     "default_english": "seek",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "demand",
+        "condition": "When a person is required from the hand of someone responsible for him (Gen 43:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 3:1"
+      "Rut 3:1",
+      "Gen 43:9"
     ]
   },
   {
@@ -99567,6 +99922,10 @@
       {
         "english": "treat well",
         "condition": "When the causative form describes doing good to another person (Gen 12:16)."
+      },
+      {
+        "english": "be good",
+        "condition": "When the simple form with בְּעֵינֵי expresses approval of a proposal (Gen 34:18)."
       }
     ],
     "reason": "",
@@ -99575,7 +99934,8 @@
       "Rut 3:7",
       "Rut 3:10",
       "Gen 4:7",
-      "Gen 12:16"
+      "Gen 12:16",
+      "Gen 34:18"
     ]
   },
   {
@@ -99665,13 +100025,24 @@
       {
         "english": "set",
         "condition": "When the object is a person's face directed toward a destination (Gen 31:21)."
+      },
+      {
+        "english": "put out",
+        "condition": "When the verb describes setting out food for a meal (Gen 43:31, 43:32)."
+      },
+      {
+        "english": "establish",
+        "condition": "When the object is a remnant whose continued existence is secured (Gen 45:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:3",
       "Gen 13:16",
-      "Gen 31:21"
+      "Gen 31:21",
+      "Gen 43:31",
+      "Gen 43:32",
+      "Gen 45:7"
     ]
   },
   {
@@ -99700,6 +100071,22 @@
       {
         "english": "lower",
         "condition": "When the causative form describes moving a jar down (Gen 24:18, 24:46)."
+      },
+      {
+        "english": "take down",
+        "condition": "When the causative form describes transporting goods down to a destination (Gen 37:25)."
+      },
+      {
+        "english": "bring down",
+        "condition": "When the causative form describes taking a person down to another country (Gen 39:1)."
+      },
+      {
+        "english": "be brought down",
+        "condition": "When the passive causative form describes a person being taken down to another country (Gen 39:1)."
+      },
+      {
+        "english": "come down",
+        "condition": "When the speaker describes or requests descent to his own location (Gen 44:23, 45:9)."
       }
     ],
     "reason": "",
@@ -99707,7 +100094,11 @@
       "Rut 3:3",
       "Rut 3:6",
       "Gen 24:18",
-      "Gen 24:46"
+      "Gen 24:46",
+      "Gen 37:25",
+      "Gen 39:1",
+      "Gen 44:23",
+      "Gen 45:9"
     ]
   },
   {
@@ -99847,11 +100238,16 @@
       {
         "english": "latter",
         "condition": "When comparing the second of two acts of kindness with the first (Rut 3:10)."
+      },
+      {
+        "english": "behind",
+        "condition": "When the adjective identifies a group following another group but preceding the last group (Gen 33:2)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Rut 3:10"
+      "Rut 3:10",
+      "Gen 33:2"
     ]
   },
   {
@@ -99862,10 +100258,16 @@
       "H7223"
     ],
     "default_english": "first",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "former",
+        "condition": "When the adjective identifies a previous practice that will be resumed (Gen 40:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 3:10"
+      "Rut 3:10",
+      "Gen 40:13"
     ]
   },
   {
@@ -99922,11 +100324,16 @@
       {
         "english": "be unwilling",
         "condition": "When the verb is negated in a statement about willingness to redeem someone (Rut 3:13)."
+      },
+      {
+        "english": "delight in",
+        "condition": "When the object introduced by בְּ is a person whom the subject desires (Gen 34:19)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Rut 3:13"
+      "Rut 3:13",
+      "Gen 34:19"
     ]
   },
   {
@@ -99975,12 +100382,17 @@
       {
         "english": "be caught",
         "condition": "When the passive form describes an animal held by vegetation (Gen 22:13)."
+      },
+      {
+        "english": "acquire property",
+        "condition": "When the passive form with בְּ describes obtaining a holding in a land (Gen 34:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:15",
-      "Gen 22:13"
+      "Gen 22:13",
+      "Gen 34:10"
     ]
   },
   {
@@ -100065,6 +100477,10 @@
       {
         "english": "bring",
         "condition": "When water or food is to be taken to guests (Gen 18:4, 18:5)."
+      },
+      {
+        "english": "fetch",
+        "condition": "When someone is dispatched to obtain a person and return with him (Gen 42:16)."
       }
     ],
     "reason": "",
@@ -100073,7 +100489,8 @@
       "Rut 4:13",
       "Rut 4:16",
       "Gen 18:4",
-      "Gen 18:5"
+      "Gen 18:5",
+      "Gen 42:16"
     ]
   },
   {
@@ -100345,10 +100762,18 @@
       "H7872"
     ],
     "default_english": "old age",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "gray hair",
+        "condition": "When the noun represents an elderly person through the image of gray hair being brought down to Sheol (Gen 42:38). When gray hair represents an elderly person being brought down to Sheol (Gen 44:29, 44:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 4:15"
+      "Rut 4:15",
+      "Gen 42:38",
+      "Gen 44:29",
+      "Gen 44:31"
     ]
   },
   {
@@ -100567,6 +100992,10 @@
       {
         "english": "a few",
         "condition": "When the plural adjective describes a limited number of days (Gen 27:44). When the plural adjective describes a small number of days (Gen 29:20)."
+      },
+      {
+        "english": "11",
+        "condition": "When אַחַד combines with עָשָׂר to express 11 (Gen 32:22, 37:9)."
       }
     ],
     "reason": "",
@@ -100887,6 +101316,10 @@
       {
         "english": "both",
         "condition": "When the numeral with a possessive suffix identifies the two members of a pair together (Gen 2:25, 3:7)."
+      },
+      {
+        "english": "12",
+        "condition": "When שְׁנֵים combines with עָשָׂר to express 12 (Gen 35:22)."
       }
     ],
     "reason": "",
@@ -101112,6 +101545,14 @@
       {
         "english": "archer",
         "condition": "When רֹבֶה קַשָּׁת identifies a person who shoots with a bow (Gen 21:20)."
+      },
+      {
+        "english": "set high",
+        "condition": "When the causative imperative concerns the amount of a marriage payment imposed on the prospective husband (Gen 34:12)."
+      },
+      {
+        "english": "be as large as",
+        "condition": "When a numerical multiple specifies the relative size of portions of food (Gen 43:34)."
       }
     ],
     "reason": "",
@@ -101124,7 +101565,9 @@
       "Gen 16:10",
       "Gen 17:2",
       "Gen 17:20",
-      "Gen 21:20"
+      "Gen 21:20",
+      "Gen 34:12",
+      "Gen 43:34"
     ],
     "status": "draft"
   },
@@ -101739,7 +102182,12 @@
       "H0702"
     ],
     "default_english": "four",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "400",
+        "condition": "When the numeral combines with מֵאוֹת to express 400 (Gen 32:6, 33:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 2:10"
@@ -101757,12 +102205,22 @@
       {
         "english": "surround",
         "condition": "When people gather around a house on all sides (Gen 19:4)."
+      },
+      {
+        "english": "gather around",
+        "condition": "When sheaves move into a circle around another sheaf (Gen 37:7)."
+      },
+      {
+        "english": "turn away",
+        "condition": "When the verb with מעל describes turning away from other people (Gen 42:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 2:11",
-      "Gen 19:4"
+      "Gen 19:4",
+      "Gen 37:7",
+      "Gen 42:24"
     ]
   },
   {
@@ -102416,11 +102874,16 @@
       {
         "english": "clothe",
         "condition": "When the causative form describes putting garments on another person (Gen 3:21)."
+      },
+      {
+        "english": "put on",
+        "condition": "When the simple form describes changing into different garments (Gen 38:19)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 3:21"
+      "Gen 3:21",
+      "Gen 38:19"
     ]
   },
   {
@@ -102447,6 +102910,10 @@
       {
         "english": "be preserved",
         "condition": "When a person's life is the subject and continues after escape from danger (Gen 19:20)."
+      },
+      {
+        "english": "come to life",
+        "condition": "When a person's spirit regains its vitality after receiving reassuring news (Gen 45:27)."
       }
     ],
     "reason": "",
@@ -102461,7 +102928,8 @@
       "Gen 12:12",
       "Gen 17:18",
       "Gen 19:19",
-      "Gen 19:20"
+      "Gen 19:20",
+      "Gen 45:27"
     ],
     "status": "draft"
   },
@@ -102651,10 +103119,20 @@
       "H4503"
     ],
     "default_english": "offering",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "gift",
+        "condition": "When someone gives property to another person as a gesture of goodwill or reconciliation (Gen 32:13, 32:18, 32:20, 32:21, 33:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 4:3"
+      "Gen 4:3",
+      "Gen 32:13",
+      "Gen 32:18",
+      "Gen 32:20",
+      "Gen 32:21",
+      "Gen 33:10"
     ]
   },
   {
@@ -103230,6 +103708,14 @@
       {
         "english": "older",
         "condition": "When the adjective contrasts the ages of two brothers and is paired with צעיר (Gen 25:23)."
+      },
+      {
+        "english": "plenty",
+        "condition": "When the adjective stands alone with יֶשׁ־לִי to express the sufficiency of someone's possessions (Gen 33:9)."
+      },
+      {
+        "english": "enough",
+        "condition": "When the adjective stands alone as an exclamation of sufficiency (Gen 45:28)."
       }
     ],
     "reason": "",
@@ -103239,7 +103725,9 @@
       "Gen 13:6",
       "Gen 21:34",
       "Gen 24:25",
-      "Gen 25:23"
+      "Gen 25:23",
+      "Gen 33:9",
+      "Gen 45:28"
     ],
     "status": "draft"
   },
@@ -103515,10 +104003,17 @@
       "H6672"
     ],
     "default_english": "roof",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "noon",
+        "condition": "When the dual form identifies the middle of the day (Gen 43:16, 43:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 6:16"
+      "Gen 6:16",
+      "Gen 43:16",
+      "Gen 43:25"
     ]
   },
   {
@@ -103947,11 +104442,17 @@
       {
         "english": "sole",
         "condition": "When the noun is joined to foot and identifies its underside (Gen 8:9)."
+      },
+      {
+        "english": "socket",
+        "condition": "When joined to יָרֵךְ to identify the hip joint (Gen 32:25, 32:32)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 8:9"
+      "Gen 8:9",
+      "Gen 32:25",
+      "Gen 32:32"
     ]
   },
   {
@@ -104914,7 +105415,12 @@
       "H0227"
     ],
     "default_english": "then",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "the time",
+        "condition": "When מֵאָז introduces the event from which a continuing situation began (Gen 39:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 12:6",
@@ -104951,12 +105457,23 @@
       {
         "english": "tilt",
         "condition": "When a jar is inclined to let someone drink (Gen 24:14)."
+      },
+      {
+        "english": "turn aside",
+        "condition": "When someone changes direction to approach another person (Gen 38:1, 38:16)."
+      },
+      {
+        "english": "extend",
+        "condition": "When the verb describes directing faithful kindness toward someone (Gen 39:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 12:8",
-      "Gen 24:14"
+      "Gen 24:14",
+      "Gen 38:1",
+      "Gen 38:16",
+      "Gen 39:21"
     ]
   },
   {
@@ -105040,6 +105557,10 @@
       {
         "english": "commander",
         "condition": "When the title identifies the official in charge of an army (Gen 21:22, 21:32). When the title identifies the official in charge of an army (Gen 26:26)."
+      },
+      {
+        "english": "chief",
+        "condition": "When the title identifies the head of a group of royal cupbearers or bakers (Gen 40:2, 40:9, 40:16, 40:20-23, 41:9-10)."
       }
     ],
     "reason": "",
@@ -105047,7 +105568,8 @@
       "Gen 12:15",
       "Gen 21:22",
       "Gen 21:32",
-      "Gen 26:26"
+      "Gen 26:26",
+      "Gen 40:2"
     ]
   },
   {
@@ -105204,12 +105726,17 @@
       {
         "english": "shepherdess",
         "condition": "When the feminine participle identifies a woman who tends sheep (Gen 29:9)."
+      },
+      {
+        "english": "graze",
+        "condition": "When animals are the subject and feed on vegetation (Gen 41:2, 41:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 13:7",
-      "Gen 29:9"
+      "Gen 29:9",
+      "Gen 41:2"
     ]
   },
   {
@@ -105308,11 +105835,21 @@
       {
         "english": "well watered",
         "condition": "When the noun describes land with an abundant water supply (Gen 13:10)."
+      },
+      {
+        "english": "cupbearer",
+        "condition": "When the noun identifies a royal servant who serves drinks (Gen 40:1-2, 40:5, 40:9, 40:13, 40:20-21, 40:23, 41:9)."
+      },
+      {
+        "english": "duties as cupbearer",
+        "condition": "When the noun with a possessive suffix identifies the office to which a royal cupbearer is returned (Gen 40:21)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 13:10"
+      "Gen 13:10",
+      "Gen 40:1",
+      "Gen 40:21"
     ]
   },
   {
@@ -105855,7 +106392,7 @@
     "alternatives": [
       {
         "english": "female goat",
-        "condition": "When an individual female animal is specified alongside a heifer and a ram (Gen 15:9)."
+        "condition": "When an individual female animal is specified alongside a heifer and a ram (Gen 15:9). When the plural is paired with ewes as the female animals of the flock (Gen 31:38)."
       }
     ],
     "reason": "",
@@ -106016,12 +106553,21 @@
       {
         "english": "humble oneself",
         "condition": "When the reflexive form describes submitting to another person's authority (Gen 16:9)."
+      },
+      {
+        "english": "violate",
+        "condition": "When the intensive form describes the sexual harm inflicted on a woman by lying with her (Gen 34:2)."
+      },
+      {
+        "english": "give an answer",
+        "condition": "When the verb takes the content of an answer as its direct object (Gen 41:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 15:13",
-      "Gen 16:9"
+      "Gen 16:9",
+      "Gen 34:2"
     ]
   },
   {
@@ -106032,10 +106578,26 @@
       "H7965"
     ],
     "default_english": "peace",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "how it is with",
+        "condition": "When ראה takes שלום as its object in an instruction to ascertain the condition of people or livestock (Gen 37:14)."
+      },
+      {
+        "english": "well-being",
+        "condition": "When the noun identifies the subject of an inquiry about someone's condition (Gen 43:27)."
+      },
+      {
+        "english": "well",
+        "condition": "When the noun expresses a person's good health in a question or reply (Gen 43:27, 43:28)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 15:15"
+      "Gen 15:15",
+      "Gen 37:14",
+      "Gen 43:27",
+      "Gen 43:28"
     ]
   },
   {
@@ -106277,11 +106839,16 @@
       {
         "english": "where you have lived as a foreigner",
         "condition": "When the plural with a possessive suffix describes the land of a person's sojourns (Gen 17:8)."
+      },
+      {
+        "english": "where they had lived as foreigners",
+        "condition": "When the plural with a third-person plural possessive suffix describes the land where a group had lived as foreigners (Gen 36:7)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 17:8"
+      "Gen 17:8",
+      "Gen 36:7"
     ]
   },
   {
@@ -106378,12 +106945,18 @@
       {
         "english": "foreigner",
         "condition": "When בן נכר identifies a person of foreign origin (Gen 17:12, 17:27)."
+      },
+      {
+        "english": "foreign",
+        "condition": "When the noun qualifies gods as foreign in the construct expression אלהי הנכר (Gen 35:2, 35:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 17:12",
-      "Gen 17:27"
+      "Gen 17:27",
+      "Gen 35:2",
+      "Gen 35:4"
     ]
   },
   {
@@ -106416,6 +106989,10 @@
       {
         "english": "play",
         "condition": "When the intensive participle describes affectionate interaction between spouses (Gen 26:8)."
+      },
+      {
+        "english": "mock",
+        "condition": "When the intensive form with ב describes treating a person with contempt (Gen 39:14, 39:17)."
       }
     ],
     "reason": "",
@@ -106425,7 +107002,9 @@
       "Gen 18:13",
       "Gen 18:15",
       "Gen 19:14",
-      "Gen 26:8"
+      "Gen 26:8",
+      "Gen 39:14",
+      "Gen 39:17"
     ]
   },
   {
@@ -106468,11 +107047,17 @@
       "H7323"
     ],
     "default_english": "run",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hurry",
+        "condition": "When the causative form describes making someone move quickly (Gen 41:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 18:2",
-      "Gen 18:7"
+      "Gen 18:7",
+      "Gen 41:14"
     ]
   },
   {
@@ -106666,12 +107251,17 @@
       {
         "english": "within",
         "condition": "When a prefixed form with a possessive suffix identifies a person's inner experience or the interior of a city (Gen 18:12, 18:24)."
+      },
+      {
+        "english": "belly",
+        "condition": "When the noun identifies the interior of an animal that has swallowed something (Gen 41:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 18:12",
-      "Gen 18:24"
+      "Gen 18:24",
+      "Gen 41:21"
     ]
   },
   {
@@ -106821,6 +107411,14 @@
       {
         "english": "be used up",
         "condition": "When a supply of water is exhausted (Gen 21:15)."
+      },
+      {
+        "english": "consume",
+        "condition": "When famine brings destruction to a land (Gen 41:30)."
+      },
+      {
+        "english": "end",
+        "condition": "When a period of time reaches its conclusion (Gen 41:53)."
       }
     ],
     "reason": "",
@@ -107068,10 +107666,16 @@
       "H0644"
     ],
     "default_english": "bake",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "baker",
+        "condition": "When the participle identifies a person whose occupation is baking (Gen 40:1-2, 40:5, 40:16-17, 40:20, 40:22, 41:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 19:3"
+      "Gen 19:3",
+      "Gen 40:1"
     ]
   },
   {
@@ -107260,12 +107864,17 @@
       {
         "english": "hold firmly",
         "condition": "When the causative form directs someone to maintain a firm hold on another person (Gen 21:18)."
+      },
+      {
+        "english": "grow strong",
+        "condition": "When the verb describes an increase in the severity of famine (Gen 41:56)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 19:16",
-      "Gen 21:18"
+      "Gen 21:18",
+      "Gen 41:56"
     ]
   },
   {
@@ -107446,13 +108055,18 @@
       {
         "english": "younger",
         "condition": "When distinguishing the younger of two siblings (Gen 19:31, 19:35, 19:38). When the adjective contrasts the ages of two brothers (Gen 25:23). When the adjective distinguishes a younger daughter from the firstborn (Gen 29:26)."
+      },
+      {
+        "english": "youngest",
+        "condition": "When the definite adjective identifies the last brother in a group ordered by age (Gen 43:33)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 19:31",
       "Gen 25:23",
-      "Gen 29:26"
+      "Gen 29:26",
+      "Gen 43:33"
     ]
   },
   {
@@ -107766,7 +108380,7 @@
     "alternatives": [
       {
         "english": "nurse",
-        "condition": "When the causative form describes a mother feeding her children milk (Gen 21:7). When the feminine causative participle identifies a woman who nursed a child (Gen 24:59)."
+        "condition": "When the causative form describes a mother feeding her children milk (Gen 21:7). When the feminine causative participle identifies a woman who nursed a child (Gen 24:59). When the feminine plural causative participle describes animals feeding their young milk (Gen 32:15)."
       }
     ],
     "reason": "",
@@ -107858,11 +108472,16 @@
       {
         "english": "far away",
         "condition": "When the infinitive absolute describes the distance at which someone sits (Gen 21:16)."
+      },
+      {
+        "english": "go far",
+        "condition": "When the causative form describes the distance travelers have covered after leaving a city (Gen 44:4)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 21:16"
+      "Gen 21:16",
+      "Gen 44:4"
     ]
   },
   {
@@ -108473,11 +109092,18 @@
       {
         "english": "good [thing]",
         "condition": "When the noun describes valuable possessions available to a servant (Gen 24:10)."
+      },
+      {
+        "english": "good [things]",
+        "condition": "When the collective noun describes valuable produce or resources of a land (Gen 45:18, 45:20, 45:23)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 24:10"
+      "Gen 24:10",
+      "Gen 45:18",
+      "Gen 45:20",
+      "Gen 45:23"
     ]
   },
   {
@@ -108590,6 +109216,14 @@
       {
         "english": "make successful",
         "condition": "When the causative form describes bringing a journey to a successful outcome (Gen 24:21, 24:40, 24:42). When the causative form describes making a journey successful (Gen 24:56)."
+      },
+      {
+        "english": "successful",
+        "condition": "When the participle describes a person who succeeds (Gen 39:2)."
+      },
+      {
+        "english": "make succeed",
+        "condition": "When the causative form describes bringing someone's activities to a successful outcome (Gen 39:3, 39:23)."
       }
     ],
     "reason": "",
@@ -108597,7 +109231,10 @@
       "Gen 24:21",
       "Gen 24:40",
       "Gen 24:42",
-      "Gen 24:56"
+      "Gen 24:56",
+      "Gen 39:2",
+      "Gen 39:3",
+      "Gen 39:23"
     ]
   },
   {
@@ -108888,10 +109525,16 @@
       "H7392"
     ],
     "default_english": "ride",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make ride",
+        "condition": "When the causative form describes having another person ride in a chariot (Gen 41:43)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 24:61"
+      "Gen 24:61",
+      "Gen 41:43"
     ]
   },
   {
@@ -108956,6 +109599,14 @@
       {
         "english": "another",
         "condition": "When the adverb accompanies a further period of seven years (Gen 29:27, 29:30)."
+      },
+      {
+        "english": "no longer",
+        "condition": "When a negative with עוֹד marks the end of the use of a former name (Gen 32:28). When a negative verb with עוד discontinues the use of a previous name (Gen 35:10)."
+      },
+      {
+        "english": "more",
+        "condition": "When the adverb identifies the remaining years of famine after an elapsed period (Gen 45:11)."
       }
     ],
     "reason": "",
@@ -108965,7 +109616,10 @@
       "Gen 29:9",
       "Gen 29:27",
       "Gen 29:33",
-      "Gen 30:7"
+      "Gen 30:7",
+      "Gen 32:28",
+      "Gen 35:10",
+      "Gen 45:11"
     ]
   },
   {
@@ -109096,7 +109750,12 @@
       "H3816"
     ],
     "default_english": "people",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "nation",
+        "condition": "When the word stands in parallel with עַם and the two words are distinguished (Gen 27:29)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 25:23",
@@ -109304,8 +109963,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109324,8 +109982,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109344,8 +110001,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:14"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109360,8 +110016,7 @@
     "source_examples": [
       "Gen 26:14",
       "Gen 30:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109376,8 +110031,7 @@
     "source_examples": [
       "Gen 26:15",
       "Gen 26:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109391,8 +110045,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109406,8 +110059,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109417,11 +110069,17 @@
       "H5158"
     ],
     "default_english": "valley",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stream",
+        "condition": "When the noun identifies the watercourse that travelers cross at a ford (Gen 32:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 26:17",
-      "Gen 26:19"
+      "Gen 26:19",
+      "Gen 32:23"
     ],
     "status": "draft"
   },
@@ -109440,8 +110098,7 @@
       "Gen 26:21",
       "Gen 26:22",
       "Gen 31:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109455,8 +110112,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109475,8 +110131,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109490,8 +110145,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109505,8 +110159,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:26"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109520,8 +110173,7 @@
     "reason": "",
     "source_examples": [
       "Gen 26:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109535,8 +110187,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109550,8 +110201,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109567,8 +110217,7 @@
       "Gen 27:3",
       "Gen 27:5",
       "Gen 27:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109587,8 +110236,7 @@
       "Gen 27:14",
       "Gen 27:17",
       "Gen 27:31"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109603,8 +110251,7 @@
     "source_examples": [
       "Gen 27:9",
       "Gen 27:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109614,13 +110261,17 @@
       "H8163"
     ],
     "default_english": "hairy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "male goat",
+        "condition": "When the noun in the expression שְׂעִיר עִזִּים identifies a male goat (Gen 37:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 27:11",
       "Gen 27:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109634,8 +110285,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:11"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109657,8 +110307,7 @@
       "Gen 27:22",
       "Gen 31:34",
       "Gen 31:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109672,8 +110321,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109688,8 +110336,7 @@
     "source_examples": [
       "Gen 27:12",
       "Gen 27:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109708,8 +110355,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:15"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109724,8 +110370,7 @@
     "source_examples": [
       "Gen 27:16",
       "Gen 27:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109740,8 +110385,7 @@
     "source_examples": [
       "Gen 27:28",
       "Gen 27:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109756,8 +110400,7 @@
     "source_examples": [
       "Gen 27:28",
       "Gen 27:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109772,8 +110415,7 @@
     "source_examples": [
       "Gen 27:28",
       "Gen 27:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109788,8 +110430,7 @@
     "source_examples": [
       "Gen 27:28",
       "Gen 27:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109803,8 +110444,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:29"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109819,8 +110459,7 @@
     "source_examples": [
       "Gen 27:29",
       "Gen 27:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109834,8 +110473,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109849,8 +110487,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109864,8 +110501,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109879,8 +110515,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109894,8 +110529,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109909,8 +110543,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109924,8 +110557,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109939,8 +110571,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109954,8 +110585,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109969,8 +110599,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109984,8 +110613,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -109999,8 +110627,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:44"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110014,8 +110641,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:45"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110033,14 +110659,18 @@
       {
         "english": "miscarry",
         "condition": "When the subject is female livestock losing unborn offspring (Gen 31:38)."
+      },
+      {
+        "english": "bereave",
+        "condition": "When the intensive form takes the person who suffers the loss of children as its direct object (Gen 42:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 27:45",
-      "Gen 31:38"
-    ],
-    "status": "draft"
+      "Gen 31:38",
+      "Gen 42:36"
+    ]
   },
   {
     "source_language": "he",
@@ -110054,8 +110684,7 @@
     "reason": "",
     "source_examples": [
       "Gen 27:46"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110069,8 +110698,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110085,8 +110713,7 @@
     "source_examples": [
       "Gen 28:11",
       "Gen 28:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110100,8 +110727,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110115,8 +110741,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110138,13 +110763,18 @@
       {
         "english": "become prosperous",
         "condition": "When the subject is a man whose possessions have greatly increased (Gen 30:43)."
+      },
+      {
+        "english": "make a breach",
+        "condition": "When the verb takes the related noun פֶּרֶץ as its object in an exclamation about a child's birth (Gen 38:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 28:14",
       "Gen 30:30",
-      "Gen 30:43"
+      "Gen 30:43",
+      "Gen 38:29"
     ],
     "status": "draft"
   },
@@ -110161,8 +110791,7 @@
     "source_examples": [
       "Gen 28:16",
       "Gen 31:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110176,8 +110805,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110196,8 +110824,7 @@
       "Gen 31:45",
       "Gen 31:51",
       "Gen 31:52"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110211,8 +110838,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110226,8 +110852,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110237,13 +110862,17 @@
       "H5087"
     ],
     "default_english": "make a vow",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "vow",
+        "condition": "When the verb takes the cognate object נֶדֶר ('vow a vow') (Gen 31:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 28:20",
       "Gen 31:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110258,8 +110887,7 @@
     "source_examples": [
       "Gen 28:20",
       "Gen 31:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110273,8 +110901,7 @@
     "reason": "",
     "source_examples": [
       "Gen 28:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110291,8 +110918,7 @@
       "Gen 29:3",
       "Gen 29:8",
       "Gen 30:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110308,8 +110934,7 @@
       "Gen 29:3",
       "Gen 29:8",
       "Gen 29:10"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110323,8 +110948,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110338,8 +110962,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110353,8 +110976,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:15"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110368,8 +110990,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110383,8 +111004,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110398,8 +111018,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110414,8 +111033,7 @@
     "source_examples": [
       "Gen 29:27",
       "Gen 29:28"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110430,8 +111048,7 @@
     "source_examples": [
       "Gen 29:27",
       "Gen 30:26"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110450,8 +111067,7 @@
     "reason": "",
     "source_examples": [
       "Gen 29:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110465,8 +111081,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:2"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110480,8 +111095,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110495,8 +111109,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110515,8 +111128,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110530,8 +111142,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:11"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110550,8 +111161,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110565,8 +111175,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110582,8 +111191,7 @@
       "Gen 30:14",
       "Gen 30:15",
       "Gen 30:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110597,8 +111205,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110612,8 +111219,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110627,8 +111233,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110642,8 +111247,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110657,8 +111261,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110672,8 +111275,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110687,8 +111289,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:28"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110702,8 +111303,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110723,8 +111323,7 @@
       "Gen 31:8",
       "Gen 31:10",
       "Gen 31:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110741,8 +111340,7 @@
       "Gen 30:33",
       "Gen 30:35",
       "Gen 30:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110759,8 +111357,7 @@
       "Gen 30:33",
       "Gen 30:35",
       "Gen 30:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110777,8 +111374,7 @@
       "Gen 30:33",
       "Gen 30:35",
       "Gen 30:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110797,8 +111393,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:33"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110812,8 +111407,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110832,8 +111426,7 @@
       "Gen 31:8",
       "Gen 31:10",
       "Gen 31:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110848,8 +111441,7 @@
     "source_examples": [
       "Gen 30:35",
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110871,8 +111463,7 @@
       "Gen 30:38",
       "Gen 30:39",
       "Gen 30:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110886,8 +111477,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110901,8 +111491,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110916,8 +111505,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110931,8 +111519,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110947,8 +111534,7 @@
     "source_examples": [
       "Gen 30:37",
       "Gen 30:38"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110962,8 +111548,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110977,8 +111562,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:37"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -110992,8 +111576,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:38"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111008,8 +111591,7 @@
     "source_examples": [
       "Gen 30:38",
       "Gen 30:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111022,7 +111604,7 @@
     "alternatives": [
       {
         "english": "mate",
-        "condition": "When the verb describes breeding by the branches or the purpose of placing them there (Gen 30:38-39, 30:41)."
+        "condition": "When the verb describes breeding by the branches or the purpose of placing them there (Gen 30:38-39, 30:41). When the verb describes the time when the flock mated (Gen 31:10)."
       }
     ],
     "reason": "",
@@ -111031,8 +111613,7 @@
       "Gen 30:39",
       "Gen 30:41",
       "Gen 31:10"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111052,8 +111633,7 @@
     "source_examples": [
       "Gen 30:41",
       "Gen 30:42"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111072,8 +111652,7 @@
     "reason": "",
     "source_examples": [
       "Gen 30:42"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111092,8 +111671,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111107,8 +111685,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111128,8 +111705,7 @@
     "source_examples": [
       "Gen 31:7",
       "Gen 31:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111144,8 +111720,7 @@
     "source_examples": [
       "Gen 31:7",
       "Gen 31:41"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111160,8 +111735,7 @@
     "source_examples": [
       "Gen 31:10",
       "Gen 31:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111176,8 +111750,7 @@
     "source_examples": [
       "Gen 31:10",
       "Gen 31:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111191,8 +111764,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111206,8 +111778,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111227,8 +111798,7 @@
     "source_examples": [
       "Gen 31:18",
       "Gen 31:26"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111242,8 +111812,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111257,8 +111826,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111274,8 +111842,7 @@
       "Gen 31:19",
       "Gen 31:34",
       "Gen 31:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111289,8 +111856,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111304,8 +111870,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111319,8 +111884,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111339,8 +111903,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:28"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111354,8 +111917,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:28"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111369,8 +111931,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:30"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111384,8 +111945,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111399,8 +111959,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111414,8 +111973,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111434,8 +111992,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111449,8 +112006,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:38"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111464,8 +112020,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:39"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111484,8 +112039,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111499,8 +112053,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111514,8 +112067,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111535,8 +112087,7 @@
     "source_examples": [
       "Gen 31:42",
       "Gen 31:53"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111550,8 +112101,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:42"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111568,8 +112118,7 @@
       "Gen 31:48",
       "Gen 31:51",
       "Gen 31:52"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111583,8 +112132,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:49"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111603,8 +112151,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:51"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111618,8 +112165,7 @@
     "reason": "",
     "source_examples": [
       "Gen 31:54"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -111633,6 +112179,3280 @@
     "reason": "",
     "source_examples": [
       "Gen 31:54"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוֹר",
+    "transliteration": "shor",
+    "strong_numbers": [
+      "H7794"
+    ],
+    "default_english": "ox",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵאָה",
+    "transliteration": "me'ah",
+    "strong_numbers": [
+      "H3967"
+    ],
+    "default_english": "hundred",
+    "alternatives": [
+      {
+        "english": "400",
+        "condition": "When the plural combines with אַרְבַּע to express 400 (Gen 32:6, 33:1)."
+      },
+      {
+        "english": "200",
+        "condition": "When the dual form מָאתַיִם expresses 200 (Gen 32:14)."
+      },
+      {
+        "english": "100",
+        "condition": "When the singular expresses a quantity of 100 written in digits (Gen 33:19)."
+      },
+      {
+        "english": "180",
+        "condition": "When מְאַת שָׁנָה combines with וּשְׁמֹנִים שָׁנָה to express a total of 180 years (Gen 35:28)."
+      },
+      {
+        "english": "300",
+        "condition": "When the plural combines with שלש to express 300 (Gen 45:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:6",
+      "Gen 32:14",
+      "Gen 33:1",
+      "Gen 33:19",
+      "Gen 45:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָצַר",
+    "transliteration": "yatsar",
+    "strong_numbers": [
+      "H3334"
+    ],
+    "default_english": "be distressed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָצָה",
+    "transliteration": "chatsah",
+    "strong_numbers": [
+      "H2673"
+    ],
+    "default_english": "divide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:7",
+      "Gen 33:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּלֵיטָה",
+    "transliteration": "peletah",
+    "strong_numbers": [
+      "H6413"
+    ],
+    "default_english": "group of survivors",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָטֹן",
+    "transliteration": "qaton",
+    "strong_numbers": [
+      "H6994"
+    ],
+    "default_english": "be small",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶשְׂרִים",
+    "transliteration": "esrim",
+    "strong_numbers": [
+      "H6242"
+    ],
+    "default_english": "20",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:14",
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁלֹשִׁים",
+    "transliteration": "sheloshim",
+    "strong_numbers": [
+      "H7970"
+    ],
+    "default_english": "30",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרָה",
+    "transliteration": "parah",
+    "strong_numbers": [
+      "H6510"
+    ],
+    "default_english": "cow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְבָּעִים",
+    "transliteration": "arba'im",
+    "strong_numbers": [
+      "H0705"
+    ],
+    "default_english": "40",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּר",
+    "transliteration": "par",
+    "strong_numbers": [
+      "H6499"
+    ],
+    "default_english": "bull",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַיִר",
+    "transliteration": "ayir",
+    "strong_numbers": [
+      "H5895"
+    ],
+    "default_english": "young male donkey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶוַח",
+    "transliteration": "revach",
+    "strong_numbers": [
+      "H7305"
+    ],
+    "default_english": "space",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּגַשׁ",
+    "transliteration": "pagash",
+    "strong_numbers": [
+      "H6298"
+    ],
+    "default_english": "meet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:17",
+      "Gen 33:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲבָר",
+    "transliteration": "ma'avar",
+    "strong_numbers": [
+      "H4569"
+    ],
+    "default_english": "crossing",
+    "alternatives": [
+      {
+        "english": "ford",
+        "condition": "When the noun identifies a place where travelers cross a stream on foot (Gen 32:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָבַק",
+    "transliteration": "avaq",
+    "strong_numbers": [
+      "H0079"
+    ],
+    "default_english": "wrestle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:24",
+      "Gen 32:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָקַע",
+    "transliteration": "yaqa",
+    "strong_numbers": [
+      "H3363"
+    ],
+    "default_english": "be dislocated",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרָה",
+    "transliteration": "sarah",
+    "strong_numbers": [
+      "H8280"
+    ],
+    "default_english": "struggle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָרַח",
+    "transliteration": "zarach",
+    "strong_numbers": [
+      "H2224"
+    ],
+    "default_english": "rise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָלַע",
+    "transliteration": "tsala",
+    "strong_numbers": [
+      "H6760"
+    ],
+    "default_english": "limp",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גִּיד",
+    "transliteration": "gid",
+    "strong_numbers": [
+      "H1517"
+    ],
+    "default_english": "sinew",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָשֶׁה",
+    "transliteration": "nasheh",
+    "strong_numbers": [
+      "H5384"
+    ],
+    "default_english": "hip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 32:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁבַע",
+    "transliteration": "sheva",
+    "strong_numbers": [
+      "H7651"
+    ],
+    "default_english": "seven",
+    "alternatives": [
+      {
+        "english": "17",
+        "condition": "When שְׁבַע combines with עֶשְׂרֵה to express 17 (Gen 37:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָנַן",
+    "transliteration": "chanan",
+    "strong_numbers": [
+      "H2603"
+    ],
+    "default_english": "favor",
+    "alternatives": [
+      {
+        "english": "seek favor",
+        "condition": "When the reflexive form describes someone appealing to others for mercy (Gen 42:21)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:5",
+      "Gen 33:11",
+      "Gen 42:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָצָה",
+    "transliteration": "ratsah",
+    "strong_numbers": [
+      "H7521"
+    ],
+    "default_english": "accept",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עוּל",
+    "transliteration": "ul",
+    "strong_numbers": [
+      "H5763"
+    ],
+    "default_english": "nurse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּפַק",
+    "transliteration": "dafaq",
+    "strong_numbers": [
+      "H1849"
+    ],
+    "default_english": "knock",
+    "alternatives": [
+      {
+        "english": "drive hard",
+        "condition": "When the object is livestock being driven beyond its strength (Gen 33:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָהַל",
+    "transliteration": "nahal",
+    "strong_numbers": [
+      "H5095"
+    ],
+    "default_english": "lead",
+    "alternatives": [
+      {
+        "english": "travel",
+        "condition": "When the reflexive form describes a person's own progress on a journey (Gen 33:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַט",
+    "transliteration": "at",
+    "strong_numbers": [
+      "H0328"
+    ],
+    "default_english": "slowly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֻכָּה",
+    "transliteration": "sukkah",
+    "strong_numbers": [
+      "H5521"
+    ],
+    "default_english": "shelter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְשִׂיטָה",
+    "transliteration": "qesitah",
+    "strong_numbers": [
+      "H7192"
+    ],
+    "default_english": "kesitah",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 33:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַלְדָּה",
+    "transliteration": "yaldah",
+    "strong_numbers": [
+      "H3207"
+    ],
+    "default_english": "girl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְבָלָה",
+    "transliteration": "nevalah",
+    "strong_numbers": [
+      "H5039"
+    ],
+    "default_english": "disgraceful thing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָשַׁק",
+    "transliteration": "chashaq",
+    "strong_numbers": [
+      "H2836"
+    ],
+    "default_english": "long for",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָתַן",
+    "transliteration": "chatan",
+    "strong_numbers": [
+      "H2859"
+    ],
+    "default_english": "intermarry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹהַר",
+    "transliteration": "mohar",
+    "strong_numbers": [
+      "H4119"
+    ],
+    "default_english": "bride price",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַתָּן",
+    "transliteration": "mattan",
+    "strong_numbers": [
+      "H4976"
+    ],
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אוּת",
+    "transliteration": "ut",
+    "strong_numbers": [
+      "H0225"
+    ],
+    "default_english": "agree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:15",
+      "Gen 34:22",
+      "Gen 34:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָחָב",
+    "transliteration": "rachav",
+    "strong_numbers": [
+      "H7342"
+    ],
+    "default_english": "wide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּאַב",
+    "transliteration": "ka'av",
+    "strong_numbers": [
+      "H3510"
+    ],
+    "default_english": "be in pain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּטַח",
+    "transliteration": "betach",
+    "strong_numbers": [
+      "H0983"
+    ],
+    "default_english": "security",
+    "alternatives": [
+      {
+        "english": "secure",
+        "condition": "When the noun describes the state of a city at the time of an attack (Gen 34:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָלָל",
+    "transliteration": "chalal",
+    "strong_numbers": [
+      "H2491"
+    ],
+    "default_english": "slain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּזַז",
+    "transliteration": "bazaz",
+    "strong_numbers": [
+      "H0962"
+    ],
+    "default_english": "plunder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:27",
+      "Gen 34:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טַף",
+    "transliteration": "taf",
+    "strong_numbers": [
+      "H2945"
+    ],
+    "default_english": "little ones",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָכַר",
+    "transliteration": "akhar",
+    "strong_numbers": [
+      "H5916"
+    ],
+    "default_english": "bring trouble on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּאַשׁ",
+    "transliteration": "ba'ash",
+    "strong_numbers": [
+      "H0887"
+    ],
+    "default_english": "stink",
+    "alternatives": [
+      {
+        "english": "make stink",
+        "condition": "When the causative form describes making someone offensive to other people (Gen 34:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַת",
+    "transliteration": "mat",
+    "strong_numbers": [
+      "H4962"
+    ],
+    "default_english": "man",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִסְפָּר",
+    "transliteration": "mispar",
+    "strong_numbers": [
+      "H4557"
+    ],
+    "default_english": "number",
+    "alternatives": [
+      {
+        "english": "few",
+        "condition": "When מְתֵי מִסְפָּר describes a group small enough to count (Gen 34:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁמַד",
+    "transliteration": "shamad",
+    "strong_numbers": [
+      "H8045"
+    ],
+    "default_english": "destroy",
+    "alternatives": [
+      {
+        "english": "be destroyed",
+        "condition": "When the passive form describes the destruction of a person and his household (Gen 34:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָנָה",
+    "transliteration": "zanah",
+    "strong_numbers": [
+      "H2181"
+    ],
+    "default_english": "engage in prostitution",
+    "alternatives": [
+      {
+        "english": "prostitute",
+        "condition": "When the feminine participle identifies a woman by the activity (Gen 34:31). When the feminine participle identifies a woman by her presumed occupation (Gen 38:15)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 34:31",
+      "Gen 38:15",
+      "Gen 38:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָהֵר",
+    "transliteration": "taher",
+    "strong_numbers": [
+      "H2891"
+    ],
+    "default_english": "be clean",
+    "alternatives": [
+      {
+        "english": "purify yourselves",
+        "condition": "When the reflexive plural imperative directs people to cleanse themselves (Gen 35:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָרָה",
+    "transliteration": "tsarah",
+    "strong_numbers": [
+      "H6869"
+    ],
+    "default_english": "distress",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָמַן",
+    "transliteration": "taman",
+    "strong_numbers": [
+      "H2934"
+    ],
+    "default_english": "hide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵלָה",
+    "transliteration": "elah",
+    "strong_numbers": [
+      "H0424"
+    ],
+    "default_english": "terebinth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חִתָּה",
+    "transliteration": "chittah",
+    "strong_numbers": [
+      "H2847"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלּוֹן",
+    "transliteration": "allon",
+    "strong_numbers": [
+      "H0437"
+    ],
+    "default_english": "oak",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָלָץ",
+    "transliteration": "chalats",
+    "strong_numbers": [
+      "H2504"
+    ],
+    "default_english": "loins",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָסַךְ",
+    "transliteration": "nasakh",
+    "strong_numbers": [
+      "H5258"
+    ],
+    "default_english": "pour out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶסֶךְ",
+    "transliteration": "nesekh",
+    "strong_numbers": [
+      "H5262"
+    ],
+    "default_english": "drink offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּבְרָה",
+    "transliteration": "kibrah",
+    "strong_numbers": [
+      "H3530"
+    ],
+    "default_english": "stretch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָשָׁה",
+    "transliteration": "qashah",
+    "strong_numbers": [
+      "H7185"
+    ],
+    "default_english": "be hard",
+    "alternatives": [
+      {
+        "english": "have difficulty",
+        "condition": "When the causative form describes a woman experiencing difficulty in childbirth (Gen 35:16, 35:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:16",
+      "Gen 35:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְבֻרָה",
+    "transliteration": "qevurah",
+    "strong_numbers": [
+      "H6900"
+    ],
+    "default_english": "grave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 35:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלּוּף",
+    "transliteration": "alluph",
+    "strong_numbers": [
+      "H0441"
+    ],
+    "default_english": "chief",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 36:15",
+      "Gen 36:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יֵמִם",
+    "transliteration": "yem",
+    "strong_numbers": [
+      "H3222"
+    ],
+    "default_english": "hot spring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 36:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָלַךְ",
+    "transliteration": "malakh",
+    "strong_numbers": [
+      "H4427"
+    ],
+    "default_english": "reign",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 36:31",
+      "Gen 36:32",
+      "Gen 37:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דִּבָּה",
+    "transliteration": "dibbah",
+    "strong_numbers": [
+      "H1681"
+    ],
+    "default_english": "report",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּס",
+    "transliteration": "pas",
+    "strong_numbers": [
+      "H6446"
+    ],
+    "default_english": "palm or sole",
+    "alternatives": [
+      {
+        "english": "reaching to the palms and soles",
+        "condition": "When the plural describes the extent of a garment (Gen 37:3, 37:23, 37:32)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:3",
+      "Gen 37:23",
+      "Gen 37:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָלַם",
+    "transliteration": "alam",
+    "strong_numbers": [
+      "H0481"
+    ],
+    "default_english": "bind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲלֻמָה",
+    "transliteration": "alummah",
+    "strong_numbers": [
+      "H0485"
+    ],
+    "default_english": "sheaf",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָרֵחַ",
+    "transliteration": "yareach",
+    "strong_numbers": [
+      "H3394"
+    ],
+    "default_english": "moon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָכַל",
+    "transliteration": "nakhal",
+    "strong_numbers": [
+      "H5230"
+    ],
+    "default_english": "plot against",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בּוֹר",
+    "transliteration": "bor",
+    "strong_numbers": [
+      "H0953"
+    ],
+    "default_english": "pit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:20",
+      "Gen 37:22",
+      "Gen 37:24",
+      "Gen 37:28",
+      "Gen 37:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּשַׁט",
+    "transliteration": "pashat",
+    "strong_numbers": [
+      "H6584"
+    ],
+    "default_english": "strip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֵיק",
+    "transliteration": "req",
+    "strong_numbers": [
+      "H7386"
+    ],
+    "default_english": "empty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹרְחָה",
+    "transliteration": "orchah",
+    "strong_numbers": [
+      "H0736"
+    ],
+    "default_english": "caravan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְכֹאת",
+    "transliteration": "nekhot",
+    "strong_numbers": [
+      "H5219"
+    ],
+    "default_english": "spices",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צֳרִי",
+    "transliteration": "tsori",
+    "strong_numbers": [
+      "H6875"
+    ],
+    "default_english": "balm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֹט",
+    "transliteration": "lot",
+    "strong_numbers": [
+      "H3910"
+    ],
+    "default_english": "myrrh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּצַע",
+    "transliteration": "betsa",
+    "strong_numbers": [
+      "H1215"
+    ],
+    "default_english": "profit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָשַׁךְ",
+    "transliteration": "mashakh",
+    "strong_numbers": [
+      "H4900"
+    ],
+    "default_english": "draw",
+    "alternatives": [
+      {
+        "english": "draw out",
+        "condition": "When someone is pulled out of a pit (Gen 37:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרַע",
+    "transliteration": "qara",
+    "strong_numbers": [
+      "H7167"
+    ],
+    "default_english": "tear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:29",
+      "Gen 37:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָרַף",
+    "transliteration": "taraf",
+    "strong_numbers": [
+      "H2963"
+    ],
+    "default_english": "tear to pieces",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׂק",
+    "transliteration": "saq",
+    "strong_numbers": [
+      "H8242"
+    ],
+    "default_english": "sackcloth",
+    "alternatives": [
+      {
+        "english": "sack",
+        "condition": "When the noun identifies a container used to carry grain (Gen 42:25, 42:27, 42:35)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:34",
+      "Gen 42:25",
+      "Gen 42:27",
+      "Gen 42:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מׇתְנַיִם",
+    "transliteration": "moten",
+    "strong_numbers": [
+      "H4975"
+    ],
+    "default_english": "waist",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָבַל",
+    "transliteration": "aval",
+    "strong_numbers": [
+      "H0056"
+    ],
+    "default_english": "mourn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָאֵן",
+    "transliteration": "maen",
+    "strong_numbers": [
+      "H3985"
+    ],
+    "default_english": "refuse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:35",
+      "Gen 39:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָבֵל",
+    "transliteration": "avel",
+    "strong_numbers": [
+      "H0057"
+    ],
+    "default_english": "mourning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָרִיס",
+    "transliteration": "saris",
+    "strong_numbers": [
+      "H5631"
+    ],
+    "default_english": "official",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:36",
+      "Gen 39:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טַבָּח",
+    "transliteration": "tabbach",
+    "strong_numbers": [
+      "H2876"
+    ],
+    "default_english": "bodyguard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 37:36",
+      "Gen 39:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָבַם",
+    "transliteration": "yavam",
+    "strong_numbers": [
+      "H2992"
+    ],
+    "default_english": "perform a husband's brother's duty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָם",
+    "transliteration": "cham",
+    "strong_numbers": [
+      "H2524"
+    ],
+    "default_english": "father-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:13",
+      "Gen 38:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלְמָנוּת",
+    "transliteration": "almanut",
+    "strong_numbers": [
+      "H0491"
+    ],
+    "default_english": "widowhood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:14",
+      "Gen 38:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָלַף",
+    "transliteration": "alaf",
+    "strong_numbers": [
+      "H5968"
+    ],
+    "default_english": "faint",
+    "alternatives": [
+      {
+        "english": "wrap oneself up",
+        "condition": "When the reflexive form describes a woman covering herself with a veil (Gen 38:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵרָבוֹן",
+    "transliteration": "eravon",
+    "strong_numbers": [
+      "H6162"
+    ],
+    "default_english": "pledge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:17",
+      "Gen 38:18",
+      "Gen 38:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹתָם",
+    "transliteration": "chotam",
+    "strong_numbers": [
+      "H2368"
+    ],
+    "default_english": "seal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּתִיל",
+    "transliteration": "patil",
+    "strong_numbers": [
+      "H6616"
+    ],
+    "default_english": "cord",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:18",
+      "Gen 38:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטֶּה",
+    "transliteration": "matteh",
+    "strong_numbers": [
+      "H4294"
+    ],
+    "default_english": "staff",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:18",
+      "Gen 38:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְדֵשָׁה",
+    "transliteration": "qedeshah",
+    "strong_numbers": [
+      "H6948"
+    ],
+    "default_english": "cult prostitute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:21",
+      "Gen 38:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בּוּז",
+    "transliteration": "buz",
+    "strong_numbers": [
+      "H0937"
+    ],
+    "default_english": "contempt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זְנוּנִים",
+    "transliteration": "zenunim",
+    "strong_numbers": [
+      "H2183"
+    ],
+    "default_english": "prostitution",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹתֶמֶת",
+    "transliteration": "chotemet",
+    "strong_numbers": [
+      "H2858"
+    ],
+    "default_english": "seal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁנִי",
+    "transliteration": "shani",
+    "strong_numbers": [
+      "H8144"
+    ],
+    "default_english": "scarlet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 38:28",
+      "Gen 38:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁרַת",
+    "transliteration": "sharat",
+    "strong_numbers": [
+      "H8334"
+    ],
+    "default_english": "serve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 39:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֹהַר",
+    "transliteration": "sohar",
+    "strong_numbers": [
+      "H5470"
+    ],
+    "default_english": "prison",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 39:20",
+      "Gen 39:21",
+      "Gen 39:22",
+      "Gen 39:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָסִיר",
+    "transliteration": "asir",
+    "strong_numbers": [
+      "H0615"
+    ],
+    "default_english": "prisoner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 39:20",
+      "Gen 39:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָסַר",
+    "transliteration": "asar",
+    "strong_numbers": [
+      "H0631"
+    ],
+    "default_english": "bind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 39:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצַף",
+    "transliteration": "qatsaph",
+    "strong_numbers": [
+      "H7107"
+    ],
+    "default_english": "be angry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁמָר",
+    "transliteration": "mishmar",
+    "strong_numbers": [
+      "H4929"
+    ],
+    "default_english": "custody",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:3",
+      "Gen 42:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּתְרוֹן",
+    "transliteration": "pithron",
+    "strong_numbers": [
+      "H6623"
+    ],
+    "default_english": "interpretation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָעַף",
+    "transliteration": "zaaph",
+    "strong_numbers": [
+      "H2196"
+    ],
+    "default_english": "be dejected",
+    "alternatives": [
+      {
+        "english": "look dejected",
+        "condition": "When the participle describes distress visible on a person's face (Gen 40:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּתַר",
+    "transliteration": "pathar",
+    "strong_numbers": [
+      "H6622"
+    ],
+    "default_english": "interpret",
+    "alternatives": [
+      {
+        "english": "give a good interpretation",
+        "condition": "When the verb takes טוֹב as an adverb describing a favorable interpretation (Gen 40:16)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:8",
+      "Gen 40:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֶּפֶן",
+    "transliteration": "gephen",
+    "strong_numbers": [
+      "H1612"
+    ],
+    "default_english": "vine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרִיג",
+    "transliteration": "sarig",
+    "strong_numbers": [
+      "H8299"
+    ],
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרַח",
+    "transliteration": "parach",
+    "strong_numbers": [
+      "H6524"
+    ],
+    "default_english": "bud",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵץ",
+    "transliteration": "nitstsah",
+    "strong_numbers": [
+      "H5322"
+    ],
+    "default_english": "blossom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּשַׁל",
+    "transliteration": "bashal",
+    "strong_numbers": [
+      "H1310"
+    ],
+    "default_english": "cook",
+    "alternatives": [
+      {
+        "english": "produce ripe",
+        "condition": "When the causative form describes clusters bringing grapes to maturity (Gen 40:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶשְׁכּוֹל",
+    "transliteration": "eshkol",
+    "strong_numbers": [
+      "H0811"
+    ],
+    "default_english": "cluster",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵנָב",
+    "transliteration": "enav",
+    "strong_numbers": [
+      "H6025"
+    ],
+    "default_english": "grape",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כּוֹס",
+    "transliteration": "kos",
+    "strong_numbers": [
+      "H3563"
+    ],
+    "default_english": "cup",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂחַט",
+    "transliteration": "sachat",
+    "strong_numbers": [
+      "H7818"
+    ],
+    "default_english": "squeeze",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַל",
+    "transliteration": "sal",
+    "strong_numbers": [
+      "H5536"
+    ],
+    "default_english": "basket",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹרִי",
+    "transliteration": "chori",
+    "strong_numbers": [
+      "H2751"
+    ],
+    "default_english": "white bread",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּלָה",
+    "transliteration": "talah",
+    "strong_numbers": [
+      "H8518"
+    ],
+    "default_english": "hang",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 40:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְאֹר",
+    "transliteration": "yeor",
+    "strong_numbers": [
+      "H2975"
+    ],
+    "default_english": "river",
+    "alternatives": [
+      {
+        "english": "Nile",
+        "condition": "When the definite noun identifies the river in Pharaoh's Egyptian dream (Gen 41:1-3, 41:17-18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּרִיא",
+    "transliteration": "bari",
+    "strong_numbers": [
+      "H1277"
+    ],
+    "default_english": "fat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָחוּ",
+    "transliteration": "achu",
+    "strong_numbers": [
+      "H0260"
+    ],
+    "default_english": "reeds",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּק",
+    "transliteration": "daq",
+    "strong_numbers": [
+      "H1851"
+    ],
+    "default_english": "thin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָנֶה",
+    "transliteration": "qaneh",
+    "strong_numbers": [
+      "H7070"
+    ],
+    "default_english": "reed",
+    "alternatives": [
+      {
+        "english": "stalk",
+        "condition": "When the noun identifies the stem bearing ears of grain (Gen 41:5, 41:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁדַף",
+    "transliteration": "shadaph",
+    "strong_numbers": [
+      "H7710"
+    ],
+    "default_english": "scorch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָדִים",
+    "transliteration": "qadim",
+    "strong_numbers": [
+      "H6921"
+    ],
+    "default_english": "east wind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּלַע",
+    "transliteration": "bala",
+    "strong_numbers": [
+      "H1104"
+    ],
+    "default_english": "swallow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּעַם",
+    "transliteration": "paam",
+    "strong_numbers": [
+      "H6470"
+    ],
+    "default_english": "trouble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:8"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַרְטֹם",
+    "transliteration": "chartom",
+    "strong_numbers": [
+      "H2748"
+    ],
+    "default_english": "diviner priest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:8"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּלַח",
+    "transliteration": "galach",
+    "strong_numbers": [
+      "H1548"
+    ],
+    "default_english": "shave",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּלָּה",
+    "transliteration": "dal",
+    "strong_numbers": [
+      "H1803"
+    ],
+    "default_english": "poor",
+    "alternatives": [
+      {
+        "english": "weak",
+        "condition": "When the adjective describes the physical condition of undernourished cattle (Gen 41:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַק",
+    "transliteration": "raq",
+    "strong_numbers": [
+      "H7534"
+    ],
+    "default_english": "thin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹעַ",
+    "transliteration": "roa",
+    "strong_numbers": [
+      "H7455"
+    ],
+    "default_english": "badness",
+    "alternatives": [
+      {
+        "english": "ugliness",
+        "condition": "When the noun describes the exceptionally poor appearance of cattle (Gen 41:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָנַם",
+    "transliteration": "tsanam",
+    "strong_numbers": [
+      "H6798"
+    ],
+    "default_english": "shrivel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁנָה",
+    "transliteration": "shanah",
+    "strong_numbers": [
+      "H8138"
+    ],
+    "default_english": "repeat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:32"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כּוּן",
+    "transliteration": "kun",
+    "strong_numbers": [
+      "H3559"
+    ],
+    "default_english": "establish",
+    "alternatives": [
+      {
+        "english": "firmly established",
+        "condition": "When the passive participle describes the certainty of a matter determined by God (Gen 41:32)."
+      },
+      {
+        "english": "prepare",
+        "condition": "When the causative form describes making food or a gift ready (Gen 43:16, 43:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:32",
+      "Gen 43:16",
+      "Gen 43:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּקִיד",
+    "transliteration": "paqid",
+    "strong_numbers": [
+      "H6496"
+    ],
+    "default_english": "overseer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמַשׁ",
+    "transliteration": "chamash",
+    "strong_numbers": [
+      "H2567"
+    ],
+    "default_english": "take a fifth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָבַץ",
+    "transliteration": "qavats",
+    "strong_numbers": [
+      "H6908"
+    ],
+    "default_english": "gather",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָבַר",
+    "transliteration": "tsavar",
+    "strong_numbers": [
+      "H6651"
+    ],
+    "default_english": "store up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּר",
+    "transliteration": "bar",
+    "strong_numbers": [
+      "H1250"
+    ],
+    "default_english": "grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:35",
+      "Gen 42:3",
+      "Gen 45:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּקָּדוֹן",
+    "transliteration": "piqqadon",
+    "strong_numbers": [
+      "H6487"
+    ],
+    "default_english": "deposit",
+    "alternatives": [
+      {
+        "english": "reserve",
+        "condition": "When food is deposited for use during a future famine (Gen 41:36)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:36"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּסֵּא",
+    "transliteration": "kisse",
+    "strong_numbers": [
+      "H3678"
+    ],
+    "default_english": "throne",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טַבַּעַת",
+    "transliteration": "tabbaath",
+    "strong_numbers": [
+      "H2885"
+    ],
+    "default_english": "ring",
+    "alternatives": [
+      {
+        "english": "signet ring",
+        "condition": "When a ruler gives his ring to another person as a sign of delegated authority (Gen 41:42)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:42"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׁשׁ",
+    "transliteration": "shesh",
+    "strong_numbers": [
+      "H8336"
+    ],
+    "default_english": "fine linen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:42"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָבִיד",
+    "transliteration": "ravid",
+    "strong_numbers": [
+      "H7242"
+    ],
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:42"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֶרְכָּבָה",
+    "transliteration": "merkavah",
+    "strong_numbers": [
+      "H4818"
+    ],
+    "default_english": "chariot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:43"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁנֶה",
+    "transliteration": "mishneh",
+    "strong_numbers": [
+      "H4932"
+    ],
+    "default_english": "second",
+    "alternatives": [
+      {
+        "english": "double",
+        "condition": "When the word specifies twice the amount of silver to carry (Gen 43:12, 43:15)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:43",
+      "Gen 43:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַבְרֵךְ",
+    "transliteration": "avrekh",
+    "strong_numbers": [
+      "H0086"
+    ],
+    "default_english": "bend the knee",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:43"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֹמֶץ",
+    "transliteration": "qomets",
+    "strong_numbers": [
+      "H7062"
+    ],
+    "default_english": "handful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:47"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָשָׁה",
+    "transliteration": "nashah",
+    "strong_numbers": [
+      "H5382"
+    ],
+    "default_english": "forget",
+    "alternatives": [
+      {
+        "english": "make forget",
+        "condition": "When the intensive form describes God causing someone to forget former trouble (Gen 41:51)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:51"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָמָל",
+    "transliteration": "amal",
+    "strong_numbers": [
+      "H5999"
+    ],
+    "default_english": "trouble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:51"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָעֵב",
+    "transliteration": "raev",
+    "strong_numbers": [
+      "H7456"
+    ],
+    "default_english": "be hungry",
+    "alternatives": [
+      {
+        "english": "grow hungry",
+        "condition": "When the narrative describes the onset of hunger throughout a land (Gen 41:55)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:55"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁבַר",
+    "transliteration": "shavar",
+    "strong_numbers": [
+      "H7666"
+    ],
+    "default_english": "buy grain",
+    "alternatives": [
+      {
+        "english": "sell grain",
+        "condition": "When the subject controls the grain stores and distributes grain to purchasers (Gen 41:56). When the causative participle identifies the person supplying grain to buyers (Gen 42:6)."
+      },
+      {
+        "english": "buy",
+        "condition": "When the object explicitly identifies the grain or food being purchased (Gen 42:3, 42:7). When the object explicitly identifies the food being purchased (Gen 44:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 41:56",
+      "Gen 41:57",
+      "Gen 42:2",
+      "Gen 42:3",
+      "Gen 42:6",
+      "Gen 44:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁבֶר",
+    "transliteration": "shever",
+    "strong_numbers": [
+      "H7668"
+    ],
+    "default_english": "grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:1",
+      "Gen 44:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶשֶׂר",
+    "transliteration": "eser",
+    "strong_numbers": [
+      "H6235"
+    ],
+    "default_english": "10",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁלִּיט",
+    "transliteration": "shallit",
+    "strong_numbers": [
+      "H7989"
+    ],
+    "default_english": "ruler",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָשֶׁה",
+    "transliteration": "qasheh",
+    "strong_numbers": [
+      "H7186"
+    ],
+    "default_english": "harsh",
+    "alternatives": [
+      {
+        "english": "harshly",
+        "condition": "When the feminine plural describes how someone speaks (Gen 42:7, 42:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָגַל",
+    "transliteration": "ragal",
+    "strong_numbers": [
+      "H7270"
+    ],
+    "default_english": "spy out",
+    "alternatives": [
+      {
+        "english": "spy",
+        "condition": "When the participle identifies a person accused of spying (Gen 42:9)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:9",
+      "Gen 42:30"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּחַן",
+    "transliteration": "bachan",
+    "strong_numbers": [
+      "H0974"
+    ],
+    "default_english": "test",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלֹשׁ",
+    "transliteration": "shalosh",
+    "strong_numbers": [
+      "H7969"
+    ],
+    "default_english": "three",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְעָבוֹן",
+    "transliteration": "reavon",
+    "strong_numbers": [
+      "H7459"
+    ],
+    "default_english": "hunger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָשֵׁם",
+    "transliteration": "ashem",
+    "strong_numbers": [
+      "H0818"
+    ],
+    "default_english": "guilty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "לִיץ",
+    "transliteration": "luts",
+    "strong_numbers": [
+      "H3887"
+    ],
+    "default_english": "scoff",
+    "alternatives": [
+      {
+        "english": "interpreter",
+        "condition": "When the causative participle identifies a person who mediates speech between speakers of different languages (Gen 42:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צֵידָה",
+    "transliteration": "tsedah",
+    "strong_numbers": [
+      "H6720"
+    ],
+    "default_english": "provisions",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:25",
+      "Gen 45:21"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָלוֹן",
+    "transliteration": "malon",
+    "strong_numbers": [
+      "H4411"
+    ],
+    "default_english": "lodging place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:27"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַמְתַּחַת",
+    "transliteration": "amtachat",
+    "strong_numbers": [
+      "H0572"
+    ],
+    "default_english": "bag",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:27",
+      "Gen 44:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְרוֹר",
+    "transliteration": "tseror",
+    "strong_numbers": [
+      "H6872"
+    ],
+    "default_english": "bundle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:35"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגוֹן",
+    "transliteration": "yagon",
+    "strong_numbers": [
+      "H3015"
+    ],
+    "default_english": "sorrow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 42:38",
+      "Gen 44:31"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עוּד",
+    "transliteration": "ud",
+    "strong_numbers": [
+      "H5749"
+    ],
+    "default_english": "warn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "זִמְרָה",
+    "transliteration": "zimrah",
+    "strong_numbers": [
+      "H2173"
+    ],
+    "default_english": "best products",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דְּבַשׁ",
+    "transliteration": "devash",
+    "strong_numbers": [
+      "H1706"
+    ],
+    "default_english": "honey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּטְנִים",
+    "transliteration": "boten",
+    "strong_numbers": [
+      "H0992"
+    ],
+    "default_english": "pistachio",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁקֵד",
+    "transliteration": "shaqed",
+    "strong_numbers": [
+      "H8247"
+    ],
+    "default_english": "almond",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁגֶּה",
+    "transliteration": "mishgeh",
+    "strong_numbers": [
+      "H4870"
+    ],
+    "default_english": "mistake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַחֲמִים",
+    "transliteration": "rachamim",
+    "strong_numbers": [
+      "H7356"
+    ],
+    "default_english": "compassion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:14"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָבַח",
+    "transliteration": "tavach",
+    "strong_numbers": [
+      "H2873"
+    ],
+    "default_english": "slaughter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טֶבַח",
+    "transliteration": "tevach",
+    "strong_numbers": [
+      "H2874"
+    ],
+    "default_english": "slaughter",
+    "alternatives": [
+      {
+        "english": "animal",
+        "condition": "When the noun is the object of טבח and identifies what is slaughtered for a meal (Gen 43:16)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:16"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטְמוֹן",
+    "transliteration": "matmon",
+    "strong_numbers": [
+      "H4301"
+    ],
+    "default_english": "treasure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּמַר",
+    "transliteration": "kamar",
+    "strong_numbers": [
+      "H3648"
+    ],
+    "default_english": "grow warm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:30"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶדֶר",
+    "transliteration": "cheder",
+    "strong_numbers": [
+      "H2315"
+    ],
+    "default_english": "inner room",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:30"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָפַק",
+    "transliteration": "afaq",
+    "strong_numbers": [
+      "H0662"
+    ],
+    "default_english": "restrain oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:31",
+      "Gen 45:1"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תּוֹעֵבַה",
+    "transliteration": "toevah",
+    "strong_numbers": [
+      "H8441"
+    ],
+    "default_english": "abomination",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:32"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְעִירָה",
+    "transliteration": "tseirah",
+    "strong_numbers": [
+      "H6812"
+    ],
+    "default_english": "youth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:33"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּמַהּ",
+    "transliteration": "tamah",
+    "strong_numbers": [
+      "H8539"
+    ],
+    "default_english": "be astonished",
+    "alternatives": [
+      {
+        "english": "look in astonishment",
+        "condition": "When the reflexive form with איש אל־רעהו describes people reacting to one another in astonishment (Gen 43:33)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:33"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשְׂאֵת",
+    "transliteration": "maset",
+    "strong_numbers": [
+      "H4864"
+    ],
+    "default_english": "portion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמֵשׁ",
+    "transliteration": "chamesh",
+    "strong_numbers": [
+      "H2568"
+    ],
+    "default_english": "five",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 43:34"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּבִיעַ",
+    "transliteration": "gavia",
+    "strong_numbers": [
+      "H1375"
+    ],
+    "default_english": "cup",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 44:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "אוֹר",
+    "transliteration": "or",
+    "strong_numbers": [
+      "H0215"
+    ],
+    "default_english": "grow light",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 44:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָמַס",
+    "transliteration": "amas",
+    "strong_numbers": [
+      "H6006"
+    ],
+    "default_english": "load",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 44:13"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּכִי",
+    "transliteration": "bekhi",
+    "strong_numbers": [
+      "H1065"
+    ],
+    "default_english": "weeping",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:2"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּהַל",
+    "transliteration": "bahal",
+    "strong_numbers": [
+      "H0926"
+    ],
+    "default_english": "be terrified",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִחְיָה",
+    "transliteration": "michyah",
+    "strong_numbers": [
+      "H4241"
+    ],
+    "default_english": "preservation of life",
+    "alternatives": [
+      {
+        "english": "preserve life",
+        "condition": "When the noun with ל expresses the purpose of sending someone ahead (Gen 45:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:5"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרִישׁ",
+    "transliteration": "charish",
+    "strong_numbers": [
+      "H2758"
+    ],
+    "default_english": "plowing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:6"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאֵרִית",
+    "transliteration": "sheerit",
+    "strong_numbers": [
+      "H7611"
+    ],
+    "default_english": "remnant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָעַן",
+    "transliteration": "taan",
+    "strong_numbers": [
+      "H2943"
+    ],
+    "default_english": "load",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּעִיר",
+    "transliteration": "beir",
+    "strong_numbers": [
+      "H1165"
+    ],
+    "default_english": "animal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲגָלָה",
+    "transliteration": "agalah",
+    "strong_numbers": [
+      "H5699"
+    ],
+    "default_english": "cart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חוּס",
+    "transliteration": "chus",
+    "strong_numbers": [
+      "H2347"
+    ],
+    "default_english": "pity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:20"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲלִיפָה",
+    "transliteration": "chalifah",
+    "strong_numbers": [
+      "H2487"
+    ],
+    "default_english": "change",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָזוֹן",
+    "transliteration": "mazon",
+    "strong_numbers": [
+      "H4202"
+    ],
+    "default_english": "food",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:23"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָגַז",
+    "transliteration": "ragaz",
+    "strong_numbers": [
+      "H7264"
+    ],
+    "default_english": "tremble",
+    "alternatives": [
+      {
+        "english": "quarrel",
+        "condition": "When a plural prohibition warns brothers against agitation among themselves during their journey (Gen 45:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פּוּג",
+    "transliteration": "pug",
+    "strong_numbers": [
+      "H6313"
+    ],
+    "default_english": "grow numb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Gen 45:26"
     ],
     "status": "draft"
   }
