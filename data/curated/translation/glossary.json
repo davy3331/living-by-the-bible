@@ -2593,10 +2593,6 @@
         "condition": "When paying what is due rather than returning something."
       },
       {
-        "english": "return",
-        "condition": "When the text describes restoring an item."
-      },
-      {
         "english": "reward",
         "condition": "When the result follows a person's action."
       },
@@ -2607,6 +2603,10 @@
       {
         "english": "give over",
         "condition": "When an official orders something to be handed over to the person who requested it (Mt 27:58)."
+      },
+      {
+        "english": "return",
+        "condition": "When the text describes restoring an item or returning a person to someone (Lu 9:42)."
       }
     ],
     "reason": "Explain the relation to what was owed or done.",
@@ -2621,7 +2621,8 @@
       "Mt 27:58",
       "Lu 4:20",
       "Lu 7:42",
-      "Lu 9:42"
+      "Lu 9:42",
+      "Lu 12:59"
     ],
     "source_forms": {
       "Lu 19:8": [
@@ -2656,6 +2657,9 @@
       ],
       "Lu 9:42": [
         "ἀπέδωκεν"
+      ],
+      "Lu 12:59": [
+        "ἀποδῷς"
       ]
     }
   },
@@ -2999,7 +3003,8 @@
       "1Co 16:10",
       "Mt 21:28",
       "Mt 25:16",
-      "Mt 26:10"
+      "Mt 26:10",
+      "Lu 13:14"
     ],
     "source_forms": {
       "2Th 3:10-12": [
@@ -3028,6 +3033,9 @@
       ],
       "Mt 26:10": [
         "ἠργάσατο"
+      ],
+      "Lu 13:14": [
+        "ἐργάζεσθαι"
       ]
     }
   },
@@ -3326,7 +3334,8 @@
       "Ac 23:30",
       "Mt 7:24",
       "Mt 7:26",
-      "Mt 12:41"
+      "Mt 12:41",
+      "Lu 14:24"
     ],
     "source_forms": {
       "Lu 19:2": [
@@ -3346,6 +3355,9 @@
       ],
       "Mt 12:41": [
         "ἄνδρες"
+      ],
+      "Lu 14:24": [
+        "ἀνδρῶν"
       ]
     }
   },
@@ -3878,7 +3890,8 @@
       "Mt 1:21",
       "Mt 10:22",
       "Mt 9:22",
-      "Mt 14:30"
+      "Mt 14:30",
+      "Lu 13:23"
     ],
     "source_forms": {
       "Mk 3:4": [
@@ -3928,6 +3941,9 @@
       ],
       "Mt 14:30": [
         "σῶσόν"
+      ],
+      "Lu 13:23": [
+        "σῳζόμενοι"
       ]
     }
   },
@@ -4876,7 +4892,8 @@
       "1Co 10:31",
       "Ro 3:7",
       "Mk 10:37",
-      "Mt 24:30"
+      "Mt 24:30",
+      "Lu 14:10"
     ],
     "source_forms": {
       "1Co 10:31": [
@@ -4890,6 +4907,9 @@
       ],
       "Mt 24:30": [
         "δόξης"
+      ],
+      "Lu 14:10": [
+        "δόξα"
       ]
     }
   },
@@ -6277,7 +6297,8 @@
       "Ac 7:52",
       "Mt 10:23",
       "Mt 23:34",
-      "Lu 11:49"
+      "Lu 11:49",
+      "Lu 17:23"
     ],
     "source_forms": {
       "Mt 5:44": [
@@ -6297,6 +6318,9 @@
       ],
       "Lu 11:49": [
         "διώξουσιν"
+      ],
+      "Lu 17:23": [
+        "διώξητε"
       ]
     }
   },
@@ -6408,7 +6432,8 @@
       "Ac 7:35",
       "Mt 9:18",
       "Mt 9:23",
-      "Mt 9:34"
+      "Mt 9:34",
+      "Lu 14:1"
     ],
     "source_forms": {
       "Ro 13:3": [
@@ -6428,6 +6453,9 @@
       ],
       "Mt 9:34": [
         "ἄρχοντι"
+      ],
+      "Lu 14:1": [
+        "ἀρχόντων"
       ]
     }
   },
@@ -7638,7 +7666,12 @@
     "lemma": "ἀγαθός",
     "transliteration": "agathos",
     "default_english": "good",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "goods",
+        "condition": "When the neuter plural denotes material possessions (Lu 12:18, Lu 12:19)."
+      }
+    ],
     "reason": "Preserve the contrast with evil.",
     "source_examples": [
       "Ro 12:21",
@@ -7648,7 +7681,10 @@
       "Lu 8:8",
       "Lu 8:15",
       "Lu 10:42",
-      "Lu 11:13"
+      "Lu 11:13",
+      "Lu 12:18",
+      "Lu 12:19",
+      "Lu 16:25"
     ],
     "source_forms": {
       "Ro 12:21": [
@@ -7674,6 +7710,15 @@
       ],
       "Lu 11:13": [
         "ἀγαθὰ"
+      ],
+      "Lu 12:18": [
+        "ἀγαθά"
+      ],
+      "Lu 12:19": [
+        "ἀγαθὰ"
+      ],
+      "Lu 16:25": [
+        "ἀγαθά"
       ]
     }
   },
@@ -7698,7 +7743,8 @@
       "1Co 13:5",
       "Mk 15:14",
       "Mt 21:41",
-      "Mt 24:48"
+      "Mt 24:48",
+      "Lu 16:25"
     ],
     "source_forms": {
       "Ro 12:21": [
@@ -7715,6 +7761,9 @@
       ],
       "Mt 24:48": [
         "κακὸς"
+      ],
+      "Lu 16:25": [
+        "κακά"
       ]
     }
   },
@@ -8050,7 +8099,8 @@
       "Mt 26:70",
       "Mt 26:72",
       "Lu 8:45",
-      "Lu 9:23"
+      "Lu 9:23",
+      "Lu 12:9"
     ],
     "source_forms": {
       "1Tim 5:8": [
@@ -8079,6 +8129,9 @@
       ],
       "Lu 9:23": [
         "ἀρνησάσθω"
+      ],
+      "Lu 12:9": [
+        "ἀρνησάμενός"
       ]
     }
   },
@@ -8948,7 +9001,8 @@
       "Mt 10:37",
       "1Co 16:4",
       "Mt 22:8",
-      "Lu 3:8"
+      "Lu 3:8",
+      "Lu 12:48"
     ],
     "source_forms": {
       "Mt 10:37": [
@@ -8962,6 +9016,9 @@
       ],
       "Lu 3:8": [
         "ἀξίους"
+      ],
+      "Lu 12:48": [
+        "ἄξια"
       ]
     }
   },
@@ -9004,7 +9061,9 @@
       "Jn 8:12",
       "1Tim 4:8",
       "Mk 10:17",
-      "Mk 10:30"
+      "Mk 10:30",
+      "Lu 12:15",
+      "Lu 16:25"
     ],
     "source_forms": {
       "Jn 8:12": [
@@ -9018,6 +9077,12 @@
       ],
       "Mk 10:30": [
         "ζωὴν"
+      ],
+      "Lu 12:15": [
+        "ζωὴ"
+      ],
+      "Lu 16:25": [
+        "ζωῇ"
       ]
     }
   },
@@ -9058,11 +9123,19 @@
     "alternatives": [],
     "reason": "Preserve the source image in the description of Jesus.",
     "source_examples": [
-      "Jn 8:12"
+      "Jn 8:12",
+      "Lu 12:3",
+      "Lu 16:8"
     ],
     "source_forms": {
       "Jn 8:12": [
         "φωσ"
+      ],
+      "Lu 12:3": [
+        "φωτὶ"
+      ],
+      "Lu 16:8": [
+        "φωτὸς"
       ]
     }
   },
@@ -9425,6 +9498,10 @@
       {
         "english": "because",
         "condition": "In the compound phrase ἀνθʼ ὧν, meaning because (Ac 12:23)."
+      },
+      {
+        "english": "therefore",
+        "condition": "When ἀνθʼ ὧν introduces the consequence of the preceding statement (Lu 12:3)."
       }
     ],
     "reason": "Preserve the correspondence in the rule.",
@@ -9432,7 +9509,8 @@
       "Swete 2 21:23",
       "Mt 5:38",
       "1Co 11:15",
-      "Ac 12:23"
+      "Ac 12:23",
+      "Lu 12:3"
     ],
     "source_forms": {
       "Swete 2 21:23": [
@@ -9445,6 +9523,9 @@
         "ἀντὶ"
       ],
       "Ac 12:23": [
+        "ἀνθʼ"
+      ],
+      "Lu 12:3": [
         "ἀνθʼ"
       ]
     }
@@ -9639,15 +9720,23 @@
       {
         "english": "approve",
         "condition": "When the context concerns what the person accepts as right."
+      },
+      {
+        "english": "interpret",
+        "condition": "When the object is the visible appearance of the earth and sky or the significance of the present time (Lu 12:56)."
       }
     ],
     "reason": "Keep the connection to moral judgment.",
     "source_examples": [
-      "Ro 14:22"
+      "Ro 14:22",
+      "Lu 12:56"
     ],
     "source_forms": {
       "Ro 14:22": [
         "δοκιμαζει"
+      ],
+      "Lu 12:56": [
+        "δοκιμάζειν"
       ]
     }
   },
@@ -9759,7 +9848,9 @@
       "Mk 11:5",
       "Mt 16:19",
       "Mt 21:2",
-      "Lu 3:16"
+      "Lu 3:16",
+      "Lu 13:15",
+      "Lu 13:16"
     ],
     "source_forms": {
       "Mt 5:19": [
@@ -9786,6 +9877,12 @@
       ],
       "Lu 3:16": [
         "λῦσαι"
+      ],
+      "Lu 13:15": [
+        "λύει"
+      ],
+      "Lu 13:16": [
+        "λυθῆναι"
       ]
     }
   },
@@ -9840,7 +9937,10 @@
       "Mt 10:42",
       "Mt 22:7",
       "Mt 26:52",
-      "Lu 11:51"
+      "Lu 11:51",
+      "Lu 13:3",
+      "Lu 13:5",
+      "Lu 13:33"
     ],
     "source_forms": {
       "Ro 14:15": [
@@ -9887,6 +9987,15 @@
       ],
       "Lu 11:51": [
         "ἀπολομένου"
+      ],
+      "Lu 13:3": [
+        "ἀπολεῖσθε"
+      ],
+      "Lu 13:5": [
+        "ἀπολεῖσθε"
+      ],
+      "Lu 13:33": [
+        "ἀπολέσθαι"
       ]
     }
   },
@@ -10116,7 +10225,8 @@
       "Mt 5:32",
       "Mk 6:36",
       "Ac 13:3",
-      "Ac 28:25"
+      "Ac 28:25",
+      "Lu 13:12"
     ],
     "source_forms": {
       "Mt 18:27": [
@@ -10134,6 +10244,9 @@
       ],
       "Ac 28:25": [
         "ἀπελύοντο"
+      ],
+      "Lu 13:12": [
+        "ἀπολέλυσαι"
       ]
     }
   },
@@ -10564,7 +10677,9 @@
       "Mt 27:20",
       "Mt 27:43",
       "Mt 28:14",
-      "Lu 11:22"
+      "Lu 11:22",
+      "Lu 16:31",
+      "Lu 18:9"
     ],
     "source_forms": {
       "Ro 14:14": [
@@ -10587,6 +10702,12 @@
       ],
       "Lu 11:22": [
         "ἐπεποίθει"
+      ],
+      "Lu 16:31": [
+        "πεισθήσονται"
+      ],
+      "Lu 18:9": [
+        "πεποιθότας"
       ]
     }
   },
@@ -10713,7 +10834,10 @@
       "Mk 10:11",
       "Mk 10:12",
       "Mk 12:25",
-      "Mt 24:38"
+      "Mt 24:38",
+      "Lu 14:20",
+      "Lu 16:18",
+      "Lu 17:27"
     ],
     "source_forms": {
       "1Tim 5:11": [
@@ -10733,6 +10857,15 @@
       ],
       "Mt 24:38": [
         "γαμοῦντες"
+      ],
+      "Lu 14:20": [
+        "ἔγημα"
+      ],
+      "Lu 16:18": [
+        "γαμῶν"
+      ],
+      "Lu 17:27": [
+        "ἐγάμουν"
       ]
     }
   },
@@ -10790,6 +10923,10 @@
       {
         "english": "finish",
         "condition": "When someone reaches the end of a speech."
+      },
+      {
+        "english": "fulfill",
+        "condition": "When the subject of a passive verb is what the prophets have written (Lu 18:31)."
       }
     ],
     "reason": "Preserve the obligation to pay in the civil context.",
@@ -10797,7 +10934,9 @@
       "Ro 13:6",
       "Mt 19:1",
       "Mt 10:23",
-      "Mt 17:24"
+      "Mt 17:24",
+      "Lu 12:50",
+      "Lu 18:31"
     ],
     "source_forms": {
       "Ro 13:6": [
@@ -10811,6 +10950,12 @@
       ],
       "Mt 17:24": [
         "τελεῖ"
+      ],
+      "Lu 12:50": [
+        "τελεσθῇ"
+      ],
+      "Lu 18:31": [
+        "τελεσθήσεται"
       ]
     }
   },
@@ -11306,7 +11451,8 @@
       "Mt 4:25",
       "Mt 5:1",
       "Mt 20:29",
-      "Mt 20:31"
+      "Mt 20:31",
+      "Lu 18:36"
     ],
     "source_forms": {
       "Mk 6:34": [
@@ -11323,6 +11469,9 @@
       ],
       "Mt 20:31": [
         "ὄχλος"
+      ],
+      "Lu 18:36": [
+        "ὄχλου"
       ]
     }
   },
@@ -11705,7 +11854,8 @@
       "Mt 14:24",
       "Mt 15:8",
       "Lu 6:24",
-      "Lu 7:6"
+      "Lu 7:6",
+      "Lu 15:20"
     ],
     "source_forms": {
       "Mt 6:2": [
@@ -11731,6 +11881,9 @@
       ],
       "Lu 7:6": [
         "ἀπέχοντος"
+      ],
+      "Lu 15:20": [
+        "ἀπέχοντος"
       ]
     }
   },
@@ -11739,14 +11892,23 @@
     "lemma": "ταμεῖον",
     "transliteration": "tameion",
     "default_english": "private room",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "storeroom",
+        "condition": "When the room is paired with a barn as a place for storing food (Lu 12:24)."
+      }
+    ],
     "reason": "The setting allows the person to shut the door and pray in secret.",
     "source_examples": [
-      "Mt 6:6"
+      "Mt 6:6",
+      "Lu 12:24"
     ],
     "source_forms": {
       "Mt 6:6": [
         "ταμεῖόν"
+      ],
+      "Lu 12:24": [
+        "ταμεῖον"
       ]
     }
   },
@@ -11951,6 +12113,10 @@
       {
         "english": "receive",
         "condition": "When a place or person takes someone in (Ac 3:21)."
+      },
+      {
+        "english": "take",
+        "condition": "When an imperative directs a debtor to take a written record (Lu 16:6, Lu 16:7)."
       }
     ],
     "reason": "Welcoming the messengers of Jesus is equated with welcoming Jesus and the one who sent him.",
@@ -11961,7 +12127,11 @@
       "Ac 3:21",
       "Mk 10:15",
       "Lu 2:28",
-      "Lu 8:13"
+      "Lu 8:13",
+      "Lu 16:4",
+      "Lu 16:6",
+      "Lu 16:7",
+      "Lu 16:9"
     ],
     "source_forms": {
       "Mt 10:40": [
@@ -11985,6 +12155,18 @@
       ],
       "Lu 8:13": [
         "δέχονται"
+      ],
+      "Lu 16:4": [
+        "δέξωνταί"
+      ],
+      "Lu 16:6": [
+        "Δέξαι"
+      ],
+      "Lu 16:7": [
+        "Δέξαι"
+      ],
+      "Lu 16:9": [
+        "δέξωνται"
       ]
     }
   },
@@ -12738,7 +12920,8 @@
       "Mt 4:12",
       "Mt 5:25",
       "Lu 1:2",
-      "Lu 4:6"
+      "Lu 4:6",
+      "Lu 12:58"
     ],
     "source_forms": {
       "Mt 18:34": [
@@ -12771,6 +12954,9 @@
       ],
       "Lu 4:6": [
         "παραδέδοται"
+      ],
+      "Lu 12:58": [
+        "παραδώσει"
       ]
     }
   },
@@ -12966,7 +13152,8 @@
       "Mt 5:45",
       "Re 11:6",
       "Lu 7:38",
-      "Lu 7:44"
+      "Lu 7:44",
+      "Lu 17:29"
     ],
     "source_forms": {
       "Mt 5:45": [
@@ -12980,6 +13167,9 @@
       ],
       "Lu 7:44": [
         "ἔβρεξέν"
+      ],
+      "Lu 17:29": [
+        "ἔβρεξεν"
       ]
     }
   },
@@ -13156,13 +13346,18 @@
       {
         "english": "bring in",
         "condition": "When no destination is stated (Lu 5:18, Lu 5:19)."
+      },
+      {
+        "english": "bring before",
+        "condition": "When ἐπί introduces a body or authority before which people are brought for judgment (Lu 12:11)."
       }
     ],
     "reason": "The prayer asks God not to bring the speakers into testing.",
     "source_examples": [
       "Mt 6:13",
       "Lu 5:18",
-      "Lu 5:19"
+      "Lu 5:19",
+      "Lu 12:11"
     ],
     "source_forms": {
       "Mt 6:13": [
@@ -13173,6 +13368,9 @@
       ],
       "Lu 5:19": [
         "εἰσενέγκωσιν"
+      ],
+      "Lu 12:11": [
+        "εἰσφέρωσιν"
       ]
     }
   },
@@ -13211,7 +13409,12 @@
       "Mt 24:49",
       "Lu 4:2",
       "Lu 5:30",
-      "Lu 5:33"
+      "Lu 5:33",
+      "Lu 15:16",
+      "Lu 15:23",
+      "Lu 17:8",
+      "Lu 17:27",
+      "Lu 17:28"
     ],
     "source_forms": {
       "Mt 25:35": [
@@ -13249,6 +13452,22 @@
       ],
       "Lu 5:33": [
         "ἐσθίουσιν"
+      ],
+      "Lu 15:16": [
+        "ἤσθιον"
+      ],
+      "Lu 15:23": [
+        "φαγόντες"
+      ],
+      "Lu 17:8": [
+        "φάγω",
+        "φάγεσαι"
+      ],
+      "Lu 17:27": [
+        "ἤσθιον"
+      ],
+      "Lu 17:28": [
+        "ἤσθιον"
       ]
     }
   },
@@ -13554,6 +13773,10 @@
       {
         "english": "get up",
         "condition": "For the imperative to a person who is to stand up and act (Revelation 11:1)."
+      },
+      {
+        "english": "rise",
+        "condition": "When the passive describes a person getting up to act (Lu 13:25)."
       }
     ],
     "reason": "God raises Jesus in Peter's speech.",
@@ -13563,7 +13786,8 @@
       "Re 11:1",
       "Mk 16:6",
       "Mk 16:14",
-      "Mt 20:19"
+      "Mt 20:19",
+      "Lu 13:25"
     ],
     "source_forms": {
       "Ac 5:30": [
@@ -13583,6 +13807,9 @@
       ],
       "Mt 20:19": [
         "ἐγερθήσεται"
+      ],
+      "Lu 13:25": [
+        "ἐγερθῇ"
       ]
     }
   },
@@ -13849,11 +14076,17 @@
     "lemma": "λίθος",
     "transliteration": "lithos",
     "default_english": "stone",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "millstone",
+        "condition": "When modified by μυλικός to identify a stone used for grinding (Lu 17:2)."
+      }
+    ],
     "reason": "The object Jesus tells someone without sin to throw first.",
     "source_examples": [
       "Jn 8:7",
-      "Mt 3:9"
+      "Mt 3:9",
+      "Lu 17:2"
     ],
     "source_forms": {
       "Jn 8:7": [
@@ -13861,6 +14094,9 @@
       ],
       "Mt 3:9": [
         "λίθων"
+      ],
+      "Lu 17:2": [
+        "λίθος"
       ]
     }
   },
@@ -14519,6 +14755,10 @@
       {
         "english": "bring to an end",
         "condition": "When the object is a gift or a stage of life that ends because what is complete has come (1 Corinthians 13:8, 13:10, 13:11), or the glory of the old covenant and the veil that end in Christ (2 Corinthians 3:7-14)."
+      },
+      {
+        "english": "make unproductive",
+        "condition": "When the object is soil occupied by a fruitless tree (Lu 13:7)."
       }
     ],
     "reason": "The question asks if human unfaithfulness can cancel God's faithfulness.",
@@ -14538,7 +14778,8 @@
       "2Co 3:7",
       "2Co 3:11",
       "2Co 3:13",
-      "2Co 3:14"
+      "2Co 3:14",
+      "Lu 13:7"
     ],
     "source_forms": {
       "Ro 3:3": [
@@ -14589,6 +14830,9 @@
       ],
       "2Co 3:14": [
         "καταργεῖται"
+      ],
+      "Lu 13:7": [
+        "καταργεῖ"
       ]
     }
   },
@@ -15451,13 +15695,18 @@
       {
         "english": "hardship",
         "condition": "In a list of sufferings (2 Corinthians 6:4)."
+      },
+      {
+        "english": "need",
+        "condition": "When ἔχω ἀνάγκην with an infinitive expresses the need to perform an action (Lu 14:18)."
       }
     ],
     "reason": "Paul uses the noun to say that submission is necessary.",
     "source_examples": [
       "Ro 13:5",
       "1Co 7:26",
-      "2Co 6:4"
+      "2Co 6:4",
+      "Lu 14:18"
     ],
     "source_forms": {
       "Ro 13:5": [
@@ -15468,6 +15717,9 @@
       ],
       "2Co 6:4": [
         "ἀνάγκαις"
+      ],
+      "Lu 14:18": [
+        "ἀνάγκην"
       ]
     }
   },
@@ -15868,7 +16120,8 @@
       "Mt 7:13",
       "Mt 7:14",
       "Mt 8:28",
-      "Mt 15:32"
+      "Mt 15:32",
+      "Lu 14:23"
     ],
     "source_forms": {
       "1Co 12:31": [
@@ -15894,6 +16147,9 @@
       ],
       "Mt 15:32": [
         "ὁδῷ"
+      ],
+      "Lu 14:23": [
+        "ὁδοὺς"
       ]
     }
   },
@@ -15937,11 +16193,15 @@
     "alternatives": [],
     "reason": "The future passive form describes what will happen to the body.",
     "source_examples": [
-      "1Co 13:3"
+      "1Co 13:3",
+      "Lu 12:35"
     ],
     "source_forms": {
       "1Co 13:3": [
         "καυθήσομαι"
+      ],
+      "Lu 12:35": [
+        "καιόμενοι"
       ]
     }
   },
@@ -16110,6 +16370,14 @@
       {
         "english": "beg",
         "condition": "With μή and an infinitive: ask that something not happen (Hebrews 12:19)."
+      },
+      {
+        "english": "excuse themselves",
+        "condition": "When invited guests decline an invitation to a supper (Lu 14:18)."
+      },
+      {
+        "english": "excused",
+        "condition": "When the perfect passive participle describes the status requested by a guest who declines an invitation (Lu 14:18, Lu 14:19)."
       }
     ],
     "reason": "Timothy is to refuse younger widows in the context of enrollment.",
@@ -16118,7 +16386,9 @@
       "Heb 12:19",
       "Heb 12:25",
       "Ac 25:11",
-      "Mk 15:6"
+      "Mk 15:6",
+      "Lu 14:18",
+      "Lu 14:19"
     ],
     "source_forms": {
       "1Tim 5:11": [
@@ -16136,6 +16406,13 @@
       ],
       "Mk 15:6": [
         "παρῃτοῦντο"
+      ],
+      "Lu 14:18": [
+        "παραιτεῖσθαι",
+        "παρῃτημένον"
+      ],
+      "Lu 14:19": [
+        "παρῃτημένον"
       ]
     }
   },
@@ -16265,7 +16542,8 @@
       "Mt 4:3",
       "Mt 12:4",
       "Lu 4:3",
-      "Lu 4:4"
+      "Lu 4:4",
+      "Lu 15:17"
     ],
     "source_forms": {
       "2Th 3:8": [
@@ -16282,6 +16560,9 @@
       ],
       "Lu 4:4": [
         "ἄρτῳ"
+      ],
+      "Lu 15:17": [
+        "ἄρτων"
       ]
     }
   },
@@ -16448,6 +16729,10 @@
       {
         "english": "solemnly testify",
         "condition": "When bearing solemn witness to the message or gospel rather than charging someone to act (Acts 2:40, 8:25)."
+      },
+      {
+        "english": "warn solemnly",
+        "condition": "When the message seeks to prevent its recipients from suffering a stated consequence (Lu 16:28)."
       }
     ],
     "reason": "The solemn act is performed before God and Christ Jesus and introduces commands.",
@@ -16455,7 +16740,8 @@
       "2Tim 4:1",
       "Ac 2:40",
       "Ac 8:25",
-      "Ac 10:42"
+      "Ac 10:42",
+      "Lu 16:28"
     ],
     "source_forms": {
       "2Tim 4:1": [
@@ -16469,6 +16755,9 @@
       ],
       "Ac 10:42": [
         "διαμαρτύρασθαι"
+      ],
+      "Lu 16:28": [
+        "διαμαρτύρηται"
       ]
     }
   },
@@ -16743,7 +17032,8 @@
       "Col 3:10",
       "Mk 15:20",
       "Mt 6:25",
-      "Mt 22:11"
+      "Mt 22:11",
+      "Lu 15:22"
     ],
     "source_forms": {
       "Col 3:10": [
@@ -16757,6 +17047,9 @@
       ],
       "Mt 22:11": [
         "ἐνδεδυμένον"
+      ],
+      "Lu 15:22": [
+        "ἐνδύσατε"
       ]
     }
   },
@@ -16997,7 +17290,9 @@
       "Mk 16:8",
       "Mt 1:20",
       "Mt 2:22",
-      "Mt 25:25"
+      "Mt 25:25",
+      "Lu 18:2",
+      "Lu 18:4"
     ],
     "source_forms": {
       "Col 3:22": [
@@ -17035,6 +17330,12 @@
       ],
       "Mt 25:25": [
         "φοβηθεὶς"
+      ],
+      "Lu 18:2": [
+        "φοβούμενος"
+      ],
+      "Lu 18:4": [
+        "φοβοῦμαι"
       ]
     }
   },
@@ -17104,6 +17405,10 @@
       {
         "english": "receive back",
         "condition": "When a person is given back (Hebrews 11:19)."
+      },
+      {
+        "english": "bring",
+        "condition": "When the active verb describes a person carrying an object to a place (Lu 7:37)."
       }
     ],
     "reason": "What is received corresponds to the wrong done.",
@@ -18140,12 +18445,17 @@
       {
         "english": "set firmly",
         "condition": "When the object is the face and the following infinitive expresses a determined action (Lu 9:51)."
+      },
+      {
+        "english": "fix",
+        "condition": "When a chasm is the subject of the passive verb and is firmly established between two places (Lu 16:26)."
       }
     ],
     "reason": "Strengthening the heart is paired with patience.",
     "source_examples": [
       "Jam 5:8",
-      "Lu 9:51"
+      "Lu 9:51",
+      "Lu 16:26"
     ],
     "source_forms": {
       "Jam 5:8": [
@@ -18153,6 +18463,9 @@
       ],
       "Lu 9:51": [
         "ἐστήρισεν"
+      ],
+      "Lu 16:26": [
+        "ἐστήρικται"
       ]
     }
   },
@@ -18374,6 +18687,10 @@
       {
         "english": "letter",
         "condition": "For the written law, in contrast to the Spirit or to inward obedience (Romans 2:27, 2:29)."
+      },
+      {
+        "english": "written record",
+        "condition": "When the plural identifies the document recording a debtor's obligation (Lu 16:6, Lu 16:7)."
       }
     ],
     "reason": "The plural names the written material known from infancy.",
@@ -18381,7 +18698,9 @@
       "2Tim 3:15",
       "Gal 6:11",
       "Ro 2:27",
-      "Ro 2:29"
+      "Ro 2:29",
+      "Lu 16:6",
+      "Lu 16:7"
     ],
     "source_forms": {
       "2Tim 3:15": [
@@ -18395,6 +18714,12 @@
       ],
       "Ro 2:29": [
         "γράμματι"
+      ],
+      "Lu 16:6": [
+        "γράμματα"
+      ],
+      "Lu 16:7": [
+        "γράμματα"
       ]
     }
   },
@@ -20012,13 +20337,18 @@
       {
         "english": "put on",
         "condition": "When the object is a noose or a yoke, garments put on an animal (Mk 11:7), hands put on a person to seize him (Mk 14:46), or a patch put on a garment (Mt 9:16, Lu 5:36)."
+      },
+      {
+        "english": "be due",
+        "condition": "When the participle modifies the portion of an estate assigned to someone (Lu 15:12)."
       }
     ],
     "reason": "The woman’s husband sets the amount to be paid.",
     "source_examples": [
       "Swete 2 21:22",
       "1Co 7:35",
-      "Mk 14:72"
+      "Mk 14:72",
+      "Lu 15:12"
     ],
     "source_forms": {
       "Swete 2 21:22": [
@@ -20029,6 +20359,9 @@
       ],
       "Mk 14:72": [
         "ἐπιβαλὼν"
+      ],
+      "Lu 15:12": [
+        "ἐπιβάλλον"
       ]
     },
     "status": "draft"
@@ -20362,6 +20695,10 @@
       {
         "english": "grant",
         "condition": "When granting a request (Mk 10:37)."
+      },
+      {
+        "english": "make",
+        "condition": "When ἐργασίαν is the object in the expression meaning to make an effort (Lu 12:58)."
       }
     ],
     "reason": "The law gives life in exchange for life.",
@@ -20376,7 +20713,8 @@
       "Lu 9:1",
       "Lu 9:13",
       "Lu 9:16",
-      "Lu 10:19"
+      "Lu 10:19",
+      "Lu 12:58"
     ],
     "source_forms": {
       "Swete 2 21:23": [
@@ -20411,6 +20749,9 @@
       ],
       "Lu 10:19": [
         "δέδωκα"
+      ],
+      "Lu 12:58": [
+        "δὸς"
       ]
     },
     "status": "draft"
@@ -20616,11 +20957,15 @@
     "alternatives": [],
     "reason": "Keep distinct from παρακαλέω (urge) in the same passage.",
     "source_examples": [
-      "Phm 1:8"
+      "Phm 1:8",
+      "Lu 14:22"
     ],
     "source_forms": {
       "Phm 1:8": [
         "ἐπιτάσσειν"
+      ],
+      "Lu 14:22": [
+        "ἐπέταξας"
       ]
     }
   },
@@ -20852,12 +21197,7 @@
     "lemma": "σωφρονέω",
     "transliteration": "sōphroneō",
     "default_english": "be sensible",
-    "alternatives": [
-      {
-        "english": "be in one's right mind",
-        "condition": "When the participle describes the restored mental condition of a person formerly possessed by demons (Lu 8:35)."
-      }
-    ],
+    "alternatives": [],
     "reason": "Verb form of σώφρων.",
     "source_examples": [
       "Tit 2:6",
@@ -23335,7 +23675,8 @@
     "reason": "Verb related to ἀγών (struggle).",
     "source_examples": [
       "2Tim 4:7",
-      "1Co 9:25"
+      "1Co 9:25",
+      "Lu 13:24"
     ],
     "source_forms": {
       "2Tim 4:7": [
@@ -23343,6 +23684,9 @@
       ],
       "1Co 9:25": [
         "ἀγωνιζόμενος"
+      ],
+      "Lu 13:24": [
+        "Ἀγωνίζεσθε"
       ]
     }
   },
@@ -23862,7 +24206,8 @@
       "1Jn 5:21",
       "1Tim 5:21",
       "Ac 7:53",
-      "Mk 10:20"
+      "Mk 10:20",
+      "Lu 18:21"
     ],
     "source_forms": {
       "1Jn 5:21": [
@@ -23876,6 +24221,9 @@
       ],
       "Mk 10:20": [
         "ἐφυλαξάμην"
+      ],
+      "Lu 18:21": [
+        "ἐφύλαξα"
       ]
     }
   },
@@ -23891,7 +24239,9 @@
       "1Jn 1:9",
       "Ac 10:15",
       "Ac 11:9",
-      "Lu 4:27"
+      "Lu 4:27",
+      "Lu 17:14",
+      "Lu 17:17"
     ],
     "source_forms": {
       "1Jn 1:7": [
@@ -23908,6 +24258,12 @@
       ],
       "Lu 4:27": [
         "ἐκαθαρίσθη"
+      ],
+      "Lu 17:14": [
+        "ἐκαθαρίσθησαν"
+      ],
+      "Lu 17:17": [
+        "ἐκαθαρίσθησαν"
       ]
     }
   },
@@ -24042,7 +24398,8 @@
       "Mt 14:7",
       "Mt 21:22",
       "Lu 1:63",
-      "Lu 6:30"
+      "Lu 6:30",
+      "Lu 12:48"
     ],
     "source_forms": {
       "1Jn 3:22": [
@@ -24080,6 +24437,9 @@
       ],
       "Lu 6:30": [
         "αἰτοῦντί"
+      ],
+      "Lu 12:48": [
+        "αἰτήσουσιν"
       ]
     }
   },
@@ -24101,7 +24461,10 @@
       "Mt 21:24",
       "Lu 4:38",
       "Lu 5:3",
-      "Lu 9:45"
+      "Lu 9:45",
+      "Lu 14:18",
+      "Lu 14:19",
+      "Lu 16:27"
     ],
     "source_forms": {
       "1Jn 5:16": [
@@ -24121,6 +24484,15 @@
       ],
       "Lu 9:45": [
         "ἐρωτῆσαι"
+      ],
+      "Lu 14:18": [
+        "ἐρωτῶ"
+      ],
+      "Lu 14:19": [
+        "ἐρωτῶ"
+      ],
+      "Lu 16:27": [
+        "Ἐρωτῶ"
       ]
     }
   },
@@ -28498,11 +28870,17 @@
     "lemma": "ἔντιμος",
     "transliteration": "entimos",
     "default_english": "precious",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "honored",
+        "condition": "When the comparative describes the relative standing of guests at a wedding (Lu 14:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Pe 2:4",
-      "1Pe 2:6"
+      "1Pe 2:6",
+      "Lu 14:8"
     ],
     "source_forms": {
       "1Pe 2:4": [
@@ -28510,6 +28888,9 @@
       ],
       "1Pe 2:6": [
         "ἔντιμον"
+      ],
+      "Lu 14:8": [
+        "ἐντιμότερός"
       ]
     }
   },
@@ -28579,7 +28960,8 @@
     "reason": "",
     "source_examples": [
       "1Pe 2:6",
-      "1Pe 3:16"
+      "1Pe 3:16",
+      "Lu 13:17"
     ],
     "source_forms": {
       "1Pe 2:6": [
@@ -28587,6 +28969,9 @@
       ],
       "1Pe 3:16": [
         "καταισχυνθῶσιν"
+      ],
+      "Lu 13:17": [
+        "κατῃσχύνοντο"
       ]
     }
   },
@@ -28841,11 +29226,17 @@
     "lemma": "ἄφρων",
     "transliteration": "aphrōn",
     "default_english": "foolish",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fool",
+        "condition": "When the adjective is used as a noun in direct address (Lu 12:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Pe 2:15",
-      "Lu 11:40"
+      "Lu 11:40",
+      "Lu 12:20"
     ],
     "source_forms": {
       "1Pe 2:15": [
@@ -28853,6 +29244,9 @@
       ],
       "Lu 11:40": [
         "ἄφρονες"
+      ],
+      "Lu 12:20": [
+        "Ἄφρων"
       ]
     }
   },
@@ -30778,7 +31172,8 @@
       "Ac 12:3",
       "Mt 6:27",
       "Mt 6:33",
-      "Lu 3:20"
+      "Lu 3:20",
+      "Lu 17:5"
     ],
     "source_forms": {
       "Gal 3:19": [
@@ -30795,6 +31190,9 @@
       ],
       "Lu 3:20": [
         "προσέθηκεν"
+      ],
+      "Lu 17:5": [
+        "Πρόσθες"
       ]
     }
   },
@@ -30817,7 +31215,9 @@
       "1Co 11:34",
       "Ac 7:44",
       "Ac 23:31",
-      "Ac 24:23"
+      "Ac 24:23",
+      "Lu 17:9",
+      "Lu 17:10"
     ],
     "source_forms": {
       "Gal 3:19": [
@@ -30840,6 +31240,12 @@
       ],
       "Ac 24:23": [
         "διαταξάμενος"
+      ],
+      "Lu 17:9": [
+        "διαταχθέντα"
+      ],
+      "Lu 17:10": [
+        "διαταχθέντα"
       ]
     }
   },
@@ -31006,7 +31412,7 @@
     "alternatives": [
       {
         "english": "manager",
-        "condition": "When the person oversees payment to the vineyard workers on behalf of the owner (Mt 20:8)."
+        "condition": "When the person manages the property or household of an owner (Mt 20:8, Lu 8:3)."
       }
     ],
     "reason": "Keep distinct from παιδαγωγός (guardian).",
@@ -31447,7 +31853,12 @@
     "lemma": "ἐνέχω",
     "transliteration": "enechō",
     "default_english": "be held",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be hostile",
+        "condition": "When the active verb describes hostility toward a person (Mk 6:19, Lu 11:53)."
+      }
+    ],
     "reason": "Passive: be held by, be subject to.",
     "source_examples": [
       "Gal 5:1",
@@ -31758,7 +32169,8 @@
     "reason": "",
     "source_examples": [
       "Gal 5:15",
-      "Mt 13:4"
+      "Mt 13:4",
+      "Lu 15:30"
     ],
     "source_forms": {
       "Gal 5:15": [
@@ -31766,6 +32178,9 @@
       ],
       "Mt 13:4": [
         "κατέφαγεν"
+      ],
+      "Lu 15:30": [
+        "καταφαγών"
       ]
     }
   },
@@ -32935,11 +33350,23 @@
     "alternatives": [],
     "reason": "Middle: gird oneself.",
     "source_examples": [
-      "Eph 6:14"
+      "Eph 6:14",
+      "Lu 12:35",
+      "Lu 12:37",
+      "Lu 17:8"
     ],
     "source_forms": {
       "Eph 6:14": [
         "περιζωσάμενοι"
+      ],
+      "Lu 12:35": [
+        "περιεζωσμέναι"
+      ],
+      "Lu 12:37": [
+        "περιζώσεται"
+      ],
+      "Lu 17:8": [
+        "περιζωσάμενος"
       ]
     }
   },
@@ -34068,11 +34495,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 1:7"
+      "Heb 1:7",
+      "Lu 16:24"
     ],
     "source_forms": {
       "Heb 1:7": [
         "φλόγα"
+      ],
+      "Lu 16:24": [
+        "φλογὶ"
       ]
     }
   },
@@ -34253,11 +34684,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 1:12"
+      "Heb 1:12",
+      "Lu 16:9"
     ],
     "source_forms": {
       "Heb 1:12": [
         "ἐκλείψουσιν"
+      ],
+      "Lu 16:9": [
+        "ἐκλίπῃ"
       ]
     }
   },
@@ -34580,7 +35015,8 @@
     "source_examples": [
       "Heb 2:16",
       "Mt 14:31",
-      "Lu 9:47"
+      "Lu 9:47",
+      "Lu 14:4"
     ],
     "source_forms": {
       "Heb 2:16": [
@@ -34590,6 +35026,9 @@
         "ἐπελάβετο"
       ],
       "Lu 9:47": [
+        "ἐπιλαβόμενος"
+      ],
+      "Lu 14:4": [
         "ἐπιλαβόμενος"
       ]
     }
@@ -34618,11 +35057,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 2:17"
+      "Heb 2:17",
+      "Lu 18:13"
     ],
     "source_forms": {
       "Heb 2:17": [
         "ἱλάσκεσθαι"
+      ],
+      "Lu 18:13": [
+        "ἱλάσθητί"
       ]
     }
   },
@@ -34733,6 +35176,10 @@
       {
         "english": "try to keep",
         "condition": "When the imperfect describes an attempt to prevent someone from leaving and is followed by τοῦ μή with an infinitive (Lu 4:42)."
+      },
+      {
+        "english": "occupy",
+        "condition": "When the object is a place at a meal (Lu 14:9)."
       }
     ],
     "reason": "",
@@ -34741,7 +35188,8 @@
       "Ro 1:18",
       "1Co 7:30",
       "Ac 27:40",
-      "Lu 4:42"
+      "Lu 4:42",
+      "Lu 14:9"
     ],
     "source_forms": {
       "Heb 3:6": [
@@ -34758,6 +35206,9 @@
       ],
       "Lu 4:42": [
         "κατεῖχον"
+      ],
+      "Lu 14:9": [
+        "κατέχειν"
       ]
     }
   },
@@ -35743,7 +36194,8 @@
       "Heb 6:4",
       "Heb 6:5",
       "Mk 9:1",
-      "Mt 27:34"
+      "Mt 27:34",
+      "Lu 14:24"
     ],
     "source_forms": {
       "Heb 2:9": [
@@ -35760,6 +36212,9 @@
       ],
       "Mt 27:34": [
         "γευσάμενος"
+      ],
+      "Lu 14:24": [
+        "γεύσεταί"
       ]
     }
   },
@@ -35989,7 +36444,8 @@
     "reason": "",
     "source_examples": [
       "Heb 6:10",
-      "Mt 16:5"
+      "Mt 16:5",
+      "Lu 12:6"
     ],
     "source_forms": {
       "Heb 6:10": [
@@ -35997,6 +36453,9 @@
       ],
       "Mt 16:5": [
         "ἐπελάθοντο"
+      ],
+      "Lu 12:6": [
+        "ἐπιλελησμένον"
       ]
     }
   },
@@ -37010,14 +37469,23 @@
     "lemma": "παντελής",
     "transliteration": "pantelēs",
     "default_english": "complete",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "completely",
+        "condition": "When εἰς τὸ παντελές describes the extent to which someone can straighten up (Lu 13:11)."
+      }
+    ],
     "reason": "In εἰς τὸ παντελές: completely.",
     "source_examples": [
-      "Heb 7:25"
+      "Heb 7:25",
+      "Lu 13:11"
     ],
     "source_forms": {
       "Heb 7:25": [
         "παντελὲς"
+      ],
+      "Lu 13:11": [
+        "παντελές"
       ]
     }
   },
@@ -37066,7 +37534,8 @@
       "Mt 15:1",
       "Mt 15:12",
       "Mt 15:23",
-      "Mt 15:30"
+      "Mt 15:30",
+      "Lu 13:31"
     ],
     "source_forms": {
       "Heb 4:16": [
@@ -37095,6 +37564,9 @@
       ],
       "Mt 15:30": [
         "προσῆλθον"
+      ],
+      "Lu 13:31": [
+        "προσῆλθάν"
       ]
     }
   },
@@ -39063,7 +39535,8 @@
     "reason": "",
     "source_examples": [
       "Heb 10:34",
-      "Ac 23:21"
+      "Ac 23:21",
+      "Lu 15:2"
     ],
     "source_forms": {
       "Heb 10:34": [
@@ -39071,6 +39544,9 @@
       ],
       "Ac 23:21": [
         "προσδεχόμενοι"
+      ],
+      "Lu 15:2": [
+        "προσδέχεται"
       ]
     }
   },
@@ -39138,7 +39614,8 @@
       "Heb 10:7",
       "Heb 10:9",
       "Heb 10:37",
-      "Mt 8:11"
+      "Mt 8:11",
+      "Lu 15:27"
     ],
     "source_forms": {
       "Heb 10:7": [
@@ -39152,6 +39629,9 @@
       ],
       "Mt 8:11": [
         "ἥξουσιν"
+      ],
+      "Lu 15:27": [
+        "ἥκει"
       ]
     }
   },
@@ -39221,13 +39701,22 @@
     "lemma": "ἀνώτερον",
     "transliteration": "anōteron",
     "default_english": "above",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "higher",
+        "condition": "When someone moves to a place of greater honor at a meal (Lu 14:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 10:8"
+      "Heb 10:8",
+      "Lu 14:10"
     ],
     "source_forms": {
       "Heb 10:8": [
+        "ἀνώτερον"
+      ],
+      "Lu 14:10": [
         "ἀνώτερον"
       ]
     }
@@ -40043,11 +40532,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 12:12"
+      "Heb 12:12",
+      "Lu 13:13"
     ],
     "source_forms": {
       "Heb 12:12": [
         "ἀνορθώσατε"
+      ],
+      "Lu 13:13": [
+        "ἀνωρθώθη"
       ]
     }
   },
@@ -41514,7 +42007,9 @@
     "source_examples": [
       "Re 3:20",
       "Mt 7:7",
-      "Mt 7:8"
+      "Mt 7:8",
+      "Lu 12:36",
+      "Lu 13:25"
     ],
     "source_forms": {
       "Re 3:20": [
@@ -41525,6 +42020,12 @@
       ],
       "Mt 7:8": [
         "κρούοντι"
+      ],
+      "Lu 12:36": [
+        "κρούσαντος"
+      ],
+      "Lu 13:25": [
+        "κρούειν"
       ]
     }
   },
@@ -41819,11 +42320,17 @@
     "lemma": "ἰσχυρός",
     "transliteration": "ischyros",
     "default_english": "strong",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "severe",
+        "condition": "When describing the intensity of a famine (Lu 15:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 5:2",
-      "Re 6:15"
+      "Re 6:15",
+      "Lu 15:14"
     ],
     "source_forms": {
       "Re 5:2": [
@@ -41831,6 +42338,9 @@
       ],
       "Re 6:15": [
         "ἰσχυροὶ"
+      ],
+      "Lu 15:14": [
+        "ἰσχυρὰ"
       ]
     }
   },
@@ -42591,7 +43101,8 @@
     "reason": "",
     "source_examples": [
       "Re 8:7",
-      "Mt 27:34"
+      "Mt 27:34",
+      "Lu 13:1"
     ],
     "source_forms": {
       "Re 8:7": [
@@ -42599,6 +43110,9 @@
       ],
       "Mt 27:34": [
         "μεμιγμένον"
+      ],
+      "Lu 13:1": [
+        "ἔμιξεν"
       ]
     }
   },
@@ -42847,11 +43361,17 @@
     "lemma": "φρέαρ",
     "transliteration": "phrear",
     "default_english": "shaft",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "well",
+        "condition": "When the shaft is a well into which a son or an ox might fall (Lu 14:5)."
+      }
+    ],
     "reason": "A deep pit or well.",
     "source_examples": [
       "Re 9:1",
-      "Re 9:2"
+      "Re 9:2",
+      "Lu 14:5"
     ],
     "source_forms": {
       "Re 9:1": [
@@ -42860,6 +43380,9 @@
       "Re 9:2": [
         "φρέαρ",
         "φρέατος"
+      ],
+      "Lu 14:5": [
+        "φρέαρ"
       ]
     }
   },
@@ -44276,7 +44799,8 @@
     "reason": "",
     "source_examples": [
       "Re 16:2",
-      "Re 16:11"
+      "Re 16:11",
+      "Lu 16:21"
     ],
     "source_forms": {
       "Re 16:2": [
@@ -44284,6 +44808,9 @@
       ],
       "Re 16:11": [
         "ἑλκῶν"
+      ],
+      "Lu 16:21": [
+        "ἕλκη"
       ]
     }
   },
@@ -44450,7 +44977,8 @@
       "Re 17:16",
       "Re 19:2",
       "Mt 21:31",
-      "Mt 21:32"
+      "Mt 21:32",
+      "Lu 15:30"
     ],
     "source_forms": {
       "Re 17:1": [
@@ -44470,6 +44998,9 @@
       ],
       "Mt 21:32": [
         "πόρναι"
+      ],
+      "Lu 15:30": [
+        "πορνῶν"
       ]
     }
   },
@@ -45599,7 +46130,8 @@
     "source_examples": [
       "Re 19:7",
       "Re 19:9",
-      "Mt 25:10"
+      "Mt 25:10",
+      "Lu 12:36"
     ],
     "source_forms": {
       "Re 19:7": [
@@ -45610,6 +46142,9 @@
       ],
       "Mt 25:10": [
         "γάμους"
+      ],
+      "Lu 12:36": [
+        "γάμων"
       ]
     }
   },
@@ -45641,11 +46176,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Re 19:13"
+      "Re 19:13",
+      "Lu 16:24"
     ],
     "source_forms": {
       "Re 19:13": [
         "βεβαμμένον"
+      ],
+      "Lu 16:24": [
+        "βάψῃ"
       ]
     }
   },
@@ -46435,14 +46974,23 @@
     "lemma": "θεραπεία",
     "transliteration": "therapeia",
     "default_english": "healing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "household",
+        "condition": "When the noun denotes the people under a steward's direction who receive a food ration (Lu 12:42)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Re 22:2"
+      "Re 22:2",
+      "Lu 12:42"
     ],
     "source_forms": {
       "Re 22:2": [
         "θεραπείαν"
+      ],
+      "Lu 12:42": [
+        "θεραπείας"
       ]
     }
   },
@@ -46626,7 +47174,8 @@
       "Mt 21:7",
       "Mt 23:4",
       "Mt 27:37",
-      "Lu 4:40"
+      "Lu 4:40",
+      "Lu 13:13"
     ],
     "source_forms": {
       "Re 22:18": [
@@ -46650,6 +47199,9 @@
       ],
       "Lu 4:40": [
         "ἐπιτιθεὶς"
+      ],
+      "Lu 13:13": [
+        "ἐπέθηκεν"
       ]
     }
   },
@@ -47728,7 +48280,12 @@
     "lemma": "ἐπαναπαύομαι",
     "transliteration": "epanapauomai",
     "default_english": "rely",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rest on",
+        "condition": "When the subject is peace or a blessing that comes to stay on a person (Lu 10:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ro 2:17",
@@ -49006,11 +49563,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ro 9:20"
+      "Ro 9:20",
+      "Lu 14:6"
     ],
     "source_forms": {
       "Ro 9:20": [
         "ἀνταποκρινόμενος"
+      ],
+      "Lu 14:6": [
+        "ἀνταποκριθῆναι"
       ]
     }
   },
@@ -49535,14 +50096,23 @@
     "lemma": "ἀνταπόδομα",
     "transliteration": "antapodoma",
     "default_english": "retribution",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "repayment",
+        "condition": "When the return of an invitation constitutes compensation for hospitality (Lu 14:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ro 11:9"
+      "Ro 11:9",
+      "Lu 14:12"
     ],
     "source_forms": {
       "Ro 11:9": [
         "ἀνταπόδομα"
+      ],
+      "Lu 14:12": [
+        "ἀνταπόδομά"
       ]
     }
   },
@@ -50519,11 +51089,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "1Co 1:13"
+      "1Co 1:13",
+      "Lu 12:13"
     ],
     "source_forms": {
       "1Co 1:13": [
         "μεμέρισται"
+      ],
+      "Lu 12:13": [
+        "μερίσασθαι"
       ]
     }
   },
@@ -50735,7 +51309,8 @@
       "1Co 3:6",
       "1Co 3:7",
       "1Co 3:8",
-      "Mk 12:1"
+      "Mk 12:1",
+      "Lu 13:6"
     ],
     "source_forms": {
       "1Co 3:6": [
@@ -50749,6 +51324,9 @@
       ],
       "Mk 12:1": [
         "ἐφύτευσεν"
+      ],
+      "Lu 13:6": [
+        "πεφυτευμένην"
       ]
     }
   },
@@ -51917,15 +52495,23 @@
       {
         "english": "give in marriage",
         "condition": "When the subject is a father who gives his daughter (a possible reading of 1 Corinthians 7:38)."
+      },
+      {
+        "english": "be given in marriage",
+        "condition": "When the passive describes people being given in marriage alongside people marrying (Lu 17:27)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "1Co 7:38"
+      "1Co 7:38",
+      "Lu 17:27"
     ],
     "source_forms": {
       "1Co 7:38": [
         "γαμίζων"
+      ],
+      "Lu 17:27": [
+        "ἐγαμίζοντο"
       ]
     }
   },
@@ -52348,7 +52934,9 @@
       "2Co 11:20",
       "Ac 5:40",
       "Mk 12:3",
-      "Mk 12:5"
+      "Mk 12:5",
+      "Lu 12:47",
+      "Lu 12:48"
     ],
     "source_forms": {
       "1Co 9:26": [
@@ -52365,6 +52953,12 @@
       ],
       "Mk 12:5": [
         "δέροντες"
+      ],
+      "Lu 12:47": [
+        "δαρήσεται"
+      ],
+      "Lu 12:48": [
+        "δαρήσεται"
       ]
     }
   },
@@ -52651,7 +53245,10 @@
       "Ac 11:7",
       "Ac 14:13",
       "Ac 14:18",
-      "Mt 22:4"
+      "Mt 22:4",
+      "Lu 15:23",
+      "Lu 15:27",
+      "Lu 15:30"
     ],
     "source_forms": {
       "1Co 10:20": [
@@ -52671,6 +53268,15 @@
       ],
       "Mt 22:4": [
         "τεθυμένα"
+      ],
+      "Lu 15:23": [
+        "θύσατε"
+      ],
+      "Lu 15:27": [
+        "ἔθυσεν"
+      ],
+      "Lu 15:30": [
+        "ἔθυσας"
       ]
     }
   },
@@ -52930,7 +53536,8 @@
       "1Co 12:2",
       "Mk 15:16",
       "Mt 7:13",
-      "Mt 7:14"
+      "Mt 7:14",
+      "Lu 13:15"
     ],
     "source_forms": {
       "1Co 12:2": [
@@ -52944,6 +53551,9 @@
       ],
       "Mt 7:14": [
         "ἀπάγουσα"
+      ],
+      "Lu 13:15": [
+        "ἀπαγαγὼν"
       ]
     }
   },
@@ -52979,11 +53589,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "1Co 12:11"
+      "1Co 12:11",
+      "Lu 15:12"
     ],
     "source_forms": {
       "1Co 12:11": [
         "διαιροῦν"
+      ],
+      "Lu 15:12": [
+        "διεῖλεν"
       ]
     }
   },
@@ -53158,7 +53772,9 @@
     "reason": "",
     "source_examples": [
       "1Co 12:26",
-      "1Co 13:6"
+      "1Co 13:6",
+      "Lu 15:6",
+      "Lu 15:9"
     ],
     "source_forms": {
       "1Co 12:26": [
@@ -53166,6 +53782,12 @@
       ],
       "1Co 13:6": [
         "συγχαίρει"
+      ],
+      "Lu 15:6": [
+        "Συγχάρητέ"
+      ],
+      "Lu 15:9": [
+        "Συγχάρητέ"
       ]
     }
   },
@@ -53518,7 +54140,8 @@
       "1Co 14:34",
       "Ac 15:12",
       "Ac 15:13",
-      "Lu 9:36"
+      "Lu 9:36",
+      "Lu 18:39"
     ],
     "source_forms": {
       "1Co 14:28": [
@@ -53538,6 +54161,9 @@
       ],
       "Lu 9:36": [
         "ἐσίγησαν"
+      ],
+      "Lu 18:39": [
+        "σιγήσῃ"
       ]
     }
   },
@@ -54158,7 +54784,8 @@
     "reason": "",
     "source_examples": [
       "1Co 16:3",
-      "Mk 15:1"
+      "Mk 15:1",
+      "Lu 16:22"
     ],
     "source_forms": {
       "1Co 16:3": [
@@ -54166,6 +54793,9 @@
       ],
       "Mk 15:1": [
         "ἀπήνεγκαν"
+      ],
+      "Lu 16:22": [
+        "ἀπενεχθῆναι"
       ]
     }
   },
@@ -55101,6 +55731,10 @@
       {
         "english": "be appointed",
         "condition": "When εἰς introduces the purpose assigned to a person (Lu 2:34)."
+      },
+      {
+        "english": "stored away",
+        "condition": "When the participle describes goods kept for future use (Lu 12:19)."
       }
     ],
     "reason": "",
@@ -55108,7 +55742,8 @@
       "2Co 3:15",
       "Mt 5:14",
       "Mt 28:6",
-      "Lu 2:34"
+      "Lu 2:34",
+      "Lu 12:19"
     ],
     "source_forms": {
       "2Co 3:15": [
@@ -55122,6 +55757,9 @@
       ],
       "Lu 2:34": [
         "κεῖται"
+      ],
+      "Lu 12:19": [
+        "κείμενα"
       ]
     }
   },
@@ -56178,14 +56816,21 @@
     "lemma": "ἅπτω",
     "transliteration": "haptō",
     "default_english": "touch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "light",
+        "condition": "When the object is a lamp or a fire (Mt 5:15, Lu 8:16, Lu 11:33)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "2Co 6:17",
       "Mk 10:13",
       "Mt 14:36",
       "Lu 8:16",
-      "Lu 11:33"
+      "Lu 11:33",
+      "Lu 15:8",
+      "Lu 18:15"
     ],
     "source_forms": {
       "2Co 6:17": [
@@ -56203,6 +56848,12 @@
       ],
       "Lu 11:33": [
         "ἅψας"
+      ],
+      "Lu 15:8": [
+        "ἅπτει"
+      ],
+      "Lu 18:15": [
+        "ἅπτηται"
       ]
     }
   },
@@ -56913,7 +57564,8 @@
       "Ac 13:19",
       "Ac 13:29",
       "Ac 19:27",
-      "Lu 1:52"
+      "Lu 1:52",
+      "Lu 12:18"
     ],
     "source_forms": {
       "2Co 10:4": [
@@ -56930,6 +57582,9 @@
       ],
       "Lu 1:52": [
         "καθεῖλεν"
+      ],
+      "Lu 12:18": [
+        "καθελῶ"
       ]
     }
   },
@@ -57257,7 +57912,9 @@
       "Ac 1:9",
       "Ac 2:14",
       "Lu 6:20",
-      "Lu 11:27"
+      "Lu 11:27",
+      "Lu 16:23",
+      "Lu 18:13"
     ],
     "source_forms": {
       "2Co 11:20": [
@@ -57274,6 +57931,12 @@
       ],
       "Lu 11:27": [
         "ἐπάρασά"
+      ],
+      "Lu 16:23": [
+        "ἐπάρας"
+      ],
+      "Lu 18:13": [
+        "ἐπᾶραι"
       ]
     }
   },
@@ -57769,13 +58432,19 @@
     "lemma": "ἀπολογέομαι",
     "transliteration": "apologeomai",
     "default_english": "make a defense",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "say in your defense",
+        "condition": "When the second-person plural verb takes an interrogative object asking what to say (Lu 12:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "2Co 12:19",
       "Ac 19:33",
       "Ac 24:10",
-      "Ac 25:8"
+      "Ac 25:8",
+      "Lu 12:11"
     ],
     "source_forms": {
       "2Co 12:19": [
@@ -57789,6 +58458,9 @@
       ],
       "Ac 25:8": [
         "ἀπολογουμένου"
+      ],
+      "Lu 12:11": [
+        "ἀπολογήσησθε"
       ]
     }
   },
@@ -57869,7 +58541,12 @@
     "lemma": "ζάω",
     "transliteration": "zaō",
     "default_english": "live",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "come to life",
+        "condition": "When the aorist describes the transition from death to life (Lu 15:32)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "2Co 13:4",
@@ -57878,7 +58555,8 @@
       "Mt 9:18",
       "Mt 26:63",
       "Mt 27:63",
-      "Lu 2:36"
+      "Lu 2:36",
+      "Lu 15:32"
     ],
     "source_forms": {
       "2Co 13:4": [
@@ -57902,6 +58580,9 @@
       ],
       "Lu 2:36": [
         "ζήσασα"
+      ],
+      "Lu 15:32": [
+        "ἔζησεν"
       ]
     }
   },
@@ -57974,7 +58655,8 @@
     "reason": "",
     "source_examples": [
       "Ac 1:3",
-      "Mt 27:19"
+      "Mt 27:19",
+      "Lu 13:2"
     ],
     "source_forms": {
       "Ac 1:3": [
@@ -57982,6 +58664,9 @@
       ],
       "Mt 27:19": [
         "ἔπαθον"
+      ],
+      "Lu 13:2": [
+        "πεπόνθασιν"
       ]
     }
   },
@@ -58308,7 +58993,8 @@
     "source_examples": [
       "Ac 1:18",
       "Ac 8:20",
-      "Mt 10:9"
+      "Mt 10:9",
+      "Lu 18:12"
     ],
     "source_forms": {
       "Ac 1:18": [
@@ -58319,6 +59005,9 @@
       ],
       "Mt 10:9": [
         "κτήσησθε"
+      ],
+      "Lu 18:12": [
+        "κτῶμαι"
       ]
     },
     "status": "draft"
@@ -59219,7 +59908,8 @@
       "Lu 8:55",
       "Lu 9:8",
       "Lu 9:19",
-      "Lu 10:25"
+      "Lu 10:25",
+      "Lu 18:33"
     ],
     "source_forms": {
       "Ac 1:15": [
@@ -59263,6 +59953,9 @@
       ],
       "Lu 10:25": [
         "ἀνέστη"
+      ],
+      "Lu 18:33": [
+        "ἀναστήσεται"
       ]
     }
   },
@@ -59672,6 +60365,10 @@
       {
         "english": "boy",
         "condition": "When referring to a youth or young man (Ac 20:12)."
+      },
+      {
+        "english": "male servant",
+        "condition": "When the plural is explicitly contrasted with female slaves (Lu 12:45)."
       }
     ],
     "reason": "",
@@ -59686,7 +60383,9 @@
       "Mt 8:6",
       "Mt 8:8",
       "Mt 8:13",
-      "Mt 14:2"
+      "Mt 14:2",
+      "Lu 12:45",
+      "Lu 15:26"
     ],
     "source_forms": {
       "Ac 3:13": [
@@ -59721,6 +60420,12 @@
       ],
       "Mt 14:2": [
         "παισὶν"
+      ],
+      "Lu 12:45": [
+        "παῖδας"
+      ],
+      "Lu 15:26": [
+        "παίδων"
       ]
     }
   },
@@ -59865,7 +60570,8 @@
     "reason": "",
     "source_examples": [
       "Ac 4:22",
-      "Ac 4:30"
+      "Ac 4:30",
+      "Lu 13:32"
     ],
     "source_forms": {
       "Ac 4:22": [
@@ -59873,6 +60579,9 @@
       ],
       "Ac 4:30": [
         "ἴασιν"
+      ],
+      "Lu 13:32": [
+        "ἰάσεις"
       ]
     }
   },
@@ -60017,6 +60726,22 @@
       {
         "english": "offer",
         "condition": "When the middle voice has δεήσεις as its object (Lu 5:33)."
+      },
+      {
+        "english": "make like",
+        "condition": "When a person is the object and ὡς introduces the status or treatment requested for that person (Lu 15:19)."
+      },
+      {
+        "english": "act",
+        "condition": "When an adverb specifies the manner of conduct without a direct object (Lu 16:8)."
+      },
+      {
+        "english": "make friends",
+        "condition": "When φίλους is the object and the action establishes friendships (Lu 16:9)."
+      },
+      {
+        "english": "take",
+        "condition": "When the direct object is τὴν ἐκδίκησιν in the expression meaning to take vengeance for someone (Lu 18:7, Lu 18:8)."
       }
     ],
     "reason": "",
@@ -60046,7 +60771,12 @@
       "Lu 1:51",
       "Lu 1:68",
       "Lu 1:72",
-      "Lu 5:33"
+      "Lu 5:33",
+      "Lu 15:19",
+      "Lu 16:8",
+      "Lu 16:9",
+      "Lu 18:7",
+      "Lu 18:8"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -60126,6 +60856,21 @@
       ],
       "Lu 5:33": [
         "ποιοῦνται"
+      ],
+      "Lu 15:19": [
+        "ποίησόν"
+      ],
+      "Lu 16:8": [
+        "ἐποίησεν"
+      ],
+      "Lu 16:9": [
+        "ποιήσατε"
+      ],
+      "Lu 18:7": [
+        "ποιήσῃ"
+      ],
+      "Lu 18:8": [
+        "ποιήσει"
       ]
     }
   },
@@ -60326,7 +61071,8 @@
       "Mk 16:19",
       "Mt 9:18",
       "Mt 9:33",
-      "Mt 23:1"
+      "Mt 23:1",
+      "Lu 12:3"
     ],
     "source_forms": {
       "Ac 4:29": [
@@ -60352,6 +61098,9 @@
       ],
       "Mt 23:1": [
         "ἐλάλησεν"
+      ],
+      "Lu 12:3": [
+        "ἐλαλήσατε"
       ]
     }
   },
@@ -60360,7 +61109,12 @@
     "lemma": "τόπος",
     "transliteration": "topos",
     "default_english": "place",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "room",
+        "condition": "When the singular refers to available space for additional guests without specifying a particular place (Lu 14:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 4:31",
@@ -60368,7 +61122,8 @@
       "Mt 24:7",
       "Mt 24:15",
       "Mt 26:52",
-      "Lu 6:17"
+      "Lu 6:17",
+      "Lu 14:22"
     ],
     "source_forms": {
       "Ac 4:31": [
@@ -60388,6 +61143,9 @@
       ],
       "Lu 6:17": [
         "τόπου"
+      ],
+      "Lu 14:22": [
+        "τόπος"
       ]
     }
   },
@@ -60396,14 +61154,23 @@
     "lemma": "πιστεύω",
     "transliteration": "pisteuō",
     "default_english": "believe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "entrust",
+        "condition": "When an accusative identifies what is entrusted and a dative identifies the recipient (Lu 16:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 4:32"
+      "Ac 4:32",
+      "Lu 16:11"
     ],
     "source_forms": {
       "Ac 4:32": [
         "πιστευσάντων"
+      ],
+      "Lu 16:11": [
+        "πιστεύσει"
       ]
     }
   },
@@ -60718,6 +61485,10 @@
       {
         "english": "greatest",
         "condition": "When the comparative μείζων identifies the person of highest standing within a group (Lu 9:46)."
+      },
+      {
+        "english": "larger",
+        "condition": "When the comparative describes the physical size of barns (Lu 12:18)."
       }
     ],
     "reason": "",
@@ -60731,7 +61502,8 @@
       "Mt 2:10",
       "Mt 4:16",
       "Mt 20:31",
-      "Lu 9:46"
+      "Lu 9:46",
+      "Lu 12:18"
     ],
     "source_forms": {
       "Ac 4:33": [
@@ -60764,6 +61536,9 @@
       ],
       "Lu 9:46": [
         "μείζων"
+      ],
+      "Lu 12:18": [
+        "μείζονας"
       ]
     }
   },
@@ -60840,7 +61615,10 @@
       "Ac 4:37",
       "Mk 10:21",
       "Mk 11:15",
-      "Mt 10:29"
+      "Mt 10:29",
+      "Lu 12:6",
+      "Lu 12:33",
+      "Lu 17:28"
     ],
     "source_forms": {
       "Ac 4:34": [
@@ -60858,6 +61636,15 @@
       ],
       "Mt 10:29": [
         "πωλεῖται"
+      ],
+      "Lu 12:6": [
+        "πωλοῦνται"
+      ],
+      "Lu 12:33": [
+        "πωλήσατε"
+      ],
+      "Lu 17:28": [
+        "ἐπώλουν"
       ]
     }
   },
@@ -60914,6 +61701,10 @@
       {
         "english": "kneel down",
         "condition": "In the idiom τιθέντες τὰ γόνατα (\"kneeling down\") (Mk 15:19)."
+      },
+      {
+        "english": "put",
+        "condition": "When a lamp is put in a hidden place, under a container or on a lampstand (Mt 5:15, Mk 4:21, Lu 8:16, Lu 11:33)."
       }
     ],
     "reason": "",
@@ -60978,11 +61769,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 4:35"
+      "Ac 4:35",
+      "Lu 18:22"
     ],
     "source_forms": {
       "Ac 4:35": [
         "διεδίδετο"
+      ],
+      "Lu 18:22": [
+        "διάδος"
       ]
     }
   },
@@ -61015,6 +61810,18 @@
       {
         "english": "regard",
         "condition": "When used with ὡς ('as') to mean regarding someone as something (Mt 14:5)."
+      },
+      {
+        "english": "following",
+        "condition": "When the middle participle in the feminine singular identifies the next day (Lu 13:33)."
+      },
+      {
+        "english": "consider",
+        "condition": "When the object is a person and the predicate participle παρῃτημένον describes that person as excused (Lu 14:18, Lu 14:19)."
+      },
+      {
+        "english": "give thanks",
+        "condition": "When χάριν is the object and a dative identifies the person thanked (Lu 17:9)."
       }
     ],
     "reason": "",
@@ -61033,7 +61840,11 @@
       "Mt 19:16",
       "Mt 19:21",
       "Mt 19:22",
-      "Mt 24:19"
+      "Mt 24:19",
+      "Lu 13:33",
+      "Lu 14:18",
+      "Lu 14:19",
+      "Lu 17:9"
     ],
     "source_forms": {
       "Ac 4:35": [
@@ -61080,6 +61891,18 @@
       ],
       "Mt 24:19": [
         "ἐχούσαις"
+      ],
+      "Lu 13:33": [
+        "ἐχομένῃ"
+      ],
+      "Lu 14:18": [
+        "ἔχε"
+      ],
+      "Lu 14:19": [
+        "ἔχε"
+      ],
+      "Lu 17:9": [
+        "ἔχει"
       ]
     }
   },
@@ -61659,7 +62482,8 @@
     "reason": "",
     "source_examples": [
       "Ac 7:30",
-      "Ac 7:35"
+      "Ac 7:35",
+      "Lu 16:6"
     ],
     "source_forms": {
       "Ac 7:30": [
@@ -61667,6 +62491,9 @@
       ],
       "Ac 7:35": [
         "βάτῳ"
+      ],
+      "Lu 16:6": [
+        "βάτους"
       ]
     }
   },
@@ -62348,7 +63175,8 @@
     "reason": "",
     "source_examples": [
       "Ac 9:11",
-      "Ac 12:10"
+      "Ac 12:10",
+      "Lu 14:21"
     ],
     "source_forms": {
       "Ac 9:11": [
@@ -62356,6 +63184,9 @@
       ],
       "Ac 12:10": [
         "ῥύμην"
+      ],
+      "Lu 14:21": [
+        "ῥύμας"
       ]
     }
   },
@@ -62560,7 +63391,8 @@
       "Lu 5:17",
       "Lu 6:18",
       "Lu 6:19",
-      "Lu 7:7"
+      "Lu 7:7",
+      "Lu 14:4"
     ],
     "source_forms": {
       "Ac 9:34": [
@@ -62583,6 +63415,9 @@
       ],
       "Lu 7:7": [
         "ἰαθήτω"
+      ],
+      "Lu 14:4": [
+        "ἰάσατο"
       ]
     }
   },
@@ -63743,11 +64578,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 13:22"
+      "Ac 13:22",
+      "Lu 16:4"
     ],
     "source_forms": {
       "Ac 13:22": [
         "μεταστήσας"
+      ],
+      "Lu 16:4": [
+        "μετασταθῶ"
       ]
     }
   },
@@ -64062,7 +64901,8 @@
     "source_examples": [
       "Ac 14:5",
       "Mt 22:6",
-      "Lu 11:45"
+      "Lu 11:45",
+      "Lu 18:32"
     ],
     "source_forms": {
       "Ac 14:5": [
@@ -64073,6 +64913,9 @@
       ],
       "Lu 11:45": [
         "ὑβρίζεις"
+      ],
+      "Lu 18:32": [
+        "ὑβρισθήσεται"
       ]
     }
   },
@@ -64548,7 +65391,12 @@
     "lemma": "καλέω",
     "transliteration": "kaleo",
     "default_english": "call",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "invite",
+        "condition": "When someone is called to a meal or celebration (Lu 14:7, Lu 14:8, Lu 14:9, Lu 14:10, Lu 14:12, Lu 14:13, Lu 14:16, Lu 14:17, Lu 14:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 15:37",
@@ -64557,7 +65405,18 @@
       "Mt 20:8",
       "Mt 27:8",
       "Lu 8:2",
-      "Lu 9:10"
+      "Lu 9:10",
+      "Lu 14:7",
+      "Lu 14:8",
+      "Lu 14:9",
+      "Lu 14:10",
+      "Lu 14:12",
+      "Lu 14:13",
+      "Lu 14:16",
+      "Lu 14:17",
+      "Lu 14:24",
+      "Lu 15:19",
+      "Lu 15:21"
     ],
     "source_forms": {
       "Ac 15:37": [
@@ -64580,6 +65439,41 @@
       ],
       "Lu 9:10": [
         "καλουμένην"
+      ],
+      "Lu 14:7": [
+        "κεκλημένους"
+      ],
+      "Lu 14:8": [
+        "κληθῇς",
+        "κεκλημένος"
+      ],
+      "Lu 14:9": [
+        "καλέσας"
+      ],
+      "Lu 14:10": [
+        "κληθῇς",
+        "κεκληκώς"
+      ],
+      "Lu 14:12": [
+        "κεκληκότι"
+      ],
+      "Lu 14:13": [
+        "κάλει"
+      ],
+      "Lu 14:16": [
+        "ἐκάλεσεν"
+      ],
+      "Lu 14:17": [
+        "κεκλημένοις"
+      ],
+      "Lu 14:24": [
+        "κεκλημένων"
+      ],
+      "Lu 15:19": [
+        "κληθῆναι"
+      ],
+      "Lu 15:21": [
+        "κληθῆναι"
       ]
     }
   },
@@ -64594,7 +65488,8 @@
       "Ac 15:38",
       "Lu 2:37",
       "Lu 4:13",
-      "Lu 8:13"
+      "Lu 8:13",
+      "Lu 13:27"
     ],
     "source_forms": {
       "Ac 15:38": [
@@ -64608,6 +65503,9 @@
       ],
       "Lu 8:13": [
         "ἀφίστανται"
+      ],
+      "Lu 13:27": [
+        "ἀπόστητε"
       ]
     }
   },
@@ -64652,7 +65550,9 @@
       "Mt 2:14",
       "Mt 2:20",
       "Mt 2:21",
-      "Mt 27:27"
+      "Mt 27:27",
+      "Lu 17:34",
+      "Lu 17:35"
     ],
     "source_forms": {
       "Ac 15:39": [
@@ -64681,6 +65581,12 @@
       ],
       "Mt 27:27": [
         "παραλαβόντες"
+      ],
+      "Lu 17:34": [
+        "παραλημφθήσεται"
+      ],
+      "Lu 17:35": [
+        "παραλημφθήσεται"
       ]
     }
   },
@@ -64859,6 +65765,10 @@
       {
         "english": "business",
         "condition": "When it names the trade or income of craftsmen (Ac 19:24, 19:25)."
+      },
+      {
+        "english": "effort",
+        "condition": "When used with δίδωμι and an infinitive stating what someone seeks to accomplish (Lu 12:58)."
       }
     ],
     "reason": "",
@@ -64866,7 +65776,8 @@
       "Ac 16:16",
       "Ac 16:19",
       "Ac 19:24",
-      "Ac 19:25"
+      "Ac 19:25",
+      "Lu 12:58"
     ],
     "source_forms": {
       "Ac 16:16": [
@@ -64880,6 +65791,9 @@
       ],
       "Ac 19:25": [
         "ἐργασίας"
+      ],
+      "Lu 12:58": [
+        "ἐργασίαν"
       ]
     }
   },
@@ -65626,6 +66540,10 @@
       {
         "english": "be healthy",
         "condition": "When describing physical health in contrast to sickness (Mk 2:17)."
+      },
+      {
+        "english": "be strong enough",
+        "condition": "When an infinitive specifies the work for which strength is needed (Lu 16:3)."
       }
     ],
     "reason": "",
@@ -65636,7 +66554,10 @@
       "Ac 27:16",
       "Mk 2:17",
       "Mt 5:13",
-      "Mt 26:40"
+      "Mt 26:40",
+      "Lu 13:24",
+      "Lu 14:6",
+      "Lu 16:3"
     ],
     "source_forms": {
       "Ac 19:16": [
@@ -65659,6 +66580,15 @@
       ],
       "Mt 26:40": [
         "ἰσχύσατε"
+      ],
+      "Lu 13:24": [
+        "ἰσχύσουσιν"
+      ],
+      "Lu 14:6": [
+        "ἴσχυσαν"
+      ],
+      "Lu 16:3": [
+        "ἰσχύω"
       ]
     }
   },
@@ -66283,7 +67213,8 @@
     "source_examples": [
       "Ac 20:35",
       "Mt 3:7",
-      "Lu 6:47"
+      "Lu 6:47",
+      "Lu 12:5"
     ],
     "source_forms": {
       "Ac 20:35": [
@@ -66293,6 +67224,9 @@
         "ὑπέδειξεν"
       ],
       "Lu 6:47": [
+        "ὑποδείξω"
+      ],
+      "Lu 12:5": [
         "ὑποδείξω"
       ]
     }
@@ -66361,11 +67295,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ac 20:38"
+      "Ac 20:38",
+      "Lu 16:24",
+      "Lu 16:25"
     ],
     "source_forms": {
       "Ac 20:38": [
         "ὀδυνώμενοι"
+      ],
+      "Lu 16:24": [
+        "ὀδυνῶμαι"
+      ],
+      "Lu 16:25": [
+        "ὀδυνᾶσαι"
       ]
     }
   },
@@ -67335,7 +68277,10 @@
       "Lu 4:26",
       "Lu 7:6",
       "Lu 7:10",
-      "Lu 7:19"
+      "Lu 7:19",
+      "Lu 15:15",
+      "Lu 16:24",
+      "Lu 16:27"
     ],
     "source_forms": {
       "Ac 23:30": [
@@ -67355,6 +68300,15 @@
       ],
       "Lu 7:19": [
         "ἔπεμψεν"
+      ],
+      "Lu 15:15": [
+        "ἔπεμψεν"
+      ],
+      "Lu 16:24": [
+        "πέμψον"
+      ],
+      "Lu 16:27": [
+        "πέμψῃς"
       ]
     }
   },
@@ -67377,7 +68331,8 @@
     "source_examples": [
       "Ac 23:31",
       "Mk 1:38",
-      "Lu 4:1"
+      "Lu 4:1",
+      "Lu 18:40"
     ],
     "source_forms": {
       "Ac 23:31": [
@@ -67388,6 +68343,9 @@
       ],
       "Lu 4:1": [
         "ἤγετο"
+      ],
+      "Lu 18:40": [
+        "ἀχθῆναι"
       ]
     }
   },
@@ -67400,7 +68358,9 @@
     "reason": "",
     "source_examples": [
       "Ac 23:31",
-      "Mt 4:2"
+      "Mt 4:2",
+      "Lu 12:20",
+      "Lu 17:34"
     ],
     "source_forms": {
       "Ac 23:31": [
@@ -67408,6 +68368,12 @@
       ],
       "Mt 4:2": [
         "νύκτας"
+      ],
+      "Lu 12:20": [
+        "νυκτὶ"
+      ],
+      "Lu 17:34": [
+        "νυκτὶ"
       ]
     }
   },
@@ -67449,7 +68415,8 @@
       "Lu 7:24",
       "Lu 9:57",
       "Lu 9:59",
-      "Lu 9:60"
+      "Lu 9:60",
+      "Lu 17:23"
     ],
     "source_forms": {
       "Ac 23:32": [
@@ -67481,6 +68448,9 @@
       ],
       "Lu 9:60": [
         "ἀπελθὼν"
+      ],
+      "Lu 17:23": [
+        "ἀπέλθητε"
       ]
     }
   },
@@ -67639,7 +68609,12 @@
     "lemma": "παραγίνομαι",
     "transliteration": "paraginomai",
     "default_english": "arrive",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "come",
+        "condition": "When πρός with a person identifies the person to whom someone comes (Lu 11:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 23:35",
@@ -67649,7 +68624,9 @@
       "Lu 7:4",
       "Lu 7:20",
       "Lu 8:19",
-      "Lu 11:6"
+      "Lu 11:6",
+      "Lu 12:51",
+      "Lu 14:21"
     ],
     "source_forms": {
       "Ac 23:35": [
@@ -67675,6 +68652,12 @@
       ],
       "Lu 11:6": [
         "παρεγένετο"
+      ],
+      "Lu 12:51": [
+        "παρεγενόμην"
+      ],
+      "Lu 14:21": [
+        "παραγενόμενος"
       ]
     }
   },
@@ -69572,13 +70555,19 @@
     "lemma": "χώρα",
     "transliteration": "chora",
     "default_english": "region",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "land",
+        "condition": "When the subject is cultivated land belonging to a person and producing a harvest (Lu 12:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 1:5",
       "Mt 2:12",
       "Mt 8:28",
-      "Lu 3:1"
+      "Lu 3:1",
+      "Lu 12:16"
     ],
     "source_forms": {
       "Mk 1:5": [
@@ -69592,6 +70581,9 @@
       ],
       "Lu 3:1": [
         "χώρας"
+      ],
+      "Lu 12:16": [
+        "χώρα"
       ]
     }
   },
@@ -71533,7 +72525,9 @@
     "reason": "",
     "source_examples": [
       "Mk 8:6",
-      "Lu 11:37"
+      "Lu 11:37",
+      "Lu 14:10",
+      "Lu 17:7"
     ],
     "source_forms": {
       "Mk 8:6": [
@@ -71541,6 +72535,12 @@
       ],
       "Lu 11:37": [
         "ἀνέπεσεν"
+      ],
+      "Lu 14:10": [
+        "ἀνάπεσε"
+      ],
+      "Lu 17:7": [
+        "ἀνάπεσε"
       ]
     }
   },
@@ -71648,7 +72648,8 @@
       "Mk 8:34",
       "Mt 26:34",
       "Mt 26:35",
-      "Mt 26:75"
+      "Mt 26:75",
+      "Lu 12:9"
     ],
     "source_forms": {
       "Mk 8:34": [
@@ -71662,6 +72663,9 @@
       ],
       "Mt 26:75": [
         "ἀπαρνήσῃ"
+      ],
+      "Lu 12:9": [
+        "ἀπαρνηθήσεται"
       ]
     }
   },
@@ -72114,12 +73118,17 @@
       {
         "english": "go with",
         "condition": "When people accompany someone on a journey (Lu 7:11)."
+      },
+      {
+        "english": "travel with",
+        "condition": "When crowds accompany someone on a journey (Lu 14:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Mk 10:1",
-      "Lu 7:11"
+      "Lu 7:11",
+      "Lu 14:25"
     ],
     "source_forms": {
       "Mk 10:1": [
@@ -72127,6 +73136,9 @@
       ],
       "Lu 7:11": [
         "συνεπορεύοντο"
+      ],
+      "Lu 14:25": [
+        "Συνεπορεύοντο"
       ]
     }
   },
@@ -72183,7 +73195,10 @@
       "Mk 10:5",
       "Mk 11:17",
       "Mk 12:19",
-      "Mt 27:37"
+      "Mt 27:37",
+      "Lu 16:6",
+      "Lu 16:7",
+      "Lu 18:31"
     ],
     "source_forms": {
       "Mk 10:4": [
@@ -72200,6 +73215,15 @@
       ],
       "Mt 27:37": [
         "γεγραμμένην"
+      ],
+      "Lu 16:6": [
+        "γράψον"
+      ],
+      "Lu 16:7": [
+        "γράψον"
+      ],
+      "Lu 18:31": [
+        "γεγραμμένα"
       ]
     }
   },
@@ -72423,7 +73447,9 @@
       "Mk 10:21",
       "Mk 10:52",
       "Mk 11:2",
-      "Lu 8:42"
+      "Lu 8:42",
+      "Lu 12:58",
+      "Lu 17:14"
     ],
     "source_forms": {
       "Mk 10:21": [
@@ -72436,6 +73462,12 @@
         "Ὑπάγετε"
       ],
       "Lu 8:42": [
+        "ὑπάγειν"
+      ],
+      "Lu 12:58": [
+        "ὑπάγεις"
+      ],
+      "Lu 17:14": [
         "ὑπάγειν"
       ]
     }
@@ -72691,7 +73723,9 @@
       "Mk 12:40",
       "Mt 12:14",
       "Lu 5:5",
-      "Lu 5:26"
+      "Lu 5:26",
+      "Lu 13:19",
+      "Lu 13:21"
     ],
     "source_forms": {
       "Mk 10:30": [
@@ -72729,6 +73763,12 @@
       ],
       "Lu 5:26": [
         "ἔλαβεν"
+      ],
+      "Lu 13:19": [
+        "λαβὼν"
+      ],
+      "Lu 13:21": [
+        "λαβοῦσα"
       ]
     }
   },
@@ -72805,7 +73845,12 @@
     "lemma": "μέλλω",
     "transliteration": "mellō",
     "default_english": "be about to",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "future",
+        "condition": "When the substantival participle occurs in εἰς τὸ μέλλον (Lu 13:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 10:32",
@@ -72815,7 +73860,8 @@
       "Mt 12:32",
       "Mt 20:22",
       "Mt 24:6",
-      "Lu 7:2"
+      "Lu 7:2",
+      "Lu 13:9"
     ],
     "source_forms": {
       "Mk 10:32": [
@@ -72841,6 +73887,9 @@
       ],
       "Lu 7:2": [
         "ἤμελλεν"
+      ],
+      "Lu 13:9": [
+        "μέλλον"
       ]
     }
   },
@@ -73039,7 +74088,14 @@
       "Lu 1:15",
       "Lu 5:30",
       "Lu 5:33",
-      "Lu 5:39"
+      "Lu 5:39",
+      "Lu 12:19",
+      "Lu 12:29",
+      "Lu 12:45",
+      "Lu 13:26",
+      "Lu 17:8",
+      "Lu 17:27",
+      "Lu 17:28"
     ],
     "source_forms": {
       "Mk 10:38": [
@@ -73079,6 +74135,28 @@
       ],
       "Lu 5:39": [
         "πιὼν"
+      ],
+      "Lu 12:19": [
+        "πίε"
+      ],
+      "Lu 12:29": [
+        "πίητε"
+      ],
+      "Lu 12:45": [
+        "πίνειν"
+      ],
+      "Lu 13:26": [
+        "ἐπίομεν"
+      ],
+      "Lu 17:8": [
+        "πίω",
+        "πίεσαι"
+      ],
+      "Lu 17:27": [
+        "ἔπινον"
+      ],
+      "Lu 17:28": [
+        "ἔπινον"
       ]
     },
     "status": "draft"
@@ -73110,7 +74188,8 @@
       "Lu 4:23",
       "Lu 4:28",
       "Lu 5:1",
-      "Lu 5:15"
+      "Lu 5:15",
+      "Lu 12:3"
     ],
     "source_forms": {
       "Mk 10:41": [
@@ -73145,6 +74224,9 @@
       ],
       "Lu 5:15": [
         "ἀκούειν"
+      ],
+      "Lu 12:3": [
+        "ἀκουσθήσεται"
       ]
     }
   },
@@ -73301,7 +74383,8 @@
       "Mt 24:15",
       "Mt 26:15",
       "Mt 26:73",
-      "Lu 1:11"
+      "Lu 1:11",
+      "Lu 13:25"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -73339,6 +74422,9 @@
       ],
       "Lu 1:11": [
         "ἑστὼς"
+      ],
+      "Lu 13:25": [
+        "ἑστάναι"
       ]
     }
   },
@@ -73351,6 +74437,10 @@
       {
         "english": "crow",
         "condition": "When the subject is a rooster (Mt 26:34, Mt 26:74, Mt 26:75)."
+      },
+      {
+        "english": "call out",
+        "condition": "When the speaker raises his voice to address someone at a distance (Lu 16:24)."
       }
     ],
     "reason": "",
@@ -73359,7 +74449,9 @@
       "Mt 20:32",
       "Mt 26:34",
       "Mt 26:74",
-      "Mt 26:75"
+      "Mt 26:75",
+      "Lu 16:2",
+      "Lu 16:24"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -73378,6 +74470,12 @@
       ],
       "Mt 26:75": [
         "φωνῆσαι"
+      ],
+      "Lu 16:2": [
+        "φωνήσας"
+      ],
+      "Lu 16:24": [
+        "φωνήσας"
       ]
     }
   },
@@ -73437,7 +74535,8 @@
       "Mt 2:16",
       "Mt 8:31",
       "Lu 1:19",
-      "Lu 1:26"
+      "Lu 1:26",
+      "Lu 13:34"
     ],
     "source_forms": {
       "Mk 11:1": [
@@ -73475,6 +74574,9 @@
       ],
       "Lu 1:26": [
         "ἀπεστάλη"
+      ],
+      "Lu 13:34": [
+        "ἀπεσταλμένους"
       ]
     }
   },
@@ -73510,11 +74612,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 11:2"
+      "Mk 11:2",
+      "Lu 18:24"
     ],
     "source_forms": {
       "Mk 11:2": [
         "εἰσπορευόμενοι"
+      ],
+      "Lu 18:24": [
+        "εἰσπορεύονται"
       ]
     }
   },
@@ -73932,6 +75038,10 @@
       {
         "english": "pick up",
         "condition": "When an object is raised from the ground or taken into the hands (Mk 2:9, Mk 16:18)."
+      },
+      {
+        "english": "take up",
+        "condition": "When the verb occurs in the saying about taking up one's cross to follow Jesus (Mk 8:34, Lu 9:23)."
       }
     ],
     "reason": "",
@@ -74042,6 +75152,10 @@
       {
         "english": "pour",
         "condition": "When perfume is applied to a person's body (Mt 26:12)."
+      },
+      {
+        "english": "throw down",
+        "condition": "When the passive describes a person deposited at a gate (Lu 16:20)."
       }
     ],
     "reason": "",
@@ -74068,7 +75182,8 @@
       "Mt 9:17",
       "Mt 15:26",
       "Mt 25:27",
-      "Mt 26:12"
+      "Mt 26:12",
+      "Lu 16:20"
     ],
     "source_forms": {
       "Mk 11:23": [
@@ -74143,6 +75258,9 @@
       ],
       "Mt 26:12": [
         "βαλοῦσα"
+      ],
+      "Lu 16:20": [
+        "ἐβέβλητο"
       ]
     },
     "status": "draft"
@@ -74367,18 +75485,26 @@
       {
         "english": "even",
         "condition": "When it emphasizes how early a state begins with ἐκ κοιλίας μητρός (Lu 1:15)."
+      },
+      {
+        "english": "no longer",
+        "condition": "When οὐ negates the continuation of an ability or activity (Lu 16:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Mk 12:6",
-      "Lu 1:15"
+      "Lu 1:15",
+      "Lu 16:2"
     ],
     "source_forms": {
       "Mk 12:6": [
         "ἔτι"
       ],
       "Lu 1:15": [
+        "ἔτι"
+      ],
+      "Lu 16:2": [
         "ἔτι"
       ]
     }
@@ -74835,13 +75961,19 @@
     "lemma": "πρῶτος",
     "transliteration": "prōtos",
     "default_english": "first",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "best",
+        "condition": "When the adjective ranks a robe by quality (Lu 15:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 12:20",
       "Mk 12:28",
       "Mk 12:29",
-      "Mt 27:64"
+      "Mt 27:64",
+      "Lu 15:22"
     ],
     "source_forms": {
       "Mk 12:20": [
@@ -74855,6 +75987,9 @@
       ],
       "Mt 27:64": [
         "πρώτης"
+      ],
+      "Lu 15:22": [
+        "πρώτην"
       ]
     }
   },
@@ -75155,14 +76290,23 @@
     "lemma": "μακρός",
     "transliteration": "makros",
     "default_english": "long",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "distant",
+        "condition": "When describing a region far from the point of departure (Lu 15:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mk 12:40"
+      "Mk 12:40",
+      "Lu 15:13"
     ],
     "source_forms": {
       "Mk 12:40": [
         "μακρὰ"
+      ],
+      "Lu 15:13": [
+        "μακράν"
       ]
     }
   },
@@ -76353,11 +77497,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 15:36"
+      "Mk 15:36",
+      "Lu 14:23",
+      "Lu 15:16"
     ],
     "source_forms": {
       "Mk 15:36": [
         "γεμίσας"
+      ],
+      "Lu 14:23": [
+        "γεμισθῇ"
+      ],
+      "Lu 15:16": [
+        "γεμίσαι"
       ]
     }
   },
@@ -77051,6 +78203,10 @@
       {
         "english": "different",
         "condition": "When a predicate adjective describes a change in appearance (Lu 9:29)."
+      },
+      {
+        "english": "the other",
+        "condition": "When the singular with the article identifies the second of two masters or individuals (Lu 16:13, Lu 17:34, Lu 17:35)."
       }
     ],
     "reason": "",
@@ -77058,7 +78214,10 @@
       "Mk 16:12",
       "Lu 3:18",
       "Lu 4:43",
-      "Lu 9:29"
+      "Lu 9:29",
+      "Lu 16:13",
+      "Lu 17:34",
+      "Lu 17:35"
     ],
     "source_forms": {
       "Mk 16:12": [
@@ -77072,6 +78231,16 @@
       ],
       "Lu 9:29": [
         "ἕτερον"
+      ],
+      "Lu 16:13": [
+        "ἕτερον",
+        "ἑτέρου"
+      ],
+      "Lu 17:34": [
+        "ἕτερος"
+      ],
+      "Lu 17:35": [
+        "ἑτέρα"
       ]
     }
   },
@@ -77083,11 +78252,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mk 16:13"
+      "Mk 16:13",
+      "Lu 12:26"
     ],
     "source_forms": {
       "Mk 16:13": [
         "λοιποῖς"
+      ],
+      "Lu 12:26": [
+        "λοιπῶν"
       ]
     }
   },
@@ -77526,6 +78699,10 @@
       {
         "english": "fall",
         "condition": "When the subject is seed (Mt 13:4, Mt 13:5, Mt 13:7, Mt 13:8)."
+      },
+      {
+        "english": "fall from",
+        "condition": "When a participle describes things falling from a table introduced by ἀπό (Lu 16:21)."
       }
     ],
     "reason": "",
@@ -77541,7 +78718,9 @@
       "Mt 15:14",
       "Mt 15:27",
       "Mt 17:15",
-      "Lu 10:18"
+      "Lu 10:18",
+      "Lu 14:5",
+      "Lu 16:21"
     ],
     "source_forms": {
       "Mt 2:11": [
@@ -77579,6 +78758,12 @@
       ],
       "Lu 10:18": [
         "πεσόντα"
+      ],
+      "Lu 14:5": [
+        "πεσεῖται"
+      ],
+      "Lu 16:21": [
+        "πιπτόντων"
       ]
     },
     "status": "draft"
@@ -78307,7 +79492,8 @@
       "Mt 5:14",
       "Mt 11:25",
       "Mt 25:18",
-      "Mt 25:25"
+      "Mt 25:25",
+      "Lu 18:34"
     ],
     "source_forms": {
       "Mt 5:14": [
@@ -78321,6 +79507,9 @@
       ],
       "Mt 25:25": [
         "ἔκρυψα"
+      ],
+      "Lu 18:34": [
+        "κεκρυμμένον"
       ]
     },
     "status": "draft"
@@ -78337,7 +79526,8 @@
       "Mt 26:75",
       "Mt 27:63",
       "Lu 1:54",
-      "Lu 1:72"
+      "Lu 1:72",
+      "Lu 16:25"
     ],
     "source_forms": {
       "Mt 5:23": [
@@ -78354,6 +79544,9 @@
       ],
       "Lu 1:72": [
         "μνησθῆναι"
+      ],
+      "Lu 16:25": [
+        "μνήσθητι"
       ]
     }
   },
@@ -78586,13 +79779,34 @@
     "lemma": "πόσος",
     "transliteration": "posos",
     "default_english": "how great",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "how many",
+        "condition": "When the plural asks about the number of people (Lu 15:17)."
+      },
+      {
+        "english": "how much",
+        "condition": "When the neuter singular asks about the amount of a debt (Lu 16:5, Lu 16:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 6:23"
+      "Mt 6:23",
+      "Lu 15:17",
+      "Lu 16:5",
+      "Lu 16:7"
     ],
     "source_forms": {
       "Mt 6:23": [
+        "πόσον"
+      ],
+      "Lu 15:17": [
+        "Πόσοι"
+      ],
+      "Lu 16:5": [
+        "Πόσον"
+      ],
+      "Lu 16:7": [
         "πόσον"
       ]
     }
@@ -78669,11 +79883,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 6:28"
+      "Mt 6:28",
+      "Lu 12:27"
     ],
     "source_forms": {
       "Mt 6:28": [
         "νήθουσιν"
+      ],
+      "Lu 12:27": [
+        "νήθει"
       ]
     }
   },
@@ -79087,7 +80305,8 @@
     "reason": "",
     "source_examples": [
       "Mt 7:25",
-      "Mt 7:27"
+      "Mt 7:27",
+      "Lu 12:55"
     ],
     "source_forms": {
       "Mt 7:25": [
@@ -79095,6 +80314,9 @@
       ],
       "Mt 7:27": [
         "ἔπνευσαν"
+      ],
+      "Lu 12:55": [
+        "πνέοντα"
       ]
     }
   },
@@ -79191,12 +80413,17 @@
       {
         "english": "lay",
         "condition": "When the active verb takes a baby as its direct object and describes placing him in a reclining position (Lu 2:7)."
+      },
+      {
+        "english": "have them recline",
+        "condition": "When an active verb has a plural personal object and describes seating people for a meal (Lu 12:37)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Mt 8:11",
-      "Lu 2:7"
+      "Lu 2:7",
+      "Lu 12:37"
     ],
     "source_forms": {
       "Mt 8:11": [
@@ -79204,6 +80431,9 @@
       ],
       "Lu 2:7": [
         "ἀνέκλινεν"
+      ],
+      "Lu 12:37": [
+        "ἀνακλινεῖ"
       ]
     }
   },
@@ -79272,11 +80502,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 8:20"
+      "Mt 8:20",
+      "Lu 13:32"
     ],
     "source_forms": {
       "Mt 8:20": [
         "ἀλώπεκες"
+      ],
+      "Lu 13:32": [
+        "ἀλώπεκι"
       ]
     }
   },
@@ -79435,6 +80669,26 @@
       {
         "english": "pass from",
         "condition": "When the subject is a cup representing suffering and ἀπό identifies the person who might avoid it (Mt 26:39)."
+      },
+      {
+        "english": "come over",
+        "condition": "When the master approaches the reclining slaves to serve them (Lu 12:37)."
+      },
+      {
+        "english": "disobey",
+        "condition": "When the direct object is a command that someone fails to observe (Lu 15:29)."
+      },
+      {
+        "english": "pass away",
+        "condition": "When heaven and earth are the subjects and their existence ends (Lu 16:17)."
+      },
+      {
+        "english": "come over",
+        "condition": "When the participle describes approaching a place at a meal before reclining (Lu 17:7)."
+      },
+      {
+        "english": "pass by",
+        "condition": "When the object is a duty that people disregard (Lu 11:42)."
       }
     ],
     "reason": "",
@@ -79444,7 +80698,12 @@
       "Mt 24:34",
       "Mt 24:35",
       "Mt 26:39",
-      "Lu 11:42"
+      "Lu 11:42",
+      "Lu 12:37",
+      "Lu 18:37",
+      "Lu 15:29",
+      "Lu 16:17",
+      "Lu 17:7"
     ],
     "source_forms": {
       "Mt 8:28": [
@@ -79465,6 +80724,21 @@
       ],
       "Lu 11:42": [
         "παρέρχεσθε"
+      ],
+      "Lu 12:37": [
+        "παρελθὼν"
+      ],
+      "Lu 18:37": [
+        "παρέρχεται"
+      ],
+      "Lu 15:29": [
+        "παρῆλθον"
+      ],
+      "Lu 16:17": [
+        "παρελθεῖν"
+      ],
+      "Lu 17:7": [
+        "παρελθὼν"
       ]
     }
   },
@@ -79477,7 +80751,8 @@
     "reason": "",
     "source_examples": [
       "Mt 8:30",
-      "Mt 8:33"
+      "Mt 8:33",
+      "Lu 15:15"
     ],
     "source_forms": {
       "Mt 8:30": [
@@ -79485,6 +80760,9 @@
       ],
       "Mt 8:33": [
         "βόσκοντες"
+      ],
+      "Lu 15:15": [
+        "βόσκειν"
       ]
     }
   },
@@ -79597,14 +80875,27 @@
     "lemma": "νέος",
     "transliteration": "neos",
     "default_english": "new",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "younger",
+        "condition": "When the comparative distinguishes the younger of two sons (Lu 15:12, Lu 15:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 9:17"
+      "Mt 9:17",
+      "Lu 15:12",
+      "Lu 15:13"
     ],
     "source_forms": {
       "Mt 9:17": [
         "νέον"
+      ],
+      "Lu 15:12": [
+        "νεώτερος"
+      ],
+      "Lu 15:13": [
+        "νεώτερος"
       ]
     }
   },
@@ -79774,7 +81065,8 @@
       "Mt 9:36",
       "Mt 15:30",
       "Mt 27:5",
-      "Lu 4:35"
+      "Lu 4:35",
+      "Lu 17:2"
     ],
     "source_forms": {
       "Mt 9:36": [
@@ -79788,6 +81080,9 @@
       ],
       "Lu 4:35": [
         "ῥίψαν"
+      ],
+      "Lu 17:2": [
+        "ἔρριπται"
       ]
     }
   },
@@ -79896,13 +81191,22 @@
     "lemma": "βιάζομαι",
     "transliteration": "biazomai",
     "default_english": "suffer violence",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "force one's way",
+        "condition": "When the middle voice describes a person entering the kingdom with force and εἰς identifies the destination (Lu 16:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 11:12"
+      "Mt 11:12",
+      "Lu 16:16"
     ],
     "source_forms": {
       "Mt 11:12": [
+        "βιάζεται"
+      ],
+      "Lu 16:16": [
         "βιάζεται"
       ]
     }
@@ -79932,7 +81236,8 @@
     "reason": "",
     "source_examples": [
       "Mt 11:15",
-      "Lu 4:21"
+      "Lu 4:21",
+      "Lu 12:3"
     ],
     "source_forms": {
       "Mt 11:15": [
@@ -79940,6 +81245,9 @@
       ],
       "Lu 4:21": [
         "ὠσὶν"
+      ],
+      "Lu 12:3": [
+        "οὖς"
       ]
     }
   },
@@ -80036,11 +81344,39 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 11:19"
+      "Mt 11:19",
+      "Lu 12:4",
+      "Lu 14:10",
+      "Lu 14:12",
+      "Lu 15:6",
+      "Lu 15:9",
+      "Lu 15:29",
+      "Lu 16:9"
     ],
     "source_forms": {
       "Mt 11:19": [
         "φίλος"
+      ],
+      "Lu 12:4": [
+        "φίλοις"
+      ],
+      "Lu 14:10": [
+        "Φίλε"
+      ],
+      "Lu 14:12": [
+        "φίλους"
+      ],
+      "Lu 15:6": [
+        "φίλους"
+      ],
+      "Lu 15:9": [
+        "φίλας"
+      ],
+      "Lu 15:29": [
+        "φίλων"
+      ],
+      "Lu 16:9": [
+        "φίλους"
       ]
     }
   },
@@ -80257,11 +81593,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Mt 12:44"
+      "Mt 12:44",
+      "Lu 15:8"
     ],
     "source_forms": {
       "Mt 12:44": [
         "σεσαρωμένον"
+      ],
+      "Lu 15:8": [
+        "σαροῖ"
       ]
     }
   },
@@ -81146,6 +82486,10 @@
       {
         "english": "have",
         "condition": "When a dative identifies the possessor of a child, joy, or rejoicing (Lu 1:7, 1:14)."
+      },
+      {
+        "english": "come from",
+        "condition": "When ἐκ introduces the supposed source of someone's life (Lu 12:15)."
       }
     ],
     "reason": "",
@@ -81175,7 +82519,8 @@
       "Mt 20:27",
       "Mt 24:3",
       "Lu 1:7",
-      "Lu 1:14"
+      "Lu 1:14",
+      "Lu 12:15"
     ],
     "source_forms": {
       "Mt 18:1": [
@@ -81257,6 +82602,9 @@
       ],
       "Lu 1:14": [
         "ἔσται"
+      ],
+      "Lu 12:15": [
+        "ἐστιν"
       ]
     },
     "status": "draft"
@@ -82143,18 +83491,50 @@
       {
         "english": "should have",
         "condition": "When the imperfect describes an obligation that was left unfulfilled (Mt 23:23)."
+      },
+      {
+        "english": "was it not necessary",
+        "condition": "When the imperfect occurs in a negative rhetorical question about an obligation that was fulfilled (Lu 13:16)."
+      },
+      {
+        "english": "need",
+        "condition": "When the articular infinitive expresses the necessity of an action as a noun (Lu 18:1)."
+      },
+      {
+        "english": "have to",
+        "condition": "When the imperfect expresses an obligation that was fulfilled (Lu 15:32)."
+      },
+      {
+        "english": "it is necessary",
+        "condition": "When the impersonal construction takes an accusative subject and infinitives describing required events (Lu 17:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Mt 23:23",
-      "Mt 24:6"
+      "Mt 24:6",
+      "Lu 13:16",
+      "Lu 18:1",
+      "Lu 15:32",
+      "Lu 17:25"
     ],
     "source_forms": {
       "Mt 23:23": [
         "ἔδει"
       ],
       "Mt 24:6": [
+        "δεῖ"
+      ],
+      "Lu 13:16": [
+        "ἔδει"
+      ],
+      "Lu 18:1": [
+        "δεῖν"
+      ],
+      "Lu 15:32": [
+        "ἔδει"
+      ],
+      "Lu 17:25": [
         "δεῖ"
       ]
     }
@@ -82555,14 +83935,23 @@
     "lemma": "ἄκρος",
     "transliteration": "akros",
     "default_english": "end",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tip",
+        "condition": "When the neuter substantive denotes the end of a finger (Lu 16:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 24:31"
+      "Mt 24:31",
+      "Lu 16:24"
     ],
     "source_forms": {
       "Mt 24:31": [
         "ἄκρων"
+      ],
+      "Lu 16:24": [
+        "ἄκρον"
       ]
     }
   },
@@ -83003,11 +84392,15 @@
     ],
     "reason": "",
     "source_examples": [
-      "Mt 26:50"
+      "Mt 26:50",
+      "Lu 13:1"
     ],
     "source_forms": {
       "Mt 26:50": [
         "πάρει"
+      ],
+      "Lu 13:1": [
+        "Παρῆσαν"
       ]
     }
   },
@@ -83974,7 +85367,8 @@
     "source_examples": [
       "Lu 2:7",
       "Lu 2:12",
-      "Lu 2:16"
+      "Lu 2:16",
+      "Lu 13:15"
     ],
     "source_forms": {
       "Lu 2:7": [
@@ -83985,6 +85379,9 @@
       ],
       "Lu 2:16": [
         "φάτνῃ"
+      ],
+      "Lu 13:15": [
+        "φάτνης"
       ]
     }
   },
@@ -84060,11 +85457,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 2:24"
+      "Lu 2:24",
+      "Lu 14:19"
     ],
     "source_forms": {
       "Lu 2:24": [
         "ζεῦγος"
+      ],
+      "Lu 14:19": [
+        "Ζεύγη"
       ]
     }
   },
@@ -84922,8 +86323,7 @@
       "Lu 6:1": [
         "ψώχοντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -84944,8 +86344,7 @@
       "Lu 6:11": [
         "ἀνοίας"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -84961,8 +86360,7 @@
       "Lu 6:12": [
         "διανυκτερεύων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -84978,8 +86376,7 @@
       "Lu 6:17": [
         "πεδινοῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85000,8 +86397,7 @@
       "Lu 6:17": [
         "παραλίου"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85021,8 +86417,7 @@
       "Lu 6:25": [
         "γελῶντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85038,8 +86433,7 @@
       "Lu 6:28": [
         "ἐπηρεαζόντων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85049,11 +86443,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 6:30"
+      "Lu 6:30",
+      "Lu 12:20"
     ],
     "source_forms": {
       "Lu 6:30": [
         "ἀπαίτει"
+      ],
+      "Lu 12:20": [
+        "ἀπαιτοῦσιν"
       ]
     },
     "status": "draft"
@@ -85071,11 +86469,23 @@
     ],
     "reason": "",
     "source_examples": [
-      "Lu 6:34"
+      "Lu 6:34",
+      "Lu 15:27",
+      "Lu 16:25",
+      "Lu 18:30"
     ],
     "source_forms": {
       "Lu 6:34": [
         "ἀπολάβωσιν"
+      ],
+      "Lu 15:27": [
+        "ἀπέλαβεν"
+      ],
+      "Lu 16:25": [
+        "ἀπέλαβες"
+      ],
+      "Lu 18:30": [
+        "ἀπολάβῃ"
       ]
     },
     "status": "draft"
@@ -85094,8 +86504,7 @@
       "Lu 6:35": [
         "ἀπελπίζοντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85111,8 +86520,7 @@
       "Lu 6:35": [
         "ἀχαρίστους"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85129,8 +86537,7 @@
         "οἰκτίρμονες",
         "οἰκτίρμων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85146,8 +86553,7 @@
       "Lu 6:38": [
         "πεπιεσμένον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85163,8 +86569,7 @@
       "Lu 6:38": [
         "ὑπερεκχυννόμενον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85180,8 +86585,7 @@
       "Lu 6:38": [
         "ἀντιμετρηθήσεται"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85197,8 +86601,7 @@
       "Lu 6:45": [
         "προφέρει"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85208,11 +86611,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 6:48"
+      "Lu 6:48",
+      "Lu 13:8",
+      "Lu 16:3"
     ],
     "source_forms": {
       "Lu 6:48": [
         "ἔσκαψεν"
+      ],
+      "Lu 13:8": [
+        "σκάψω"
+      ],
+      "Lu 16:3": [
+        "σκάπτειν"
       ]
     },
     "status": "draft"
@@ -85231,8 +86642,7 @@
       "Lu 6:48": [
         "ἐβάθυνεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85248,8 +86658,7 @@
       "Lu 6:48": [
         "πλημμύρης"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85269,8 +86678,7 @@
       "Lu 6:49": [
         "προσέρηξεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85286,8 +86694,7 @@
       "Lu 6:49": [
         "συνέπεσεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85303,8 +86710,7 @@
       "Lu 6:49": [
         "ῥῆγμα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85320,8 +86726,7 @@
       "Lu 7:4": [
         "σπουδαίως"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85363,8 +86768,7 @@
       "Lu 7:12": [
         "ἐξεκομίζετο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85380,8 +86784,7 @@
       "Lu 7:14": [
         "σοροῦ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85397,8 +86800,7 @@
       "Lu 7:25": [
         "τρυφῇ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85410,7 +86812,8 @@
     "source_examples": [
       "Lu 7:36",
       "Lu 9:14",
-      "Lu 9:15"
+      "Lu 9:15",
+      "Lu 14:8"
     ],
     "source_forms": {
       "Lu 7:36": [
@@ -85421,6 +86824,9 @@
       ],
       "Lu 9:15": [
         "κατέκλιναν"
+      ],
+      "Lu 14:8": [
+        "κατακλιθῇς"
       ]
     },
     "status": "draft"
@@ -85443,8 +86849,7 @@
       "Lu 7:44": [
         "ἐξέμαξεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85454,11 +86859,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 7:41"
+      "Lu 7:41",
+      "Lu 16:5"
     ],
     "source_forms": {
       "Lu 7:41": [
         "χρεοφειλέται"
+      ],
+      "Lu 16:5": [
+        "χρεοφειλετῶν"
       ]
     },
     "status": "draft"
@@ -85477,8 +86886,7 @@
       "Lu 7:41": [
         "δανιστῇ"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85494,8 +86902,7 @@
       "Lu 7:41": [
         "πεντακόσια"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85506,13 +86913,17 @@
     "reason": "",
     "source_examples": [
       "Lu 7:41",
-      "Lu 9:14"
+      "Lu 9:14",
+      "Lu 16:6"
     ],
     "source_forms": {
       "Lu 7:41": [
         "πεντήκοντα"
       ],
       "Lu 9:14": [
+        "πεντήκοντα"
+      ],
+      "Lu 16:6": [
         "πεντήκοντα"
       ]
     },
@@ -85532,8 +86943,7 @@
       "Lu 7:45": [
         "διέλιπεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85549,15 +86959,19 @@
       "Lu 8:1": [
         "διώδευεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
     "lemma": "σύνειμι",
     "transliteration": "syneimi",
     "default_english": "gather",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be with",
+        "condition": "When the verb describes people who are present with a person (Lu 9:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Lu 8:4",
@@ -85587,8 +87001,7 @@
       "Lu 8:4": [
         "ἐπιπορευομένων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85604,8 +87017,7 @@
       "Lu 8:6": [
         "κατέπεσεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85625,8 +87037,7 @@
       "Lu 8:8": [
         "φυὲν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85642,8 +87053,7 @@
       "Lu 8:6": [
         "ἰκμάδα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85659,8 +87069,7 @@
       "Lu 8:7": [
         "συμφυεῖσαι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85685,8 +87094,7 @@
       "Lu 8:33": [
         "ἀπεπνίγη"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85702,8 +87110,7 @@
       "Lu 8:12": [
         "εἶτα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85719,8 +87126,7 @@
       "Lu 8:14": [
         "τελεσφοροῦσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85736,8 +87142,7 @@
       "Lu 8:17": [
         "ἀπόκρυφον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85753,8 +87158,7 @@
       "Lu 8:19": [
         "συντυχεῖν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85770,8 +87174,7 @@
       "Lu 8:23": [
         "πλεόντων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85787,8 +87190,7 @@
       "Lu 8:23": [
         "ἀφύπνωσεν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85810,8 +87212,7 @@
         "διήγειραν",
         "διεγερθεὶς"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85827,8 +87228,7 @@
       "Lu 8:24": [
         "κλύδωνι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85844,8 +87244,7 @@
       "Lu 8:26": [
         "κατέπλευσαν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85861,8 +87260,7 @@
       "Lu 8:26": [
         "ἀντιπέρα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85883,8 +87281,7 @@
       "Lu 8:29": [
         "διαρρήσσων"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85900,8 +87297,7 @@
       "Lu 8:29": [
         "ἠλαύνετο"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85917,8 +87313,7 @@
       "Lu 8:35": [
         "ἱματισμένον"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85946,8 +87341,7 @@
       "Lu 8:52": [
         "πάντες"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85963,8 +87357,7 @@
       "Lu 8:43": [
         "προσαναλώσασα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85980,8 +87373,7 @@
       "Lu 8:45": [
         "ἀποθλίβουσιν"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -85997,8 +87389,7 @@
       "Lu 8:47": [
         "τρέμουσα"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -86019,8 +87410,7 @@
       "Lu 8:49": [
         "μηκέτι"
       ]
-    },
-    "status": "draft"
+    }
   },
   {
     "source_language": "grc",
@@ -86355,11 +87745,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 10:4"
+      "Lu 10:4",
+      "Lu 12:33"
     ],
     "source_forms": {
       "Lu 10:4": [
         "βαλλάντιον"
+      ],
+      "Lu 12:33": [
+        "βαλλάντια"
       ]
     },
     "status": "draft"
@@ -86761,6 +88155,1513 @@
     "source_forms": {
       "Lu 11:54": [
         "θηρεῦσαί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκαλύπτω",
+    "transliteration": "synkalyptō",
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:2"
+    ],
+    "source_forms": {
+      "Lu 12:2": [
+        "συγκεκαλυμμένον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμβάλλω",
+    "transliteration": "emballō",
+    "default_english": "throw into",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:5"
+    ],
+    "source_forms": {
+      "Lu 12:5": [
+        "ἐμβαλεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνώπιον",
+    "transliteration": "enōpion",
+    "default_english": "before",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:6",
+      "Lu 12:9",
+      "Lu 13:26"
+    ],
+    "source_forms": {
+      "Lu 12:6": [
+        "ἐνώπιον"
+      ],
+      "Lu 12:9": [
+        "ἐνώπιον"
+      ],
+      "Lu 13:26": [
+        "ἐνώπιόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μεριστής",
+    "transliteration": "meristēs",
+    "default_english": "divider",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:14"
+    ],
+    "source_forms": {
+      "Lu 12:14": [
+        "μεριστὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐφορέω",
+    "transliteration": "euphoreō",
+    "default_english": "produce abundantly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:16"
+    ],
+    "source_forms": {
+      "Lu 12:16": [
+        "εὐφόρησεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόραξ",
+    "transliteration": "korax",
+    "default_english": "raven",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:24"
+    ],
+    "source_forms": {
+      "Lu 12:24": [
+        "κόρακας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμφιέζω",
+    "transliteration": "amphiezō",
+    "default_english": "clothe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:28"
+    ],
+    "source_forms": {
+      "Lu 12:28": [
+        "ἀμφιέζει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετεωρίζομαι",
+    "transliteration": "meteōrizomai",
+    "default_english": "be unsettled",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:29"
+    ],
+    "source_forms": {
+      "Lu 12:29": [
+        "μετεωρίζεσθε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνέκλειπτος",
+    "transliteration": "anekleiptos",
+    "default_english": "unfailing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:33"
+    ],
+    "source_forms": {
+      "Lu 12:33": [
+        "ἀνέκλειπτον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀσφύς",
+    "transliteration": "osphys",
+    "default_english": "waist",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:35"
+    ],
+    "source_forms": {
+      "Lu 12:35": [
+        "ὀσφύες"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σιτομέτριον",
+    "transliteration": "sitometrion",
+    "default_english": "ration of wheat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:42"
+    ],
+    "source_forms": {
+      "Lu 12:42": [
+        "σιτομέτριον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάπτω",
+    "transliteration": "anaptō",
+    "default_english": "light",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:49"
+    ],
+    "source_forms": {
+      "Lu 12:49": [
+        "ἀνήφθη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαμερισμός",
+    "transliteration": "diamerismos",
+    "default_english": "division",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:51"
+    ],
+    "source_forms": {
+      "Lu 12:51": [
+        "διαμερισμόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὄμβρος",
+    "transliteration": "ombros",
+    "default_english": "rainstorm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:54"
+    ],
+    "source_forms": {
+      "Lu 12:54": [
+        "Ὄμβρος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κατασύρω",
+    "transliteration": "katasyrō",
+    "default_english": "drag",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:58"
+    ],
+    "source_forms": {
+      "Lu 12:58": [
+        "κατασύρῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πράκτωρ",
+    "transliteration": "praktōr",
+    "default_english": "officer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 12:58"
+    ],
+    "source_forms": {
+      "Lu 12:58": [
+        "πράκτορι",
+        "πράκτωρ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δεκαοκτώ",
+    "transliteration": "dekaoktō",
+    "default_english": "18",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:4",
+      "Lu 13:11"
+    ],
+    "source_forms": {
+      "Lu 13:4": [
+        "δεκαοκτὼ"
+      ],
+      "Lu 13:11": [
+        "δεκαοκτώ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀμπελουργός",
+    "transliteration": "ampelourgos",
+    "default_english": "vineyard worker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:7"
+    ],
+    "source_forms": {
+      "Lu 13:7": [
+        "ἀμπελουργόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόπριον",
+    "transliteration": "koprion",
+    "default_english": "manure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:8"
+    ],
+    "source_forms": {
+      "Lu 13:8": [
+        "κόπρια"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκύπτω",
+    "transliteration": "synkyptō",
+    "default_english": "be bent over",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:11"
+    ],
+    "source_forms": {
+      "Lu 13:11": [
+        "συγκύπτουσα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνακύπτω",
+    "transliteration": "anakyptō",
+    "default_english": "straighten up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:11"
+    ],
+    "source_forms": {
+      "Lu 13:11": [
+        "ἀνακύψαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κῆπος",
+    "transliteration": "kēpos",
+    "default_english": "garden",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:19"
+    ],
+    "source_forms": {
+      "Lu 13:19": [
+        "κῆπον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πορεία",
+    "transliteration": "poreia",
+    "default_english": "journey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:22"
+    ],
+    "source_forms": {
+      "Lu 13:22": [
+        "πορείαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποκλείω",
+    "transliteration": "apokleiō",
+    "default_english": "shut",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:25"
+    ],
+    "source_forms": {
+      "Lu 13:25": [
+        "ἀποκλείσῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποτελέω",
+    "transliteration": "apoteleō",
+    "default_english": "complete",
+    "alternatives": [
+      {
+        "english": "perform",
+        "condition": "When the object is healings (Lu 13:32)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:32"
+    ],
+    "source_forms": {
+      "Lu 13:32": [
+        "ἀποτελῶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐνδέχομαι",
+    "transliteration": "endechomai",
+    "default_english": "be possible",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:33"
+    ],
+    "source_forms": {
+      "Lu 13:33": [
+        "ἐνδέχεται"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "νοσσιά",
+    "transliteration": "nossia",
+    "default_english": "brood",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 13:34"
+    ],
+    "source_forms": {
+      "Lu 13:34": [
+        "νοσσιὰν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑδρωπικός",
+    "transliteration": "hydrōpikos",
+    "default_english": "with dropsy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:2"
+    ],
+    "source_forms": {
+      "Lu 14:2": [
+        "ὑδρωπικὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπέχω",
+    "transliteration": "epechō",
+    "default_english": "pay attention to",
+    "alternatives": [
+      {
+        "english": "notice",
+        "condition": "When πῶς introduces the behavior someone observes (Lu 14:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:7"
+    ],
+    "source_forms": {
+      "Lu 14:7": [
+        "ἐπέχων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσαναβαίνω",
+    "transliteration": "prosanabainō",
+    "default_english": "move up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:10"
+    ],
+    "source_forms": {
+      "Lu 14:10": [
+        "προσανάβηθι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γείτων",
+    "transliteration": "geitōn",
+    "default_english": "neighbor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:12",
+      "Lu 15:6",
+      "Lu 15:9"
+    ],
+    "source_forms": {
+      "Lu 14:12": [
+        "γείτονας"
+      ],
+      "Lu 15:6": [
+        "γείτονας"
+      ],
+      "Lu 15:9": [
+        "γείτονας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντικαλέω",
+    "transliteration": "antikaleō",
+    "default_english": "invite in return",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:12"
+    ],
+    "source_forms": {
+      "Lu 14:12": [
+        "ἀντικαλέσωσίν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνάπειρος",
+    "transliteration": "anapeiros",
+    "default_english": "disabled",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:13",
+      "Lu 14:21"
+    ],
+    "source_forms": {
+      "Lu 14:13": [
+        "ἀναπείρους"
+      ],
+      "Lu 14:21": [
+        "ἀναπείρους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ταχέως",
+    "transliteration": "tacheōs",
+    "default_english": "quickly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:21",
+      "Lu 16:6"
+    ],
+    "source_forms": {
+      "Lu 14:21": [
+        "ταχέως"
+      ],
+      "Lu 16:6": [
+        "ταχέως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοπρία",
+    "transliteration": "kopria",
+    "default_english": "manure pile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 14:35"
+    ],
+    "source_forms": {
+      "Lu 14:35": [
+        "κοπρίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαγογγύζω",
+    "transliteration": "diagongyzō",
+    "default_english": "grumble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:2"
+    ],
+    "source_forms": {
+      "Lu 15:2": [
+        "διεγόγγυζον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δραχμή",
+    "transliteration": "drachmē",
+    "default_english": "drachma",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:8",
+      "Lu 15:9"
+    ],
+    "source_forms": {
+      "Lu 15:8": [
+        "δραχμὰς",
+        "δραχμὴν"
+      ],
+      "Lu 15:9": [
+        "δραχμὴν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιμελῶς",
+    "transliteration": "epimelōs",
+    "default_english": "carefully",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:8"
+    ],
+    "source_forms": {
+      "Lu 15:8": [
+        "ἐπιμελῶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οὐσία",
+    "transliteration": "ousia",
+    "default_english": "property",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:12",
+      "Lu 15:13"
+    ],
+    "source_forms": {
+      "Lu 15:12": [
+        "οὐσίας"
+      ],
+      "Lu 15:13": [
+        "οὐσίαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀσώτως",
+    "transliteration": "asōtōs",
+    "default_english": "wastefully",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:13"
+    ],
+    "source_forms": {
+      "Lu 15:13": [
+        "ἀσώτως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κεράτιον",
+    "transliteration": "keration",
+    "default_english": "carob pod",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:16"
+    ],
+    "source_forms": {
+      "Lu 15:16": [
+        "κερατίων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μίσθιος",
+    "transliteration": "misthios",
+    "default_english": "hired worker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:17",
+      "Lu 15:19"
+    ],
+    "source_forms": {
+      "Lu 15:17": [
+        "μίσθιοι"
+      ],
+      "Lu 15:19": [
+        "μισθίων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκφέρω",
+    "transliteration": "ekpherō",
+    "default_english": "bring out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:22"
+    ],
+    "source_forms": {
+      "Lu 15:22": [
+        "ἐξενέγκατε"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δακτύλιος",
+    "transliteration": "daktylios",
+    "default_english": "ring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:22"
+    ],
+    "source_forms": {
+      "Lu 15:22": [
+        "δακτύλιον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "σιτευτός",
+    "transliteration": "siteutos",
+    "default_english": "fattened",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:23",
+      "Lu 15:27",
+      "Lu 15:30"
+    ],
+    "source_forms": {
+      "Lu 15:23": [
+        "σιτευτόν"
+      ],
+      "Lu 15:27": [
+        "σιτευτόν"
+      ],
+      "Lu 15:30": [
+        "σιτευτὸν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμφωνία",
+    "transliteration": "symphōnia",
+    "default_english": "music",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:25"
+    ],
+    "source_forms": {
+      "Lu 15:25": [
+        "συμφωνίας"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χορός",
+    "transliteration": "choros",
+    "default_english": "dancing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:25"
+    ],
+    "source_forms": {
+      "Lu 15:25": [
+        "χορῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τοσοῦτος",
+    "transliteration": "tosoutos",
+    "default_english": "so much",
+    "alternatives": [
+      {
+        "english": "so many",
+        "condition": "When the plural modifies a countable noun such as years (Lu 15:29)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lu 15:29"
+    ],
+    "source_forms": {
+      "Lu 15:29": [
+        "τοσαῦτα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαβάλλω",
+    "transliteration": "diaballō",
+    "default_english": "accuse",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:1"
+    ],
+    "source_forms": {
+      "Lu 16:1": [
+        "διεβλήθη"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "οἰκονομέω",
+    "transliteration": "oikonomeō",
+    "default_english": "act as steward",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:2"
+    ],
+    "source_forms": {
+      "Lu 16:2": [
+        "οἰκονομεῖν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπαιτέω",
+    "transliteration": "epaiteō",
+    "default_english": "beg",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:3",
+      "Lu 18:35"
+    ],
+    "source_forms": {
+      "Lu 16:3": [
+        "ἐπαιτεῖν"
+      ],
+      "Lu 18:35": [
+        "ἐπαιτῶν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "αἰσχύνομαι",
+    "transliteration": "aischynomai",
+    "default_english": "be ashamed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:3"
+    ],
+    "source_forms": {
+      "Lu 16:3": [
+        "αἰσχύνομαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔπειτα",
+    "transliteration": "epeita",
+    "default_english": "then",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:7"
+    ],
+    "source_forms": {
+      "Lu 16:7": [
+        "ἔπειτα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόρος",
+    "transliteration": "koros",
+    "default_english": "cor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:7"
+    ],
+    "source_forms": {
+      "Lu 16:7": [
+        "κόρους"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φρονίμως",
+    "transliteration": "phronimōs",
+    "default_english": "wisely",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:8"
+    ],
+    "source_forms": {
+      "Lu 16:8": [
+        "φρονίμως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φιλάργυρος",
+    "transliteration": "philargyros",
+    "default_english": "lover of money",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:14"
+    ],
+    "source_forms": {
+      "Lu 16:14": [
+        "φιλάργυροι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκμυκτηρίζω",
+    "transliteration": "ekmyktērizō",
+    "default_english": "mock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:14"
+    ],
+    "source_forms": {
+      "Lu 16:14": [
+        "ἐξεμυκτήριζον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βύσσος",
+    "transliteration": "byssos",
+    "default_english": "fine linen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:19"
+    ],
+    "source_forms": {
+      "Lu 16:19": [
+        "βύσσον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λαμπρῶς",
+    "transliteration": "lamprōs",
+    "default_english": "lavishly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:19"
+    ],
+    "source_forms": {
+      "Lu 16:19": [
+        "λαμπρῶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑλκόω",
+    "transliteration": "helkoō",
+    "default_english": "cover with sores",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:20"
+    ],
+    "source_forms": {
+      "Lu 16:20": [
+        "εἱλκωμένος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιλείχω",
+    "transliteration": "epileichō",
+    "default_english": "lick",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:21"
+    ],
+    "source_forms": {
+      "Lu 16:21": [
+        "ἐπέλειχον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταψύχω",
+    "transliteration": "katapsychō",
+    "default_english": "cool",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:24"
+    ],
+    "source_forms": {
+      "Lu 16:24": [
+        "καταψύξῃ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χάσμα",
+    "transliteration": "chasma",
+    "default_english": "chasm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:26"
+    ],
+    "source_forms": {
+      "Lu 16:26": [
+        "χάσμα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "διαβαίνω",
+    "transliteration": "diabainō",
+    "default_english": "cross",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:26"
+    ],
+    "source_forms": {
+      "Lu 16:26": [
+        "διαβῆναι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἔνθεν",
+    "transliteration": "enthen",
+    "default_english": "from here",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 16:26"
+    ],
+    "source_forms": {
+      "Lu 16:26": [
+        "ἔνθεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀνένδεκτος",
+    "transliteration": "anendektos",
+    "default_english": "impossible",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:1"
+    ],
+    "source_forms": {
+      "Lu 17:1": [
+        "Ἀνένδεκτόν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λυσιτελέω",
+    "transliteration": "lysiteleō",
+    "default_english": "be better",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:2"
+    ],
+    "source_forms": {
+      "Lu 17:2": [
+        "λυσιτελεῖ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μυλικός",
+    "transliteration": "mylikos",
+    "default_english": "of a mill",
+    "alternatives": [
+      {
+        "english": "millstone",
+        "condition": "When combined with λίθος to name a grinding stone (Lu 17:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:2"
+    ],
+    "source_forms": {
+      "Lu 17:2": [
+        "μυλικὸς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑπτάκις",
+    "transliteration": "heptakis",
+    "default_english": "seven times",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:4"
+    ],
+    "source_forms": {
+      "Lu 17:4": [
+        "ἑπτάκις"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συκάμινος",
+    "transliteration": "sykaminos",
+    "default_english": "mulberry tree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:6"
+    ],
+    "source_forms": {
+      "Lu 17:6": [
+        "συκαμίνῳ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπαντάω",
+    "transliteration": "apantaō",
+    "default_english": "meet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:12"
+    ],
+    "source_forms": {
+      "Lu 17:12": [
+        "ἀπήντησαν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόρρωθεν",
+    "transliteration": "porrōthen",
+    "default_english": "at a distance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:12"
+    ],
+    "source_forms": {
+      "Lu 17:12": [
+        "πόρρωθεν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀλλογενής",
+    "transliteration": "allogenēs",
+    "default_english": "foreigner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:18"
+    ],
+    "source_forms": {
+      "Lu 17:18": [
+        "ἀλλογενὴς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παρατήρησις",
+    "transliteration": "paratērēsis",
+    "default_english": "close observation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:20"
+    ],
+    "source_forms": {
+      "Lu 17:20": [
+        "παρατηρήσεως"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀστράπτω",
+    "transliteration": "astraptō",
+    "default_english": "flash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:24"
+    ],
+    "source_forms": {
+      "Lu 17:24": [
+        "ἀστράπτουσα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιποιέω",
+    "transliteration": "peripoieō",
+    "default_english": "preserve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 17:33"
+    ],
+    "source_forms": {
+      "Lu 17:33": [
+        "περιποιήσασθαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τάχος",
+    "transliteration": "tachos",
+    "default_english": "speed",
+    "alternatives": [
+      {
+        "english": "quickly",
+        "condition": "When ἐν τάχει describes how quickly an action will occur (Lu 18:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:8"
+    ],
+    "source_forms": {
+      "Lu 18:8": [
+        "τάχει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μοιχός",
+    "transliteration": "moichos",
+    "default_english": "adulterer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:11"
+    ],
+    "source_forms": {
+      "Lu 18:11": [
+        "μοιχοί"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δίς",
+    "transliteration": "dis",
+    "default_english": "twice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:12"
+    ],
+    "source_forms": {
+      "Lu 18:12": [
+        "δὶς"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στῆθος",
+    "transliteration": "stēthos",
+    "default_english": "chest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:13"
+    ],
+    "source_forms": {
+      "Lu 18:13": [
+        "στῆθος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "λείπω",
+    "transliteration": "leipō",
+    "default_english": "lack",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:22"
+    ],
+    "source_forms": {
+      "Lu 18:22": [
+        "λείπει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τρῆμα",
+    "transliteration": "trēma",
+    "default_english": "hole",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:25"
+    ],
+    "source_forms": {
+      "Lu 18:25": [
+        "τρήματος"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "βελόνη",
+    "transliteration": "belonē",
+    "default_english": "needle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:25"
+    ],
+    "source_forms": {
+      "Lu 18:25": [
+        "βελόνης"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πολλαπλασίων",
+    "transliteration": "pollaplasiōn",
+    "default_english": "many times as much",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Lu 18:30"
+    ],
+    "source_forms": {
+      "Lu 18:30": [
+        "πολλαπλασίονα"
       ]
     },
     "status": "draft"
