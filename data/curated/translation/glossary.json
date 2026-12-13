@@ -562,6 +562,10 @@
       {
         "english": "property",
         "condition": "When the noun identifies goods or an animal entrusted to a neighbor for safekeeping (Exo 22:8, 22:11)."
+      },
+      {
+        "english": "materials",
+        "condition": "When the noun identifies the supplies available in sufficient quantity to complete the work (Exo 36:7)."
       }
     ],
     "reason": "Keep the ordinary word in the Sabbath instruction.",
@@ -569,7 +573,8 @@
       "Exo 20:9-10",
       "Gen 33:14",
       "Exo 22:8",
-      "Exo 22:11"
+      "Exo 22:11",
+      "Exo 36:7"
     ]
   },
   {
@@ -6738,6 +6743,10 @@
       {
         "english": "set up",
         "condition": "When the causative form describes erecting a structure (Exo 26:30)."
+      },
+      {
+        "english": "be set up",
+        "condition": "When the passive causative form describes the erection of a structure (Exo 40:17)."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
@@ -6756,7 +6765,8 @@
       "Gen 23:17",
       "Gen 23:20",
       "Gen 49:9",
-      "Exo 26:30"
+      "Exo 26:30",
+      "Exo 40:17"
     ]
   },
   {
@@ -6768,10 +6778,6 @@
     ],
     "default_english": "call",
     "alternatives": [
-      {
-        "english": "proclaim",
-        "condition": "When the object is a public observance."
-      },
       {
         "english": "cry out",
         "condition": "When asking someone for help or justice."
@@ -6787,6 +6793,10 @@
       {
         "english": "read aloud",
         "condition": "When the verb takes a written book as its understood object and identifies the people who hear it (Exo 24:7)."
+      },
+      {
+        "english": "proclaim",
+        "condition": "When the object is a public observance. When קרא with בשם describes proclaiming the name of the LORD (Exo 34:5)."
       }
     ],
     "reason": "Keep the direction and purpose of speech clear.",
@@ -21486,12 +21496,17 @@
       {
         "english": "station",
         "condition": "When the causative form assigns the cherubim and the flame a position east of the garden (Gen 3:24)."
+      },
+      {
+        "english": "settle",
+        "condition": "When the cloud comes to rest over the tabernacle (Exo 40:35)."
       }
     ],
     "reason": "The LORD gives his presence among the camps as the reason for keeping them clean.",
     "source_examples": [
       "Num 5:3",
-      "Gen 3:24"
+      "Gen 3:24",
+      "Exo 40:35"
     ]
   },
   {
@@ -22265,6 +22280,18 @@
       {
         "english": "3,000",
         "condition": "When the noun combines with שלש to express 3,000 (Exo 32:28)."
+      },
+      {
+        "english": "1,775",
+        "condition": "When the singular introduces the total of 1,775 shekels of silver (Exo 38:25, 38:28)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the noun identifies the thousands in the census total of 603,550 people (Exo 38:26)."
+      },
+      {
+        "english": "2,400",
+        "condition": "When the dual combines with ארבע מאות to express 2,400 shekels (Exo 38:29)."
       }
     ],
     "reason": "The verse has a plural numeral without a counted noun.",
@@ -22273,7 +22300,11 @@
       "Exo 12:37",
       "Exo 18:21",
       "Exo 18:25",
-      "Exo 32:28"
+      "Exo 32:28",
+      "Exo 38:25",
+      "Exo 38:26",
+      "Exo 38:28",
+      "Exo 38:29"
     ]
   },
   {
@@ -22420,6 +22451,10 @@
       {
         "english": "set up",
         "condition": "When the causative form describes raising lamps into position on the lampstand (Exo 25:37)."
+      },
+      {
+        "english": "be lifted",
+        "condition": "When the passive form describes the cloud rising from the tabernacle (Exo 40:36, 40:37)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -22428,7 +22463,9 @@
       "Gen 8:20",
       "Gen 19:15",
       "Gen 37:28",
-      "Exo 25:37"
+      "Exo 25:37",
+      "Exo 40:36",
+      "Exo 40:37"
     ]
   },
   {
@@ -22489,10 +22526,6 @@
     "default_english": "harm",
     "alternatives": [
       {
-        "english": "evil",
-        "condition": "When the word is paired with good as the object of knowledge (Gen 2:9, 2:17, 3:5, 3:22). When the adjective describes the moral character of human intentions (Gen 6:5). When the adjective describes the moral character of a person's thoughts or inclinations (Gen 8:21)."
-      },
-      {
         "english": "wicked",
         "condition": "When the adjective describes the moral conduct of people (Gen 13:13)."
       },
@@ -22531,6 +22564,10 @@
       {
         "english": "trouble",
         "condition": "When ברע describes the difficult position of the foremen (Exo 5:19)."
+      },
+      {
+        "english": "evil",
+        "condition": "When the word is paired with good as the object of knowledge (Gen 2:9, 2:17, 3:5, 3:22). When the adjective describes the moral character of human intentions (Gen 6:5). When the adjective describes the moral character of a person's thoughts or inclinations (Gen 8:21). When the feminine noun in ברעה describes an evil motive attributed to God (Exo 32:12). When the noun in ברע describes a people's moral inclination toward evil (Exo 32:22)."
       }
     ],
     "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
@@ -98323,6 +98360,14 @@
       {
         "english": "count",
         "condition": "When the verb or its passive participle describes counting people in a census (Exo 30:12-14)."
+      },
+      {
+        "english": "account",
+        "condition": "When the plural construct identifies the recorded accounts of the tabernacle materials (Exo 38:21)."
+      },
+      {
+        "english": "account for",
+        "condition": "When the passive verb describes recording the materials of the tabernacle (Exo 38:21)."
       }
     ],
     "reason": "",
@@ -98334,7 +98379,8 @@
       "Exo 3:16",
       "Exo 30:12",
       "Exo 30:13",
-      "Exo 30:14"
+      "Exo 30:14",
+      "Exo 38:21"
     ]
   },
   {
@@ -98616,6 +98662,10 @@
       {
         "english": "thunder",
         "condition": "When the plural identifies the sounds of a storm accompanied by hail (Exo 9:23, 9:28, 9:29, 9:33, 9:34)."
+      },
+      {
+        "english": "proclamation",
+        "condition": "When העביר קול describes making a public announcement throughout the camp (Exo 36:6)."
       }
     ],
     "reason": "",
@@ -98629,7 +98679,8 @@
       "Exo 9:28",
       "Exo 9:29",
       "Exo 9:33",
-      "Exo 9:34"
+      "Exo 9:34",
+      "Exo 36:6"
     ]
   },
   {
@@ -99934,6 +99985,10 @@
       {
         "english": "front",
         "condition": "When the noun identifies the front of the lampstand toward which its light shines (Exo 25:37)."
+      },
+      {
+        "english": "in front of",
+        "condition": "When לִפְנֵי locates an altar in relation to the chest, the entrance to the tabernacle, or the veil (Exo 40:5, 40:6, 40:26)."
       }
     ],
     "reason": "",
@@ -99959,7 +100014,10 @@
       "Exo 23:15",
       "Exo 23:21",
       "Exo 25:30",
-      "Exo 25:37"
+      "Exo 25:37",
+      "Exo 40:5",
+      "Exo 40:6",
+      "Exo 40:26"
     ]
   },
   {
@@ -100843,7 +100901,8 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Rut 3:3"
+      "Rut 3:3",
+      "Exo 40:30"
     ]
   },
   {
@@ -100892,6 +100951,10 @@
       {
         "english": "appoint",
         "condition": "When God designates a place to which a person who caused an unintended death may flee (Exo 21:13)."
+      },
+      {
+        "english": "put up",
+        "condition": "When the verb describes installing a screen or veil or erecting the courtyard enclosure (Exo 40:5, 40:8, 40:21, 40:28)."
       }
     ],
     "reason": "",
@@ -100903,7 +100966,11 @@
       "Gen 43:32",
       "Gen 45:7",
       "Exo 10:2",
-      "Exo 21:13"
+      "Exo 21:13",
+      "Exo 40:5",
+      "Exo 40:8",
+      "Exo 40:21",
+      "Exo 40:28"
     ]
   },
   {
@@ -101958,6 +102025,10 @@
       {
         "english": "once",
         "condition": "When the feminine numeral with בשנה expresses annual frequency (Exo 30:10)."
+      },
+      {
+        "english": "each",
+        "condition": "When הקרש האחד identifies an individual frame in an arrangement that applies to every frame (Exo 36:22, 36:30)."
       }
     ],
     "reason": "",
@@ -101970,7 +102041,9 @@
       "Exo 18:4",
       "Exo 25:33",
       "Exo 28:17",
-      "Exo 30:10"
+      "Exo 30:10",
+      "Exo 36:22",
+      "Exo 36:30"
     ],
     "status": "draft"
   },
@@ -102560,6 +102633,10 @@
       {
         "english": "give more",
         "condition": "When the causative form describes increasing the amount of a required contribution (Exo 30:15)."
+      },
+      {
+        "english": "bring more",
+        "condition": "When the causative participle with להביא and a comparison with די describes contributions exceeding the amount required (Exo 36:5)."
       }
     ],
     "reason": "",
@@ -102577,7 +102654,8 @@
       "Gen 43:34",
       "Exo 16:17",
       "Exo 16:18",
-      "Exo 30:15"
+      "Exo 30:15",
+      "Exo 36:5"
     ],
     "status": "draft"
   },
@@ -103217,6 +103295,10 @@
       {
         "english": "4",
         "condition": "When the numeral specifies a measurement in cubits (Exo 26:2, 26:8)."
+      },
+      {
+        "english": "2,400",
+        "condition": "When the numeral specifies the hundreds in a total of 2,400 shekels (Exo 38:29)."
       }
     ],
     "reason": "",
@@ -103224,7 +103306,8 @@
       "Gen 2:10",
       "Gen 46:22",
       "Exo 12:6",
-      "Exo 12:18"
+      "Exo 12:18",
+      "Exo 38:29"
     ]
   },
   {
@@ -110524,13 +110607,19 @@
       {
         "english": "base",
         "condition": "When the noun identifies the lower supporting part of the lampstand (Exo 25:31)."
+      },
+      {
+        "english": "side",
+        "condition": "When the noun identifies the lateral part of the tabernacle (Exo 40:22, 40:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 24:2",
       "Gen 24:9",
-      "Exo 25:31"
+      "Exo 25:31",
+      "Exo 40:22",
+      "Exo 40:24"
     ]
   },
   {
@@ -110728,12 +110817,18 @@
       "H5141"
     ],
     "default_english": "ring",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "earring",
+        "condition": "When the noun occurs alongside חח and טבעת in a list of distinct personal ornaments (Exo 35:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 24:22",
       "Gen 24:30",
-      "Gen 24:47"
+      "Gen 24:47",
+      "Exo 35:22"
     ]
   },
   {
@@ -111124,6 +111219,10 @@
       {
         "english": "no more",
         "condition": "When a negative with עוֹד describes the cessation of hail (Exo 9:29)."
+      },
+      {
+        "english": "any more",
+        "condition": "When a prohibition with אל ends further work on a contribution (Exo 36:6)."
       }
     ],
     "reason": "",
@@ -111139,7 +111238,8 @@
       "Gen 45:11",
       "Gen 46:29",
       "Gen 48:15",
-      "Exo 9:29"
+      "Exo 9:29",
+      "Exo 36:6"
     ]
   },
   {
@@ -113894,6 +113994,22 @@
       {
         "english": "250",
         "condition": "When the dual combines with חמשים to express 250 (Exo 30:23)."
+      },
+      {
+        "english": "730",
+        "condition": "When the plural combines with seven and 30 to express 730 shekels (Exo 38:24)."
+      },
+      {
+        "english": "1,775",
+        "condition": "When the plural identifies the hundreds in a total of 1,775 shekels (Exo 38:25, 38:28)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the plural occurs in the census total of 603,550 people (Exo 38:26)."
+      },
+      {
+        "english": "2,400",
+        "condition": "When the plural combines with four and the dual of אלף to express 2,400 shekels (Exo 38:29)."
       }
     ],
     "reason": "",
@@ -113913,7 +114029,12 @@
       "Exo 12:37",
       "Exo 14:7",
       "Exo 30:23",
-      "Exo 30:24"
+      "Exo 30:24",
+      "Exo 38:24",
+      "Exo 38:25",
+      "Exo 38:26",
+      "Exo 38:28",
+      "Exo 38:29"
     ]
   },
   {
@@ -113995,6 +114116,10 @@
       {
         "english": "28",
         "condition": "When the numeral combines with שמנה to express 28 (Exo 26:2)."
+      },
+      {
+        "english": "29",
+        "condition": "When the numeral combines with תשע to express 29 (Exo 38:24)."
       }
     ],
     "reason": "",
@@ -114002,7 +114127,8 @@
       "Gen 32:14",
       "Gen 32:15",
       "Exo 12:18",
-      "Exo 26:2"
+      "Exo 26:2",
+      "Exo 38:24"
     ]
   },
   {
@@ -114029,6 +114155,10 @@
       {
         "english": "133",
         "condition": "When the numeral combines with three and 100 to express an age of 133 years (Exo 6:18)."
+      },
+      {
+        "english": "730",
+        "condition": "When the numeral combines with שבע מאות to express 730 shekels (Exo 38:24)."
       }
     ],
     "reason": "",
@@ -114038,7 +114168,8 @@
       "Gen 47:9",
       "Exo 6:16",
       "Exo 6:18",
-      "Exo 6:20"
+      "Exo 6:20",
+      "Exo 38:24"
     ]
   },
   {
@@ -114270,6 +114401,14 @@
       {
         "english": "137",
         "condition": "When the numeral combines with 30 and 100 to express an age of 137 years (Exo 6:16, 6:20)."
+      },
+      {
+        "english": "730",
+        "condition": "When the numeral combines with מאות and שלשים to express 730 shekels (Exo 38:24)."
+      },
+      {
+        "english": "1,775",
+        "condition": "When the numeral specifies the hundreds in a total of 1,775 shekels (Exo 38:25, 38:28)."
       }
     ],
     "reason": "",
@@ -114277,7 +114416,10 @@
       "Gen 33:3",
       "Gen 47:28",
       "Exo 6:16",
-      "Exo 6:20"
+      "Exo 6:20",
+      "Exo 38:24",
+      "Exo 38:25",
+      "Exo 38:28"
     ]
   },
   {
@@ -114454,12 +114596,17 @@
       {
         "english": "fitted with bands",
         "condition": "When the passive participle describes pillars furnished with silver bands (Exo 27:17)."
+      },
+      {
+        "english": "fit with bands",
+        "condition": "When the active verb describes attaching silver bands to the courtyard pillars (Exo 38:28)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 34:8",
-      "Exo 27:17"
+      "Exo 27:17",
+      "Exo 38:28"
     ]
   },
   {
@@ -115431,11 +115578,17 @@
       "H6616"
     ],
     "default_english": "cord",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "thread",
+        "condition": "When the plural identifies thin strips cut from gold sheets for weaving into the ephod (Exo 39:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 38:18",
-      "Gen 38:25"
+      "Gen 38:25",
+      "Exo 39:3"
     ]
   },
   {
@@ -116294,11 +116447,16 @@
       {
         "english": "signet ring",
         "condition": "When a ruler gives his ring to another person as a sign of delegated authority (Gen 41:42)."
+      },
+      {
+        "english": "finger ring",
+        "condition": "When the noun identifies a personal ring alongside nose rings and earrings among gold contributions (Exo 35:22)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 41:42"
+      "Gen 41:42",
+      "Exo 35:22"
     ]
   },
   {
@@ -116609,6 +116767,10 @@
       {
         "english": "3,000",
         "condition": "When the numeral combines with אלף to express 3,000 (Exo 32:28)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the numeral specifies the thousands in the census total of 603,550 people (Exo 38:26)."
       }
     ],
     "reason": "",
@@ -116617,7 +116779,8 @@
       "Gen 46:15",
       "Exo 6:18",
       "Exo 7:7",
-      "Exo 32:28"
+      "Exo 32:28",
+      "Exo 38:26"
     ],
     "status": "draft"
   },
@@ -117015,6 +117178,14 @@
       {
         "english": "500",
         "condition": "When the numeral combines with מאות to express 500 (Exo 30:23-24)."
+      },
+      {
+        "english": "1,775",
+        "condition": "When the numeral specifies the units in a total of 1,775 shekels (Exo 38:25, 38:28)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the numeral specifies the hundreds in the census total of 603,550 people (Exo 38:26)."
       }
     ],
     "reason": "",
@@ -117024,7 +117195,10 @@
       "Exo 27:14",
       "Exo 27:15",
       "Exo 30:23",
-      "Exo 30:24"
+      "Exo 30:24",
+      "Exo 38:25",
+      "Exo 38:26",
+      "Exo 38:28"
     ]
   },
   {
@@ -117280,10 +117454,16 @@
       "H4759"
     ],
     "default_english": "vision",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mirror",
+        "condition": "When the plural identifies reflective objects used as a source of bronze for the basin and its base (Exo 38:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 46:2"
+      "Gen 46:2",
+      "Exo 38:8"
     ]
   },
   {
@@ -117310,6 +117490,10 @@
       {
         "english": "600",
         "condition": "When שש combines with מאות to express 600 (Exo 14:7)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the numeral specifies the hundreds of thousands in the census total of 603,550 people (Exo 38:26)."
       }
     ],
     "reason": "",
@@ -117317,7 +117501,8 @@
       "Gen 46:18",
       "Gen 46:26",
       "Exo 12:37",
-      "Exo 14:7"
+      "Exo 14:7",
+      "Exo 38:26"
     ]
   },
   {
@@ -117403,11 +117588,18 @@
       "H7657"
     ],
     "default_english": "70",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "1,775",
+        "condition": "When the numeral specifies the tens in a total of 1,775 shekels (Exo 38:25, 38:28)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 46:27",
-      "Gen 50:3"
+      "Gen 50:3",
+      "Exo 38:25",
+      "Exo 38:28"
     ]
   },
   {
@@ -119437,6 +119629,10 @@
       {
         "english": "start",
         "condition": "When the causative participle identifies the person who started a fire (Exo 22:6)."
+      },
+      {
+        "english": "kindle",
+        "condition": "When the intensive form takes fire as its object in a prohibition against starting a fire (Exo 35:3)."
       }
     ],
     "reason": "",
@@ -119444,7 +119640,8 @@
       "Exo 3:2",
       "Exo 3:3",
       "Exo 22:5",
-      "Exo 22:6"
+      "Exo 22:6",
+      "Exo 35:3"
     ]
   },
   {
@@ -122489,13 +122686,18 @@
       {
         "english": "250",
         "condition": "When the numeral combines with ומאתים to express 250 (Exo 30:23)."
+      },
+      {
+        "english": "603,550",
+        "condition": "When the numeral specifies the tens in the census total of 603,550 people (Exo 38:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 18:21",
       "Exo 26:5",
-      "Exo 30:23"
+      "Exo 30:23",
+      "Exo 38:26"
     ],
     "status": "draft"
   },
@@ -125470,8 +125672,7 @@
     "source_examples": [
       "Exo 29:2",
       "Exo 29:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125486,8 +125687,7 @@
     "source_examples": [
       "Exo 29:2",
       "Exo 29:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125501,8 +125701,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125516,8 +125715,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125531,8 +125729,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125551,8 +125748,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:12"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125567,8 +125763,7 @@
     "source_examples": [
       "Exo 29:13",
       "Exo 29:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125583,8 +125778,7 @@
     "source_examples": [
       "Exo 29:13",
       "Exo 29:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125599,8 +125793,7 @@
     "source_examples": [
       "Exo 29:13",
       "Exo 29:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125624,8 +125817,7 @@
       "Exo 30:7",
       "Exo 30:8",
       "Exo 30:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125639,8 +125831,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:14"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125659,8 +125850,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125674,8 +125864,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125692,8 +125881,7 @@
       "Exo 29:25",
       "Exo 29:41",
       "Exo 30:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125707,8 +125895,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125722,8 +125909,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125742,8 +125928,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125757,8 +125942,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:21"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125772,8 +125956,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125788,8 +125971,7 @@
     "source_examples": [
       "Exo 29:22",
       "Exo 29:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125799,16 +125981,22 @@
       "H4394"
     ],
     "default_english": "installation",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "settings",
+        "condition": "When the plural identifies settings for stones on the ephod and breastpiece (Exo 35:9, 35:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 29:22",
       "Exo 29:26",
       "Exo 29:27",
       "Exo 29:31",
-      "Exo 29:34"
-    ],
-    "status": "draft"
+      "Exo 29:34",
+      "Exo 35:9",
+      "Exo 35:27"
+    ]
   },
   {
     "source_language": "he",
@@ -125824,8 +126012,7 @@
       "Exo 29:24",
       "Exo 29:26",
       "Exo 29:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125840,8 +126027,7 @@
     "source_examples": [
       "Exo 29:26",
       "Exo 29:27"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125855,8 +126041,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:26"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125875,8 +126060,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125890,8 +126074,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125905,8 +126088,7 @@
     "reason": "",
     "source_examples": [
       "Exo 29:40"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125921,8 +126103,7 @@
     "source_examples": [
       "Exo 29:40",
       "Exo 30:24"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125936,8 +126117,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125956,8 +126136,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125971,8 +126150,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:3"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -125988,8 +126166,7 @@
       "Exo 30:13",
       "Exo 30:15",
       "Exo 30:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126003,8 +126180,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126020,8 +126196,7 @@
       "Exo 30:18",
       "Exo 30:28",
       "Exo 31:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126037,8 +126212,7 @@
       "Exo 30:18",
       "Exo 30:28",
       "Exo 31:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126052,8 +126226,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126072,8 +126245,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126087,8 +126259,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:23"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126102,8 +126273,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:24"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126117,8 +126287,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126137,8 +126306,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126158,8 +126326,7 @@
     "source_examples": [
       "Exo 30:33",
       "Exo 30:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126178,8 +126345,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:32"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126193,8 +126359,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126208,8 +126373,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126223,8 +126387,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126238,8 +126401,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:34"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126253,8 +126415,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126268,8 +126429,7 @@
     "reason": "",
     "source_examples": [
       "Exo 30:36"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126293,8 +126453,7 @@
     "source_examples": [
       "Exo 30:36",
       "Exo 32:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126313,8 +126472,7 @@
     "reason": "",
     "source_examples": [
       "Exo 31:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126328,8 +126486,7 @@
     "reason": "",
     "source_examples": [
       "Exo 31:10"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126343,8 +126500,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:1"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126358,8 +126514,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126373,8 +126528,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126393,8 +126547,7 @@
       "Exo 32:20",
       "Exo 32:24",
       "Exo 32:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126410,8 +126563,7 @@
       "Exo 32:4",
       "Exo 32:8",
       "Exo 34:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126425,8 +126577,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126440,8 +126591,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126455,8 +126605,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:16"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126470,8 +126619,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:17"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126490,8 +126638,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126505,8 +126652,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:18"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126525,8 +126671,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:20"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126540,8 +126685,7 @@
     "reason": "",
     "source_examples": [
       "Exo 32:25"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126557,8 +126701,7 @@
       "Exo 33:4",
       "Exo 33:5",
       "Exo 33:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126572,8 +126715,7 @@
     "reason": "",
     "source_examples": [
       "Exo 33:5"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126587,8 +126729,7 @@
     "reason": "",
     "source_examples": [
       "Exo 33:19"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126602,8 +126743,7 @@
     "reason": "",
     "source_examples": [
       "Exo 33:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126618,8 +126758,7 @@
     "source_examples": [
       "Exo 34:1",
       "Exo 34:4"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126633,8 +126772,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126648,8 +126786,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:6"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126663,8 +126800,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:7"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126678,8 +126814,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:9"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126693,8 +126828,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126708,8 +126842,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:13"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126723,8 +126856,7 @@
     "reason": "",
     "source_examples": [
       "Exo 34:22"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126745,8 +126877,7 @@
       "Exo 34:29",
       "Exo 34:30",
       "Exo 34:35"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -126762,6 +126893,326 @@
       "Exo 34:33",
       "Exo 34:34",
       "Exo 34:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָדִיב",
+    "transliteration": "nadiv",
+    "strong_numbers": [
+      "H5081"
+    ],
+    "default_english": "willing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:5",
+      "Exo 35:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵיתָר",
+    "transliteration": "metar",
+    "strong_numbers": [
+      "H4340"
+    ],
+    "default_english": "rope",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:18",
+      "Exo 39:40"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַח",
+    "transliteration": "chach",
+    "strong_numbers": [
+      "H2397"
+    ],
+    "default_english": "hook",
+    "alternatives": [
+      {
+        "english": "nose ring",
+        "condition": "When the noun identifies a personal ornament among gold contributions (Exo 35:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "כּוּמָז",
+    "transliteration": "kumaz",
+    "strong_numbers": [
+      "H3558"
+    ],
+    "default_english": "ornament",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:22"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָוָה",
+    "transliteration": "tavah",
+    "strong_numbers": [
+      "H2901"
+    ],
+    "default_english": "spin",
+    "alternatives": [
+      {
+        "english": "spun",
+        "condition": "When the Hebrew perfect describes completed spinning in past narration (Exodus 35:25–26)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:25",
+      "Exo 35:26"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטְוֶה",
+    "transliteration": "matveh",
+    "strong_numbers": [
+      "H4299"
+    ],
+    "default_english": "yarn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:25"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְדָבָה",
+    "transliteration": "nedavah",
+    "strong_numbers": [
+      "H5071"
+    ],
+    "default_english": "freewill offering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 35:29",
+      "Exo 36:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּי",
+    "transliteration": "day",
+    "strong_numbers": [
+      "H1767"
+    ],
+    "default_english": "enough",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 36:5",
+      "Exo 36:7"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִקְצֹעַ",
+    "transliteration": "miqtsoa",
+    "strong_numbers": [
+      "H4740"
+    ],
+    "default_english": "corner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 36:29"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָבָא",
+    "transliteration": "tsava",
+    "strong_numbers": [
+      "H6633"
+    ],
+    "default_english": "serve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 38:8"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִפּוּי",
+    "transliteration": "tsippui",
+    "strong_numbers": [
+      "H6826"
+    ],
+    "default_english": "overlay",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 38:17",
+      "Exo 38:19"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֵּשַׁע",
+    "transliteration": "tesha",
+    "strong_numbers": [
+      "H8672"
+    ],
+    "default_english": "nine",
+    "alternatives": [
+      {
+        "english": "29",
+        "condition": "When the numeral combines with עשרים to express 29 (Exo 38:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 38:24"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקַע",
+    "transliteration": "raqa",
+    "strong_numbers": [
+      "H7554"
+    ],
+    "default_english": "hammer out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּח",
+    "transliteration": "pach",
+    "strong_numbers": [
+      "H6341"
+    ],
+    "default_english": "sheet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצַץ",
+    "transliteration": "qatsats",
+    "strong_numbers": [
+      "H7112"
+    ],
+    "default_english": "cut",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:3"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּאֵר",
+    "transliteration": "peer",
+    "strong_numbers": [
+      "H6287"
+    ],
+    "default_english": "headdress",
+    "alternatives": [
+      {
+        "english": "ornamental",
+        "condition": "When the plural construct qualifies the headdresses made for the priests (Exo 39:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּד",
+    "transliteration": "bad",
+    "strong_numbers": [
+      "H0906"
+    ],
+    "default_english": "linen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:28"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲרָכָה",
+    "transliteration": "maarakhah",
+    "strong_numbers": [
+      "H4634"
+    ],
+    "default_english": "arrangement",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Exo 39:37"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵרֶךְ",
+    "transliteration": "erekh",
+    "strong_numbers": [
+      "H6187"
+    ],
+    "default_english": "arrangement",
+    "alternatives": [
+      {
+        "english": "contents",
+        "condition": "When the noun with a possessive suffix identifies the things to be arranged on the table (Exo 40:4)."
+      },
+      {
+        "english": "in order",
+        "condition": "When the noun follows the verb from the same root and describes how the bread is arranged on the table (Exo 40:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Exo 40:4",
+      "Exo 40:23"
     ],
     "status": "draft"
   }
