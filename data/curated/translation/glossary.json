@@ -200,8 +200,7 @@
     "reason": "Keep the relation between kindness and fidelity where the context supports it.",
     "source_examples": [
       "Rut 1:8"
-    ],
-    "status": "draft"
+    ]
   },
   {
     "source_language": "he",
@@ -972,11 +971,20 @@
       {
         "english": "relative entitled to receive payment",
         "condition": "For the participle in Numbers 5:8."
+      },
+      {
+        "english": "redeemer",
+        "condition": "When the participle identifies a relative entitled to redeem property or act on behalf of the family (Rut 4:1, 3, 6, 8, 14)."
       }
     ],
     "reason": "Keep the legal role explicit where payment is in view.",
     "source_examples": [
-      "Num 5:8"
+      "Num 5:8",
+      "Rut 4:1",
+      "Rut 4:3",
+      "Rut 4:6",
+      "Rut 4:8",
+      "Rut 4:14"
     ]
   },
   {
@@ -5435,11 +5443,16 @@
       {
         "english": "trustworthy",
         "condition": "When a description of a person emphasizes reliability."
+      },
+      {
+        "english": "nurse",
+        "condition": "When the feminine participle identifies a woman who cares for a child (Rut 4:16)."
       }
     ],
     "reason": "Keep the contrast with disclosing a confidence.",
     "source_examples": [
-      "Pro 11:13"
+      "Pro 11:13",
+      "Rut 4:16"
     ]
   },
   {
@@ -5454,11 +5467,16 @@
       {
         "english": "harden",
         "condition": "When the object is the heart and the context is refusal to help."
+      },
+      {
+        "english": "be determined",
+        "condition": "When the reflexive participle expresses a person's firm intention to act (Rut 1:18)."
       }
     ],
     "reason": "Retain the image of the heart.",
     "source_examples": [
-      "Deu 15:7"
+      "Deu 15:7",
+      "Rut 1:18"
     ]
   },
   {
@@ -5630,10 +5648,18 @@
       "H1540"
     ],
     "default_english": "reveal",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "uncover",
+        "condition": "When removing a physical covering from the area at someone's feet (Rut 3:4, 3:7). When the object is an ear in the expression for informing someone (Rut 4:4)."
+      }
+    ],
     "reason": "Keep the action of disclosing a confidence explicit.",
     "source_examples": [
-      "Pro 11:13"
+      "Pro 11:13",
+      "Rut 3:4",
+      "Rut 3:7",
+      "Rut 4:4"
     ]
   },
   {
@@ -5963,12 +5989,17 @@
       {
         "english": "show favor",
         "condition": "For lifting someone's face in the idiom about partial judgment."
+      },
+      {
+        "english": "take",
+        "condition": "When the object is a wife in an expression for marriage (Rut 1:4)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
     "source_examples": [
       "Lev 19:15",
-      "Lev 19:17"
+      "Lev 19:17",
+      "Rut 1:4"
     ]
   },
   {
@@ -6042,12 +6073,17 @@
       {
         "english": "commit",
         "condition": "When the object is sin."
+      },
+      {
+        "english": "work",
+        "condition": "When the verb describes labor in a field without an expressed object (Rut 2:19)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
     "source_examples": [
       "Deu 15:1",
-      "Deu 15:5"
+      "Deu 15:5",
+      "Rut 2:19"
     ]
   },
   {
@@ -6162,11 +6198,22 @@
       {
         "english": "stand",
         "condition": "When the context pictures plans coming to stand or being established."
+      },
+      {
+        "english": "raise up",
+        "condition": "When the causative form takes a dead man's name as its object (Rut 4:5, 10)."
+      },
+      {
+        "english": "confirm",
+        "condition": "When the intensive form describes establishing the validity of a transaction (Rut 4:7)."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
     "source_examples": [
-      "Pro 15:22"
+      "Pro 15:22",
+      "Rut 4:5",
+      "Rut 4:7",
+      "Rut 4:10"
     ]
   },
   {
@@ -6185,12 +6232,22 @@
       {
         "english": "cry out",
         "condition": "When asking someone for help or justice."
+      },
+      {
+        "english": "call out",
+        "condition": "When the imperative takes an indefinite name as its object in a public blessing (Rut 4:11)."
+      },
+      {
+        "english": "give",
+        "condition": "When the verb with לְ and שֵׁם describes giving someone a name (Rut 4:17)."
       }
     ],
     "reason": "Keep the direction and purpose of speech clear.",
     "source_examples": [
       "Deu 15:2",
-      "Deu 15:9"
+      "Deu 15:9",
+      "Rut 4:11",
+      "Rut 4:17"
     ]
   },
   {
@@ -6243,11 +6300,16 @@
       {
         "english": "be displeased",
         "condition": "When the expression describes someone's response to giving."
+      },
+      {
+        "english": "do harm",
+        "condition": "When the causative form describes causing someone harm (Rut 1:21)."
       }
     ],
     "reason": "Keep the moral and emotional senses distinct.",
     "source_examples": [
-      "Deu 15:9-10"
+      "Deu 15:9-10",
+      "Rut 1:21"
     ]
   },
   {
@@ -6262,11 +6324,16 @@
       {
         "english": "repay",
         "condition": "When compensation is returned to its owner."
+      },
+      {
+        "english": "restore",
+        "condition": "When the causative form takes life as its object (Rut 4:15)."
       }
     ],
     "reason": "Distinguish returning from repaying an obligation.",
     "source_examples": [
-      "Num 5:7-8"
+      "Num 5:7-8",
+      "Rut 4:15"
     ]
   },
   {
@@ -19754,7 +19821,16 @@
       "H2416"
     ],
     "default_english": "life",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "living",
+        "condition": "When the plural identifies people who are alive in contrast with the dead (Rut 2:20)."
+      },
+      {
+        "english": "live",
+        "condition": "When the singular occurs in an oath affirming that the LORD lives (Rut 3:13)."
+      }
+    ],
     "reason": "The path of life is contrasted with Sheol below.",
     "source_examples": [
       "Pro 15:24"
@@ -20258,10 +20334,17 @@
       "H6030"
     ],
     "default_english": "testify",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "answer",
+        "condition": "When introducing a spoken response to another person (Rut 2:6, 2:11)."
+      }
+    ],
     "reason": "The context concerns a false witness against a neighbor.",
     "source_examples": [
-      "Exo 20:16"
+      "Exo 20:16",
+      "Rut 2:6",
+      "Rut 2:11"
     ]
   },
   {
@@ -21047,10 +21130,17 @@
       "H5324"
     ],
     "default_english": "take a stand",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be appointed",
+        "condition": "When the participle with על describes responsibility for supervising workers (Rut 2:5, 2:6)."
+      }
+    ],
     "reason": "God takes his stand in the assembly and judges there.",
     "source_examples": [
-      "Psa 82:1"
+      "Psa 82:1",
+      "Rut 2:5",
+      "Rut 2:6"
     ]
   },
   {
@@ -21240,11 +21330,16 @@
       {
         "english": "bring out",
         "condition": "When a causative form has an object that someone brings out, as with the tithe."
+      },
+      {
+        "english": "go out",
+        "condition": "When movement is away from the speaker's location (Rut 2:22)."
       }
     ],
     "reason": "The verb describes the children coming out after the strike.",
     "source_examples": [
-      "Exo 21:22"
+      "Exo 21:22",
+      "Rut 2:22"
     ]
   },
   {
@@ -21274,10 +21369,16 @@
       "H5493"
     ],
     "default_english": "turn away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "turn aside",
+        "condition": "When someone leaves his path to join another person (Rut 4:1)."
+      }
+    ],
     "reason": "The purpose clause describes turning away from Sheol.",
     "source_examples": [
-      "Pro 15:24"
+      "Pro 15:24",
+      "Rut 4:1"
     ]
   },
   {
@@ -21377,10 +21478,21 @@
       "H7896"
     ],
     "default_english": "impose",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "put",
+        "condition": "When placing a physical load on someone (Rut 3:15)."
+      },
+      {
+        "english": "place",
+        "condition": "When the verb describes putting a child against someone's body (Rut 4:16)."
+      }
+    ],
     "reason": "The husband imposes the payment on the unnamed payer.",
     "source_examples": [
-      "Exo 21:22"
+      "Exo 21:22",
+      "Rut 3:15",
+      "Rut 4:16"
     ]
   },
   {
@@ -96589,5 +96701,2783 @@
         "οἶμαι"
       ]
     }
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָיָה",
+    "transliteration": "hayah",
+    "strong_numbers": [
+      "H1961"
+    ],
+    "default_english": "be",
+    "alternatives": [
+      {
+        "english": "happen",
+        "condition": "When the verb introduces an event in a narrative or a future sequence (Rut 1:1, 1:19, 3:4, 3:8, 3:13)."
+      },
+      {
+        "english": "stay",
+        "condition": "When the verb describes continuing to be in a location (Rut 1:2)."
+      },
+      {
+        "english": "become",
+        "condition": "When the verb describes entering a marital relationship (Rut 1:11). When the verb with לְ describes entry into a new relationship or role (Rut 4:13, 16)."
+      },
+      {
+        "english": "belong",
+        "condition": "When the verb with ל expresses the marital relationship from the woman's perspective (Rut 1:12, 1:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1",
+      "Rut 1:2",
+      "Rut 1:11",
+      "Rut 1:12",
+      "Rut 1:13",
+      "Rut 3:4",
+      "Rut 3:8",
+      "Rut 3:13",
+      "Rut 4:12",
+      "Rut 4:13",
+      "Rut 4:15",
+      "Rut 4:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יוֹם",
+    "transliteration": "yom",
+    "strong_numbers": [
+      "H3117"
+    ],
+    "default_english": "day",
+    "alternatives": [
+      {
+        "english": "today",
+        "condition": "When the definite singular refers to the current day (Rut 2:19, 3:18). When the definite form refers to the current day (Rut 4:9-10, 14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1",
+      "Rut 2:19",
+      "Rut 3:18",
+      "Rut 4:5",
+      "Rut 4:9",
+      "Rut 4:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָעָב",
+    "transliteration": "ra'av",
+    "strong_numbers": [
+      "H7458"
+    ],
+    "default_english": "famine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶרֶץ",
+    "transliteration": "erets",
+    "strong_numbers": [
+      "H0776"
+    ],
+    "default_english": "land",
+    "alternatives": [
+      {
+        "english": "ground",
+        "condition": "When the word indicates the surface toward which someone bows (Rut 2:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1",
+      "Rut 2:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָלַךְ",
+    "transliteration": "halakh",
+    "strong_numbers": [
+      "H1980"
+    ],
+    "default_english": "go",
+    "alternatives": [
+      {
+        "english": "come",
+        "condition": "When movement is toward the speaker's present location (Rut 2:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1",
+      "Rut 2:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גּוּר",
+    "transliteration": "gur",
+    "strong_numbers": [
+      "H1481"
+    ],
+    "default_english": "live temporarily",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂדֶה",
+    "transliteration": "sadeh",
+    "strong_numbers": [
+      "H7704"
+    ],
+    "default_english": "field",
+    "alternatives": [
+      {
+        "english": "region",
+        "condition": "When the construct with a country name identifies its territory (Rut 4:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:1",
+      "Rut 1:6",
+      "Rut 2:2",
+      "Rut 4:3",
+      "Rut 4:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בּוֹא",
+    "transliteration": "bo",
+    "strong_numbers": [
+      "H0935"
+    ],
+    "default_english": "come",
+    "alternatives": [
+      {
+        "english": "go",
+        "condition": "When the speaker directs someone to approach another person's location (Rut 3:4)."
+      },
+      {
+        "english": "go in",
+        "condition": "When the verb with a personal object introduced by אֶל describes sexual relations (Rut 4:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:2",
+      "Rut 3:4",
+      "Rut 4:11",
+      "Rut 4:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוּת",
+    "transliteration": "mut",
+    "strong_numbers": [
+      "H4191"
+    ],
+    "default_english": "die",
+    "alternatives": [
+      {
+        "english": "dead",
+        "condition": "When the participle describes people who have died (Rut 1:8, 2:20). When the participle identifies a person who has died (Rut 4:5, 10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:3",
+      "Rut 1:8",
+      "Rut 2:20",
+      "Rut 4:5",
+      "Rut 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁאַר",
+    "transliteration": "sha'ar",
+    "strong_numbers": [
+      "H7604"
+    ],
+    "default_english": "be left",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:3",
+      "Rut 1:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָשַׁב",
+    "transliteration": "yashav",
+    "strong_numbers": [
+      "H3427"
+    ],
+    "default_english": "sit",
+    "alternatives": [
+      {
+        "english": "live",
+        "condition": "When the verb describes residence in a place or with a person (Rut 1:4, 2:23)."
+      },
+      {
+        "english": "sit down",
+        "condition": "When the verb describes taking a seat (Rut 4:1-2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:4",
+      "Rut 2:7",
+      "Rut 2:23",
+      "Rut 3:18",
+      "Rut 4:1",
+      "Rut 4:2",
+      "Rut 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁנָה",
+    "transliteration": "shanah",
+    "strong_numbers": [
+      "H8141"
+    ],
+    "default_english": "year",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּלָּה",
+    "transliteration": "kallah",
+    "strong_numbers": [
+      "H3618"
+    ],
+    "default_english": "daughter-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:6",
+      "Rut 2:20",
+      "Rut 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּקַד",
+    "transliteration": "paqad",
+    "strong_numbers": [
+      "H6485"
+    ],
+    "default_english": "visit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָתַן",
+    "transliteration": "natan",
+    "strong_numbers": [
+      "H5414"
+    ],
+    "default_english": "give",
+    "alternatives": [
+      {
+        "english": "grant",
+        "condition": "When a blessing requests a benefit from the LORD (Rut 1:9)."
+      },
+      {
+        "english": "make",
+        "condition": "When the verb takes a direct object followed by a comparison describing what the object is to become (Rut 4:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:6",
+      "Rut 1:9",
+      "Rut 4:7",
+      "Rut 4:11",
+      "Rut 4:12",
+      "Rut 4:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֶחֶם",
+    "transliteration": "lechem",
+    "strong_numbers": [
+      "H3899"
+    ],
+    "default_english": "bread",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:6",
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָקוֹם",
+    "transliteration": "maqom",
+    "strong_numbers": [
+      "H4725"
+    ],
+    "default_english": "place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:7",
+      "Rut 3:4",
+      "Rut 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֶּרֶךְ",
+    "transliteration": "derekh",
+    "strong_numbers": [
+      "H1870"
+    ],
+    "default_english": "road",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָמַר",
+    "transliteration": "amar",
+    "strong_numbers": [
+      "H0559"
+    ],
+    "default_english": "say",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:8",
+      "Rut 2:15",
+      "Rut 4:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּיִת",
+    "transliteration": "bayit",
+    "strong_numbers": [
+      "H1004"
+    ],
+    "default_english": "house",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:8",
+      "Rut 2:7",
+      "Rut 4:11",
+      "Rut 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָצָא",
+    "transliteration": "matsa",
+    "strong_numbers": [
+      "H4672"
+    ],
+    "default_english": "find",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:9",
+      "Rut 2:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְנוּחָה",
+    "transliteration": "menuchah",
+    "strong_numbers": [
+      "H4496"
+    ],
+    "default_english": "rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָשַׁק",
+    "transliteration": "nashaq",
+    "strong_numbers": [
+      "H5401"
+    ],
+    "default_english": "kiss",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קוֹל",
+    "transliteration": "qol",
+    "strong_numbers": [
+      "H6963"
+    ],
+    "default_english": "voice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:9",
+      "Rut 1:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּכָה",
+    "transliteration": "bakhah",
+    "strong_numbers": [
+      "H1058"
+    ],
+    "default_english": "weep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵעֶה",
+    "transliteration": "me'eh",
+    "strong_numbers": [
+      "H4578"
+    ],
+    "default_english": "inward parts",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָקֵן",
+    "transliteration": "zaqen",
+    "strong_numbers": [
+      "H2204"
+    ],
+    "default_english": "grow old",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תִּקְוָה",
+    "transliteration": "tiqvah",
+    "strong_numbers": [
+      "H8615"
+    ],
+    "default_english": "hope",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לַיְלָה",
+    "transliteration": "laylah",
+    "strong_numbers": [
+      "H3915"
+    ],
+    "default_english": "night",
+    "alternatives": [
+      {
+        "english": "tonight",
+        "condition": "When the definite noun refers to the coming night (Rut 1:12, 3:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:12",
+      "Rut 3:2",
+      "Rut 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָלַד",
+    "transliteration": "yalad",
+    "strong_numbers": [
+      "H3205"
+    ],
+    "default_english": "bear",
+    "alternatives": [
+      {
+        "english": "be born",
+        "condition": "When the passive form describes the birth of a child (Rut 4:17)."
+      },
+      {
+        "english": "father",
+        "condition": "When the causative form identifies the father of a child in a genealogy (Rut 4:18-22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:12",
+      "Rut 4:12",
+      "Rut 4:13",
+      "Rut 4:15",
+      "Rut 4:17",
+      "Rut 4:18",
+      "Rut 4:19",
+      "Rut 4:20",
+      "Rut 4:21",
+      "Rut 4:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂבַר",
+    "transliteration": "savar",
+    "strong_numbers": [
+      "H7663"
+    ],
+    "default_english": "wait",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּדַל",
+    "transliteration": "gadal",
+    "strong_numbers": [
+      "H1431"
+    ],
+    "default_english": "grow",
+    "alternatives": [
+      {
+        "english": "grow up",
+        "condition": "When children reach adulthood (Rut 1:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָגַן",
+    "transliteration": "agan",
+    "strong_numbers": [
+      "H5702"
+    ],
+    "default_english": "keep oneself from",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָרַר",
+    "transliteration": "mar",
+    "strong_numbers": [
+      "H4843"
+    ],
+    "default_english": "bitter",
+    "alternatives": [
+      {
+        "english": "make bitter",
+        "condition": "When the causative form describes causing someone distress (Rut 1:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13",
+      "Rut 1:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְאֹד",
+    "transliteration": "me'od",
+    "strong_numbers": [
+      "H3966"
+    ],
+    "default_english": "very",
+    "alternatives": [
+      {
+        "english": "much",
+        "condition": "When intensifying a comparison (Rut 1:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13",
+      "Rut 1:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָד",
+    "transliteration": "yad",
+    "strong_numbers": [
+      "H3027"
+    ],
+    "default_english": "hand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:13",
+      "Rut 4:5",
+      "Rut 4:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲמוֹת",
+    "transliteration": "chamot",
+    "strong_numbers": [
+      "H2545"
+    ],
+    "default_english": "mother-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:14",
+      "Rut 3:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּבַק",
+    "transliteration": "davaq",
+    "strong_numbers": [
+      "H1692"
+    ],
+    "default_english": "cling",
+    "alternatives": [
+      {
+        "english": "stay close",
+        "condition": "When the context concerns remaining near other workers in the field (Rut 2:8, 2:21, 2:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:14",
+      "Rut 2:8",
+      "Rut 2:21",
+      "Rut 2:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְבֵמֶת",
+    "transliteration": "yevamah",
+    "strong_numbers": [
+      "H2994"
+    ],
+    "default_english": "sister-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּגַע",
+    "transliteration": "paga",
+    "strong_numbers": [
+      "H6293"
+    ],
+    "default_english": "meet",
+    "alternatives": [
+      {
+        "english": "urge",
+        "condition": "When a person presses another to take an action (Rut 1:16)."
+      },
+      {
+        "english": "harm",
+        "condition": "When an encounter with others presents a danger to someone working alone (Rut 2:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:16",
+      "Rut 2:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָזַב",
+    "transliteration": "azav",
+    "strong_numbers": [
+      "H5800"
+    ],
+    "default_english": "leave",
+    "alternatives": [
+      {
+        "english": "abandon",
+        "condition": "When the object is faithful kindness that someone continues to show (Rut 2:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:16",
+      "Rut 2:16",
+      "Rut 2:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לוּן",
+    "transliteration": "lun",
+    "strong_numbers": [
+      "H3885"
+    ],
+    "default_english": "spend the night",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:16",
+      "Rut 3:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָבַר",
+    "transliteration": "qavar",
+    "strong_numbers": [
+      "H6912"
+    ],
+    "default_english": "bury",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָסַף",
+    "transliteration": "yasaf",
+    "strong_numbers": [
+      "H3254"
+    ],
+    "default_english": "add",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָוֶת",
+    "transliteration": "mavet",
+    "strong_numbers": [
+      "H4194"
+    ],
+    "default_english": "death",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרַד",
+    "transliteration": "parad",
+    "strong_numbers": [
+      "H6504"
+    ],
+    "default_english": "separate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָאָה",
+    "transliteration": "ra'ah",
+    "strong_numbers": [
+      "H7200"
+    ],
+    "default_english": "see",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָדַל",
+    "transliteration": "chadal",
+    "strong_numbers": [
+      "H2308"
+    ],
+    "default_english": "cease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הוּם",
+    "transliteration": "hum",
+    "strong_numbers": [
+      "H1949"
+    ],
+    "default_english": "be in an uproar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִיר",
+    "transliteration": "ir",
+    "strong_numbers": [
+      "H5892"
+    ],
+    "default_english": "city",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:19",
+      "Rut 3:15",
+      "Rut 4:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁדַּי",
+    "transliteration": "Shaddai",
+    "strong_numbers": [
+      "H7706"
+    ],
+    "default_english": "the Almighty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:20",
+      "Rut 1:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָלֵא",
+    "transliteration": "male",
+    "strong_numbers": [
+      "H4392"
+    ],
+    "default_english": "full",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּחִלָּה",
+    "transliteration": "techillah",
+    "strong_numbers": [
+      "H8462"
+    ],
+    "default_english": "beginning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצִיר",
+    "transliteration": "qatsir",
+    "strong_numbers": [
+      "H7105"
+    ],
+    "default_english": "harvest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:22",
+      "Rut 2:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂעֹרָה",
+    "transliteration": "se'orah",
+    "strong_numbers": [
+      "H8184"
+    ],
+    "default_english": "barley",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 1:22",
+      "Rut 3:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹדַע",
+    "transliteration": "moda",
+    "strong_numbers": [
+      "H4129"
+    ],
+    "default_english": "relative",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גִּבּוֹר",
+    "transliteration": "gibbor",
+    "strong_numbers": [
+      "H1368"
+    ],
+    "default_english": "mighty",
+    "alternatives": [
+      {
+        "english": "great",
+        "condition": "When the description emphasizes the extent of a man's wealth (Rut 2:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַיִל",
+    "transliteration": "chayil",
+    "strong_numbers": [
+      "H2428"
+    ],
+    "default_english": "ability",
+    "alternatives": [
+      {
+        "english": "wealth",
+        "condition": "When the expression גבור חיל describes a man with substantial material resources (Rut 2:1). When the noun is the object of עָשָׂה in a blessing for material prosperity (Rut 4:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:1",
+      "Rut 3:11",
+      "Rut 4:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁפָּחָה",
+    "transliteration": "mishpachah",
+    "strong_numbers": [
+      "H4940"
+    ],
+    "default_english": "clan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:1",
+      "Rut 2:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָקַט",
+    "transliteration": "laqat",
+    "strong_numbers": [
+      "H3950"
+    ],
+    "default_english": "glean",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:2",
+      "Rut 2:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁבֹּלֶת",
+    "transliteration": "shibbolet",
+    "strong_numbers": [
+      "H7641"
+    ],
+    "default_english": "ear of grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַיִן",
+    "transliteration": "ayin",
+    "strong_numbers": [
+      "H5869"
+    ],
+    "default_english": "eye",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:2",
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצַר",
+    "transliteration": "qatsar",
+    "strong_numbers": [
+      "H7114"
+    ],
+    "default_english": "harvest",
+    "alternatives": [
+      {
+        "english": "harvester",
+        "condition": "When a participle identifies someone harvesting grain (Rut 2:3, 2:4, 2:5, 2:6, 2:7, 2:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:3",
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרָה",
+    "transliteration": "qarah",
+    "strong_numbers": [
+      "H7136"
+    ],
+    "default_english": "happen",
+    "alternatives": [
+      {
+        "english": "come",
+        "condition": "When the verb with מקרה describes reaching a particular field by chance (Rut 2:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִקְרֶה",
+    "transliteration": "miqreh",
+    "strong_numbers": [
+      "H4745"
+    ],
+    "default_english": "chance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶלְקָה",
+    "transliteration": "chelqah",
+    "strong_numbers": [
+      "H2513"
+    ],
+    "default_english": "part",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:3",
+      "Rut 4:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַעַר",
+    "transliteration": "na'ar",
+    "strong_numbers": [
+      "H5288"
+    ],
+    "default_english": "young man",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:5",
+      "Rut 2:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַעֲרָה",
+    "transliteration": "na'arah",
+    "strong_numbers": [
+      "H5291"
+    ],
+    "default_english": "young woman",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:5",
+      "Rut 2:8",
+      "Rut 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָסַף",
+    "transliteration": "asaf",
+    "strong_numbers": [
+      "H0622"
+    ],
+    "default_english": "gather",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֹמֶר",
+    "transliteration": "omer",
+    "strong_numbers": [
+      "H6016"
+    ],
+    "default_english": "sheaf",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:7",
+      "Rut 2:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָמַד",
+    "transliteration": "amad",
+    "strong_numbers": [
+      "H5975"
+    ],
+    "default_english": "stand",
+    "alternatives": [
+      {
+        "english": "remain",
+        "condition": "When the verb describes continuing at a place over a stated period (Rut 2:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֹּקֶר",
+    "transliteration": "boqer",
+    "strong_numbers": [
+      "H1242"
+    ],
+    "default_english": "morning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:7",
+      "Rut 3:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְעַט",
+    "transliteration": "me'at",
+    "strong_numbers": [
+      "H4592"
+    ],
+    "default_english": "little",
+    "alternatives": [
+      {
+        "english": "short",
+        "condition": "When describing the duration of a period of sitting (Rut 2:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַחֵר",
+    "transliteration": "acher",
+    "strong_numbers": [
+      "H0312"
+    ],
+    "default_english": "another",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָבַר",
+    "transliteration": "avar",
+    "strong_numbers": [
+      "H5674"
+    ],
+    "default_english": "pass",
+    "alternatives": [
+      {
+        "english": "leave",
+        "condition": "When movement away from the present field is prohibited (Rut 2:8)."
+      },
+      {
+        "english": "pass by",
+        "condition": "When someone passes the place where another person is sitting (Rut 4:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:8",
+      "Rut 4:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָגַע",
+    "transliteration": "naga",
+    "strong_numbers": [
+      "H5060"
+    ],
+    "default_english": "touch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָמֵא",
+    "transliteration": "tsame",
+    "strong_numbers": [
+      "H6770"
+    ],
+    "default_english": "be thirsty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּלִי",
+    "transliteration": "keli",
+    "strong_numbers": [
+      "H3627"
+    ],
+    "default_english": "vessel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁתָה",
+    "transliteration": "shatah",
+    "strong_numbers": [
+      "H8354"
+    ],
+    "default_english": "drink",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:9",
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁאַב",
+    "transliteration": "sha'av",
+    "strong_numbers": [
+      "H7579"
+    ],
+    "default_english": "draw",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּנֶה",
+    "transliteration": "panim",
+    "strong_numbers": [
+      "H6440"
+    ],
+    "default_english": "face",
+    "alternatives": [
+      {
+        "english": "formerly",
+        "condition": "When לְפָנִים describes a custom of an earlier time (Rut 4:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:10",
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחָה",
+    "transliteration": "shachah",
+    "strong_numbers": [
+      "H7812"
+    ],
+    "default_english": "bow down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָכַר",
+    "transliteration": "nakhar",
+    "strong_numbers": [
+      "H5234"
+    ],
+    "default_english": "recognize",
+    "alternatives": [
+      {
+        "english": "take notice of",
+        "condition": "When recognizing someone involves giving that person favorable attention (Rut 2:10, 2:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:10",
+      "Rut 2:19",
+      "Rut 3:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָגַד",
+    "transliteration": "nagad",
+    "strong_numbers": [
+      "H5046"
+    ],
+    "default_english": "tell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:11",
+      "Rut 3:4",
+      "Rut 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹלֶדֶת",
+    "transliteration": "moledet",
+    "strong_numbers": [
+      "H4138"
+    ],
+    "default_english": "birth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָדַע",
+    "transliteration": "yada",
+    "strong_numbers": [
+      "H3045"
+    ],
+    "default_english": "know",
+    "alternatives": [
+      {
+        "english": "take note of",
+        "condition": "When someone is instructed to identify a location for a later action (Rut 3:4)."
+      },
+      {
+        "english": "make oneself known",
+        "condition": "When the reflexive sense concerns revealing one's presence to someone (Rut 3:3)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:11",
+      "Rut 3:3",
+      "Rut 3:4",
+      "Rut 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּמוֹל",
+    "transliteration": "temol",
+    "strong_numbers": [
+      "H8543"
+    ],
+    "default_english": "yesterday",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁלְשֹׁם",
+    "transliteration": "shilshom",
+    "strong_numbers": [
+      "H8032"
+    ],
+    "default_english": "the day before",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלֵם",
+    "transliteration": "shalam",
+    "strong_numbers": [
+      "H7999"
+    ],
+    "default_english": "repay",
+    "alternatives": [
+      {
+        "english": "reward",
+        "condition": "When the object is good work for which a blessing is requested (Rut 2:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֹּעַל",
+    "transliteration": "po'al",
+    "strong_numbers": [
+      "H6467"
+    ],
+    "default_english": "work",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשְׂכֹּרֶת",
+    "transliteration": "maskoret",
+    "strong_numbers": [
+      "H4909"
+    ],
+    "default_english": "wages",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלֵם",
+    "transliteration": "shalem",
+    "strong_numbers": [
+      "H8003"
+    ],
+    "default_english": "complete",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָסָה",
+    "transliteration": "chasah",
+    "strong_numbers": [
+      "H2620"
+    ],
+    "default_english": "take refuge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּנָף",
+    "transliteration": "kanaf",
+    "strong_numbers": [
+      "H3671"
+    ],
+    "default_english": "wing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:12",
+      "Rut 3:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָדוֹן",
+    "transliteration": "adon",
+    "strong_numbers": [
+      "H0113"
+    ],
+    "default_english": "lord",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָחַם",
+    "transliteration": "nacham",
+    "strong_numbers": [
+      "H5162"
+    ],
+    "default_english": "comfort",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֵב",
+    "transliteration": "lev",
+    "strong_numbers": [
+      "H3820"
+    ],
+    "default_english": "heart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:13",
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹכֶל",
+    "transliteration": "okhel",
+    "strong_numbers": [
+      "H0400"
+    ],
+    "default_english": "food",
+    "alternatives": [
+      {
+        "english": "meal",
+        "condition": "When the expression refers to the time for eating (Rut 2:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָגַשׁ",
+    "transliteration": "nagash",
+    "strong_numbers": [
+      "H5066"
+    ],
+    "default_english": "approach",
+    "alternatives": [
+      {
+        "english": "come",
+        "condition": "When an invitation directs someone to the speaker's location (Rut 2:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָכַל",
+    "transliteration": "akhal",
+    "strong_numbers": [
+      "H0398"
+    ],
+    "default_english": "eat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14",
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָבַל",
+    "transliteration": "taval",
+    "strong_numbers": [
+      "H2881"
+    ],
+    "default_english": "dip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּת",
+    "transliteration": "pat",
+    "strong_numbers": [
+      "H6595"
+    ],
+    "default_english": "piece",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹמֶץ",
+    "transliteration": "chomets",
+    "strong_numbers": [
+      "H2558"
+    ],
+    "default_english": "vinegar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַד",
+    "transliteration": "tsad",
+    "strong_numbers": [
+      "H6654"
+    ],
+    "default_english": "side",
+    "alternatives": [
+      {
+        "english": "beside",
+        "condition": "When the prefixed noun indicates a seat next to other people (Rut 2:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָבַט",
+    "transliteration": "tsavat",
+    "strong_numbers": [
+      "H6642"
+    ],
+    "default_english": "hold out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלִי",
+    "transliteration": "qali",
+    "strong_numbers": [
+      "H7039"
+    ],
+    "default_english": "roasted grain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָתַר",
+    "transliteration": "yatar",
+    "strong_numbers": [
+      "H3498"
+    ],
+    "default_english": "be left over",
+    "alternatives": [
+      {
+        "english": "have left over",
+        "condition": "When the causative form describes food remaining after someone has eaten (Rut 2:14, 2:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:14",
+      "Rut 2:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּלַם",
+    "transliteration": "kalam",
+    "strong_numbers": [
+      "H3637"
+    ],
+    "default_english": "humiliate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלַל",
+    "transliteration": "shalal",
+    "strong_numbers": [
+      "H7997"
+    ],
+    "default_english": "pull out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְבָתִים",
+    "transliteration": "tsevat",
+    "strong_numbers": [
+      "H6653"
+    ],
+    "default_english": "bundle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּעַר",
+    "transliteration": "ga'ar",
+    "strong_numbers": [
+      "H1605"
+    ],
+    "default_english": "rebuke",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶרֶב",
+    "transliteration": "erev",
+    "strong_numbers": [
+      "H6153"
+    ],
+    "default_english": "evening",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָבַט",
+    "transliteration": "chavat",
+    "strong_numbers": [
+      "H2251"
+    ],
+    "default_english": "beat out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵיפָה",
+    "transliteration": "ephah",
+    "strong_numbers": [
+      "H0374"
+    ],
+    "default_english": "ephah",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׂבַע",
+    "transliteration": "sova",
+    "strong_numbers": [
+      "H7648"
+    ],
+    "default_english": "satisfaction",
+    "alternatives": [
+      {
+        "english": "was satisfied",
+        "condition": "When the noun with a possessive suffix describes having eaten enough (Rut 2:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרֹב",
+    "transliteration": "qarov",
+    "strong_numbers": [
+      "H7138"
+    ],
+    "default_english": "close",
+    "alternatives": [
+      {
+        "english": "closely related",
+        "condition": "When proximity describes a family relationship (Rut 2:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:20",
+      "Rut 3:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּלָה",
+    "transliteration": "kalah",
+    "strong_numbers": [
+      "H3615"
+    ],
+    "default_english": "finish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:21",
+      "Rut 3:3",
+      "Rut 3:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טוֹב",
+    "transliteration": "tov",
+    "strong_numbers": [
+      "H2896"
+    ],
+    "default_english": "good",
+    "alternatives": [
+      {
+        "english": "better",
+        "condition": "When מִן introduces the standard of comparison (Rut 4:15)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:22",
+      "Rut 3:13",
+      "Rut 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חִטָּה",
+    "transliteration": "chittah",
+    "strong_numbers": [
+      "H2406"
+    ],
+    "default_english": "wheat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 2:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּקַשׁ",
+    "transliteration": "baqash",
+    "strong_numbers": [
+      "H1245"
+    ],
+    "default_english": "seek",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָנוֹחַ",
+    "transliteration": "manoach",
+    "strong_numbers": [
+      "H4494"
+    ],
+    "default_english": "resting place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָטַב",
+    "transliteration": "yatav",
+    "strong_numbers": [
+      "H3190"
+    ],
+    "default_english": "go well",
+    "alternatives": [
+      {
+        "english": "be glad",
+        "condition": "When the subject is someone's heart after eating and drinking (Rut 3:7)."
+      },
+      {
+        "english": "make greater",
+        "condition": "When the causative form compares a later act of kindness with an earlier one (Rut 3:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:1",
+      "Rut 3:7",
+      "Rut 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹדַעַת",
+    "transliteration": "moda'at",
+    "strong_numbers": [
+      "H4130"
+    ],
+    "default_english": "relative",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָרָה",
+    "transliteration": "zarah",
+    "strong_numbers": [
+      "H2219"
+    ],
+    "default_english": "winnow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֹּרֶן",
+    "transliteration": "goren",
+    "strong_numbers": [
+      "H1637"
+    ],
+    "default_english": "threshing floor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:2",
+      "Rut 3:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָחַץ",
+    "transliteration": "rachats",
+    "strong_numbers": [
+      "H7364"
+    ],
+    "default_english": "wash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סוּךְ",
+    "transliteration": "sukh",
+    "strong_numbers": [
+      "H5480"
+    ],
+    "default_english": "anoint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׂוּם",
+    "transliteration": "sum",
+    "strong_numbers": [
+      "H7760"
+    ],
+    "default_english": "put",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂמְלָה",
+    "transliteration": "simlah",
+    "strong_numbers": [
+      "H8071"
+    ],
+    "default_english": "garment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָרַד",
+    "transliteration": "yarad",
+    "strong_numbers": [
+      "H3381"
+    ],
+    "default_english": "go down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:3",
+      "Rut 3:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְגְּלוֹת",
+    "transliteration": "margelot",
+    "strong_numbers": [
+      "H4772"
+    ],
+    "default_english": "feet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:4",
+      "Rut 3:7",
+      "Rut 3:8",
+      "Rut 3:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצֶה",
+    "transliteration": "qatseh",
+    "strong_numbers": [
+      "H7097"
+    ],
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲרֵמָה",
+    "transliteration": "aremah",
+    "strong_numbers": [
+      "H6194"
+    ],
+    "default_english": "heap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָט",
+    "transliteration": "lat",
+    "strong_numbers": [
+      "H3909"
+    ],
+    "default_english": "quietly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲצִי",
+    "transliteration": "chatsi",
+    "strong_numbers": [
+      "H2677"
+    ],
+    "default_english": "half",
+    "alternatives": [
+      {
+        "english": "middle",
+        "condition": "When the expression identifies the midpoint of the night (Rut 3:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַד",
+    "transliteration": "charad",
+    "strong_numbers": [
+      "H2729"
+    ],
+    "default_english": "tremble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָפַת",
+    "transliteration": "lafat",
+    "strong_numbers": [
+      "H3943"
+    ],
+    "default_english": "twist",
+    "alternatives": [
+      {
+        "english": "turn over",
+        "condition": "When the reflexive form describes the movement of a person lying down (Rut 3:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרַשׂ",
+    "transliteration": "paras",
+    "strong_numbers": [
+      "H6566"
+    ],
+    "default_english": "spread",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַחֲרוֹן",
+    "transliteration": "acharon",
+    "strong_numbers": [
+      "H0314"
+    ],
+    "default_english": "last",
+    "alternatives": [
+      {
+        "english": "latter",
+        "condition": "When comparing the second of two acts of kindness with the first (Rut 3:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִאשׁוֹן",
+    "transliteration": "rishon",
+    "strong_numbers": [
+      "H7223"
+    ],
+    "default_english": "first",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּחוּר",
+    "transliteration": "bachur",
+    "strong_numbers": [
+      "H0970"
+    ],
+    "default_english": "young man",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשִׁיר",
+    "transliteration": "ashir",
+    "strong_numbers": [
+      "H6223"
+    ],
+    "default_english": "rich",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אׇמְנָם",
+    "transliteration": "omnam",
+    "strong_numbers": [
+      "H0551"
+    ],
+    "default_english": "indeed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָפֵץ",
+    "transliteration": "chafets",
+    "strong_numbers": [
+      "H2654"
+    ],
+    "default_english": "be willing",
+    "alternatives": [
+      {
+        "english": "be unwilling",
+        "condition": "When the verb is negated in a statement about willingness to redeem someone (Rut 3:13)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָהַב",
+    "transliteration": "yahav",
+    "strong_numbers": [
+      "H3051"
+    ],
+    "default_english": "give",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִטְפַּחַת",
+    "transliteration": "mitpachat",
+    "strong_numbers": [
+      "H4304"
+    ],
+    "default_english": "shawl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָחַז",
+    "transliteration": "achaz",
+    "strong_numbers": [
+      "H0270"
+    ],
+    "default_english": "take hold of",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָדַד",
+    "transliteration": "madad",
+    "strong_numbers": [
+      "H4058"
+    ],
+    "default_english": "measure",
+    "alternatives": [
+      {
+        "english": "measure out",
+        "condition": "When measuring a quantity of grain to give someone (Rut 3:15)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּבָר",
+    "transliteration": "davar",
+    "strong_numbers": [
+      "H1697"
+    ],
+    "default_english": "word",
+    "alternatives": [
+      {
+        "english": "matter",
+        "condition": "When the word refers to an affair or the outcome of events, not to speech (Rut 3:18, 4:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:18",
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁקַט",
+    "transliteration": "shaqat",
+    "strong_numbers": [
+      "H8252"
+    ],
+    "default_english": "rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 3:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָקַח",
+    "transliteration": "laqach",
+    "strong_numbers": [
+      "H3947"
+    ],
+    "default_english": "take",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:2",
+      "Rut 4:13",
+      "Rut 4:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹזֶן",
+    "transliteration": "ozen",
+    "strong_numbers": [
+      "H0241"
+    ],
+    "default_english": "ear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָנָה",
+    "transliteration": "qanah",
+    "strong_numbers": [
+      "H7069"
+    ],
+    "default_english": "acquire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:4",
+      "Rut 4:5",
+      "Rut 4:8",
+      "Rut 4:9",
+      "Rut 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָכֹל",
+    "transliteration": "yakhol",
+    "strong_numbers": [
+      "H3201"
+    ],
+    "default_english": "can",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּאֻלָּה",
+    "transliteration": "geullah",
+    "strong_numbers": [
+      "H1353"
+    ],
+    "default_english": "redemption",
+    "alternatives": [
+      {
+        "english": "what I have the right to redeem",
+        "condition": "When the possessive noun is the object of the command to redeem and identifies the speaker's transferable right (Rut 4:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:6",
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּמוּרָה",
+    "transliteration": "temurah",
+    "strong_numbers": [
+      "H8545"
+    ],
+    "default_english": "exchange",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלַף",
+    "transliteration": "shalaf",
+    "strong_numbers": [
+      "H8025"
+    ],
+    "default_english": "draw",
+    "alternatives": [
+      {
+        "english": "take off",
+        "condition": "When the object is a sandal removed from the foot (Rut 4:7-8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:7",
+      "Rut 4:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַעַל",
+    "transliteration": "naal",
+    "strong_numbers": [
+      "H5275"
+    ],
+    "default_english": "sandal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּעוּדָה",
+    "transliteration": "teudah",
+    "strong_numbers": [
+      "H8584"
+    ],
+    "default_english": "testimony",
+    "alternatives": [
+      {
+        "english": "confirmation",
+        "condition": "When the noun identifies the formal act validating a transaction (Rut 4:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּרַת",
+    "transliteration": "karat",
+    "strong_numbers": [
+      "H3772"
+    ],
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּנָה",
+    "transliteration": "banah",
+    "strong_numbers": [
+      "H1129"
+    ],
+    "default_english": "build",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֶרַע",
+    "transliteration": "zera",
+    "strong_numbers": [
+      "H2233"
+    ],
+    "default_english": "seed",
+    "alternatives": [
+      {
+        "english": "offspring",
+        "condition": "When the noun refers to children born to a person (Rut 4:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֵרָיוֹן",
+    "transliteration": "herayon",
+    "strong_numbers": [
+      "H2032"
+    ],
+    "default_english": "conception",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁבַת",
+    "transliteration": "shavat",
+    "strong_numbers": [
+      "H7673"
+    ],
+    "default_english": "cease",
+    "alternatives": [
+      {
+        "english": "leave without",
+        "condition": "When the negated causative form describes preserving a redeemer for someone (Rut 4:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כּוּל",
+    "transliteration": "kul",
+    "strong_numbers": [
+      "H3557"
+    ],
+    "default_english": "sustain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׂיבָה",
+    "transliteration": "seivah",
+    "strong_numbers": [
+      "H7872"
+    ],
+    "default_english": "old age",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵיק",
+    "transliteration": "cheiq",
+    "strong_numbers": [
+      "H2436"
+    ],
+    "default_english": "bosom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁכֵן",
+    "transliteration": "shakhen",
+    "strong_numbers": [
+      "H7934"
+    ],
+    "default_english": "neighbor",
+    "alternatives": [
+      {
+        "english": "neighboring women",
+        "condition": "When the feminine plural identifies women living nearby (Rut 4:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תּוֹלֵדוֹת",
+    "transliteration": "toledot",
+    "strong_numbers": [
+      "H8435"
+    ],
+    "default_english": "descendants",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Rut 4:18"
+    ]
   }
 ]

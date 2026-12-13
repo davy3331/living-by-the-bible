@@ -7,9 +7,9 @@ import unittest
 from livingbible.translation import load_records
 
 ROOT = Path(__file__).resolve().parents[1]
-# P1 pilot list plus P2 (owner approval, round 9): records outside the pilot list must be SBLGNT.
-# Add "tahot" and "swete" here when P3 records start.
-PHASE_SOURCES = {"sblgnt"}
+# P1 pilot list plus P2 and P3 (owner approval, round 9; north star 1.9): records outside the pilot list must be
+# SBLGNT (P2) or TAHOT (P3, from round 24). Add "swete" here when the P3 deuterocanon records start.
+PHASE_SOURCES = {"sblgnt", "tahot"}
 KEY = ("source_id", "source_path", "source_book", "source_chapter", "source_verse", "source_occurrence")
 
 
