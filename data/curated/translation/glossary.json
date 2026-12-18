@@ -431,10 +431,6 @@
         "condition": "When נפש אדם identifies a human corpse as the source of ritual uncleanness (Num 9:6, 9:7)."
       },
       {
-        "english": "appetite",
-        "condition": "When the noun describes the people's desire for food in their complaint about manna (Num 11:6)."
-      },
-      {
         "english": "body",
         "condition": "When נפש האדם identifies the physical remains of a person who has died as the object of contact (Num 19:13)."
       },
@@ -445,6 +441,10 @@
       {
         "english": "herself",
         "condition": "When the noun identifies the woman who binds an obligation on herself or afflicts herself (Num 30:4-13)."
+      },
+      {
+        "english": "appetite",
+        "condition": "When the noun describes the people's desire for food in their complaint about manna (Num 11:6). When the noun expresses a person's desire for food or drink (Deu 12:15, 12:20, 12:21, 14:26)."
       }
     ],
     "reason": "Preserve the sense required by the context.",
@@ -6288,13 +6288,18 @@
       {
         "english": "dispossess",
         "condition": "When the causative form describes depriving others of their possessions (Exo 15:9)."
+      },
+      {
+        "english": "drive out",
+        "condition": "When the causative form takes nations as its object and מִלִּפְנֵי identifies the people from whose presence they are removed (Deu 11:23)."
       }
     ],
     "reason": "Preserve the connection between the land and the inheritance.",
     "source_examples": [
       "Deu 15:4",
       "Gen 45:11",
-      "Exo 15:9"
+      "Exo 15:9",
+      "Deu 11:23"
     ]
   },
   {
@@ -21720,6 +21725,10 @@
       {
         "english": "tall",
         "condition": "When the participle describes the physical height of a people, including a comparison with another people (Deu 1:28, 2:10, 2:21)."
+      },
+      {
+        "english": "high",
+        "condition": "When the adjective describes the height of mountains (Deu 12:2)."
       }
     ],
     "reason": "A city's being lifted up is contrasted with being torn down.",
@@ -21732,7 +21741,8 @@
       "Num 31:52",
       "Deu 1:28",
       "Deu 2:10",
-      "Deu 2:21"
+      "Deu 2:21",
+      "Deu 12:2"
     ]
   },
   {
@@ -21933,6 +21943,10 @@
       {
         "english": "settle",
         "condition": "When the cloud comes to rest over the tabernacle or in a place (Exo 40:35, Num 10:12)."
+      },
+      {
+        "english": "dwelling",
+        "condition": "When the infinitive with a possessive suffix identifies God's dwelling as the object of seeking (Deu 12:5)."
       }
     ],
     "reason": "The LORD gives his presence among the camps as the reason for keeping them clean.",
@@ -21940,7 +21954,8 @@
       "Num 5:3",
       "Gen 3:24",
       "Exo 40:35",
-      "Num 14:30"
+      "Num 14:30",
+      "Deu 12:5"
     ]
   },
   {
@@ -23147,12 +23162,22 @@
       {
         "english": "make fall",
         "condition": "When the causative form describes making a stone fall on another person (Num 35:23)."
+      },
+      {
+        "english": "fall down",
+        "condition": "When the reflexive form describes assuming a prostrate position before the LORD (Deu 9:18, 9:25)."
+      },
+      {
+        "english": "lie prostrate",
+        "condition": "When the reflexive form describes the continuing posture of someone who has fallen down in prayer (Deu 9:25)."
       }
     ],
     "reason": "The proverb pictures a people falling when guidance is absent.",
     "source_examples": [
       "Pro 11:14",
-      "Num 35:23"
+      "Num 35:23",
+      "Deu 9:18",
+      "Deu 9:25"
     ]
   },
   {
@@ -98902,6 +98927,10 @@
       {
         "english": "carry",
         "condition": "When the causative imperative directs a person to take a fire pan to the assembly (Num 16:46)."
+      },
+      {
+        "english": "lead",
+        "condition": "When the causative form describes God guiding his people through the wilderness (Deu 8:2, 8:15)."
       }
     ],
     "reason": "",
@@ -98921,7 +98950,9 @@
       "Exo 14:21",
       "Exo 19:19",
       "Lev 26:13",
-      "Num 16:46"
+      "Num 16:46",
+      "Deu 8:2",
+      "Deu 8:15"
     ]
   },
   {
@@ -99019,6 +99050,10 @@
       {
         "english": "Lebo",
         "condition": "When לבא forms the first element of the geographical designation Lebo Hamath (Num 13:21)."
+      },
+      {
+        "english": "enter",
+        "condition": "When the people go into the land they are to possess (Deu 10:11, 11:8, 11:31)."
       }
     ],
     "reason": "",
@@ -99043,7 +99078,10 @@
       "Gen 43:18",
       "Exo 7:23",
       "Lev 16:27",
-      "Num 13:21"
+      "Num 13:21",
+      "Deu 10:11",
+      "Deu 11:8",
+      "Deu 11:31"
     ]
   },
   {
@@ -99332,6 +99370,14 @@
       {
         "english": "set",
         "condition": "When the verb describes placing the heavenly lights in the expanse (Gen 1:17). When the verb describes placing an object in a specified location (Gen 9:13). When food is placed before guests (Gen 18:8). When the LORD sets a land before people for them to enter and take possession of (Deu 1:8)."
+      },
+      {
+        "english": "give over to",
+        "condition": "When נתן with לפני describes God giving Israel power over other nations (Deu 7:2, 7:23)."
+      },
+      {
+        "english": "exchange",
+        "condition": "When the verb with ב describes giving produce in return for silver or silver in return for goods (Deu 14:25, 14:26)."
       }
     ],
     "reason": "",
@@ -99358,7 +99404,11 @@
       "Lev 24:19",
       "Lev 24:20",
       "Num 14:1",
-      "Num 31:3"
+      "Num 31:3",
+      "Deu 7:2",
+      "Deu 7:23",
+      "Deu 14:25",
+      "Deu 14:26"
     ]
   },
   {
@@ -100001,6 +100051,10 @@
       {
         "english": "free",
         "condition": "When the verb describes releasing a donkey from the load under which it lies (Exo 23:5)."
+      },
+      {
+        "english": "neglect",
+        "condition": "When the prohibition concerns failing to provide for a Levite who has no share or inheritance (Deu 12:19, 14:27)."
       }
     ],
     "reason": "",
@@ -100008,7 +100062,8 @@
       "Rut 1:16",
       "Rut 2:16",
       "Rut 2:20",
-      "Exo 23:5"
+      "Exo 23:5",
+      "Deu 14:27"
     ]
   },
   {
@@ -100768,6 +100823,10 @@
       {
         "english": "smaller",
         "condition": "When the adjective compares groups by population for the division of land (Num 26:54, 26:56)."
+      },
+      {
+        "english": "fewest",
+        "condition": "When the definite form with מכל identifies the smallest population among all peoples (Deu 7:7)."
       }
     ],
     "reason": "",
@@ -100776,7 +100835,8 @@
       "Gen 26:10",
       "Gen 47:9",
       "Num 26:54",
-      "Num 26:56"
+      "Num 26:56",
+      "Deu 7:7"
     ]
   },
   {
@@ -100853,6 +100913,14 @@
       {
         "english": "let pass through",
         "condition": "When the causative form describes allowing travelers to cross a ruler's territory (Deu 2:30)."
+      },
+      {
+        "english": "cross",
+        "condition": "When the simple form describes crossing a river, whether the river is named or identified by the preceding context (Deu 9:1, 9:3). When the verb takes a river as its direct object (Deu 11:31)."
+      },
+      {
+        "english": "cross over",
+        "condition": "When the people cross into the promised land and the destination is expressed by שָׁמָּה (Deu 11:8, 11:11)."
       }
     ],
     "reason": "",
@@ -100868,7 +100936,12 @@
       "Num 20:17",
       "Num 21:22",
       "Num 32:5",
-      "Deu 2:30"
+      "Deu 2:30",
+      "Deu 9:1",
+      "Deu 9:3",
+      "Deu 11:8",
+      "Deu 11:11",
+      "Deu 11:31"
     ]
   },
   {
@@ -101061,8 +101134,20 @@
         "condition": "When בפניו describes God personally accompanying his people out of Egypt (Deu 4:37)."
       },
       {
+        "english": "from",
+        "condition": "When מפני identifies the person from whom someone hides (Deu 7:20)."
+      },
+      {
+        "english": "of",
+        "condition": "When מפני introduces the object of terror after ערץ (Deu 7:21)."
+      },
+      {
+        "english": "over to",
+        "condition": "When נתן with לפני describes God delivering enemies into someone's power (Deu 7:2, 7:23)."
+      },
+      {
         "english": "direct object",
-        "condition": "When מפני introduces the object of fear after ירא and English expresses it as a direct object (Deu 5:5)."
+        "condition": "When מפני introduces the object of fear after ירא or יגר and English expresses it as a direct object (Deu 5:5, 7:19, 9:19)."
       }
     ],
     "reason": "",
@@ -101093,7 +101178,9 @@
       "Exo 40:6",
       "Exo 40:26",
       "Deu 4:37",
-      "Deu 5:5"
+      "Deu 5:5",
+      "Deu 7:20",
+      "Deu 7:21"
     ]
   },
   {
@@ -101523,6 +101610,10 @@
       {
         "english": "consume",
         "condition": "When the active participle describes the destructive action of fire (Exo 24:17). When the active verb describes fire destroying people (Deu 5:25)."
+      },
+      {
+        "english": "devour",
+        "condition": "When the verb figuratively describes destroying entire peoples (Deu 7:16)."
       }
     ],
     "reason": "",
@@ -101534,7 +101625,8 @@
       "Exo 3:2",
       "Exo 16:32",
       "Exo 24:17",
-      "Num 12:12"
+      "Num 12:12",
+      "Deu 7:16"
     ]
   },
   {
@@ -101960,6 +102052,10 @@
       {
         "english": "do good",
         "condition": "When the causative infinitive contrasts doing good with doing evil in an oath (Lev 5:4)."
+      },
+      {
+        "english": "thoroughly",
+        "condition": "When the causative infinitive absolute modifies the action of grinding an object (Deu 9:21). When the causative infinitive absolute modifies verbs of investigation and inquiry (Deu 13:14)."
       }
     ],
     "reason": "",
@@ -101971,7 +102067,9 @@
       "Gen 12:16",
       "Gen 34:18",
       "Exo 30:7",
-      "Lev 5:4"
+      "Lev 5:4",
+      "Deu 9:21",
+      "Deu 13:14"
     ]
   },
   {
@@ -102353,12 +102451,17 @@
       {
         "english": "behind",
         "condition": "When the adjective identifies a group following another group but preceding the last group (Gen 33:2)."
+      },
+      {
+        "english": "western",
+        "condition": "When the adjective identifies the sea west of the land (Deu 11:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:10",
-      "Gen 33:2"
+      "Gen 33:2",
+      "Deu 11:24"
     ]
   },
   {
@@ -102710,13 +102813,18 @@
       {
         "english": "be able to",
         "condition": "When the verb expresses future ability in a prediction about seeing the land (Exo 10:5)."
+      },
+      {
+        "english": "must not",
+        "condition": "When the negated verb with an infinitive expresses a legal prohibition (Deu 12:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 4:6",
       "Gen 30:8",
-      "Exo 10:5"
+      "Exo 10:5",
+      "Deu 12:17"
     ]
   },
   {
@@ -103122,11 +103230,17 @@
       "H8415"
     ],
     "default_english": "deep",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "deep [waters]",
+        "condition": "When the plural identifies deep sources of water emerging from the ground (Deu 8:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 1:2",
-      "Gen 7:11"
+      "Gen 7:11",
+      "Deu 8:7"
     ]
   },
   {
@@ -103816,6 +103930,10 @@
       {
         "english": "winged",
         "condition": "When שֶׁרֶץ הָעוֹף identifies winged swarming things (Lev 11:20, 11:21, 11:23)."
+      },
+      {
+        "english": "winged [creature]",
+        "condition": "When the noun identifies the clean creatures permitted immediately after the prohibition of winged swarming things (Deu 14:20)."
       }
     ],
     "reason": "",
@@ -103825,7 +103943,8 @@
       "Gen 7:3",
       "Lev 11:20",
       "Lev 11:21",
-      "Lev 11:23"
+      "Lev 11:23",
+      "Deu 14:20"
     ]
   },
   {
@@ -103967,6 +104086,10 @@
       {
         "english": "many",
         "condition": "When the infinitive absolute expresses the number of cities (Deu 3:5)."
+      },
+      {
+        "english": "be too long",
+        "condition": "When the subject is a road and מן identifies the person for whom the distance is excessive (Deu 14:24)."
       }
     ],
     "reason": "",
@@ -103987,7 +104110,8 @@
       "Exo 30:15",
       "Exo 36:5",
       "Lev 11:42",
-      "Deu 3:5"
+      "Deu 3:5",
+      "Deu 14:24"
     ],
     "status": "draft"
   },
@@ -106272,10 +106396,16 @@
       "H5178"
     ],
     "default_english": "bronze",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "copper",
+        "condition": "When the metal is extracted directly from mountains (Deu 8:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 4:22"
+      "Gen 4:22",
+      "Deu 8:9"
     ]
   },
   {
@@ -106410,12 +106540,17 @@
       {
         "english": "is great",
         "condition": "When the verb describes the existing magnitude of an outcry (Gen 18:20)."
+      },
+      {
+        "english": "be more numerous",
+        "condition": "When the verb with מן compares the population of Israel with other peoples (Deu 7:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 6:1",
-      "Gen 18:20"
+      "Gen 18:20",
+      "Deu 7:7"
     ],
     "status": "draft"
   },
@@ -106500,6 +106635,10 @@
       {
         "english": "long enough",
         "condition": "When רב with לכם and an infinitive indicates that an activity has continued for a sufficient time (Deu 1:6, 2:3)."
+      },
+      {
+        "english": "more numerous",
+        "condition": "When the adjective with מן compares the populations of nations (Deu 7:1, 7:17, 9:14)."
       }
     ],
     "reason": "",
@@ -106516,7 +106655,10 @@
       "Num 26:54",
       "Num 26:56",
       "Deu 1:6",
-      "Deu 2:3"
+      "Deu 2:3",
+      "Deu 7:1",
+      "Deu 7:17",
+      "Deu 9:14"
     ],
     "status": "draft"
   },
@@ -107664,12 +107806,27 @@
       {
         "english": "inquire of",
         "condition": "When someone approaches the LORD with a question and receives an answer (Gen 25:22)."
+      },
+      {
+        "english": "care for",
+        "condition": "When God gives continuing attention to a land, as expressed by his eyes being on it throughout the year (Deu 11:12)."
+      },
+      {
+        "english": "inquire about",
+        "condition": "When the verb with ל describes seeking information about the worship of other gods (Deu 12:30)."
+      },
+      {
+        "english": "investigate",
+        "condition": "When the command concerns examining a report of wrongdoing (Deu 13:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 9:5",
-      "Gen 25:22"
+      "Gen 25:22",
+      "Deu 11:12",
+      "Deu 12:30",
+      "Deu 13:14"
     ]
   },
   {
@@ -108078,10 +108235,16 @@
       "H1237"
     ],
     "default_english": "plain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "valley",
+        "condition": "When the plural is paired with mountains to describe the contrasting elevations of the land (Deu 11:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 11:2"
+      "Gen 11:2",
+      "Deu 11:11"
     ]
   },
   {
@@ -108464,6 +108627,10 @@
       {
         "english": "turn",
         "condition": "When the causative form describes redirecting an animal onto a road (Num 22:23)."
+      },
+      {
+        "english": "outstretched",
+        "condition": "When the passive participle describes God's arm extended in a display of power (Deu 7:19, 11:2)."
       }
     ],
     "reason": "",
@@ -109754,13 +109921,20 @@
       {
         "english": "humble oneself",
         "condition": "When the reflexive form describes submitting to another person's authority (Gen 16:9). When the Niphal describes submitting to the LORD (Exo 10:3)."
+      },
+      {
+        "english": "humble",
+        "condition": "When the intensive form describes God using hardship to test his people's obedience (Deu 8:2, 8:3, 8:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 15:13",
       "Gen 16:9",
-      "Gen 34:2"
+      "Gen 34:2",
+      "Deu 8:2",
+      "Deu 8:3",
+      "Deu 8:16"
     ]
   },
   {
@@ -109900,13 +110074,18 @@
       {
         "english": "stop",
         "condition": "When the passive form describes the end of a plague (Num 16:48, 16:50)."
+      },
+      {
+        "english": "shut",
+        "condition": "When God prevents rain from falling from the heavens (Deu 11:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 16:2",
       "Num 16:48",
-      "Num 16:50"
+      "Num 16:50",
+      "Deu 11:17"
     ]
   },
   {
@@ -115912,10 +116091,17 @@
       "H2076"
     ],
     "default_english": "sacrifice",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slaughter",
+        "condition": "When animals are killed for ordinary meals within the towns (Deu 12:15, 12:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 31:54"
+      "Gen 31:54",
+      "Deu 12:15",
+      "Deu 12:21"
     ]
   },
   {
@@ -118323,10 +118509,18 @@
       "H7107"
     ],
     "default_english": "be angry",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make angry",
+        "condition": "When the causative form describes provoking the LORD to anger (Deu 9:7, 9:8, 9:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 40:2"
+      "Gen 40:2",
+      "Deu 9:7",
+      "Deu 9:8",
+      "Deu 9:22"
     ]
   },
   {
@@ -119170,11 +119364,16 @@
       {
         "english": "grow hungry",
         "condition": "When the narrative describes the onset of hunger throughout a land (Gen 41:55)."
+      },
+      {
+        "english": "make hungry",
+        "condition": "When the causative form describes causing someone to experience hunger (Deu 8:3)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 41:55"
+      "Gen 41:55",
+      "Deu 8:3"
     ]
   },
   {
@@ -121975,10 +122174,6 @@
         "condition": "When the preposition identifies the matter for which the priests bear sin (Lev 22:9)."
       },
       {
-        "english": "with",
-        "condition": "When the preposition introduces the people whom God has met (Exo 3:18). When נקרא על describes an encounter with God (Exo 5:3). When the preposition joins foods eaten together or parts of an animal prepared together (Exo 12:8-9). When the preposition describes eating meat with the blood (Lev 19:26)."
-      },
-      {
         "english": "part of",
         "condition": "When the preposition introduces the category of land in which village houses are counted (Lev 25:31)."
       },
@@ -122005,6 +122200,10 @@
       {
         "english": "along with",
         "condition": "When the preposition adds the kings to the other people killed in battle (Num 31:8)."
+      },
+      {
+        "english": "with",
+        "condition": "When the preposition introduces the people whom God has met (Exo 3:18). When נקרא על describes an encounter with God (Exo 5:3). When the preposition joins foods eaten together or parts of an animal prepared together (Exo 12:8-9). When the preposition describes eating meat with the blood (Lev 19:26). When the preposition introduces the people toward whom anger is directed (Deu 9:19)."
       }
     ],
     "reason": "",
@@ -122733,6 +122932,10 @@
       {
         "english": "kindle",
         "condition": "When the intensive form takes fire as its object in a prohibition against starting a fire (Exo 35:3)."
+      },
+      {
+        "english": "remove",
+        "condition": "When the intensive form commands the elimination of evil from the community (Deu 13:5)."
       }
     ],
     "reason": "",
@@ -122741,7 +122944,8 @@
       "Exo 3:3",
       "Exo 22:5",
       "Exo 22:6",
-      "Exo 35:3"
+      "Exo 35:3",
+      "Deu 13:5"
     ]
   },
   {
@@ -122752,10 +122956,17 @@
       "H5394"
     ],
     "default_english": "take off",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "drive out",
+        "condition": "When the verb describes removing nations from their land before Israel (Deu 7:1, 7:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 3:5"
+      "Exo 3:5",
+      "Deu 7:1",
+      "Deu 7:22"
     ]
   },
   {
@@ -123003,6 +123214,10 @@
       {
         "english": "abandon",
         "condition": "When the causative form with a personal object describes leaving someone without help (Deu 4:31)."
+      },
+      {
+        "english": "leave alone",
+        "condition": "When the causative imperative with מן asks someone to stop intervening (Deu 9:14)."
       }
     ],
     "reason": "",
@@ -123010,7 +123225,8 @@
       "Exo 4:26",
       "Exo 5:8",
       "Exo 5:17",
-      "Deu 4:31"
+      "Deu 4:31",
+      "Deu 9:14"
     ]
   },
   {
@@ -123947,7 +124163,7 @@
     "alternatives": [
       {
         "english": "destroy",
-        "condition": "When the causative form describes God causing a person to perish as punishment (Lev 23:30)."
+        "condition": "When the causative form describes God causing a person or nations to perish as punishment (Lev 23:30, Deu 8:20). When the intensive form describes God destroying an army or a people (Deu 11:4)."
       }
     ],
     "reason": "",
@@ -130029,13 +130245,18 @@
       {
         "english": "harass",
         "condition": "When a prohibition concerns military pressure against a neighboring people (Deu 2:9, 2:19)."
+      },
+      {
+        "english": "bind up",
+        "condition": "When the object is silver secured for travel to the chosen place (Deu 14:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 32:4",
       "Deu 2:9",
-      "Deu 2:19"
+      "Deu 2:19",
+      "Deu 14:25"
     ]
   },
   {
@@ -136127,11 +136348,17 @@
       "H6160"
     ],
     "default_english": "plain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Arabah",
+        "condition": "When the definite noun identifies the geographical region associated with the Jordan and Gilgal (Deu 11:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Num 22:1",
-      "Num 26:3"
+      "Num 26:3",
+      "Deu 11:30"
     ]
   },
   {
@@ -136838,6 +137065,10 @@
       {
         "english": "points of departure",
         "condition": "When the plural noun identifies the places from which the Israelites departed at successive stages of their journey (Num 33:2)."
+      },
+      {
+        "english": "that comes out",
+        "condition": "When כל precedes מוצא and English renders the combination as “all that comes out” (Deu 8:3)."
       }
     ],
     "reason": "",
@@ -137694,6 +137925,662 @@
     "reason": "",
     "source_examples": [
       "Deu 6:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּדַע",
+    "transliteration": "gada",
+    "strong_numbers": [
+      "H1438"
+    ],
+    "default_english": "cut down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:5",
+      "Deu 12:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּסִיל",
+    "transliteration": "pasil",
+    "strong_numbers": [
+      "H6456"
+    ],
+    "default_english": "carved image",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:5",
+      "Deu 7:25",
+      "Deu 12:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶלֶף",
+    "transliteration": "eleph",
+    "strong_numbers": [
+      "H0504"
+    ],
+    "default_english": "cattle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַשְׁתָּרוֹת",
+    "transliteration": "ashtarah",
+    "strong_numbers": [
+      "H6251"
+    ],
+    "default_english": "young",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֳלִי",
+    "transliteration": "choli",
+    "strong_numbers": [
+      "H2483"
+    ],
+    "default_english": "sickness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַדְוֶה",
+    "transliteration": "madveh",
+    "strong_numbers": [
+      "H4064"
+    ],
+    "default_english": "disease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְהוּמָה",
+    "transliteration": "mehumah",
+    "strong_numbers": [
+      "H4103"
+    ],
+    "default_english": "confusion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָקֹשׁ",
+    "transliteration": "yaqosh",
+    "strong_numbers": [
+      "H3369"
+    ],
+    "default_english": "catch in a snare",
+    "alternatives": [
+      {
+        "english": "be caught in a snare",
+        "condition": "When the passive form describes the danger of taking precious metal from an image (Deu 7:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּעָב",
+    "transliteration": "taav",
+    "strong_numbers": [
+      "H8581"
+    ],
+    "default_english": "abhor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 7:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּצֵק",
+    "transliteration": "batseq",
+    "strong_numbers": [
+      "H1216"
+    ],
+    "default_english": "swell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִסְכֵּנֻת",
+    "transliteration": "miskenut",
+    "strong_numbers": [
+      "H4544"
+    ],
+    "default_english": "scarcity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַקְרָב",
+    "transliteration": "aqrav",
+    "strong_numbers": [
+      "H6137"
+    ],
+    "default_english": "scorpion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִמָּאוֹן",
+    "transliteration": "tsimmaon",
+    "strong_numbers": [
+      "H6774"
+    ],
+    "default_english": "thirsty ground",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַלָּמִישׁ",
+    "transliteration": "challamish",
+    "strong_numbers": [
+      "H2496"
+    ],
+    "default_english": "flint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֹצֶם",
+    "transliteration": "otsem",
+    "strong_numbers": [
+      "H6108"
+    ],
+    "default_english": "might",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 8:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִשְׁעָה",
+    "transliteration": "rishah",
+    "strong_numbers": [
+      "H7564"
+    ],
+    "default_english": "wickedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 9:4",
+      "Deu 9:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יֹשֶׁר",
+    "transliteration": "yosher",
+    "strong_numbers": [
+      "H3476"
+    ],
+    "default_english": "uprightness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 9:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגֹר",
+    "transliteration": "yagor",
+    "strong_numbers": [
+      "H3025"
+    ],
+    "default_english": "fear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 9:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְשִׁי",
+    "transliteration": "qeshi",
+    "strong_numbers": [
+      "H7190"
+    ],
+    "default_english": "stubbornness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 9:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶשַׁע",
+    "transliteration": "resha",
+    "strong_numbers": [
+      "H7562"
+    ],
+    "default_english": "wickedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 9:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוּסָר",
+    "transliteration": "musar",
+    "strong_numbers": [
+      "H4148"
+    ],
+    "default_english": "discipline",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צוּף",
+    "transliteration": "tsuph",
+    "strong_numbers": [
+      "H6687"
+    ],
+    "default_english": "float",
+    "alternatives": [
+      {
+        "english": "make flood",
+        "condition": "When the causative form describes making the waters of the sea flood over an army (Deu 11:4)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָרָק",
+    "transliteration": "yaraq",
+    "strong_numbers": [
+      "H3419"
+    ],
+    "default_english": "vegetable",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יוֹרֶה",
+    "transliteration": "yoreh",
+    "strong_numbers": [
+      "H3138"
+    ],
+    "default_english": "autumn rain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַלְקוֹשׁ",
+    "transliteration": "malqosh",
+    "strong_numbers": [
+      "H4456"
+    ],
+    "default_english": "spring rain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָבוֹא",
+    "transliteration": "mavo",
+    "strong_numbers": [
+      "H3996"
+    ],
+    "default_english": "entrance",
+    "alternatives": [
+      {
+        "english": "setting",
+        "condition": "When the construct noun with הַשֶּׁמֶשׁ identifies the setting of the sun (Deu 11:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 11:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַעֲנָן",
+    "transliteration": "ra'anan",
+    "strong_numbers": [
+      "H7488"
+    ],
+    "default_english": "flourishing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 12:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַוָּה",
+    "transliteration": "avvah",
+    "strong_numbers": [
+      "H0185"
+    ],
+    "default_english": "desire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 12:15",
+      "Deu 12:20",
+      "Deu 12:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְבִי",
+    "transliteration": "tsevi",
+    "strong_numbers": [
+      "H6643"
+    ],
+    "default_english": "gazelle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 12:15",
+      "Deu 12:22",
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַיָּל",
+    "transliteration": "ayyal",
+    "strong_numbers": [
+      "H0354"
+    ],
+    "default_english": "deer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 12:15",
+      "Deu 12:22",
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָקַשׁ",
+    "transliteration": "naqash",
+    "strong_numbers": [
+      "H5367"
+    ],
+    "default_english": "catch in a snare",
+    "alternatives": [
+      {
+        "english": "be caught in a snare",
+        "condition": "When the passive form describes the danger of following the practices of other nations (Deu 12:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 12:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָרָה",
+    "transliteration": "sarah",
+    "strong_numbers": [
+      "H5627"
+    ],
+    "default_english": "rebellion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 13:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סוּת",
+    "transliteration": "sut",
+    "strong_numbers": [
+      "H5496"
+    ],
+    "default_english": "entice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 13:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֵתֶר",
+    "transliteration": "seter",
+    "strong_numbers": [
+      "H5643"
+    ],
+    "default_english": "secrecy",
+    "alternatives": [
+      {
+        "english": "secretly",
+        "condition": "When the noun with ב describes the manner in which someone entices another person (Deu 13:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 13:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָקַר",
+    "transliteration": "chaqar",
+    "strong_numbers": [
+      "H2713"
+    ],
+    "default_english": "search",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 13:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֵּל",
+    "transliteration": "tel",
+    "strong_numbers": [
+      "H8510"
+    ],
+    "default_english": "mound",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 13:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּדַד",
+    "transliteration": "gadad",
+    "strong_numbers": [
+      "H1413"
+    ],
+    "default_english": "cut",
+    "alternatives": [
+      {
+        "english": "cut yourselves",
+        "condition": "When the reflexive plural prohibits making cuts on one's own body in mourning (Deu 14:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַחְמוּר",
+    "transliteration": "yachmur",
+    "strong_numbers": [
+      "H3180"
+    ],
+    "default_english": "roe deer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַקּוֹ",
+    "transliteration": "aqqo",
+    "strong_numbers": [
+      "H0689"
+    ],
+    "default_english": "wild goat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דִּישֹׁן",
+    "transliteration": "dishon",
+    "strong_numbers": [
+      "H1788"
+    ],
+    "default_english": "ibex",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּאוֹ",
+    "transliteration": "te'o",
+    "strong_numbers": [
+      "H8377"
+    ],
+    "default_english": "antelope",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֶמֶר",
+    "transliteration": "zemer",
+    "strong_numbers": [
+      "H2169"
+    ],
+    "default_english": "mountain sheep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָאָה",
+    "transliteration": "ra'ah",
+    "strong_numbers": [
+      "H7201"
+    ],
+    "default_english": "red kite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּיָּה",
+    "transliteration": "dayyah",
+    "strong_numbers": [
+      "H1772"
+    ],
+    "default_english": "black kite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Deu 14:13"
     ]
   }
 ]
