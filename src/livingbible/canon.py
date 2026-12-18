@@ -119,10 +119,11 @@ def _location(inventory: dict, mapping: dict, pattern: str | None = None) -> dic
 def _verify_source_gap(inventory: dict, gap: dict) -> dict:
     files = inventory[gap["source"]]
     _, source_labels = files[gap["code"]]
-    _, alternative_labels = files[gap["alternative_code"]]
     start, end = gap["verse_range"]
     labels = {(gap["chapter"], str(verse)) for verse in range(start, end + 1)}
-    if labels.intersection(source_labels) or labels.difference(alternative_labels):
+    if labels.intersection(source_labels) or (
+        "alternative_code" in gap and labels.difference(files[gap["alternative_code"]][1])
+    ):
         raise ValueError(f"The pinned files do not confirm the book's source gap {gap}.")
     return {**gap, "verse_alignment": "unverified"}
 

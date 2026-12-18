@@ -4866,7 +4866,19 @@
           ],
           "missing_portions": {
             "whole_book": false,
-            "known_gaps": [],
+            "known_gaps": [
+              {
+                "source": "swete",
+                "code": "33",
+                "chapter": "3",
+                "verse_range": [
+                  5,
+                  16
+                ],
+                "note": "Source verse 3:4 joins 3:4a and 3:17b; 3:5-16 are missing in the pinned file. No alternative Swete text.",
+                "verse_alignment": "unverified"
+              }
+            ],
             "canonical_additions": [],
             "internal_source_label_gaps": [
               {
@@ -6265,6 +6277,17 @@
                   13
                 ],
                 "alternative_code": "56",
+                "verse_alignment": "unverified"
+              },
+              {
+                "source": "swete",
+                "code": "59",
+                "chapter": "1",
+                "verse_range": [
+                  37,
+                  42
+                ],
+                "alternative_code": "58",
                 "verse_alignment": "unverified"
               }
             ],

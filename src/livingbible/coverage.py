@@ -119,7 +119,9 @@ def _known_gaps(book, source, rows, mode):
         code, chapter = gap["code"], gap["chapter"]
         first, last = gap["verse_range"]
         expected = {(code, chapter, str(v)) for v in range(first, last + 1)}
-        alternate = {(gap["alternative_code"], chapter, str(v)) for v in range(first, last + 1)}
+        alternate = set()
+        if "alternative_code" in gap:
+            alternate = {(gap["alternative_code"], chapter, str(v)) for v in range(first, last + 1)}
         if expected & labels or not alternate <= labels:
             raise ValueError(f"The imported rows do not confirm the audited gap {gap}.")
         gaps.append({**gap, "verse_alignment": "unverified"})

@@ -148,6 +148,30 @@ class PinnedCorpusAuditTests(unittest.TestCase):
             "alternative_code": "56", "verse_alignment": "unverified",
         }, daniel.get("known_source_gaps", []))
 
+    def test_audit_reports_verified_wisdom_3_source_label_gap(self):
+        wisdom = next(book for book in self.audit["books"] if book["id"] == "Wis")
+        self.assertIn({
+            "source": "swete", "code": "33", "chapter": "3", "verse_range": [5, 16],
+            "note": "Source verse 3:4 joins 3:4a and 3:17b; 3:5-16 are missing in the pinned file. "
+                    "No alternative Swete text.",
+            "verse_alignment": "unverified",
+        }, wisdom.get("known_source_gaps", []))
+
+    def test_audit_reports_verified_theodotion_bel_source_label_gap(self):
+        daniel = next(book for book in self.audit["books"] if book["id"] == "Dan")
+        self.assertIn({
+            "source": "swete", "code": "59", "chapter": "1", "verse_range": [37, 42],
+            "alternative_code": "58", "verse_alignment": "unverified",
+        }, daniel.get("known_source_gaps", []))
+
+    def test_gap_without_alternative_rejects_existing_source_label(self):
+        from livingbible.canon import _verify_source_gap
+
+        inventory = {"swete": {"33": (None, [("3", "4")])}}
+        gap = {"source": "swete", "code": "33", "chapter": "3", "verse_range": [4, 16]}
+        with self.assertRaises(ValueError):
+            _verify_source_gap(inventory, gap)
+
     def test_wisdom_shift_is_reported_with_source_and_catholic_ranges(self):
         wisdom = next(book for book in self.audit["books"] if book["id"] == "Wis")
         self.assertIn({
