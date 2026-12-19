@@ -134,6 +134,7 @@ def _print_result(result, as_json, full):
 
 
 def _lookup(args):
+    from .render import supplement_details
     from .canon import load_canon
     from .retrieval import lookup, same_label_disclosure
 
@@ -144,6 +145,8 @@ def _lookup(args):
         return 0
     for row in result["matches"]:
         print(f"{row['source_id']} {row['source_book']} {row['source_chapter']}:{row['source_verse']}  {row['text']}")
+        for detail in supplement_details(row):
+            print(f"    {detail}")
         if row.get("fallback") == "same_label":
             print(same_label_disclosure(row["source_id"]))
         if row.get("glosses"):

@@ -7,11 +7,11 @@ from pathlib import Path
 import re
 from xml.etree import ElementTree
 
+from .importers import SBLGNT_REFERENCE, swete
 from .sources import load_lock, sha256_file
 
 
 TAHOT_ROW = re.compile(r"^([A-Za-z0-9]+)\.(\d+)\.(\d+)(?:\((\d+)\.(\d+)\))?#\S+\t[^\t\r\n]+")
-SBLGNT_REFERENCE = re.compile(r".+ (\d+):(\d+)")
 VERSE_LABEL = re.compile(r"(\d+)(.*)")
 
 
@@ -28,7 +28,7 @@ def resolve_book(canon: dict, name: str) -> dict | None:
     return None
 
 
-def _text_references(source_id: str, path: Path) -> tuple[dict, dict]:
+def _text_references(source_id: str, path: Path, root: Path) -> tuple[dict, dict]:
     references = defaultdict(list)
     hebrew_references = defaultdict(list)
     if source_id == "sblgnt":
@@ -47,21 +47,17 @@ def _text_references(source_id: str, path: Path) -> tuple[dict, dict]:
 
     swete_code = path.name.split(".")[0].lstrip("0")
     with path.open(encoding="utf-8-sig") as stream:
-        for line in stream:
-            if source_id == "tahot":
+        if source_id == "swete":
+            for row in swete(stream, swete_code, root=root):
+                references[row.book].append((row.chapter, row.verse))
+        else:
+            for line in stream:
                 match = TAHOT_ROW.match(line)
                 if match is None:
                     continue
                 code, chapter, verse, hebrew_chapter, hebrew_verse = match.groups()
                 hebrew_references[code].append((hebrew_chapter or chapter, hebrew_verse or verse))
-            else:
-                if not line.strip():
-                    continue
-                label, _ = line.split(maxsplit=1)
-                code, chapter, verse = label.split(".")
-                if code != swete_code:
-                    raise ValueError(f"Unexpected Swete label {label} in {path.name}.")
-            references[code].append((chapter, verse))
+                references[code].append((chapter, verse))
     return references, hebrew_references
 
 
@@ -77,7 +73,7 @@ def _inventory(root: Path, sources: dict) -> tuple[dict, dict]:
             path = root / "data" / "raw" / relative_path
             if sha256_file(path) != file["sha256"]:
                 raise ValueError(f"SHA-256 mismatch for {relative_path}. Run fetch to repair the cache.")
-            references, alternate = _text_references(source_id, path)
+            references, alternate = _text_references(source_id, path, root)
             if not references:
                 raise ValueError(f"No text labels found in {relative_path}.")
             for code, labels in references.items():

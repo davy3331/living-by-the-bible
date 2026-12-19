@@ -1,11 +1,15 @@
 """Read verse groups from the three pinned source formats."""
 
 from dataclasses import dataclass
+from hashlib import sha256
 from itertools import groupby
+import json
+from pathlib import Path
 import re
+from unicodedata import normalize
 from xml.etree import ElementTree
 
-from ..canon import SBLGNT_REFERENCE
+SBLGNT_REFERENCE = re.compile(r".+ (\d+):(\d+)")
 
 
 TAHOT_WORD_REFERENCE = re.compile(r"^([A-Za-z0-9]+)\.(\d+)\.(\d+)(?:\((\d+)\.(\d+)\))?#\S+=\S+\t")
@@ -101,7 +105,7 @@ def sblgnt(stream, fragment_book=None):
         yield Verse(book, *reference, " ".join("".join(parts).split()), "grc")
 
 
-def swete(stream, expected_book):
+def _swete_rows(stream, expected_book):
     def tokens():
         for line in stream:
             if line.strip():
@@ -113,3 +117,105 @@ def swete(stream, expected_book):
 
     for labels, group in groupby(tokens(), key=lambda token: token[0]):
         yield Verse(*labels, " ".join(word for _, word in group), "grc")
+
+
+# Each range starts at the pinned row where a printed page was skipped.
+_SWETE_PAGES = {
+    "33": ("3", 4, 17, "oldtestamentingr02swetuoft", "608"),
+    "59": ("1", 36, 42, "theoldtestamenti03swetuoft", "593"),
+}
+
+
+def load_swete_supplement(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        return _validate_swete_supplement(data)
+    except (KeyError, TypeError, AttributeError) as exc:
+        raise ValueError(f"Malformed Swete supplement in {path}: {exc}") from exc
+
+
+def _validate_swete_supplement(data):
+    if (type(data.get("schema_version")) is not int or data["schema_version"] != 1
+            or data.get("id") != "swete-supplement"):
+        raise ValueError("Invalid Swete supplement id or schema version.")
+    expected = {}
+    for code, (chapter, first, last, scan, page) in _SWETE_PAGES.items():
+        for number in range(first, last + 1):
+            part = "end" if number == first else "full"
+            if code == "33" and number == last:
+                part = "start"
+            expected[code, chapter, str(number)] = (part, scan, page)
+
+    segments = {}
+    for item in data["segments"]:
+        key = item["source_code"], item["chapter"], item["verse"]
+        if expected.pop(key, None) != (item["part"], item["scan"], item["printed_page"]):
+            raise ValueError(f"Unexpected Swete supplement segment or part {key}.")
+        scan = data["scans"][item["scan"]]
+        if (not re.fullmatch("[0-9a-f]{64}", item["image_sha256"])
+                or any(item[k] != scan[k] for k in ("printed_page", "leaf", "image_sha256"))):
+            raise ValueError(f"Invalid Swete scan metadata for {key}.")
+        text = normalize("NFC", item["text"])
+        if not text.strip() or sha256(text.encode()).hexdigest() != item.get("text_sha256"):
+            raise ValueError(f"Invalid Swete text_sha256 for {key}.")
+        segments[key] = {**item, "text": text, "supplement_id": data["id"]}
+    if expected:
+        raise ValueError(f"Missing Swete supplement segments {list(expected)}.")
+    return segments
+
+
+def _supplemented_page(row, segments):
+    chapter, first, last, _, _ = _SWETE_PAGES[row.book]
+    pinned = {first: row.text}
+    reference = ".".join((row.book, chapter, row.verse))
+    if row.book == "33":
+        start, end, extra = row.text.partition("καὶ ἄτιμον ἐπʼ ἐσχάτων τὸ γῆρας αὐτῶν·")
+        if start != "καὶ γὰρ ἐν ὄψει ἀνθρώπων ἐὰν κολασθῶσιν, " or not end or extra:
+            raise ValueError("Unexpected pinned Swete text at 33.3.4.")
+        pinned = {first: start.rstrip(), last: end}
+    elif not row.text.endswith("ἐν τῷ ῥοίζῳ τοῦ"):
+        raise ValueError("Unexpected pinned Swete text at 59.1.36.")
+
+    for number in range(first, last + 1):
+        segment = segments[row.book, chapter, str(number)]
+        parts = [(segment["text"], {k: segment[k] for k in (
+            "supplement_id", "scan", "printed_page", "image_sha256", "part", "text_sha256"
+        )})]
+        if number in pinned:
+            at_start = number == first
+            parts.insert(0 if at_start else 1, (pinned[number], {
+                "pinned_reference": reference, "part": "start" if at_start else "end",
+            }))
+        text = ""
+        provenance = []
+        for fragment, origin in parts:
+            if text:
+                text += " "
+            provenance.append({**origin, "start": len(text), "end": len(text) + len(fragment)})
+            text += fragment
+        yield Verse(row.book, chapter, str(number), text, "grc", word_provenance=tuple(provenance))
+
+
+def swete(stream, expected_book, *, root=Path(".")):
+    rows = _swete_rows(stream, expected_book)
+    # Fixture extracts can contain incomplete verses. Only join complete source files.
+    if root is None or expected_book not in _SWETE_PAGES:
+        yield from rows
+        return
+    # A linked canon directory can share its curated inputs with another build.
+    path = root / "data/curated/swete-supplement.json"
+    if not path.exists() and (root / "data/canon").is_symlink():
+        path = (root / "data/canon").resolve().parent / "curated" / path.name
+    segments = load_swete_supplement(path)
+    chapter, first, _, _, _ = _SWETE_PAGES[expected_book]
+    found = False
+    for row in rows:
+        if (row.book, row.chapter, row.verse) not in segments:
+            yield row
+            continue
+        if found or row.verse != str(first):
+            raise ValueError(f"Unexpected pinned Swete row {row.book}.{row.chapter}.{row.verse}.")
+        yield from _supplemented_page(row, segments)
+        found = True
+    if not found:
+        raise ValueError(f"Missing pinned Swete row {expected_book}.{chapter}.{first}.")

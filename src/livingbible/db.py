@@ -134,13 +134,13 @@ def fixture_inputs(root, sources):
     return result
 
 
-def _read_verses(source_id, source_path, stream, fragment_book=None):
+def _read_verses(source_id, source_path, stream, fragment_book=None, *, root=None):
     if source_id == "tahot":
         return tahot(stream)
     if source_id == "sblgnt":
         return sblgnt(stream, fragment_book)
     if source_id == "swete":
-        return swete(stream, Path(source_path).name.split(".")[0].lstrip("0"))
+        return swete(stream, Path(source_path).name.split(".")[0].lstrip("0"), root=root)
     raise ValueError(f"Unsupported source {source_id}.")
 
 
@@ -157,7 +157,7 @@ def _file_verses(root, source_id, entry, extracts):
     if not path.is_file() or sha256_file(path) != entry["sha256"]:
         raise ValueError(f"Missing or invalid source file {path}. Run fetch.")
     with path.open(encoding="utf-8-sig") as stream:
-        for row in _read_verses(source_id, source_path, stream):
+        for row in _read_verses(source_id, source_path, stream, root=root):
             yield 0, row
 
 

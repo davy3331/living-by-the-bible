@@ -12,6 +12,24 @@ sys.path.insert(0, str(ROOT / "src"))
 
 
 class CanonTests(unittest.TestCase):
+    def test_swete_supplement_rejects_bad_checksum(self):
+        from livingbible.importers import load_swete_supplement
+
+        data = json.loads((ROOT / "data/curated/swete-supplement.json").read_text())
+        data["segments"][-1]["text_sha256"] = "0" * 64
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "supplement.json"
+            path.write_text(json.dumps(data))
+            with self.assertRaisesRegex(ValueError, "text_sha256"):
+                load_swete_supplement(path)
+
+    def test_swete_rejects_changed_wisdom_join(self):
+        from io import StringIO
+        from livingbible.importers import swete
+
+        with self.assertRaisesRegex(ValueError, "33[.]3[.]4"):
+            list(swete(StringIO("33.3.4 changed καὶ ἄτιμον ἐπʼ ἐσχάτων τὸ γῆρας αὐτῶν·"), "33", root=ROOT))
+
     def test_canon_order_names_and_aliases(self):
         from livingbible.canon import load_canon, resolve_book
 
@@ -148,21 +166,73 @@ class PinnedCorpusAuditTests(unittest.TestCase):
             "alternative_code": "56", "verse_alignment": "unverified",
         }, daniel.get("known_source_gaps", []))
 
-    def test_audit_reports_verified_wisdom_3_source_label_gap(self):
-        wisdom = next(book for book in self.audit["books"] if book["id"] == "Wis")
-        self.assertIn({
-            "source": "swete", "code": "33", "chapter": "3", "verse_range": [5, 16],
-            "note": "Source verse 3:4 joins 3:4a and 3:17b; 3:5-16 are missing in the pinned file. "
-                    "No alternative Swete text.",
-            "verse_alignment": "unverified",
-        }, wisdom.get("known_source_gaps", []))
+    def test_supplemented_swete_text_and_provenance(self):
+        from livingbible.importers import swete
 
-    def test_audit_reports_verified_theodotion_bel_source_label_gap(self):
-        daniel = next(book for book in self.audit["books"] if book["id"] == "Dan")
-        self.assertIn({
-            "source": "swete", "code": "59", "chapter": "1", "verse_range": [37, 42],
-            "alternative_code": "58", "verse_alignment": "unverified",
-        }, daniel.get("known_source_gaps", []))
+        expected = {
+            "33": {
+                "4": "καὶ γὰρ ἐν ὄψει ἀνθρώπων ἐὰν κολασθῶσιν, ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης·",
+                "5": "καὶ ὀλίγα παιδευθέντες μεγάλα εὐεργετηθήσονται, ὅτι ὁ θεὸς ἐπείρασεν αὐτοὺς καὶ εὗρεν αὐτοὺς ἀξίους ἑαυτοῦ·",
+                "16": "τέκνα δὲ μοιχῶν ἀτέλεστα ἔσται, καὶ ἐκ παρανόμου κοίτης σπέρμα ἀφανισθήσεται.",
+                "17": "ἐάν τε γὰρ μακρόβιοι γένωνται, εἰς οὐθὲν λογισθήσονται, καὶ ἄτιμον ἐπʼ ἐσχάτων τὸ γῆρας αὐτῶν·",
+            },
+            "59": {
+                "36": "καὶ ἐπελάβετο ὁ ἄγγελος Κυρίου τῆς κορυφῆς αὐτοῦ, καὶ βαστάσας τῆς κόμης τῆς κεφαλῆς αὐτοῦ ἔθηκεν αὐτὸν εἰς Βαβυλῶνα ἐπάνω τοῦ λάκκου, ἐν τῷ ῥοίζῳ τοῦ πνεύματος αὐτοῦ.",
+                "37": "καὶ ἐβόησεν Ἁμβακοὺμ λέγων Δανιὴλ Δανιήλ, λάβε τὸ ἄριστον ὃ ἀπέστειλέν σοι ὁ θεός.",
+                "42": "καὶ ἀνέσπασεν αὐτόν, τοὺς δὲ αἰτίους τῆς ἀπωλείας αὐτοῦ ἐνέβαλεν εἰς τὸν λάκκον, καὶ κατεβρώθησαν παραχρῆμα ἐνώπιον αὐτοῦ.",
+            },
+        }
+        for code, chapter, scan, page in (
+            ("33", "3", "oldtestamentingr02swetuoft", "608"),
+            ("59", "1", "theoldtestamenti03swetuoft", "593"),
+        ):
+            path, = (self.root / "data/raw/swete/data").glob(f"{code}.*.txt")
+            with path.open(encoding="utf-8-sig") as stream:
+                rows = {r.verse: r for r in swete(stream, code, root=self.root) if r.chapter == chapter}
+            for verse, text in expected[code].items():
+                with self.subTest(code=code, verse=verse):
+                    row = rows[verse]
+                    self.assertEqual(row.text, text)
+                    span, = [part for part in row.word_provenance if "supplement_id" in part]
+                    self.assertEqual(span["supplement_id"], "swete-supplement")
+                    self.assertEqual((span["scan"], span["printed_page"]), (scan, page))
+                    self.assertEqual(span["part"], {"4": "end", "17": "start", "36": "end"}.get(verse, "full"))
+                    self.assertEqual(" ".join(text[p["start"]:p["end"]] for p in row.word_provenance), text)
+
+    def test_swete_database_preserves_each_supplement_segment(self):
+        from contextlib import closing
+        from hashlib import sha256
+        import sqlite3
+
+        from livingbible.canon import load_canon
+        from livingbible.db import SCHEMA, _insert_verses
+        from livingbible.sources import load_lock
+
+        source = load_lock(self.root)["sources"]["swete"]
+        source["files"] = [f for f in source["files"] if Path(f["path"]).name.startswith(("33.", "59."))]
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript(SCHEMA)
+            _insert_verses(db, self.root, {"swete": source}, load_canon(self.root), None)
+            rows = db.execute("""
+                SELECT source_book, source_chapter, source_verse, text, word_provenance, content_hash
+                FROM verse_text WHERE source_id = 'swete' AND word_provenance != '[]'
+            """).fetchall()
+        data = json.loads((self.root / "data/curated/swete-supplement.json").read_text())
+        segments = {(s["source_code"], s["chapter"], s["verse"]): s for s in data["segments"]}
+        self.assertEqual(len(rows), 21)
+        for book, chapter, verse, text, provenance, digest in rows:
+            segment = segments.pop((book, chapter, verse))
+            self.assertEqual(sha256(text.encode()).hexdigest(), digest)
+            spans = json.loads(provenance)
+            span, = [p for p in spans if "supplement_id" in p]
+            self.assertEqual(text[span["start"]:span["end"]], segment["text"])
+            self.assertEqual(span["supplement_id"], data["id"])
+            for field in ("scan", "printed_page", "image_sha256", "part", "text_sha256"):
+                self.assertEqual(span[field], segment[field])
+            if span["part"] != "full":
+                pinned, = [p for p in spans if "pinned_reference" in p]
+                self.assertEqual(pinned["pinned_reference"], "33.3.4" if book == "33" else "59.1.36")
+        self.assertFalse(segments)
 
     def test_gap_without_alternative_rejects_existing_source_label(self):
         from livingbible.canon import _verify_source_gap

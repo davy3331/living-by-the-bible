@@ -8,6 +8,7 @@ import re
 import sqlite3
 
 from .canon import load_canon
+from .importers import load_swete_supplement
 from .refs import parse_reference, reference_spans
 from .retrieval import lookup
 from .topics import ORIENTATIONS
@@ -16,7 +17,7 @@ from .translation import check_translations
 
 _REQUIRED_FILES = {
     "deliberation-rules.json", "doctrine-audit.json", "doctrine.json",
-    "passage-notes.json", "topics.json", "variants.json",
+    "passage-notes.json", "topics.json", "variants.json", "swete-supplement.json",
 }
 # Detect a location left over after the shared scanner finds references in prose.
 _LOCATION_IN_PROSE = re.compile(r"[0-9]\s*:|(?<![0-9]):\s*[0-9]")
@@ -211,6 +212,9 @@ def check_data(root, database=None, *, notices=None):
     data, problems = {}, []
     for filename in sorted(files):
         try:
+            if filename == "swete-supplement.json":
+                load_swete_supplement(folder / filename)
+                continue
             data[filename] = json.loads((folder / filename).read_text(encoding="utf-8"))
         except (OSError, ValueError) as exc:
             problems.append(f"{filename}: {exc}")

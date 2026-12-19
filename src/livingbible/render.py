@@ -34,6 +34,17 @@ def _claim_line(claim, *, show_id=False):
     return "\n".join([_wrap(lines[0]), *(_wrap(line, "    ") for line in lines[1:])])
 
 
+def supplement_details(row):
+    details = []
+    for span in row.get("word_provenance", ()):
+        if "supplement_id" in span:
+            details.append(("{part} from {supplement_id}, scan {scan}, printed page "
+                            "{printed_page}, image SHA-256 {image_sha256}").format(**span))
+        elif "pinned_reference" in span:
+            details.append("{part} from pinned row {pinned_reference}".format(**span))
+    return details
+
+
 def _scripture_audit(claims):
     verses, sources = {}, {}
     for claim in claims:
@@ -41,13 +52,15 @@ def _scripture_audit(claims):
             if c["kind"] != "scripture":
                 continue
             reference = "{source_id}:{source_book} {source_chapter}:{source_verse}".format(**c)
-            verses[reference, c["content_hash"], c["url"], c["license"]] = None
+            verses[reference, c["content_hash"], c["url"], c["license"]] = supplement_details(c)
             source = c["source_id"], c["edition"], c["revision"]
             sources[source] = None
     lines = []
     if verses:
         lines.append(_wrap("Cited verses with full SHA-256 content hashes, licenses, and source file URLs:"))
-        lines += [f"    - {ref}  {digest}  {license_id}  {url}" for ref, digest, url, license_id in verses]
+        for (ref, digest, url, license_id), details in verses.items():
+            lines.append(f"    - {ref}  {digest}  {license_id}  {url}")
+            lines.extend(_wrap(detail, "      ") for detail in details)
         lines.append(_wrap("Scripture source revisions:"))
     for source_id, edition, revision in sources:
         lines.append(_wrap(f"- {source_id}: {edition}, revision {revision}", "    "))

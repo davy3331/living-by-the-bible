@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "id": "swete-supplement",
+ "edition": "The Old Testament in Greek According to the Septuagint, edited by Henry Barclay Swete (printed edition, Cambridge University Press)",
+ "purpose": "Fills the two printed pages that the pinned lxx-swete digitization skips: volume 2 page 608 (Wisdom 3:4 end to 3:17 start) and volume 3 page 593 (Theodotion Bel and the Dragon 36 end to 42). Owner decision, north star version 2.4.",
+ "license": "public-domain-source; project transcription CC-BY-SA-4.0",
+ "license_evidence": [
+  "archive.org item metadata possible-copyright-status NOT_IN_COPYRIGHT for both scans",
+  "Printed edition of 1896; the editor H. B. Swete died in 1917."
+ ],
+ "attribution": "Transcribed by the Living by the Bible project from public-domain archive.org scans (University of Toronto, Robarts Library) of Swete's printed edition.",
+ "method": "Two independent transcriptions from the page images (T1 Codex gpt-6.3-astra; T2 agy gemini-helium-medium). Compared character by character after NFC: 17 of 21 segments identical; the 4 differences (Wis 3:11 ἀνόνητοι, Wis 3:17 οὐθὲν, Bel 37 and 39 Ἁμβακοὺμ) were resolved by Claude Code against zoomed crops of the page images. Claude Code checked the complete text against the page images. Main text only; the apparatus, margin letters, and verse numbers are not transcribed. Elision U+02BC, high stop U+00B7, Unicode NFC, as in the pinned files.",
+ "verified": {
+  "date": "2026-12-19",
+  "by": "Claude Code (claude-opus-5-5)"
+ },
+ "joins": {
+  "33.3.4": "The pinned row 33.3.4 is the last line of page 607 (3:4 start, 'καὶ γὰρ ἐν ὄψει ἀνθρώπων ἐὰν κολασθῶσιν,') followed by the first line of page 609 (3:17 end, 'καὶ ἄτιμον ἐπʼ ἐσχάτων τὸ γῆρας αὐτῶν·').",
+  "59.1.36": "The pinned row 59.1.36 ends at the last line of page 592 ('ἐν τῷ ῥοίζῳ τοῦ'); page 593 continues the verse."
+ },
+ "scans": {
+  "oldtestamentingr02swetuoft": {
+   "volume": "2",
+   "item_date": "1896",
+   "printed_page": "608",
+   "leaf": "0626",
+   "contributor": "Robarts - University of Toronto",
+   "item_url": "https://archive.org/details/oldtestamentingr02swetuoft",
+   "possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "archive_md5": {
+    "oldtestamentingr02swetuoft.pdf": "74f46da70f76a6abe118f8c9573f3316",
+    "oldtestamentingr02swetuoft_jp2.zip": "3d41484478a94aa446715ebfa79f6d3a"
+   },
+   "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0626.jp2/full/max/0/default.jpg",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a"
+  },
+  "theoldtestamenti03swetuoft": {
+   "volume": "3",
+   "item_date": "1896",
+   "printed_page": "593",
+   "leaf": "0617",
+   "contributor": "Robarts - University of Toronto",
+   "item_url": "https://archive.org/details/theoldtestamenti03swetuoft",
+   "possible_copyright_status": "NOT_IN_COPYRIGHT",
+   "archive_md5": {
+    "theoldtestamenti03swetuoft.pdf": "3077f800f8768dc70d27cb656a858408",
+    "theoldtestamenti03swetuoft_jp2.zip": "8ee330c78de75b9219df49c3bc2ef602"
+   },
+   "image_url": "https://iiif.archive.org/image/iiif/3/theoldtestamenti03swetuoft%2ftheoldtestamenti03swetuoft_jp2.zip%2ftheoldtestamenti03swetuoft_jp2%2ftheoldtestamenti03swetuoft_0617.jp2/full/max/0/default.jpg",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373"
+  }
+ },
+ "segments": [
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "4",
+   "part": "end",
+   "text": "ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης·",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "e65868c2f33ccab82c9d8c85f348540249999b8f46530a30b33a779328a9c507"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "5",
+   "part": "full",
+   "text": "καὶ ὀλίγα παιδευθέντες μεγάλα εὐεργετηθήσονται, ὅτι ὁ θεὸς ἐπείρασεν αὐτοὺς καὶ εὗρεν αὐτοὺς ἀξίους ἑαυτοῦ·",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "0732289cdb9e16559d53e83273096b7eed5ff4682414adbb9307fda0bf74cbac"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "6",
+   "part": "full",
+   "text": "ὡς χρυσὸν ἐν χωνευτηρίῳ ἐδοκίμασεν αὐτούς, καὶ ὡς ὁλοκάρπωμα θυσίας προσεδέξατο αὐτούς.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "3f5bbff496516be44ed7002ae197ed8fedcd57ccb7fdde0714e0a224f0ff2a46"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "7",
+   "part": "full",
+   "text": "καὶ ἐν καιρῷ ἐπισκοπῆς αὐτῶν ἀναλάμψουσιν, καὶ ὡς σπινθῆρες ἐν καλάμῃ διαδραμοῦνται·",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "bf6c2d758baddc1fb5a9329ac8f6d6b4f3535db9f6df5af76249df00315c4592"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "8",
+   "part": "full",
+   "text": "κρινοῦσιν ἔθνη καὶ κρατήσουσιν λαῶν, καὶ βασιλεύσει αὐτῶν Κύριος εἰς τοὺς αἰῶνας.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "da6722a872b628f4e55e3cf179ceec45bd5f027562862e184ba7ccd9a880f507"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "9",
+   "part": "full",
+   "text": "οἱ πεποιθότες ἐπʼ αὐτῷ συνήσουσιν ἀλήθειαν, καὶ οἱ πιστοὶ ἐν ἀγάπῃ προσμενοῦσιν αὐτῷ, ὅτι χάρις καὶ ἔλεος τοῖς ἐκλεκτοῖς αὐτοῦ.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "4217063d82ec0a4c9ff01f916f15be8c1206190157c1ec7a73d347b46b7c8711"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "10",
+   "part": "full",
+   "text": "οἱ δὲ ἀσεβεῖς καθὰ ἐλογίσαντο ἕξουσιν ἐπιτιμίαν, οἱ ἀμελήσαντες τοῦ δικαίου καὶ τοῦ κυρίου ἀποστάντες.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "dc763091bef395cb605fb82c8ff46c2610df9cbca1914f89cc1ce8f04f447465"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "11",
+   "part": "full",
+   "text": "σοφίαν γὰρ καὶ παιδείαν ὁ ἐξουθενῶν ταλαίπωρος, καὶ κενὴ ἡ ἐλπὶς αὐτῶν καὶ οἱ κόποι ἀνόνητοι, καὶ ἄχρηστα τὰ ἔργα αὐτῶν.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "ad414448aca81522f9f636b5b782035e008ef2d93693e0ba7db7d7bdd8a91c58"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "12",
+   "part": "full",
+   "text": "αἱ γυναῖκες αὐτῶν ἄφρονες, καὶ πονηρὰ τὰ τέκνα αὐτῶν, ἐπικατάρατος ἡ γένεσις αὐτῶν.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "e6ab73621f757a031db9cf42c93f4d97575b6dc661b97214f253d4313464f0e5"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "13",
+   "part": "full",
+   "text": "ὅτι μακαρία στεῖρα ἡ ἀμίαντος, ἥτις οὐκ ἔγνω κοίτην ἐν παραπτώματι, ἕξει καρπὸν ἐν ἐπισκοπῇ ψυχῶν·",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "52316012e6276935fa7e01aac2971d0a5e191c3eebd4cb8f407b5868ebebec6e"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "14",
+   "part": "full",
+   "text": "καὶ εὐνοῦχος ὁ μὴ ἐργασάμενος ἐν χειρὶ ἀνόμημα, μηδὲ ἐνθυμηθεὶς κατὰ τοῦ κυρίου πονηρά, δοθήσεται γὰρ αὐτῷ τῆς πίστεως χάρις ἐκλεκτὴ καὶ κλῆρος ἐν ναῷ Κυρίου θυμηρέστερος.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "eee512ad7e267f2c345dc03fac4a3d2c56058f0a4663b7fef08c82c4a2039565"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "15",
+   "part": "full",
+   "text": "ἀγαθῶν γὰρ πόνων ὁ καρπὸς εὐκλεής, καὶ ἀδιάπτωτος ἡ ῥίζα τῆς φρονήσεως.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "ec1fbbf8533583038d1877547d89c0af030540fcce2c998c82055e16b0d9eea0"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "16",
+   "part": "full",
+   "text": "τέκνα δὲ μοιχῶν ἀτέλεστα ἔσται, καὶ ἐκ παρανόμου κοίτης σπέρμα ἀφανισθήσεται.",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "a084f53f71dbef7b11e00f160f4b137e3e119e68352ea8e65f820cc582459802"
+  },
+  {
+   "source_code": "33",
+   "chapter": "3",
+   "verse": "17",
+   "part": "start",
+   "text": "ἐάν τε γὰρ μακρόβιοι γένωνται, εἰς οὐθὲν λογισθήσονται,",
+   "scan": "oldtestamentingr02swetuoft",
+   "printed_page": "608",
+   "leaf": "0626",
+   "image_sha256": "5f24ae4729212058b24175dce6c663346941efad76b5b721a4e9860a1f25c75a",
+   "text_sha256": "79ba5e3f44916e1b28c3f4fec88a2a01e7bf3c5fb1344ef2d0f149f05122e9b8"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "36",
+   "part": "end",
+   "text": "πνεύματος αὐτοῦ.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "e7de9d27824b8b84f22ee35374f23d698b596df34b761e437a02aecc93948836"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "37",
+   "part": "full",
+   "text": "καὶ ἐβόησεν Ἁμβακοὺμ λέγων Δανιὴλ Δανιήλ, λάβε τὸ ἄριστον ὃ ἀπέστειλέν σοι ὁ θεός.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "ad056271cca1d7512433c8c8f33f46a4cde810bff4d02fca9ca5122b74bddb40"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "38",
+   "part": "full",
+   "text": "καὶ εἶπεν Δανιήλ Ἐμνήσθης γάρ μου, ὁ θεός, καὶ οὐκ ἐγκατέλειπες τοὺς ἀγαπῶντάς σε.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "89c2860961be2b73a134b7549a53d2bc6c13959307ed6291458dff4cbb1fa292"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "39",
+   "part": "full",
+   "text": "καὶ ἀναστὰς Δανιὴλ ἔφαγεν· ὁ δὲ ἄγγελος τοῦ θεοῦ ἀπεκατέστησεν τὸν Ἁμβακοὺμ παραχρῆμα εἰς τὸν τόπον αὐτοῦ.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "dc2cc046ca7c930bb770d7894020f6defd5edd1687aecdef2823e13313e7515a"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "40",
+   "part": "full",
+   "text": "ὁ δὲ βασιλεὺς ἦλθεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ πενθῆσαι τὸν Δανιήλ, καὶ ἦλθεν ἐπὶ τὸν λάκκον καὶ ἐνέβλεψεν, καὶ ἰδοὺ Δανιὴλ καθήμενος.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "cc01dbd3030d0cb8aeb00004a35d21c38306bf8d3912edeb2001a395335ff1ae"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "41",
+   "part": "full",
+   "text": "καὶ ἀναβοήσας φωνῇ μεγάλῃ εἶπεν Μέγας εἶ, Κύριε ὁ θεὸς τοῦ Δανιήλ, καὶ οὐκ ἔστιν πλὴν σοῦ ἄλλος.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "11bc0ae5bf6875f574a80dd6f6d2b8995530a92e8b165795d23fe0216a2583bb"
+  },
+  {
+   "source_code": "59",
+   "chapter": "1",
+   "verse": "42",
+   "part": "full",
+   "text": "καὶ ἀνέσπασεν αὐτόν, τοὺς δὲ αἰτίους τῆς ἀπωλείας αὐτοῦ ἐνέβαλεν εἰς τὸν λάκκον, καὶ κατεβρώθησαν παραχρῆμα ἐνώπιον αὐτοῦ.",
+   "scan": "theoldtestamenti03swetuoft",
+   "printed_page": "593",
+   "leaf": "0617",
+   "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
+   "text_sha256": "6626f1a2c161dcb453ac66939091410c46307f482b03ecbc2085058a921ceb06"
+  }
+ ]
+}

@@ -75,6 +75,7 @@ Each example also has a `-full.txt` file from `ask --full`.
 - Hebrew/Aramaic Old Testament: TAHOT (STEPBible.org, Tyndale House Cambridge), CC BY 4.0.
 - Greek New Testament: SBLGNT v1.2, CC BY 4.0.
 - Greek Old Testament including the deuterocanonical books: Swete's Septuagint (lxx-swete), CC BY-SA 4.0.
+- [Swete supplement](data/curated/swete-supplement.json) (Wisdom 3:4–17 and Theodotion Bel 36–42). License wording is “public-domain-source; project transcription CC-BY-SA-4.0”. Transcribed by the Living by the Bible project from public-domain archive.org scans (University of Toronto, Robarts Library) of Swete's printed edition.
 - Catholic documents are referenced by paragraph number and link; their text is not copied.
 
 Code is MIT. Project documentation and curated data are CC BY 4.0. The project translation is CC BY-SA 4.0. Details: [`NOTICE.md`](NOTICE.md), [`docs/sources.md`](docs/sources.md), [`docs/coverage-matrix.json`](docs/coverage-matrix.json).
