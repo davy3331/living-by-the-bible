@@ -6358,6 +6358,10 @@
       {
         "english": "exile",
         "condition": "When the participle identifies a person living away from his native place (2Sa 15:19)."
+      },
+      {
+        "english": "take into exile",
+        "condition": "When the causative form with a personal suffix describes carrying people away to another land (2Ki 15:29). When the causative form takes a people, a city, or its inhabitants as its object and describes removing them to another land (2Ki 16:9, 17:6, 17:11, 17:26, 17:27, 17:28, 17:33)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6369,7 +6373,15 @@
       "Gen 9:21",
       "Jdg 18:30",
       "1Sa 2:27",
-      "2Sa 15:19"
+      "2Sa 15:19",
+      "2Ki 15:29",
+      "2Ki 16:9",
+      "2Ki 17:6",
+      "2Ki 17:11",
+      "2Ki 17:26",
+      "2Ki 17:27",
+      "2Ki 17:28",
+      "2Ki 17:33"
     ]
   },
   {
@@ -7807,7 +7819,7 @@
       },
       {
         "english": "listen",
-        "condition": "When the participle describes someone attending to an ongoing conversation (Gen 18:10). When the verb with אֶל and a person describes heeding a request (1Ki 12:15, 12:16)."
+        "condition": "When the participle describes someone attending to an ongoing conversation (Gen 18:10). When the verb with אֶל and a person describes heeding a request (1Ki 12:15, 12:16). When the negated verb without an object describes not heeding a warning (2Ki 14:11)."
       }
     ],
     "reason": "Distinguish auditory attention from obedience.",
@@ -7821,7 +7833,8 @@
       "Deu 4:36",
       "Jos 6:10",
       "Jdg 18:25",
-      "1Sa 15:4"
+      "1Sa 15:4",
+      "2Ki 14:11"
     ]
   },
   {
@@ -22196,7 +22209,7 @@
       },
       {
         "english": "Upper",
-        "condition": "When the adjective distinguishes Upper Beth Horon from Lower Beth Horon (Jos 16:5)."
+        "condition": "When the adjective distinguishes Upper Beth Horon from Lower Beth Horon (Jos 16:5). When the adjective names the Upper Gate of the house of the LORD (2Ki 15:35)."
       }
     ],
     "reason": "The adjective is used as a title in the phrase sons of the Most High.",
@@ -24307,10 +24320,6 @@
         "condition": "When someone leaves his path to join another person (Rut 4:1)."
       },
       {
-        "english": "remove",
-        "condition": "When the causative form describes taking away a physical covering (Gen 8:13)."
-      },
-      {
         "english": "move",
         "condition": "When the causative form describes transferring a hand from one person's head to another's (Gen 48:17)."
       },
@@ -24341,6 +24350,10 @@
       {
         "english": "were removed",
         "condition": "When the verb describes high places that remain standing and are not taken away (1Ki 15:14)."
+      },
+      {
+        "english": "remove",
+        "condition": "When the causative form describes taking away a physical covering (Gen 8:13). When the causative form describes taking a person, people, or object away from a place or from the face of the LORD (2Ki 16:17, 17:18, 17:23)."
       }
     ],
     "reason": "The purpose clause describes turning away from Sheol.",
@@ -100548,6 +100561,10 @@
       {
         "english": "make to stay",
         "condition": "When the causative form describes leaving men at a place temporarily during a military pursuit (1Sa 30:21)."
+      },
+      {
+        "english": "make live",
+        "condition": "When the causative form takes people as its object and describes settling them in a place (2Ki 17:6, 17:24, 17:26)."
       }
     ],
     "reason": "",
@@ -100568,7 +100585,10 @@
       "Exo 16:35",
       "Num 21:15",
       "1Sa 2:8",
-      "1Sa 30:21"
+      "1Sa 30:21",
+      "2Ki 17:6",
+      "2Ki 17:24",
+      "2Ki 17:26"
     ]
   },
   {
@@ -104253,6 +104273,10 @@
       {
         "english": "shed",
         "condition": "When the object is the blood of war and the preceding verb identifies the killing of people in peacetime (1Ki 2:5)."
+      },
+      {
+        "english": "name",
+        "condition": "When the verb takes שם with a possessive suffix and a following name, and God gives the name Israel to Jacob (2Ki 17:34)."
       }
     ],
     "reason": "",
@@ -104275,7 +104299,8 @@
       "Jdg 7:22",
       "Jdg 8:31",
       "2Sa 12:31",
-      "1Ki 2:5"
+      "1Ki 2:5",
+      "2Ki 17:34"
     ]
   },
   {
@@ -104762,10 +104787,6 @@
     "default_english": "word",
     "alternatives": [
       {
-        "english": "matter",
-        "condition": "When the word refers to an affair or the outcome of events, not to speech (Rut 3:18, 4:7)."
-      },
-      {
         "english": "anything",
         "condition": "When a negative excludes every action (Gen 19:8, 19:22)."
       },
@@ -104860,6 +104881,10 @@
       {
         "english": "thing",
         "condition": "When כדבר הזה refers to an action of the kind just described (Gen 18:25). When הַדָּבָר הַזֶּה refers to a demand or matter (1Ki 20:9)."
+      },
+      {
+        "english": "matter",
+        "condition": "When the word refers to an affair or the outcome of events, not to speech (Rut 3:18, 4:7, 2Ki 15:31, 15:36, 16:19)."
       }
     ],
     "reason": "",
@@ -106104,6 +106129,14 @@
       {
         "english": "twice",
         "condition": "When לֹא אַחַת וְלֹא שְׁתָּיִם states the number of times (2Ki 6:10)."
+      },
+      {
+        "english": "52",
+        "condition": "When the numeral combines with חמשים to express the length of a reign of 52 years (2Ki 15:2)."
+      },
+      {
+        "english": "52nd",
+        "condition": "When the numeral combines with חמשים to identify the 52nd year of a reign (2Ki 15:27)."
       }
     ],
     "reason": "",
@@ -114681,7 +114714,7 @@
       },
       {
         "english": "make strong",
-        "condition": "When the intensive form describes God strengthening Pharaoh's resolve (Exo 4:21). When the intensive form describes the LORD making Pharaoh's heart firm in its refusal (Exo 9:12, 10:20, 10:27). When the intensive form describes making someone's heart strong (Exo 11:10). When the intensive form describes making a person's heart determined (Exo 14:4, 14:8, 14:17)."
+        "condition": "When the intensive form describes God strengthening Pharaoh's resolve (Exo 4:21). When the intensive form describes the LORD making Pharaoh's heart firm in its refusal (Exo 9:12, 10:20, 10:27). When the intensive form describes making someone's heart strong (Exo 11:10). When the intensive form describes making a person's heart determined (Exo 14:4, 14:8, 14:17). When the causative infinitive takes the kingdom as its object (2Ki 15:19)."
       },
       {
         "english": "urge",
@@ -114781,7 +114814,8 @@
       "2Ki 12:7",
       "2Ki 12:8",
       "2Ki 12:12",
-      "2Ki 12:14"
+      "2Ki 12:14",
+      "2Ki 15:19"
     ]
   },
   {
@@ -118213,6 +118247,10 @@
       {
         "english": "make a breach",
         "condition": "When the verb takes the related noun פֶּרֶץ as its object in an exclamation about a child's birth (Gen 38:29). When the verb takes the related noun פֶּרֶץ as its object to describe a sudden strike by the LORD (2Sa 6:8)."
+      },
+      {
+        "english": "make a breach in",
+        "condition": "When the verb with בְּ describes breaking open the wall of a city (2Ki 14:13)."
       }
     ],
     "reason": "",
@@ -118224,7 +118262,8 @@
       "1Sa 3:1",
       "1Sa 25:10",
       "1Sa 28:23",
-      "2Sa 5:20"
+      "2Sa 5:20",
+      "2Ki 14:13"
     ],
     "status": "draft"
   },
@@ -119228,7 +119267,7 @@
       },
       {
         "english": "conspire",
-        "condition": "When the verb with על describes people acting together against someone in authority (1Sa 22:8, 22:13)."
+        "condition": "When the verb with על describes people acting together against someone in authority (1Sa 22:8, 22:13). When the verb has the related noun קֶשֶׁר as its antecedent and takes no עַל (2Ki 15:15)."
       }
     ],
     "reason": "",
@@ -119236,7 +119275,8 @@
       "Gen 30:41",
       "Gen 30:42",
       "1Sa 22:8",
-      "1Sa 22:13"
+      "1Sa 22:13",
+      "2Ki 15:15"
     ]
   },
   {
@@ -120569,12 +120609,12 @@
         "condition": "When the numeral combines with שֵׁשׁ to identify the 26th year of a reign (1Ki 16:8)."
       },
       {
-        "english": "27th",
-        "condition": "When the numeral combines with שֶׁבַע to identify the 27th year of a reign (1Ki 16:10, 16:15)."
-      },
-      {
         "english": "27,000",
         "condition": "When the numeral combines with שִׁבְעָה and אֶלֶף to express 27,000 men (1Ki 20:30)."
+      },
+      {
+        "english": "27th",
+        "condition": "When the numeral combines with שֶׁבַע to identify the 27th year of a reign (1Ki 16:10, 16:15, 2Ki 15:1)."
       }
     ],
     "reason": "",
@@ -120704,6 +120744,10 @@
       {
         "english": "35",
         "condition": "When the numeral combines with חָמֵשׁ to express an age of 35 years (1Ki 22:42)."
+      },
+      {
+        "english": "39th",
+        "condition": "When the numeral combines with תשע to identify the 39th year of a reign (2Ki 15:13, 15:17)."
       }
     ],
     "reason": "",
@@ -121145,12 +121189,12 @@
         "condition": "When the numeral specifies a measurement in cubits (1Ki 6:6)."
       },
       {
-        "english": "27th",
-        "condition": "When the numeral combines with עֶשְׂרִים to identify the 27th year of a reign (1Ki 16:10, 16:15)."
-      },
-      {
         "english": "27,000",
         "condition": "When the numeral שִׁבְעָה combines with עֶשְׂרִים and אֶלֶף to express 27,000 men (1Ki 20:30)."
+      },
+      {
+        "english": "27th",
+        "condition": "When the numeral combines with עֶשְׂרִים to identify the 27th year of a reign (1Ki 16:10, 16:15, 2Ki 15:1)."
       }
     ],
     "reason": "",
@@ -121993,16 +122037,16 @@
         "condition": "When the causative verb takes מלך as its direct object and describes establishing a king over a people (1Sa 12:1)."
       },
       {
-        "english": "begin to reign",
-        "condition": "When the infinitive with ב identifies the time of a king's accession (1Sa 13:1)."
-      },
-      {
         "english": "had begun to reign",
         "condition": "When the finite verb states the start of a reign in a clause that gives background information (2Ki 9:29)."
       },
       {
         "english": "became king",
         "condition": "When the finite verb states the start of a reign in a main narrative clause (2Ki 12:1, 12:21, 13:1, 13:9, 13:10, 13:24)."
+      },
+      {
+        "english": "begin to reign",
+        "condition": "When the infinitive with ב identifies the time of a king's accession (1Sa 13:1, 2Ki 15:33, 16:2)."
       }
     ],
     "reason": "",
@@ -126859,7 +126903,7 @@
       },
       {
         "english": "on account of",
-        "condition": "When the preposition identifies the matter for which the priests bear sin (Lev 22:9)."
+        "condition": "When the preposition identifies the matter for which the priests bear sin (Lev 22:9). When the preposition after the passive of מוּת identifies the persons on whose account someone is put to death (2Ki 14:6)."
       },
       {
         "english": "part of",
@@ -126927,7 +126971,7 @@
       },
       {
         "english": "from",
-        "condition": "When מֵעַל indicates the surface or place from which something is moved or taken (Gen 48:17, Num 16:46). When מֵעַל identifies the people from whom a plague is removed (2Sa 24:21, 24:25)."
+        "condition": "When מֵעַל indicates the surface or place from which something is moved or taken (Gen 48:17, Num 16:46). When מֵעַל identifies the people from whom a plague is removed (2Sa 24:21, 24:25). When the preposition follows the causative of יָצָא and identifies the people from whom money is brought out (2Ki 15:20)."
       },
       {
         "english": "on behalf of",
@@ -126996,7 +127040,9 @@
       "2Sa 15:20",
       "1Ki 2:18",
       "1Ki 2:19",
-      "1Ki 6:3"
+      "1Ki 6:3",
+      "2Ki 14:6",
+      "2Ki 15:20"
     ]
   },
   {
@@ -131318,6 +131364,14 @@
       {
         "english": "450",
         "condition": "When the numeral combines with אַרְבַּע מֵאוֹת to express 450 prophets (1Ki 18:19, 18:22)."
+      },
+      {
+        "english": "52",
+        "condition": "When the numeral combines with שתים to express the length of a reign of 52 years (2Ki 15:2)."
+      },
+      {
+        "english": "52nd",
+        "condition": "When the numeral combines with שתים to identify the 52nd year of a reign (2Ki 15:27)."
       }
     ],
     "reason": "",
@@ -136112,6 +136166,10 @@
       {
         "english": "900",
         "condition": "When the numeral combines with מאות to express 900 chariots (Jdg 4:3, 4:13)."
+      },
+      {
+        "english": "39th",
+        "condition": "When the numeral combines with שלשים to identify the 39th year of a reign (2Ki 15:13, 15:17)."
       }
     ],
     "reason": "",
@@ -136170,7 +136228,7 @@
     "alternatives": [
       {
         "english": "cut off",
-        "condition": "When the object is a body part that the command requires someone to remove (Deu 25:12)."
+        "condition": "When the object is a body part that the command requires someone to remove (Deu 25:12). When the intensive form describes cutting parts away from an object, such as the rims of the stands (2Ki 16:17)."
       }
     ],
     "reason": "",
@@ -141651,6 +141709,10 @@
       {
         "english": "be bitter",
         "condition": "When the subject is the soul of people grieving over their captured children (1Sa 30:6)."
+      },
+      {
+        "english": "bitter",
+        "condition": "When the participle describes an affliction as bitter (2Ki 14:26)."
       }
     ],
     "reason": "",
@@ -141659,7 +141721,8 @@
       "Num 20:24",
       "Deu 21:18",
       "Deu 21:20",
-      "1Sa 30:6"
+      "1Sa 30:6",
+      "2Ki 14:26"
     ]
   },
   {
@@ -156345,6 +156408,90 @@
     "reason": "",
     "source_examples": [
       "2Ki 12:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חׇפְשִׁית",
+    "transliteration": "chofshit",
+    "strong_numbers": [
+      "H2669"
+    ],
+    "default_english": "separateness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 15:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּעֲרֻבָה",
+    "transliteration": "ta'arubah",
+    "strong_numbers": [
+      "H8594"
+    ],
+    "default_english": "pledge",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 14:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָבָל",
+    "transliteration": "qabal",
+    "strong_numbers": [
+      "H6905"
+    ],
+    "default_english": "before",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 15:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוּסָךְ",
+    "transliteration": "musak",
+    "strong_numbers": [
+      "H4329"
+    ],
+    "default_english": "covered structure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 16:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָפָא",
+    "transliteration": "chafa",
+    "strong_numbers": [
+      "H2644"
+    ],
+    "default_english": "do secretly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 17:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָבַל",
+    "transliteration": "havel",
+    "strong_numbers": [
+      "H1891"
+    ],
+    "default_english": "become vain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 17:15"
     ]
   }
 ]
