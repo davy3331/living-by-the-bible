@@ -376,6 +376,10 @@
       {
         "english": "assigned portion",
         "condition": "When the noun specifies an official's individual share of the provisions (1Ki 4:28)."
+      },
+      {
+        "english": "manner",
+        "condition": "When the question asks about the appearance and manner of a man (2Ki 1:7)."
       }
     ],
     "reason": "Distinguish a judgment from a rule or standard.",
@@ -388,7 +392,8 @@
       "Deu 21:17",
       "Jos 6:15",
       "Jdg 13:12",
-      "1Ki 4:28"
+      "1Ki 4:28",
+      "2Ki 1:7"
     ]
   },
   {
@@ -100656,6 +100661,10 @@
       {
         "english": "entrust",
         "condition": "When the causative form with עַל־יַד describes placing goods in the care of persons (1Ki 14:27)."
+      },
+      {
+        "english": "deposit",
+        "condition": "When the verb describes placing goods in a house for safekeeping (2Ki 5:24)."
       }
     ],
     "reason": "",
@@ -100679,7 +100688,8 @@
       "1Sa 20:25",
       "1Sa 20:27",
       "2Sa 3:8",
-      "1Ki 14:27"
+      "1Ki 14:27",
+      "2Ki 5:24"
     ]
   },
   {
@@ -102273,7 +102283,7 @@
       },
       {
         "english": "servant",
-        "condition": "When the construct identifies an adult household servant by the name of the person he served (2Sa 9:9)."
+        "condition": "When the construct identifies an adult household servant by the name of the person he served (2Sa 9:9). When the noun with a possessive suffix identifies an adult household servant of the person who speaks or acts (2Ki 4:24)."
       }
     ],
     "reason": "",
@@ -102292,12 +102302,19 @@
       "H5291"
     ],
     "default_english": "young woman",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "girl",
+        "condition": "When the noun describes a young female captive in service (2Ki 5:2, 5:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 2:5",
       "Rut 2:8",
-      "Rut 4:12"
+      "Rut 4:12",
+      "2Ki 5:2",
+      "2Ki 5:4"
     ]
   },
   {
@@ -102931,12 +102948,12 @@
         "condition": "When מלפנים identifies the inner room in contrast to the outer room (1Ki 6:29)."
       },
       {
-        "english": "from before",
-        "condition": "When מִלִּפְנֵי describes leaving the presence of a human ruler (Gen 47:10). When מִלִּפְנֵי describes rising from before the altar of the LORD (1Ki 8:54)."
-      },
-      {
         "english": "before him",
         "condition": "When לִפְנֵי with a suffix refers to predecessors who lived earlier in time (1Ki 15:3, 16:25, 16:30, 16:33)."
+      },
+      {
+        "english": "from before",
+        "condition": "When מִלִּפְנֵי describes leaving the presence of a human ruler (Gen 47:10). When מִלִּפְנֵי describes rising from before the altar of the LORD (1Ki 8:54). When מִלְּפָנָיו describes leaving a person of authority such as a prophet (2Ki 5:27)."
       }
     ],
     "reason": "",
@@ -110386,6 +110403,10 @@
       {
         "english": "lay waste",
         "condition": "When the causative participle describes a person who devastates a land (Jdg 16:24)."
+      },
+      {
+        "english": "be destroyed",
+        "condition": "When the Niphal verb with the infinitive absolute describes the kings being destroyed (2Ki 3:23)."
       }
     ],
     "reason": "",
@@ -111145,6 +111166,10 @@
       {
         "english": "quarry",
         "condition": "When the causative form describes removing stones for construction (1Ki 5:17)."
+      },
+      {
+        "english": "set aside",
+        "condition": "When the causative form with the full vessels as its object describes putting them apart (2Ki 4:4)."
       }
     ],
     "reason": "",
@@ -111157,7 +111182,8 @@
       "Num 10:33",
       "Jdg 16:3",
       "Jdg 16:14",
-      "1Ki 5:17"
+      "1Ki 5:17",
+      "2Ki 4:4"
     ]
   },
   {
@@ -113174,6 +113200,10 @@
       {
         "english": "rule over",
         "condition": "When the verb with ב describes exercising authority over a people (1Sa 9:17, 10:1)."
+      },
+      {
+        "english": "hold back",
+        "condition": "When the verb with ל and an infinitive describes preventing a person from an action (2Ki 4:24)."
       }
     ],
     "reason": "",
@@ -113184,7 +113214,8 @@
       "Deu 11:17",
       "Deu 32:36",
       "1Sa 9:17",
-      "1Sa 10:1"
+      "1Sa 10:1",
+      "2Ki 4:24"
     ]
   },
   {
@@ -115028,6 +115059,10 @@
       {
         "english": "restrain",
         "condition": "When a person is prevented from committing an action (Gen 20:6)."
+      },
+      {
+        "english": "spare",
+        "condition": "When a person is spared by not taking from him (2Ki 5:20)."
       }
     ],
     "reason": "",
@@ -121802,12 +121837,12 @@
         "condition": "When the causative form describes a woman experiencing difficulty in childbirth (Gen 35:16, 35:17)."
       },
       {
-        "english": "make hard",
-        "condition": "When the causative form has a person's heart as its object (Exo 7:3)."
-      },
-      {
         "english": "stubbornly refuse",
         "condition": "When the causative form with an infinitive describes Pharaoh's refusal to release the people (Exo 13:15)."
+      },
+      {
+        "english": "make hard",
+        "condition": "When the causative form has a person's heart as its object (Exo 7:3). When the causative form with an infinitive describes making a task hard, as in \"you have made [it] hard to ask\" (2Ki 2:10)."
       }
     ],
     "reason": "",
@@ -129167,6 +129202,10 @@
       {
         "english": "gather the least",
         "condition": "When the definite causative participle identifies the person who collected the smallest quantity of quail (Num 11:32)."
+      },
+      {
+        "english": "make few",
+        "condition": "When the causative form with אַל expresses a prohibition against gathering only a small number of vessels (2Ki 4:3)."
       }
     ],
     "reason": "",
@@ -129177,7 +129216,8 @@
       "Exo 30:15",
       "Lev 25:16",
       "Lev 26:22",
-      "Num 11:32"
+      "Num 11:32",
+      "2Ki 4:3"
     ]
   },
   {
@@ -131680,10 +131720,16 @@
       "H0579"
     ],
     "default_english": "cause to happen",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "seek",
+        "condition": "When the reflexive participle with ל describes seeking an occasion against a person (2Ki 5:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 21:13"
+      "Exo 21:13",
+      "2Ki 5:7"
     ]
   },
   {
@@ -135853,12 +135899,12 @@
         "condition": "When כדי introduces a comparison with the abundance of locusts (Jdg 6:5)."
       },
       {
-        "english": "as often as",
-        "condition": "When מדי precedes an infinitive describing a repeated event (1Sa 1:7)."
-      },
-      {
         "english": "year after year",
         "condition": "When מדי שנה בשנה describes a journey repeated every year (1Sa 7:16)."
+      },
+      {
+        "english": "as often as",
+        "condition": "When מדי precedes an infinitive describing a repeated event (1Sa 1:7; 2Ki 4:8)."
       }
     ],
     "reason": "",
@@ -141052,10 +141098,16 @@
       "H4013"
     ],
     "default_english": "fortress",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fortified",
+        "condition": "When the noun in construct with עִיר describes a fortified city (2Ki 3:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 13:19"
+      "Num 13:19",
+      "2Ki 3:19"
     ]
   },
   {
@@ -142498,6 +142550,10 @@
       {
         "english": "coming out",
         "condition": "When the noun with a following genitive describes the source of goods (1Ki 10:28)."
+      },
+      {
+        "english": "source",
+        "condition": "When the noun names the place where water comes out (2Ki 2:21)."
       }
     ],
     "reason": "",
@@ -142505,7 +142561,8 @@
       "Num 30:12",
       "Num 33:2",
       "2Sa 3:25",
-      "1Ki 10:28"
+      "1Ki 10:28",
+      "2Ki 2:21"
     ]
   },
   {
@@ -150661,13 +150718,19 @@
       "H5059"
     ],
     "default_english": "play",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "musician",
+        "condition": "When the intensive participle names the person who plays an instrument (2Ki 3:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Sa 16:16",
       "1Sa 16:17",
       "1Sa 16:18",
-      "1Sa 16:23"
+      "1Sa 16:23",
+      "2Ki 3:15"
     ]
   },
   {
@@ -154060,10 +154123,16 @@
       "H1356"
     ],
     "default_english": "beam",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ditch",
+        "condition": "When the noun describes a trench dug in a valley (2Ki 3:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ki 6:9"
+      "1Ki 6:9",
+      "2Ki 3:16"
     ]
   },
   {
@@ -155528,6 +155597,244 @@
     "reason": "",
     "source_examples": [
       "1Ki 22:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵזוֹר",
+    "transliteration": "ezor",
+    "strong_numbers": [
+      "H0232"
+    ],
+    "default_english": "belt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 1:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סְעָרָה",
+    "transliteration": "se'arah",
+    "strong_numbers": [
+      "H5591"
+    ],
+    "default_english": "whirlwind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 2:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּלַם",
+    "transliteration": "galam",
+    "strong_numbers": [
+      "H1563"
+    ],
+    "default_english": "roll up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 2:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְלֹחִית",
+    "transliteration": "tselochit",
+    "strong_numbers": [
+      "H6746"
+    ],
+    "default_english": "dish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 2:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלַס",
+    "transliteration": "qalas",
+    "strong_numbers": [
+      "H7046"
+    ],
+    "default_english": "mock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 2:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹקֵד",
+    "transliteration": "noqed",
+    "strong_numbers": [
+      "H5349"
+    ],
+    "default_english": "sheep breeder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 3:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִבְחוֹר",
+    "transliteration": "mivchor",
+    "strong_numbers": [
+      "H4004"
+    ],
+    "default_english": "choice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 3:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַלָּע",
+    "transliteration": "qalla'",
+    "strong_numbers": [
+      "H7051"
+    ],
+    "default_english": "slinger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 3:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָסוּךְ",
+    "transliteration": "asukh",
+    "strong_numbers": [
+      "H0610"
+    ],
+    "default_english": "jar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְשִׁי",
+    "transliteration": "neshi",
+    "strong_numbers": [
+      "H5386"
+    ],
+    "default_english": "debt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלָה",
+    "transliteration": "shalah",
+    "strong_numbers": [
+      "H7952"
+    ],
+    "default_english": "deceive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָרַר",
+    "transliteration": "zarar",
+    "strong_numbers": [
+      "H2237"
+    ],
+    "default_english": "sneeze",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁפַת",
+    "transliteration": "shapat",
+    "strong_numbers": [
+      "H8239"
+    ],
+    "default_english": "put on",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:38"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אוֹרָה",
+    "transliteration": "orah",
+    "strong_numbers": [
+      "H0219"
+    ],
+    "default_english": "herb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:39"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּקֻּעֹת",
+    "transliteration": "paqqu'ah",
+    "strong_numbers": [
+      "H6498"
+    ],
+    "default_english": "gourd",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:39"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּלַח",
+    "transliteration": "palakh",
+    "strong_numbers": [
+      "H6398"
+    ],
+    "default_english": "slice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:39"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִקָּלֹן",
+    "transliteration": "tsiqlon",
+    "strong_numbers": [
+      "H6861"
+    ],
+    "default_english": "sack",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 4:42"
     ]
   }
 ]
