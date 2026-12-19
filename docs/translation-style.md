@@ -10,7 +10,7 @@ Use the [term glossary](../data/curated/translation/glossary.json) consistently.
 
 | Original | Project form |
 | --- | --- |
-| YHWH with TAHOT Strong H3068 | the LORD |
+| YHWH with TAHOT Strong H3068 | the LORD; O LORD in direct address (vocative), for example "O LORD, God of Israel" |
 | YHWH with Elohim pointing and no Adonai (TAHOT Strong H3069) | GOD |
 | Adonai and YHWH with Elohim pointing (TAHOT Strong H0136 and H3069, in either order) | the Lord GOD |
 | Adonai referring to God | the Lord |
