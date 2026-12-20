@@ -6948,10 +6948,6 @@
         "condition": "When a predator takes an animal from a flock (1Sa 17:34)."
       },
       {
-        "english": "lift up",
-        "condition": "When the object is the name of the LORD in a prohibition against invoking it for falsehood (Deu 5:11). When the object is קוֹל and the expression describes crying aloud (1Sa 11:4, 2Sa 13:36)."
-      },
-      {
         "english": "take away",
         "condition": "When the object is a person's life (2Sa 14:14)."
       },
@@ -6974,6 +6970,10 @@
       {
         "english": "be carried off",
         "condition": "When the passive form describes property taken away to another country (2Ki 20:17)."
+      },
+      {
+        "english": "lift up",
+        "condition": "When the object is the name of the LORD in a prohibition against invoking it for falsehood (Deu 5:11). When the object is קוֹל and the expression describes crying aloud (1Sa 11:4, 2Sa 13:36). When the object is the head of a person and the expression describes release and honor (2Ki 25:27)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -7539,16 +7539,16 @@
         "condition": "When the verb with a pronominal complement introduced by ל identifies the name a people uses for a mountain (Deu 3:9)."
       },
       {
-        "english": "read",
-        "condition": "When the verb with ב describes reading from a written book without a stated audience (Deu 17:19)."
-      },
-      {
         "english": "read aloud",
         "condition": "When a written book or law is the stated or understood object of a public reading (Exo 24:7, Deu 31:11)."
       },
       {
         "english": "invite",
         "condition": "When the verb describes calling people to a meal, including the passive participle identifying those invited (1Sa 9:13, 9:22, 9:24)."
+      },
+      {
+        "english": "read",
+        "condition": "When the verb with ב describes reading from a written book without a stated audience (Deu 17:19). When the verb describes reading a written book, with or without ב and with or without a stated audience (2Ki 22:8, 22:16)."
       }
     ],
     "reason": "Keep the direction and purpose of speech clear.",
@@ -7861,10 +7861,6 @@
         "condition": "When the purpose of keeping a way is to prevent access (Gen 3:24)."
       },
       {
-        "english": "keeper",
-        "condition": "When a participle identifies a person responsible for another person's welfare (Gen 4:9)."
-      },
-      {
         "english": "take care",
         "condition": "When the verb with an infinitive describes careful adherence to an instruction about what to speak (Num 23:12). When the verb is followed by an infinitive specifying a duty to perform (Num 28:2)."
       },
@@ -7891,6 +7887,10 @@
       {
         "english": "guard himself",
         "condition": "When the Niphal describes a man protecting himself against a weapon (2Sa 20:10)."
+      },
+      {
+        "english": "keeper",
+        "condition": "When a participle identifies a person responsible for another person's welfare (Gen 4:9). When a participle names an official in charge of a place or of objects (2Ki 22:4, 22:14, 23:4)."
       }
     ],
     "reason": "Distinguish observing a command from being on guard.",
@@ -21803,12 +21803,12 @@
         "condition": "When the passive participle describes a work that inspires fear (Exo 34:10)."
       },
       {
-        "english": "be afraid",
-        "condition": "When the verb is intensified by מאד without an expressed object of fear (1Sa 17:11, 17:24)."
-      },
-      {
         "english": "make afraid",
         "condition": "When the intensive form describes people frightening someone (2Sa 14:15)."
+      },
+      {
+        "english": "be afraid",
+        "condition": "When the verb is intensified by מאד without an expressed object of fear (1Sa 17:11, 17:24). When the verb takes מִפְּנֵי for the object of fear (2Ki 25:26)."
       }
     ],
     "reason": "God is the object of the command to fear.",
@@ -100254,10 +100254,6 @@
         "condition": "When the causative imperative directs a person to take a fire pan to the assembly (Num 16:46)."
       },
       {
-        "english": "lead",
-        "condition": "When the causative form describes God guiding his people through the wilderness (Deu 8:2, 8:15)."
-      },
-      {
         "english": "take",
         "condition": "When the verb describes the road someone takes in a relative clause (Jdg 4:9)."
       },
@@ -100284,6 +100280,10 @@
       {
         "english": "walk",
         "condition": "When the reflexive form describes a person's continuing conduct with God (Gen 5:22, 24, 6:9). When the reflexive form directs someone to travel through an area on foot (Gen 13:17). When the reflexive form describes a continuing manner of life before God (Gen 17:1). When the simple form describes a manner of life before God or in his ways and statutes (1Ki 8:23, 8:25, 8:36, 8:58, 8:61)."
+      },
+      {
+        "english": "lead",
+        "condition": "When the causative form describes God guiding his people through the wilderness (Deu 8:2, 8:15). When the causative form describes a person leading people or captives (2Ki 24:15, 25:20)."
       }
     ],
     "reason": "",
@@ -107485,10 +107485,6 @@
         "condition": "When the verb with ב expresses responsibility for the loss of other people's lives (1Sa 22:22)."
       },
       {
-        "english": "change",
-        "condition": "When the intensive infinitive takes the face of a matter as its object (2Sa 14:20)."
-      },
-      {
         "english": "turn aside",
         "condition": "When a person moves aside to stand in a designated place (2Sa 18:30)."
       },
@@ -107499,6 +107495,10 @@
       {
         "english": "surround",
         "condition": "When people gather around a house on all sides (Gen 19:4). When an army is around a person or a city (2Ki 6:15, 8:21)."
+      },
+      {
+        "english": "change",
+        "condition": "When the intensive infinitive takes the face of a matter as its object (2Sa 14:20). When the causative form describes a king changing a person's name (2Ki 23:34, 24:17)."
       }
     ],
     "reason": "",
@@ -109466,6 +109466,10 @@
       {
         "english": "many",
         "condition": "When the adjective describes a large number of days (Gen 21:34). When the adjective describes plural nouns generally (2Ki 9:22)."
+      },
+      {
+        "english": "chief",
+        "condition": "When רַב forms the title רַב־טַבָּחִים, 'chief of the bodyguards' (2Ki 25:8, 25:10, 25:11, 25:12, 25:15, 25:18, 25:20)."
       }
     ],
     "reason": "",
@@ -109489,7 +109493,14 @@
       "Deu 28:38",
       "Jos 10:11",
       "1Ki 10:2",
-      "1Ki 12:28"
+      "1Ki 12:28",
+      "2Ki 25:8",
+      "2Ki 25:10",
+      "2Ki 25:11",
+      "2Ki 25:12",
+      "2Ki 25:15",
+      "2Ki 25:18",
+      "2Ki 25:20"
     ],
     "status": "draft"
   },
@@ -112525,6 +112536,10 @@
       {
         "english": "stalk",
         "condition": "When פשתי העץ identifies the woody stems of flax (Jos 2:6)."
+      },
+      {
+        "english": "assess",
+        "condition": "When the causative form describes imposing a tax on the land by assessing each person's share (2Ki 23:35)."
       }
     ],
     "reason": "",
@@ -112533,7 +112548,8 @@
       "Lev 27:8",
       "Lev 27:12",
       "Lev 27:14",
-      "Jos 2:6"
+      "Jos 2:6",
+      "2Ki 23:35"
     ]
   },
   {
@@ -120683,6 +120699,10 @@
       {
         "english": "27th",
         "condition": "When the numeral combines with שֶׁבַע to identify the 27th year of a reign (1Ki 16:10, 16:15, 2Ki 15:1)."
+      },
+      {
+        "english": "21",
+        "condition": "When the numeral combines with אחת to express 21 years of age (2Ki 24:18)."
       }
     ],
     "reason": "",
@@ -122533,11 +122553,19 @@
       "H5631"
     ],
     "default_english": "official",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "court official",
+        "condition": "When the noun names a royal court official and the English must differ from שַׂר 'official' (2Ki 24:12, 24:15, 25:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 37:36",
-      "Gen 39:1"
+      "Gen 39:1",
+      "2Ki 24:12",
+      "2Ki 24:15",
+      "2Ki 25:19"
     ]
   },
   {
@@ -125513,6 +125541,10 @@
       {
         "english": "show yourself blameless",
         "condition": "When the reflexive form describes God's response to a blameless person (2Sa 22:26)."
+      },
+      {
+        "english": "complete",
+        "condition": "When the verb takes the silver as its object and describes bringing the amount to its full total (2Ki 22:4)."
       }
     ],
     "reason": "",
@@ -125524,7 +125556,8 @@
       "Num 17:13",
       "Deu 2:16",
       "Jos 4:10",
-      "2Sa 22:26"
+      "2Sa 22:26",
+      "2Ki 22:4"
     ]
   },
   {
@@ -125848,6 +125881,10 @@
       {
         "english": "bowstring",
         "condition": "When the plural identifies the fresh strings used to bind Samson (Jdg 16:7, 16:8, 16:9)."
+      },
+      {
+        "english": "rest",
+        "condition": "When the noun introduces the remainder of a group or of the matters of a king (2Ki 24:5, 25:11)."
       }
     ],
     "reason": "",
@@ -125855,7 +125892,9 @@
       "Gen 49:3",
       "Jdg 16:7",
       "Jdg 16:8",
-      "Jdg 16:9"
+      "Jdg 16:9",
+      "2Ki 24:5",
+      "2Ki 25:11"
     ]
   },
   {
@@ -126878,10 +126917,6 @@
         "condition": "When the preposition identifies the land to which a statute applies (Gen 47:26)."
       },
       {
-        "english": "to",
-        "condition": "When the preposition identifies the destination of a hand being moved or introduces the heart as the recipient of reassuring speech (Gen 48:17, Gen 50:21)."
-      },
-      {
         "english": "toward",
         "condition": "When the preposition indicates the direction in which the side of a territory extends (Gen 49:13)."
       },
@@ -126892,10 +126927,6 @@
       {
         "english": "opposite",
         "condition": "When עַל־פְּנֵי describes the location of a field relative to another place (Gen 49:30, Gen 50:13)."
-      },
-      {
-        "english": "at",
-        "condition": "When the preposition identifies what someone is to inspect or a position at the edge of a river (Exo 1:16, 2:3). When the preposition locates a camp at a named place (Exo 14:9)."
       },
       {
         "english": "along",
@@ -127042,10 +127073,6 @@
         "condition": "When the suffix refers to a person whose heart is described as good (1Sa 25:36)."
       },
       {
-        "english": "in",
-        "condition": "When the preposition introduces the class of legal disputes to which a rule applies (Exo 22:9). When the preposition introduces a legal case in which a person testifies (Exo 23:2). When עַל־לֵב with a verb of speaking describes silent speech in one's heart (1Sa 1:13). When the preposition identifies the book in which something is written (2Sa 1:18)."
-      },
-      {
         "english": "by his side",
         "condition": "When על ידו describes people passing beside a person (2Sa 15:18)."
       },
@@ -127068,6 +127095,18 @@
       {
         "english": "on",
         "condition": "When the preposition indicates physical contact with a body part, a position on a bed, or a position on a road or path (Gen 46:29, Gen 47:31, Gen 48:2, Gen 48:14, Gen 48:17, Gen 48:18, Gen 49:17, Gen 50:1). When מֵת עַל describes a death that falls on someone (Gen 48:7). When the preposition identifies people on whom garments or valuables are placed (Exo 3:22). When the preposition indicates physical contact with the body of an animal, such as a yoke on a cow (Num 19:2). When the preposition indicates contact with a body part, a bed, a road or path, a death falling on someone, garments or valuables placed on people, or contact with an animal's body. When the preposition indicates a position on the surface of the ground or a field (2Ki 9:37)."
+      },
+      {
+        "english": "at",
+        "condition": "When the preposition identifies what someone is to inspect or a position at the edge of a river (Exo 1:16, 2:3). When the preposition locates a camp at a named place (Exo 14:9). When עַל־פִּי means \"at the mouth of\" and describes action by the command of someone (2Ki 24:3)."
+      },
+      {
+        "english": "to",
+        "condition": "When the preposition identifies the destination of a hand being moved or introduces the heart as the recipient of reassuring speech (Gen 48:17, Gen 50:21). When the preposition follows a verb of going out, defecting, or bringing someone to a king or person (2Ki 24:12, 25:11, 25:20)."
+      },
+      {
+        "english": "in",
+        "condition": "When the preposition introduces the class of legal disputes to which a rule applies (Exo 22:9). When the preposition introduces a legal case in which a person testifies (Exo 23:2). When עַל־לֵב with a verb of speaking describes silent speech in one's heart (1Sa 1:13). When the preposition identifies the book in which something is written (2Sa 1:18, 2Ki 23:21, 23:24, 23:28)."
       }
     ],
     "reason": "",
@@ -133170,7 +133209,7 @@
     "alternatives": [
       {
         "english": "continual",
-        "condition": "When the word qualifies a burnt offering or incense offered regularly throughout the generations (Exo 29:42, 30:8)."
+        "condition": "When the word qualifies a burnt offering or incense offered regularly throughout the generations (Exo 29:42, 30:8). When the word qualifies an allowance (אֲרֻחָה) given continually (2Ki 25:30)."
       }
     ],
     "reason": "",
@@ -136211,12 +136250,17 @@
       {
         "english": "wage war",
         "condition": "When the verb with על describes military action against a people (Num 31:7)."
+      },
+      {
+        "english": "muster",
+        "condition": "When the causative participle describes the officer who enlisted the people of the land (2Ki 25:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 38:8",
-      "Num 31:7"
+      "Num 31:7",
+      "2Ki 25:19"
     ]
   },
   {
@@ -144784,10 +144828,16 @@
       "H7401"
     ],
     "default_english": "grow weak",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tender",
+        "condition": "When the adjective רַךְ describes a heart that is soft (2Ki 22:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 20:3"
+      "Deu 20:3",
+      "2Ki 22:19"
     ]
   },
   {
@@ -156520,7 +156570,12 @@
       "H4274"
     ],
     "default_english": "hewing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hewn",
+        "condition": "When the word is in the construct state after אבנים and describes stones cut from rock (2Ki 22:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "2Ki 12:12"
@@ -156904,6 +156959,191 @@
     "reason": "",
     "source_examples": [
       "2Ki 21:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֹּמֶר",
+    "transliteration": "komer",
+    "strong_numbers": [
+      "H3649"
+    ],
+    "default_english": "pagan priest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 23:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַזָּלוֹת",
+    "transliteration": "mazzalah",
+    "strong_numbers": [
+      "H4208"
+    ],
+    "default_english": "constellation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 23:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִיּוּן",
+    "transliteration": "tsiyyun",
+    "strong_numbers": [
+      "H6725"
+    ],
+    "default_english": "monument",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 23:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשְׁחִית",
+    "transliteration": "mashchit",
+    "strong_numbers": [
+      "H4889"
+    ],
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 23:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֹנֶשׁ",
+    "transliteration": "'onesh",
+    "strong_numbers": [
+      "H6066"
+    ],
+    "default_english": "fine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 23:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַסְגֵּר",
+    "transliteration": "masger",
+    "strong_numbers": [
+      "H4525"
+    ],
+    "default_english": "smith",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 24:14",
+      "2Ki 24:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גּוֹלָה",
+    "transliteration": "golah",
+    "strong_numbers": [
+      "H1473"
+    ],
+    "default_english": "exile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 24:14",
+      "2Ki 24:15",
+      "2Ki 24:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּלוּת",
+    "transliteration": "galut",
+    "strong_numbers": [
+      "H1546"
+    ],
+    "default_english": "exile",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּיֵק",
+    "transliteration": "dayeq",
+    "strong_numbers": [
+      "H1785"
+    ],
+    "default_english": "siege wall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּרַם",
+    "transliteration": "kopher-em",
+    "strong_numbers": [
+      "H3755"
+    ],
+    "default_english": "vinedresser",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגַב",
+    "transliteration": "yogev",
+    "strong_numbers": [
+      "H3009"
+    ],
+    "default_english": "plowman",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲרֻחָה",
+    "transliteration": "aruchah",
+    "strong_numbers": [
+      "H0737"
+    ],
+    "default_english": "allowance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁנָא",
+    "transliteration": "shanah",
+    "strong_numbers": [
+      "H8132"
+    ],
+    "default_english": "change",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "2Ki 25:29"
     ]
   }
 ]
