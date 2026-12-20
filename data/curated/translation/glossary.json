@@ -196,6 +196,10 @@
       {
         "english": "army",
         "condition": "When the singular noun identifies the organized military force whose members went out to fight, took plunder or served under commanders (Num 31:32, 31:36, 31:48, 31:53)."
+      },
+      {
+        "english": "hard service",
+        "condition": "When the noun describes the demanding service of human life in parallel with the labor of a hired worker (Job 7:1)."
       }
     ],
     "reason": "Keep the title LORD of hosts distinct from ordinary references to armies. The plural title uses a form of the headword tsava.",
@@ -213,7 +217,8 @@
       "Num 31:6",
       "Num 31:14",
       "Num 31:27",
-      "Num 31:28"
+      "Num 31:28",
+      "Job 7:1"
     ]
   },
   {
@@ -449,10 +454,6 @@
         "condition": "When the word identifies an individual."
       },
       {
-        "english": "soul",
-        "condition": "When the context distinguishes the soul from bodily life."
-      },
-      {
         "english": "living creature",
         "condition": "When the text refers to an animal."
       },
@@ -531,6 +532,10 @@
       {
         "english": "themselves",
         "condition": "When the singular noun with a third-person plural possessive suffix identifies the people who impose an obligation on themselves (Est 9:31)."
+      },
+      {
+        "english": "soul",
+        "condition": "When the context distinguishes the soul from bodily life. When the possessive noun is the object of האריך in the image of lengthening one's soul to express patience (Job 6:11)."
       }
     ],
     "reason": "Preserve the sense required by the context.",
@@ -879,6 +884,14 @@
       {
         "english": "steal in",
         "condition": "When the reflexive form describes people entering a place secretly because of humiliation (2Sa 19:3)."
+      },
+      {
+        "english": "be brought secretly",
+        "condition": "When the passive form describes a word reaching someone secretly (Job 4:12)."
+      },
+      {
+        "english": "steal away",
+        "condition": "When a storm carries away chaff in a comparison with the fate of wicked people (Job 21:18)."
       }
     ],
     "reason": "Keep the direct verb for theft.",
@@ -886,7 +899,9 @@
       "Exo 20:15",
       "Gen 31:39",
       "Gen 31:27",
-      "2Sa 19:3"
+      "2Sa 19:3",
+      "Job 4:12",
+      "Job 21:18"
     ]
   },
   {
@@ -1274,6 +1289,10 @@
       {
         "english": "weak",
         "condition": "When the plural adjective describes the declining power of a royal house in contrast to another ruler's increasing strength (2Sa 3:1)."
+      },
+      {
+        "english": "poor [people]",
+        "condition": "When the plural adjective is used as a noun for people who lack wealth (Job 20:10, 20:19)."
       }
     ],
     "reason": "Distinguish lack of resources from lack of power when stated.",
@@ -1450,6 +1469,10 @@
       {
         "english": "avenger",
         "condition": "When the participle identifies the relative responsible for avenging a death, either alone or in the expression גאל הדם (Num 35:12, 35:19, 35:21, 35:24, 35:25, 35:27)."
+      },
+      {
+        "english": "reclaim",
+        "condition": "When darkness is personified as taking a day back into its possession (Job 3:5)."
       }
     ],
     "reason": "Keep the legal role explicit where payment is in view.",
@@ -1466,7 +1489,8 @@
       "Num 35:21",
       "Num 35:24",
       "Num 35:25",
-      "Num 35:27"
+      "Num 35:27",
+      "Job 3:5"
     ]
   },
   {
@@ -6024,6 +6048,10 @@
       {
         "english": "guardians",
         "condition": "When the masculine plural participle identifies persons who raise the children of a royal house (2Ki 10:1, 10:5)."
+      },
+      {
+        "english": "trust in",
+        "condition": "When the causative form with ב describes relying on something worthless (Job 15:31)."
       }
     ],
     "reason": "Keep the contrast with disclosing a confidence.",
@@ -6039,7 +6067,8 @@
       "Jdg 11:20",
       "2Sa 7:16",
       "2Ki 10:1",
-      "2Ki 10:5"
+      "2Ki 10:5",
+      "Job 15:31"
     ]
   },
   {
@@ -6319,6 +6348,10 @@
       {
         "english": "kneel",
         "condition": "When the simple form with על ברכיו describes lowering oneself onto one's knees (2Ch 6:13)."
+      },
+      {
+        "english": "curse",
+        "condition": "When blessing God is an indirect expression for the offense feared by Job, predicted by the adversary or urged by Job's wife (Job 1:5, 1:11, 2:5, 2:9)."
       }
     ],
     "reason": "Keep the action named in the Sabbath and lending laws.",
@@ -6326,7 +6359,11 @@
       "Exo 20:11",
       "Deu 15:10",
       "Gen 24:11",
-      "2Ch 6:13"
+      "2Ch 6:13",
+      "Job 1:5",
+      "Job 1:11",
+      "Job 2:5",
+      "Job 2:9"
     ]
   },
   {
@@ -6363,10 +6400,6 @@
         "condition": "When the contrast is social standing."
       },
       {
-        "english": "greater",
-        "condition": "When the adjective contrasts the greater of two lights with the smaller one (Gen 1:16)."
-      },
-      {
         "english": "elder",
         "condition": "When the adjective compares the ages of brothers (Gen 10:21)."
       },
@@ -6397,6 +6430,10 @@
       {
         "english": "wealthy",
         "condition": "When the description of a man's greatness is explained by the size of his flocks (1Sa 25:2)."
+      },
+      {
+        "english": "greater",
+        "condition": "When the adjective contrasts the greater of two lights with the smaller one (Gen 1:16). When גָּדוֹל with מִן compares one person with a group (Job 1:3)."
       }
     ],
     "reason": "Keep greatness as the default. Leviticus 19:15 uses this form for social standing, but its TAHOT tag gives a different headword. Joshua 1:4 attests the matching TAHOT headword.",
@@ -6470,6 +6507,10 @@
       {
         "english": "public",
         "condition": "When the passive participle describes a written decree disclosed to all the peoples (Est 3:14)."
+      },
+      {
+        "english": "depart",
+        "condition": "When the simple verb describes produce disappearing from a household (Job 20:28)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6491,7 +6532,8 @@
       "2Ki 17:28",
       "2Ki 17:33",
       "1Ch 9:1",
-      "Est 3:14"
+      "Est 3:14",
+      "Job 20:28"
     ]
   },
   {
@@ -6660,6 +6702,18 @@
       {
         "english": "decide",
         "condition": "When the verb describes resolving a dispute between parties or rendering judgment on that dispute (Gen 31:37, 31:42)."
+      },
+      {
+        "english": "prove",
+        "condition": "When the finite verb asks what a rebuke establishes (Job 6:25)."
+      },
+      {
+        "english": "argue",
+        "condition": "When the verb describes presenting a case, defending a position or speaking on another person's behalf (Job 13:3, 15:3, 16:21)."
+      },
+      {
+        "english": "defend",
+        "condition": "When the object is the speaker's conduct in a dispute before God (Job 13:15)."
       }
     ],
     "reason": "Keep this instruction distinct from taking revenge.",
@@ -6669,7 +6723,12 @@
       "Gen 24:14",
       "Gen 24:44",
       "Gen 31:37",
-      "Gen 31:42"
+      "Gen 31:42",
+      "Job 6:25",
+      "Job 13:3",
+      "Job 13:15",
+      "Job 15:3",
+      "Job 16:21"
     ]
   },
   {
@@ -6712,6 +6771,10 @@
       {
         "english": "give as an inheritance",
         "condition": "When the causative form with ל identifies sons who are to receive the land as an inheritance (Ezr 9:12)."
+      },
+      {
+        "english": "make inherit",
+        "condition": "When the causative form describes making someone inherit the consequences of earlier offenses (Job 13:26)."
       }
     ],
     "reason": "Preserve the connection between the land and the inheritance.",
@@ -6723,7 +6786,8 @@
       "Jdg 11:24",
       "Jdg 18:7",
       "1Sa 2:7",
-      "Ezr 9:12"
+      "Ezr 9:12",
+      "Job 13:26"
     ]
   },
   {
@@ -7160,6 +7224,10 @@
       {
         "english": "gain",
         "condition": "When the object is favor or kindness received from someone (Est 2:9, 2:15, 2:17). When the object is favor in someone's eyes (Est 5:2)."
+      },
+      {
+        "english": "bear with",
+        "condition": "When the speaker asks his listeners to tolerate him while he speaks (Job 21:3)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -7191,7 +7259,8 @@
       "Est 2:9",
       "Est 2:15",
       "Est 2:17",
-      "Est 5:2"
+      "Est 5:2",
+      "Job 21:3"
     ]
   },
   {
@@ -7420,6 +7489,22 @@
       {
         "english": "bestow",
         "condition": "When the passive verb describes granting honor and greatness to someone (Est 6:3)."
+      },
+      {
+        "english": "Maker",
+        "condition": "When the participle with a personal suffix identifies God as the one who made a human being (Job 4:17)."
+      },
+      {
+        "english": "achieve",
+        "condition": "When the object is תושיה and the subject is the hands of people attempting to carry out their plans (Job 5:12)."
+      },
+      {
+        "english": "give",
+        "condition": "When life is the first of two objects and the second is faithful kindness shown to a person (Job 10:12)."
+      },
+      {
+        "english": "set",
+        "condition": "When the object is the limits God establishes for human life (Job 14:5)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -7457,7 +7542,11 @@
       "Neh 8:12",
       "Neh 9:31",
       "Neh 9:33",
-      "Est 6:3"
+      "Est 6:3",
+      "Job 4:17",
+      "Job 5:12",
+      "Job 10:12",
+      "Job 14:5"
     ]
   },
   {
@@ -7504,6 +7593,10 @@
       {
         "english": "annul",
         "condition": "When the causative form describes a husband making a vow or obligation ineffective (Num 30:8, 30:12, 30:13, 30:15)."
+      },
+      {
+        "english": "undermine",
+        "condition": "When the object is fear of God and the parallel clause describes reducing meditation before God (Job 15:4)."
       }
     ],
     "reason": "Avoid treating failed plans as deliberate wrongdoing.",
@@ -7512,7 +7605,9 @@
       "Num 30:8",
       "Num 30:12",
       "Num 30:13",
-      "Num 30:15"
+      "Num 30:15",
+      "Job 16:12",
+      "Job 15:4"
     ]
   },
   {
@@ -7535,13 +7630,18 @@
       {
         "english": "declare righteous",
         "condition": "When the causative form describes a judicial declaration concerning an accused person (Exo 23:7)."
+      },
+      {
+        "english": "be vindicated",
+        "condition": "When the simple form describes a favorable outcome anticipated by someone who has prepared a legal case (Job 13:18)."
       }
     ],
     "reason": "Distinguish the just decision from personal righteousness.",
     "source_examples": [
       "Psa 82:3",
       "Gen 44:16",
-      "Exo 23:7"
+      "Exo 23:7",
+      "Job 13:18"
     ]
   },
   {
@@ -7713,6 +7813,10 @@
       {
         "english": "impose",
         "condition": "When the intensive form with על establishes an obligation to observe specified days (Est 9:21, 9:27). When the intensive form with על makes an observance binding on people or describes people binding themselves and their descendants to an obligation (Est 9:31)."
+      },
+      {
+        "english": "endure",
+        "condition": "When the verb parallels עמד and describes whether a house remains standing under pressure (Job 8:15)."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
@@ -7742,7 +7846,8 @@
       "2Sa 23:1",
       "Est 9:21",
       "Est 9:27",
-      "Est 9:31"
+      "Est 9:31",
+      "Job 8:15"
     ]
   },
   {
@@ -7844,6 +7949,10 @@
       {
         "english": "chief",
         "condition": "When the noun identifies the priest of highest rank (Ezr 7:5)."
+      },
+      {
+        "english": "highest",
+        "condition": "When the construct noun identifies the uppermost stars (Job 22:12)."
       }
     ],
     "reason": "Distinguish the amount owed from the additional payment.",
@@ -7861,7 +7970,8 @@
       "Jdg 9:44",
       "2Sa 23:13",
       "1Ch 16:7",
-      "Ezr 7:5"
+      "Ezr 7:5",
+      "Job 22:12"
     ]
   },
   {
@@ -7927,6 +8037,10 @@
       {
         "english": "cause displeasure",
         "condition": "When the verb with ל and the related noun רָעָה describes the response to unwelcome news (Neh 2:10)."
+      },
+      {
+        "english": "suffer harm",
+        "condition": "When the simple verb describes the fate of a survivor in a tent exposed to destruction (Job 20:26)."
       }
     ],
     "reason": "Keep the moral and emotional senses distinct.",
@@ -7941,7 +8055,8 @@
       "1Sa 12:25",
       "2Sa 19:7",
       "Neh 2:3",
-      "Neh 2:10"
+      "Neh 2:10",
+      "Job 20:26"
     ]
   },
   {
@@ -8024,6 +8139,14 @@
       {
         "english": "revoke",
         "condition": "When the causative infinitive describes canceling a written royal order (Est 8:5, 8:8)."
+      },
+      {
+        "english": "make answer",
+        "condition": "When the causative form describes thoughts prompting a speaker to respond (Job 20:2)."
+      },
+      {
+        "english": "turn him back",
+        "condition": "When the causative form with a personal suffix describes an attempt to change God's settled purpose (Job 23:13)."
       }
     ],
     "reason": "Distinguish returning from repaying an obligation.",
@@ -8049,7 +8172,9 @@
       "1Sa 29:4",
       "2Ch 27:5",
       "Est 8:5",
-      "Est 8:8"
+      "Est 8:8",
+      "Job 20:2",
+      "Job 23:13"
     ]
   },
   {
@@ -8172,6 +8297,14 @@
       {
         "english": "keeper",
         "condition": "When a participle identifies a person responsible for another person's welfare (Gen 4:9). When a participle names an official in charge of a place or of objects (2Ki 22:4, 22:14, 23:4)."
+      },
+      {
+        "english": "preserve",
+        "condition": "When the imperative with נפש requires someone to keep another person alive (Job 2:6)."
+      },
+      {
+        "english": "watch for",
+        "condition": "When the object is an expected time that someone eagerly awaits (Job 24:15)."
       }
     ],
     "reason": "Distinguish observing a command from being on guard.",
@@ -8187,7 +8320,9 @@
       "Jdg 1:24",
       "1Sa 1:12",
       "1Sa 26:16",
-      "2Sa 20:10"
+      "2Sa 20:10",
+      "Job 2:6",
+      "Job 24:15"
     ]
   },
   {
@@ -21565,10 +21700,17 @@
       "H0734"
     ],
     "default_english": "path",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "caravans",
+        "condition": "When the plural identifies groups of travelers seeking water, including those from Tema (Job 6:18, 6:19)."
+      }
+    ],
     "reason": "This is the path that goes upward toward life.",
     "source_examples": [
-      "Pro 15:24"
+      "Pro 15:24",
+      "Job 6:18",
+      "Job 6:19"
     ]
   },
   {
@@ -21677,6 +21819,22 @@
       {
         "english": "help understand",
         "condition": "When the causative participle takes the people as its direct object and describes explaining the law to them (Neh 8:7, 8:9)."
+      },
+      {
+        "english": "make understand",
+        "condition": "When the causative imperative with ל asks someone to explain an error to the speaker (Job 6:24)."
+      },
+      {
+        "english": "discern",
+        "condition": "When the subject is the palate and the verb describes recognizing something harmful (Job 6:30)."
+      },
+      {
+        "english": "perceive",
+        "condition": "When the verb with ל describes recognizing the presence of someone passing by (Job 9:11)."
+      },
+      {
+        "english": "consider",
+        "condition": "When the reflexive form describes the speaker reflecting on his circumstances before God (Job 23:15)."
       }
     ],
     "reason": "Lack of understanding is paired with lack of knowledge.",
@@ -21692,7 +21850,11 @@
       "2Ch 35:3",
       "Ezr 8:15",
       "Neh 8:7",
-      "Neh 8:9"
+      "Neh 8:9",
+      "Job 6:24",
+      "Job 6:30",
+      "Job 9:11",
+      "Job 23:15"
     ]
   },
   {
@@ -21781,12 +21943,22 @@
       {
         "english": "strange",
         "condition": "When the participle qualifies incense outside the prescribed kind (Exo 30:9)."
+      },
+      {
+        "english": "repulsive",
+        "condition": "When the verb describes the effect of a person's breath on his wife (Job 19:17)."
+      },
+      {
+        "english": "become strangers",
+        "condition": "When the plural verb describes formerly familiar people becoming estranged from the speaker (Job 19:13)."
       }
     ],
     "reason": "This is the outsider for whom the guarantee is made.",
     "source_examples": [
       "Pro 11:15",
-      "Exo 30:9"
+      "Exo 30:9",
+      "Job 19:13",
+      "Job 19:17"
     ]
   },
   {
@@ -22238,12 +22410,17 @@
       {
         "english": "honor oneself",
         "condition": "When the Niphal describes the honor a king is said sarcastically to have gained through his conduct (2Sa 6:20)."
+      },
+      {
+        "english": "be heavier",
+        "condition": "When מן introduces a comparison between the weight of suffering and the weight of sand (Job 6:3)."
       }
     ],
     "reason": "The intensive imperative commands honor for father and mother.",
     "source_examples": [
       "Exo 20:12",
-      "2Sa 6:20"
+      "2Sa 6:20",
+      "Job 6:3"
     ]
   },
   {
@@ -22619,6 +22796,10 @@
       {
         "english": "sing in response",
         "condition": "When the verb introduces the words of a responsive song sung by women (1Sa 18:7)."
+      },
+      {
+        "english": "go unanswered",
+        "condition": "When the negated passive form asks whether a multitude of words should receive no answer (Job 11:2)."
       }
     ],
     "reason": "The context concerns a false witness against a neighbor.",
@@ -22628,7 +22809,8 @@
       "Rut 2:11",
       "Exo 32:18",
       "Jdg 18:14",
-      "1Sa 18:7"
+      "1Sa 18:7",
+      "Job 11:2"
     ]
   },
   {
@@ -22974,6 +23156,14 @@
       {
         "english": "raise up",
         "condition": "When the intensive infinitive describes rebuilding the ruined house of God (Ezr 9:9)."
+      },
+      {
+        "english": "exalted",
+        "condition": "When the plural participle identifies those of high standing whom God judges (Job 21:22)."
+      },
+      {
+        "english": "be high",
+        "condition": "When the finite verb describes the elevation of stars (Job 22:12)."
       }
     ],
     "reason": "A city's being lifted up is contrasted with being torn down.",
@@ -22995,7 +23185,9 @@
       "2Ch 35:7",
       "2Ch 35:8",
       "2Ch 35:9",
-      "Ezr 9:9"
+      "Ezr 9:9",
+      "Job 21:22",
+      "Job 22:12"
     ]
   },
   {
@@ -23083,12 +23275,17 @@
       {
         "english": "false",
         "condition": "When the noun qualifies a report as untrue (Exo 23:1)."
+      },
+      {
+        "english": "emptiness",
+        "condition": "When the noun describes months without purpose or benefit (Job 7:3)."
       }
     ],
     "reason": "The term qualifies lifting up the divine name and can also denote emptiness.",
     "source_examples": [
       "Exo 20:7",
-      "Exo 23:1"
+      "Exo 23:1",
+      "Job 7:3"
     ]
   },
   {
@@ -23240,6 +23437,10 @@
       {
         "english": "set up",
         "condition": "When the causative form describes establishing the tent of meeting at a designated place (Jos 18:1)."
+      },
+      {
+        "english": "let dwell",
+        "condition": "When the negated causative form prohibits tolerating injustice in a household (Job 11:14)."
       }
     ],
     "reason": "The LORD gives his presence among the camps as the reason for keeping them clean.",
@@ -23249,7 +23450,8 @@
       "Exo 40:35",
       "Num 14:30",
       "Deu 12:5",
-      "Jos 18:1"
+      "Jos 18:1",
+      "Job 11:14"
     ]
   },
   {
@@ -24739,16 +24941,20 @@
         "condition": "When the causative form describes the cloud staying above the tabernacle for many days (Num 9:19)."
       },
       {
-        "english": "prolong",
-        "condition": "When the causative form with a following infinitive describes the cloud extending its stay above the tabernacle (Num 9:22)."
-      },
-      {
         "english": "live on",
         "condition": "When the causative form with ימים and אחרי describes surviving another person (Jos 24:31)."
       },
       {
         "english": "make long",
         "condition": "When the causative form takes the days of a person's life as its direct object (1Ki 3:14)."
+      },
+      {
+        "english": "be patient",
+        "condition": "When the causative form with נפש describes enduring a wait in parallel with יחל (Job 6:11)."
+      },
+      {
+        "english": "prolong",
+        "condition": "When the causative form with a following infinitive describes the cloud extending its stay above the tabernacle (Num 9:22), or when the causative form takes נפש as its object in parallel with יחל and preserves the image of extending one's endurance (Job 6:11)."
       }
     ],
     "reason": "The subject is days. The expression pictures living a long time.",
@@ -24757,7 +24963,8 @@
       "Num 9:19",
       "Num 9:22",
       "Jos 24:31",
-      "1Ki 3:14"
+      "1Ki 3:14",
+      "Job 6:11"
     ]
   },
   {
@@ -24913,6 +25120,10 @@
       {
         "english": "cast",
         "condition": "When the causative form takes lots as its object and describes selection by lot (1Ch 24:31). When the causative form takes lots as its object (1Ch 25:8, 26:13, 26:14)."
+      },
+      {
+        "english": "fall below",
+        "condition": "When the participle with מן compares the speaker's understanding with that of other people (Job 12:3)."
       }
     ],
     "reason": "The proverb pictures a people falling when guidance is absent.",
@@ -24930,7 +25141,8 @@
       "1Ch 24:31",
       "1Ch 25:8",
       "1Ch 26:13",
-      "1Ch 26:14"
+      "1Ch 26:14",
+      "Job 12:3"
     ]
   },
   {
@@ -25281,10 +25493,21 @@
       "H7646"
     ],
     "default_english": "be satisfied",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "have my fill",
+        "condition": "When the first-person verb describes experiencing excessive restlessness through the night (Job 7:4)."
+      },
+      {
+        "english": "fill",
+        "condition": "When the causative form describes making someone experience an excessive amount of bitterness (Job 9:18)."
+      }
+    ],
     "reason": "Eating precedes being satisfied.",
     "source_examples": [
-      "Deu 14:29"
+      "Deu 14:29",
+      "Job 7:4",
+      "Job 9:18"
     ]
   },
   {
@@ -25315,6 +25538,10 @@
       {
         "english": "appoint",
         "condition": "When God provides offspring to replace someone who has died (Gen 4:25). When God places a man in the office of prince (1Ki 11:34)."
+      },
+      {
+        "english": "turn away",
+        "condition": "When the imperative with מן asks God to direct his attention away from someone (Job 10:20)."
       }
     ],
     "reason": "The husband imposes the payment on the unnamed payer.",
@@ -25324,7 +25551,8 @@
       "Rut 4:16",
       "Gen 4:25",
       "Exo 7:23",
-      "Exo 10:1"
+      "Exo 10:1",
+      "Job 10:20"
     ]
   },
   {
@@ -100917,6 +101145,10 @@
       {
         "english": "lead",
         "condition": "When the causative form describes God guiding his people through the wilderness (Deu 8:2, 8:15). When the causative form describes a person leading people or captives (2Ki 24:15, 25:20)."
+      },
+      {
+        "english": "lead away",
+        "condition": "When the causative participle describes leading advisers or priests away barefoot as captives (Job 12:17, 12:19)."
       }
     ],
     "reason": "",
@@ -100946,7 +101178,9 @@
       "1Sa 23:13",
       "1Sa 25:15",
       "1Sa 25:27",
-      "2Sa 3:24"
+      "2Sa 3:24",
+      "Job 12:17",
+      "Job 12:19"
     ]
   },
   {
@@ -101554,6 +101788,14 @@
       {
         "english": "call",
         "condition": "When the verb takes קהלה as its object and describes convening an assembly against people (Neh 5:7)."
+      },
+      {
+        "english": "attribute",
+        "condition": "When the object is wrongdoing assigned to someone identified by ל (Job 1:22)."
+      },
+      {
+        "english": "bring",
+        "condition": "When the verb with מן describes producing something clean from an unclean source (Job 14:4)."
       }
     ],
     "reason": "",
@@ -101596,7 +101838,9 @@
       "2Ch 17:19",
       "2Ch 31:14",
       "2Ch 32:11",
-      "Neh 5:7"
+      "Neh 5:7",
+      "Job 1:22",
+      "Job 14:4"
     ]
   },
   {
@@ -102428,6 +102672,10 @@
       {
         "english": "strike",
         "condition": "When the imperative with ב directs someone to deliver a fatal blow (Jdg 8:21)."
+      },
+      {
+        "english": "plead",
+        "condition": "When the verb with ב describes an appeal to God (Job 21:15)."
       }
     ],
     "reason": "",
@@ -102435,7 +102683,8 @@
       "Rut 1:16",
       "Rut 2:22",
       "Gen 28:11",
-      "Jdg 8:21"
+      "Jdg 8:21",
+      "Job 21:15"
     ]
   },
   {
@@ -102470,6 +102719,14 @@
       {
         "english": "give up",
         "condition": "When the cohortative describes relinquishing a claim to interest (Neh 5:10)."
+      },
+      {
+        "english": "let loose",
+        "condition": "When the cohortative takes a complaint as its object and describes speaking without restraint (Job 10:1)."
+      },
+      {
+        "english": "let go",
+        "condition": "When the verb describes releasing something retained in the mouth (Job 20:13)."
       }
     ],
     "reason": "",
@@ -102483,7 +102740,9 @@
       "2Ch 10:13",
       "Neh 3:8",
       "Neh 4:2",
-      "Neh 5:10"
+      "Neh 5:10",
+      "Job 10:1",
+      "Job 20:13"
     ]
   },
   {
@@ -102744,6 +103003,10 @@
       {
         "english": "give up",
         "condition": "When the verb takes a plant's product as its direct object in Jotham's account of the trees choosing a king (Jdg 9:9, 9:11, 9:13)."
+      },
+      {
+        "english": "rest",
+        "condition": "When cessation of distress or labor follows God's withdrawal of scrutiny (Job 14:6)."
       }
     ],
     "reason": "",
@@ -102754,7 +103017,8 @@
       "Num 9:13",
       "Jdg 9:9",
       "Jdg 9:11",
-      "Jdg 9:13"
+      "Jdg 9:13",
+      "Job 14:6"
     ]
   },
   {
@@ -102850,11 +103114,17 @@
       "H7105"
     ],
     "default_english": "harvest",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shoots",
+        "condition": "When the noun identifies new growth produced by a tree (Job 14:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 1:22",
-      "Rut 2:23"
+      "Rut 2:23",
+      "Job 14:9"
     ]
   },
   {
@@ -103189,6 +103459,14 @@
       {
         "english": "servant",
         "condition": "When the construct identifies an adult household servant by the name of the person he served (2Sa 9:9). When the noun with a possessive suffix identifies an adult household servant of the person who speaks or acts (2Ki 4:24)."
+      },
+      {
+        "english": "young people",
+        "condition": "When the masculine plural refers collectively to sons and daughters gathered in the same house (Job 1:19)."
+      },
+      {
+        "english": "child",
+        "condition": "When the plural identifies young dependents for whom food is sought (Job 24:5)."
       }
     ],
     "reason": "",
@@ -103196,7 +103474,9 @@
       "Rut 2:5",
       "Rut 2:21",
       "Exo 2:6",
-      "2Sa 9:9"
+      "2Sa 9:9",
+      "Job 1:19",
+      "Job 24:5"
     ]
   },
   {
@@ -103641,6 +103921,10 @@
       {
         "english": "go away",
         "condition": "When the simple form describes someone leaving to carry out instructions (Est 4:17)."
+      },
+      {
+        "english": "impregnate",
+        "condition": "When the intensive form describes a bull breeding successfully (Job 21:10)."
       }
     ],
     "reason": "",
@@ -103684,7 +103968,8 @@
       "Est 1:19",
       "Est 4:17",
       "Est 9:27",
-      "Est 9:28"
+      "Est 9:28",
+      "Job 21:10"
     ]
   },
   {
@@ -103988,6 +104273,18 @@
       {
         "english": "before",
         "condition": "When prefixed with ל to describe something in God's presence or coming into his presence (Gen 6:11, 13). When לִפְנֵי introduces an event that occurred later than the situation being described (Gen 13:10). When לִפְנֵי locates an action in relation to the altars (2Ch 23:17)."
+      },
+      {
+        "english": "after",
+        "condition": "When על פני connects two occurrences of פרץ to describe successive breaches (Job 16:14)."
+      },
+      {
+        "english": "in the face of",
+        "condition": "When מפני introduces darkness in contrast with the apparent nearness of light (Job 17:12)."
+      },
+      {
+        "english": "to his face",
+        "condition": "When על פניו describes confronting someone directly about his conduct (Job 21:31)."
       }
     ],
     "reason": "",
@@ -104034,7 +104331,9 @@
       "1Ch 21:30",
       "1Ch 14:8",
       "2Ch 14:7",
-      "2Ch 19:2"
+      "2Ch 19:2",
+      "Job 17:12",
+      "Job 21:31"
     ]
   },
   {
@@ -104211,6 +104510,10 @@
       {
         "english": "have",
         "condition": "When the participle takes בינה as its object and describes possessing understanding of the times (1Ch 12:32)."
+      },
+      {
+        "english": "acquaintances",
+        "condition": "When the passive plural participle with a possessive suffix identifies people personally known to the speaker (Job 19:14)."
       }
     ],
     "reason": "",
@@ -104229,7 +104532,8 @@
       "1Sa 21:2",
       "2Sa 19:35",
       "2Ki 10:11",
-      "1Ch 12:32"
+      "1Ch 12:32",
+      "Job 19:14"
     ]
   },
   {
@@ -104292,6 +104596,18 @@
       {
         "english": "make peace",
         "condition": "When the causative form with עם describes a city agreeing to peace with an opposing army (Deu 20:12). When the causative form with עם describes a city agreeing to peace with an opposing army. When the causative form with עם describes a king or nation making peace with another king (1Ki 22:44)."
+      },
+      {
+        "english": "be at peace",
+        "condition": "When the passive causative form with ל describes animals brought into peaceful relations with a person (Job 5:23)."
+      },
+      {
+        "english": "restore",
+        "condition": "When the intensive form describes returning a dwelling to a good condition after loss (Job 8:6)."
+      },
+      {
+        "english": "remain unharmed",
+        "condition": "When the simple form describes escaping harm after opposing God (Job 9:4)."
       }
     ],
     "reason": "",
@@ -104299,7 +104615,9 @@
       "Rut 2:12",
       "2Sa 15:7",
       "1Ki 7:51",
-      "1Ki 9:25"
+      "1Ki 9:25",
+      "Job 8:6",
+      "Job 9:4"
     ]
   },
   {
@@ -104314,12 +104632,17 @@
       {
         "english": "deed",
         "condition": "When the plural identifies a fighter's accomplishments (2Sa 23:20)."
+      },
+      {
+        "english": "wages",
+        "condition": "When the noun identifies the payment expected by a hired worker (Job 7:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:12",
-      "2Sa 23:20"
+      "2Sa 23:20",
+      "Job 7:2"
     ]
   },
   {
@@ -104907,13 +105230,18 @@
       {
         "english": "recently",
         "condition": "When מִקָּרֹב refers to a short time in the past (Deu 32:17)."
+      },
+      {
+        "english": "short",
+        "condition": "When מִקָּרוֹב describes a duration in parallel with a moment (Job 20:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:20",
       "Rut 3:12",
-      "Deu 32:17"
+      "Deu 32:17",
+      "Job 20:5"
     ]
   },
   {
@@ -104968,6 +105296,14 @@
       {
         "english": "fulfill",
         "condition": "When the infinitive describes bringing about the word of the LORD spoken through a prophet (2Ch 36:22)."
+      },
+      {
+        "english": "come to an end",
+        "condition": "When the simple form describes people perishing under God's judgment (Job 4:9)."
+      },
+      {
+        "english": "vanish",
+        "condition": "When the subject is a cloud that disappears (Job 7:9)."
       }
     ],
     "reason": "",
@@ -104986,7 +105322,9 @@
       "1Sa 20:9",
       "1Sa 20:33",
       "2Sa 13:39",
-      "2Ch 36:22"
+      "2Ch 36:22",
+      "Job 4:9",
+      "Job 7:9"
     ]
   },
   {
@@ -105021,6 +105359,10 @@
       {
         "english": "best",
         "condition": "When the noun identifies the preferred quarters within a house (Est 2:9)."
+      },
+      {
+        "english": "prosperity",
+        "condition": "When the noun describes the favorable circumstances in which someone lives or eats (Job 21:13, 21:25)."
       }
     ],
     "reason": "",
@@ -105030,7 +105372,8 @@
       "Rut 4:15",
       "Gen 6:2",
       "1Sa 9:2",
-      "Est 2:9"
+      "Est 2:9",
+      "Job 21:13"
     ]
   },
   {
@@ -105332,6 +105675,22 @@
       {
         "english": "father",
         "condition": "When the masculine plural verb takes children as its object in the context of marriage (Ezr 10:44)."
+      },
+      {
+        "english": "form",
+        "condition": "When the object is a division of a fighting force (Job 1:17)."
+      },
+      {
+        "english": "charge with",
+        "condition": "When the verb attributes error to someone introduced by ב (Job 4:18)."
+      },
+      {
+        "english": "take notice",
+        "condition": "When the participle occurs without an expressed object in a description of unnoticed deaths (Job 4:20)."
+      },
+      {
+        "english": "give attention",
+        "condition": "When the verb with ב and no expressed direct object describes attending to someone in a dispute (Job 23:6)."
       }
     ],
     "reason": "",
@@ -105356,7 +105715,11 @@
       "2Sa 12:31",
       "1Ki 2:5",
       "2Ki 17:34",
-      "Ezr 10:44"
+      "Ezr 10:44",
+      "Job 1:17",
+      "Job 4:18",
+      "Job 4:20",
+      "Job 23:6"
     ]
   },
   {
@@ -105582,12 +105945,17 @@
       {
         "english": "grasp",
         "condition": "When someone takes hold of pillars with both hands (Jdg 16:29)."
+      },
+      {
+        "english": "turn aside",
+        "condition": "When the reflexive form describes travelers departing from their route (Job 6:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:8",
-      "Jdg 16:29"
+      "Jdg 16:29",
+      "Job 6:18"
     ]
   },
   {
@@ -105842,11 +106210,16 @@
       {
         "english": "measure out",
         "condition": "When measuring a quantity of grain to give someone (Rut 3:15)."
+      },
+      {
+        "english": "stretch on",
+        "condition": "When the subject is the evening and the verb describes its prolonged duration (Job 7:4)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Rut 3:15"
+      "Rut 3:15",
+      "Job 7:4"
     ]
   },
   {
@@ -106046,10 +106419,17 @@
       "H8252"
     ],
     "default_english": "rest",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be quiet",
+        "condition": "When the verb describes the quiet of death or distinguishes quiet from being at ease and resting (Job 3:13, 3:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 3:18"
+      "Rut 3:18",
+      "Job 3:13",
+      "Job 3:26"
     ]
   },
   {
@@ -106088,6 +106468,14 @@
       {
         "english": "buy",
         "condition": "When the verb describes obtaining goods from people who bring them for sale (Neh 10:31)."
+      },
+      {
+        "english": "catch",
+        "condition": "When the ear receives a faint sound (Job 4:12)."
+      },
+      {
+        "english": "take away",
+        "condition": "When the heart is the subject and describes the force of someone's emotions (Job 15:12)."
       }
     ],
     "reason": "",
@@ -106103,7 +106491,9 @@
       "1Sa 17:31",
       "Neh 5:2",
       "Neh 5:3",
-      "Neh 10:31"
+      "Neh 10:31",
+      "Job 4:12",
+      "Job 15:12"
     ]
   },
   {
@@ -106226,13 +106616,23 @@
       {
         "english": "substitute",
         "condition": "When the noun identifies the animal given in exchange for another animal (Lev 27:10, 27:33)."
+      },
+      {
+        "english": "what he receives in exchange",
+        "condition": "When the possessive noun identifies the return someone receives for trusting emptiness (Job 15:31)."
+      },
+      {
+        "english": "trade",
+        "condition": "When the possessive noun describes the exchange of goods through which wealth is acquired (Job 20:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 4:7",
       "Lev 27:10",
-      "Lev 27:33"
+      "Lev 27:33",
+      "Job 15:31",
+      "Job 20:18"
     ]
   },
   {
@@ -106922,12 +107322,17 @@
       {
         "english": "wait for",
         "condition": "When the object is hoped-for deliverance (Gen 49:18)."
+      },
+      {
+        "english": "hope for",
+        "condition": "When the speaker identifies Sheol as the home he expects and subsequently asks about his hope (Job 17:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 1:9",
-      "Gen 49:18"
+      "Gen 49:18",
+      "Job 17:13"
     ]
   },
   {
@@ -107578,10 +107983,20 @@
       "H5774"
     ],
     "default_english": "fly",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow dark",
+        "condition": "When the verb describes darkness in contrast to the light of morning (Job 11:17)."
+      },
+      {
+        "english": "fly away",
+        "condition": "When the verb describes disappearing like a dream (Job 20:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 1:20"
+      "Gen 1:20",
+      "Job 20:8"
     ]
   },
   {
@@ -107891,6 +108306,14 @@
       {
         "english": "be full",
         "condition": "When the simple form describes the state of the earth with respect to violence (Gen 6:13). When the simple form describes the state of houses occupied by locusts (Exo 10:6). When the simple form describes a house filled with people (Jdg 16:27). When the simple form describes a house full of a cloud (2Ch 5:13)."
+      },
+      {
+        "english": "mass themselves",
+        "condition": "When the reflexive plural with יחד and על describes attackers gathering against someone (Job 16:10)."
+      },
+      {
+        "english": "have a full supply",
+        "condition": "When the infinitive with שׂפק describes a person having everything he needs (Job 20:22)."
       }
     ],
     "reason": "",
@@ -107911,7 +108334,9 @@
       "2Sa 23:7",
       "1Ki 1:14",
       "1Ki 2:27",
-      "1Ch 12:15"
+      "1Ch 12:15",
+      "Job 16:10",
+      "Job 20:22"
     ]
   },
   {
@@ -108500,6 +108925,10 @@
       {
         "english": "long ago",
         "condition": "When מִקֶּדֶם refers to the earlier days of David and Asaph (Neh 12:46)."
+      },
+      {
+        "english": "forward",
+        "condition": "When the direction is contrasted with backward in a search that also extends to the left and right (Job 23:8)."
       }
     ],
     "reason": "",
@@ -108509,7 +108938,8 @@
       "Gen 13:11",
       "Deu 33:15",
       "Deu 33:27",
-      "Neh 12:46"
+      "Neh 12:46",
+      "Job 23:8"
     ],
     "status": "draft"
   },
@@ -108567,10 +108997,16 @@
       "H1847"
     ],
     "default_english": "knowledge",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "know",
+        "condition": "When a comparison of someone's knowledge with another person's knowledge is expressed verbally (Job 13:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 2:9"
+      "Gen 2:9",
+      "Job 13:2"
     ]
   },
   {
@@ -108974,6 +109410,18 @@
       {
         "english": "except",
         "condition": "When לבד מאשר introduces an exception to a decree (Est 4:11)."
+      },
+      {
+        "english": "bars",
+        "condition": "When the plural construct describes the enclosure of Sheol (Job 17:16)."
+      },
+      {
+        "english": "parts",
+        "condition": "When the plural construct refers to portions of a person's skin (Job 18:13)."
+      },
+      {
+        "english": "limbs",
+        "condition": "When the plural with a personal suffix identifies bodily members consumed by death (Job 18:13)."
       }
     ],
     "reason": "",
@@ -108984,7 +109432,9 @@
       "Gen 26:1",
       "Gen 46:26",
       "Exo 30:34",
-      "Est 4:11"
+      "Est 4:11",
+      "Job 17:16",
+      "Job 18:13"
     ]
   },
   {
@@ -109250,6 +109700,10 @@
       {
         "english": "themselves",
         "condition": "When the construct noun emphasizes the heavens as the object of comparison (Exo 24:10)."
+      },
+      {
+        "english": "strength",
+        "condition": "When the noun in בעצם תמו describes physical vigor at death (Job 21:23)."
       }
     ],
     "reason": "",
@@ -109258,7 +109712,8 @@
       "Gen 7:13",
       "Gen 17:23",
       "Gen 17:26",
-      "Exo 24:10"
+      "Exo 24:10",
+      "Job 21:23"
     ],
     "status": "draft"
   },
@@ -109935,6 +110390,14 @@
       {
         "english": "the opposite happened",
         "condition": "When the passive infinitive absolute with הוא introduces the reversal of an expected outcome (Est 9:1)."
+      },
+      {
+        "english": "turn over",
+        "condition": "When the object is mountains displaced in God's anger (Job 9:5)."
+      },
+      {
+        "english": "overturn",
+        "condition": "When released waters are the subject and the earth is the object (Job 12:15)."
       }
     ],
     "reason": "",
@@ -109945,7 +110408,9 @@
       "Gen 19:29",
       "Lev 13:55",
       "1Sa 25:12",
-      "Est 9:1"
+      "Est 9:1",
+      "Job 9:5",
+      "Job 12:15"
     ]
   },
   {
@@ -110244,13 +110709,18 @@
       {
         "english": "power",
         "condition": "When the noun is paired with גבורה in a description of God's ability to make people great and strong (1Ch 29:12)."
+      },
+      {
+        "english": "wealth",
+        "condition": "When the noun identifies material resources from which a bribe can be paid (Job 6:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 4:12",
       "Lev 11:30",
-      "1Ch 29:12"
+      "1Ch 29:12",
+      "Job 6:22"
     ]
   },
   {
@@ -110316,13 +110786,18 @@
       {
         "english": "sway",
         "condition": "When the subject is a reed moved by water (1Ki 14:15)."
+      },
+      {
+        "english": "show sympathy",
+        "condition": "When the verb takes a recipient introduced by ל and is paired with comforting that person (Job 2:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 4:12",
       "Gen 4:14",
-      "1Ki 14:15"
+      "1Ki 14:15",
+      "Job 2:11"
     ]
   },
   {
@@ -110898,10 +111373,16 @@
       "H6087"
     ],
     "default_english": "grieve",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shape",
+        "condition": "When the intensive form describes God's hands forming a person (Job 10:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 6:6"
+      "Gen 6:6",
+      "Job 10:8"
     ]
   },
   {
@@ -111096,6 +111577,10 @@
       {
         "english": "street",
         "condition": "When the plural identifies public spaces within a city where news is announced (2Sa 1:20)."
+      },
+      {
+        "english": "open places",
+        "condition": "When the plural identifies outdoor areas receiving rain in parallel with the earth (Job 5:10)."
       }
     ],
     "reason": "",
@@ -111103,7 +111588,8 @@
       "Gen 6:14",
       "Gen 9:22",
       "Gen 15:5",
-      "2Sa 1:20"
+      "2Sa 1:20",
+      "Job 5:10"
     ],
     "status": "draft"
   },
@@ -111551,6 +112037,10 @@
       {
         "english": "be stronger",
         "condition": "When מן introduces a comparison of physical strength with lions (2Sa 1:23)."
+      },
+      {
+        "english": "show oneself strong",
+        "condition": "When the reflexive form describes a person's defiant display of strength against the Almighty (Job 15:25)."
       }
     ],
     "reason": "",
@@ -111560,7 +112050,8 @@
       "Gen 7:24",
       "Gen 49:26",
       "Exo 17:11",
-      "2Sa 1:23"
+      "2Sa 1:23",
+      "Job 15:25"
     ]
   },
   {
@@ -111747,12 +112238,17 @@
       {
         "english": "dry up",
         "condition": "When the subject is water disappearing from the earth (Gen 8:7)."
+      },
+      {
+        "english": "become dry",
+        "condition": "When the subject is a growing plant that loses its moisture (Job 8:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 8:7",
-      "Gen 8:14"
+      "Gen 8:14",
+      "Job 8:12"
     ]
   },
   {
@@ -111874,6 +112370,14 @@
       {
         "english": "tremble",
         "condition": "When the imperative calls on the earth to tremble in God's presence (1Ch 16:30)."
+      },
+      {
+        "english": "be brought forth",
+        "condition": "When the passive form parallels being born and describes a person's birth (Job 15:7)."
+      },
+      {
+        "english": "endure",
+        "condition": "When the subject is a person's prosperity and the negated verb describes its failure to continue (Job 20:21)."
       }
     ],
     "reason": "",
@@ -111883,7 +112387,8 @@
       "Jdg 21:21",
       "Jdg 21:23",
       "2Sa 3:29",
-      "1Ch 16:30"
+      "1Ch 16:30",
+      "Job 15:7"
     ]
   },
   {
@@ -112025,10 +112530,16 @@
       "H7381"
     ],
     "default_english": "aroma",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "scent",
+        "condition": "When the noun identifies the smell of water that stimulates a tree's growth (Job 14:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 8:21"
+      "Gen 8:21",
+      "Job 14:9"
     ]
   },
   {
@@ -112580,12 +113091,22 @@
       "H6327"
     ],
     "default_english": "scatter",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shatter",
+        "condition": "When the repeated intensive form describes the violent destruction of a person (Job 16:12)."
+      },
+      {
+        "english": "drive",
+        "condition": "When terrors force a single person to flee (Job 18:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 11:4",
       "Gen 11:8",
-      "Gen 10:18"
+      "Gen 10:18",
+      "Job 18:11"
     ]
   },
   {
@@ -112986,10 +113507,16 @@
       "H6258"
     ],
     "default_english": "now",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "then",
+        "condition": "When כי עתה introduces the consequence of a hypothetical challenge (Job 13:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 11:6"
+      "Gen 11:6",
+      "Job 13:19"
     ]
   },
   {
@@ -113161,10 +113688,16 @@
       "H6275"
     ],
     "default_english": "move",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow old",
+        "condition": "When the subject is people who continue to live and prosper (Job 21:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 12:8"
+      "Gen 12:8",
+      "Job 21:7"
     ]
   },
   {
@@ -113411,6 +113944,10 @@
       {
         "english": "boast",
         "condition": "When the reflexive form describes speaking proudly about oneself (1Ki 20:11)."
+      },
+      {
+        "english": "make foolish",
+        "condition": "When the verb describes God depriving judges of sound judgment (Job 12:17)."
       }
     ],
     "reason": "",
@@ -113418,7 +113955,8 @@
       "Gen 12:15",
       "1Sa 21:13",
       "2Sa 22:4",
-      "1Ki 20:11"
+      "1Ki 20:11",
+      "Job 12:17"
     ]
   },
   {
@@ -113578,6 +114116,10 @@
       {
         "english": "united",
         "condition": "When ליחד describes the unity of a person's heart with others (1Ch 12:17)."
+      },
+      {
+        "english": "altogether",
+        "condition": "When the adverb describes the creation of a person as a whole alongside סביב (Job 10:8)."
       }
     ],
     "reason": "",
@@ -113601,12 +114143,17 @@
       {
         "english": "dispute",
         "condition": "When the plural in דברי ריבות describes controversies requiring judgment (Deu 17:8)."
+      },
+      {
+        "english": "contentions",
+        "condition": "When the plural construct identifies the arguments expressed by the speaker's lips (Job 13:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 13:7",
-      "Deu 17:8"
+      "Deu 17:8",
+      "Job 13:6"
     ]
   },
   {
@@ -113637,6 +114184,10 @@
       {
         "english": "be a close friend",
         "condition": "When the verb with ל describes a personal friendship between two men (Jdg 14:20)."
+      },
+      {
+        "english": "feed on",
+        "condition": "When the participle describes exploiting a vulnerable woman through the image of feeding (Job 24:21)."
       }
     ],
     "reason": "",
@@ -113645,7 +114196,8 @@
       "Gen 29:9",
       "Gen 41:2",
       "Gen 49:24",
-      "Jdg 14:20"
+      "Jdg 14:20",
+      "Job 24:21"
     ]
   },
   {
@@ -113867,13 +114419,18 @@
       {
         "english": "appoint",
         "condition": "When the passive participle identifies people assigned responsibility for property (1Ch 9:29)."
+      },
+      {
+        "english": "allot",
+        "condition": "When the verb describes assigning nights of trouble to a person (Job 7:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 13:16",
       "1Ki 3:8",
-      "1Ch 9:29"
+      "1Ch 9:29",
+      "Job 7:3"
     ]
   },
   {
@@ -114654,10 +115211,16 @@
       "H0367"
     ],
     "default_english": "dread",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "terrors",
+        "condition": "When the plural describes the fears that overwhelm a person wounded by a weapon (Job 20:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 15:12"
+      "Gen 15:12",
+      "Job 20:25"
     ]
   },
   {
@@ -115682,6 +116245,10 @@
       {
         "english": "to an extraordinary degree",
         "condition": "When the causative form with a passive infinitive expresses the extent of the help a king received (2Ch 26:15)."
+      },
+      {
+        "english": "show oneself extraordinary",
+        "condition": "When the reflexive form with ב describes God displaying extraordinary power against a person (Job 10:16)."
       }
     ],
     "reason": "",
@@ -115692,7 +116259,8 @@
       "Lev 27:2",
       "Deu 28:59",
       "Jdg 13:19",
-      "2Ch 26:15"
+      "2Ch 26:15",
+      "Job 10:16"
     ]
   },
   {
@@ -115976,12 +116544,17 @@
       {
         "english": "deceive",
         "condition": "When the intensive infinitive describes misleading someone to obtain information about his movements (2Sa 3:25)."
+      },
+      {
+        "english": "gullible",
+        "condition": "When the participle identifies a person easily enticed in parallel with a fool (Job 5:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 9:27",
-      "2Sa 3:25"
+      "2Sa 3:25",
+      "Job 5:2"
     ]
   },
   {
@@ -116015,12 +116588,17 @@
       {
         "english": "appearance",
         "condition": "When the noun describes how a person looks (1Sa 16:12)."
+      },
+      {
+        "english": "sees me",
+        "condition": "When the suffixed noun following eye describes someone seeing the speaker (Job 7:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 16:13",
-      "1Sa 16:12"
+      "1Sa 16:12",
+      "Job 7:8"
     ]
   },
   {
@@ -116259,10 +116837,16 @@
       "H3811"
     ],
     "default_english": "grow weary",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make weary",
+        "condition": "When the causative form describes someone exhausting the speaker (Job 16:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 19:11"
+      "Gen 19:11",
+      "Job 16:7"
     ]
   },
   {
@@ -116544,12 +117128,17 @@
       {
         "english": "save",
         "condition": "When the intensive form takes a person's life as its direct object (1Sa 19:11)."
+      },
+      {
+        "english": "rescue",
+        "condition": "When the intensive form describes freeing a person from the hand of an enemy (Job 6:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 19:17",
-      "1Sa 19:11"
+      "1Sa 19:11",
+      "Job 6:23"
     ]
   },
   {
@@ -116830,12 +117419,17 @@
       {
         "english": "innocence",
         "condition": "When the noun describes the lack of knowledge of people accompanying a conspirator (2Sa 15:11)."
+      },
+      {
+        "english": "full",
+        "condition": "When the possessive noun qualifies physical strength in a description of health at death (Job 21:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:5",
-      "2Sa 15:11"
+      "2Sa 15:11",
+      "Job 21:23"
     ]
   },
   {
@@ -116868,13 +117462,23 @@
       {
         "english": "spare",
         "condition": "When a person is spared by not taking from him (2Ki 5:20)."
+      },
+      {
+        "english": "be restrained",
+        "condition": "When the passive form describes whether speaking reduces someone's pain (Job 16:6)."
+      },
+      {
+        "english": "be spared",
+        "condition": "When the passive form describes escaping disaster on a day of judgment (Job 21:30)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:6",
       "Gen 22:12",
-      "Gen 22:16"
+      "Gen 22:16",
+      "Job 16:6",
+      "Job 21:30"
     ]
   },
   {
@@ -117034,13 +117638,18 @@
       {
         "english": "cause to wander",
         "condition": "When the causative form describes a king leading the people into wrong conduct (2Ki 21:9)."
+      },
+      {
+        "english": "be led astray",
+        "condition": "When the passive form describes someone misled into trusting emptiness (Job 15:31)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:13",
       "Gen 21:14",
-      "2Ki 21:9"
+      "2Ki 21:9",
+      "Job 15:31"
     ]
   },
   {
@@ -117267,10 +117876,21 @@
       "H7993"
     ],
     "default_english": "throw",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "throw off",
+        "condition": "When the verb describes an olive tree losing its blossom (Job 15:33)."
+      },
+      {
+        "english": "throw down",
+        "condition": "When a person's own counsel causes his downfall (Job 18:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 21:15"
+      "Gen 21:15",
+      "Job 15:33",
+      "Job 18:7"
     ]
   },
   {
@@ -117297,6 +117917,14 @@
       {
         "english": "keep far away",
         "condition": "When the verb with מן commands avoidance of falsehood (Exo 23:7)."
+      },
+      {
+        "english": "put far away",
+        "condition": "When the causative imperative directs someone to remove iniquity from his hand (Job 11:14)."
+      },
+      {
+        "english": "move far away",
+        "condition": "When the causative imperative asks someone to withdraw a hand from the speaker (Job 13:21)."
       }
     ],
     "reason": "",
@@ -117304,7 +117932,9 @@
       "Gen 21:16",
       "Gen 44:4",
       "Exo 8:28",
-      "Exo 23:7"
+      "Exo 23:7",
+      "Job 11:14",
+      "Job 13:21"
     ]
   },
   {
@@ -117503,12 +118133,17 @@
       {
         "english": "try",
         "condition": "When an infinitive identifies the action attempted (Deu 4:34)."
+      },
+      {
+        "english": "attempt",
+        "condition": "When the object is a word that someone ventures to speak (Job 4:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 22:1",
-      "Deu 4:34"
+      "Deu 4:34",
+      "Job 4:2"
     ]
   },
   {
@@ -118002,6 +118637,10 @@
       {
         "english": "good [things]",
         "condition": "When the collective noun describes valuable produce or resources of a land (Gen 45:18, 45:20, 45:23)."
+      },
+      {
+        "english": "prosperity",
+        "condition": "When the possessive noun describes a person's material well-being and its duration (Job 20:21). When the noun describes the material well-being of wicked people (Job 21:16)."
       }
     ],
     "reason": "",
@@ -118009,7 +118648,9 @@
       "Gen 24:10",
       "Gen 45:18",
       "Gen 45:20",
-      "Gen 45:23"
+      "Gen 45:23",
+      "Job 20:21",
+      "Job 21:16"
     ]
   },
   {
@@ -118679,10 +119320,21 @@
       "H7649"
     ],
     "default_english": "satisfied",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "filled",
+        "condition": "When the construct adjective describes a person experiencing an excess of shame (Job 10:15)."
+      },
+      {
+        "english": "full",
+        "condition": "When the adjective describes human life as filled with turmoil (Job 14:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 25:8"
+      "Gen 25:8",
+      "Job 10:15",
+      "Job 14:1"
     ]
   },
   {
@@ -119865,13 +120517,18 @@
       {
         "english": "venom",
         "condition": "When the noun identifies the poison of crawling creatures or serpents (Deu 32:24, 32:33)."
+      },
+      {
+        "english": "poison",
+        "condition": "When the noun describes the harmful substance on arrows that the spirit drinks (Job 6:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 27:44",
       "Deu 32:24",
-      "Deu 32:33"
+      "Deu 32:33",
+      "Job 6:4"
     ]
   },
   {
@@ -120154,6 +120811,10 @@
       {
         "english": "set down",
         "condition": "When the object is the chest of God being placed on the ground (2Sa 15:24)."
+      },
+      {
+        "english": "firm",
+        "condition": "When the passive participle describes a person's security in parallel with freedom from fear (Job 11:15)."
       }
     ],
     "reason": "",
@@ -120162,7 +120823,8 @@
       "Exo 25:12",
       "Exo 26:37",
       "2Sa 15:24",
-      "2Ch 4:2"
+      "2Ch 4:2",
+      "Job 11:15"
     ]
   },
   {
@@ -121156,11 +121818,16 @@
       {
         "english": "feeble",
         "condition": "When a passive participle identifies the less vigorous animals (Gen 30:42)."
+      },
+      {
+        "english": "turn",
+        "condition": "When the verb with ימין describes movement to the right (Job 23:9)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 30:42"
+      "Gen 30:42",
+      "Job 23:9"
     ]
   },
   {
@@ -121226,6 +121893,14 @@
       {
         "english": "pierce",
         "condition": "When the verb describes a blow passing through a person's temple (Jdg 5:26)."
+      },
+      {
+        "english": "pass",
+        "condition": "When the verb describes movement over a person's face (Job 4:15)."
+      },
+      {
+        "english": "sprout",
+        "condition": "When the causative form describes a tree producing new growth after being cut down (Job 14:7)."
       }
     ],
     "reason": "",
@@ -121233,7 +121908,9 @@
       "Gen 31:7",
       "Gen 31:41",
       "Lev 27:10",
-      "Jdg 5:26"
+      "Jdg 5:26",
+      "Job 4:15",
+      "Job 14:7"
     ]
   },
   {
@@ -121376,13 +122053,18 @@
       {
         "english": "shearer",
         "condition": "When the plural participle identifies the people employed to shear a flock (1Sa 25:7, 25:11)."
+      },
+      {
+        "english": "shave",
+        "condition": "When a man removes the hair of his head in mourning (Job 1:20)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 31:19",
       "1Sa 25:7",
-      "1Sa 25:11"
+      "1Sa 25:11",
+      "Job 1:20"
     ]
   },
   {
@@ -121424,13 +122106,18 @@
       {
         "english": "bring",
         "condition": "When the causative participle describes bringing one's hand to one's mouth (1Sa 14:26)."
+      },
+      {
+        "english": "move",
+        "condition": "When the verb takes property boundaries as its object in a description of wrongdoing (Job 24:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 31:25",
       "Gen 47:9",
-      "1Sa 14:26"
+      "1Sa 14:26",
+      "Job 24:2"
     ]
   },
   {
@@ -121668,10 +122355,16 @@
       "H7140"
     ],
     "default_english": "frost",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ice",
+        "condition": "When the noun describes frozen water in a stream alongside snow (Job 6:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 31:40"
+      "Gen 31:40",
+      "Job 6:16"
     ]
   },
   {
@@ -121686,12 +122379,27 @@
       {
         "english": "cast aside",
         "condition": "When the passive participle describes a discarded thorn (2Sa 23:6)."
+      },
+      {
+        "english": "wander about",
+        "condition": "When a person moves from place to place in search of bread (Job 15:23)."
+      },
+      {
+        "english": "make flee",
+        "condition": "When the intensive form describes driving a person from the inhabited world (Job 18:18)."
+      },
+      {
+        "english": "be driven away",
+        "condition": "When the passive form describes a person's disappearance like a vision of the night (Job 20:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 31:40",
-      "2Sa 23:6"
+      "2Sa 23:6",
+      "Job 15:23",
+      "Job 18:18",
+      "Job 20:8"
     ]
   },
   {
@@ -121710,13 +122418,18 @@
       {
         "english": "dread",
         "condition": "When the noun occurs alongside יראה to describe the fear of Israel among other peoples (Deu 2:25)."
+      },
+      {
+        "english": "terrors",
+        "condition": "When the plural identifies frightening things heard by a wicked person (Job 15:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 31:42",
       "Gen 31:53",
-      "Deu 2:25"
+      "Deu 2:25",
+      "Job 15:21"
     ]
   },
   {
@@ -121762,6 +122475,10 @@
       {
         "english": "watchman",
         "condition": "When the definite participle identifies the person who keeps watch from a tower (2Ki 9:17, 9:18, 9:20)."
+      },
+      {
+        "english": "be watched",
+        "condition": "When the passive participle describes someone awaiting the sword (Job 15:22)."
       }
     ],
     "reason": "",
@@ -121769,7 +122486,8 @@
       "Gen 31:49",
       "2Ki 9:17",
       "2Ki 9:18",
-      "2Ki 9:20"
+      "2Ki 9:20",
+      "Job 15:22"
     ]
   },
   {
@@ -122551,12 +123269,17 @@
       {
         "english": "cause distress",
         "condition": "When the verb with ל describes enemies inflicting distress on the people (Neh 9:27)."
+      },
+      {
+        "english": "be restricted",
+        "condition": "When the plural verb describes the narrowing of a person's steps (Job 18:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 32:7",
-      "Neh 9:27"
+      "Neh 9:27",
+      "Job 18:7"
     ]
   },
   {
@@ -123552,13 +124275,18 @@
       {
         "english": "seek favor",
         "condition": "When the reflexive form describes someone appealing to others for mercy (Gen 42:21)."
+      },
+      {
+        "english": "be offensive",
+        "condition": "When the verb parallels the aversion caused by the speaker's breath and describes his relatives' reaction to him (Job 19:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 33:5",
       "Gen 33:11",
-      "Gen 42:21"
+      "Gen 42:21",
+      "Job 19:17"
     ]
   },
   {
@@ -123577,6 +124305,10 @@
       {
         "english": "take pleasure in",
         "condition": "When the verb with ב expresses delight in a chosen person or in God's house, or when uprightness is its direct object (1Ch 28:4, 29:3, 29:17)."
+      },
+      {
+        "english": "seek the favor of",
+        "condition": "When the intensive form describes children trying to gain acceptance from poor people (Job 20:10)."
       }
     ],
     "reason": "",
@@ -123585,7 +124317,8 @@
       "1Sa 29:4",
       "1Ch 28:4",
       "1Ch 29:3",
-      "1Ch 29:17"
+      "1Ch 29:17",
+      "Job 20:10"
     ]
   },
   {
@@ -123870,10 +124603,16 @@
       "H3510"
     ],
     "default_english": "be in pain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cause pain",
+        "condition": "When the causative form describes inflicting pain in contrast with healing (Job 5:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 34:25"
+      "Gen 34:25",
+      "Job 5:18"
     ]
   },
   {
@@ -123911,6 +124650,10 @@
       {
         "english": "dead",
         "condition": "When the plural follows נכה and describes the result of striking men in battle (Jdg 20:31, 20:39)."
+      },
+      {
+        "english": "fatally wounded",
+        "condition": "When the victims are still able to cry for help (Job 24:12)."
       }
     ],
     "reason": "",
@@ -123919,7 +124662,8 @@
       "Lev 21:7",
       "Lev 21:14",
       "Jdg 20:31",
-      "Jdg 20:39"
+      "Jdg 20:39",
+      "Job 24:12"
     ]
   },
   {
@@ -124316,6 +125060,10 @@
       {
         "english": "stiffen",
         "condition": "When the causative form takes the neck as its object in an expression of stubbornness (2Ch 36:13)."
+      },
+      {
+        "english": "harden",
+        "condition": "When the causative form with אל describes hardening oneself in opposition to God (Job 9:4)."
       }
     ],
     "reason": "",
@@ -124324,7 +125072,8 @@
       "Gen 35:17",
       "Exo 7:3",
       "Exo 13:15",
-      "2Ch 36:13"
+      "2Ch 36:13",
+      "Job 9:4"
     ]
   },
   {
@@ -124714,6 +125463,14 @@
       {
         "english": "extend",
         "condition": "When the verb with על describes God's continuing patience toward the people over many years (Neh 9:30)."
+      },
+      {
+        "english": "follow",
+        "condition": "When the verb with אחרי describes people proceeding after another person (Job 21:33)."
+      },
+      {
+        "english": "drag away",
+        "condition": "When the verb describes forcibly removing powerful people (Job 24:22)."
       }
     ],
     "reason": "",
@@ -124722,7 +125479,9 @@
       "Exo 19:13",
       "Jdg 4:6",
       "Jdg 5:14",
-      "Neh 9:30"
+      "Neh 9:30",
+      "Job 21:33",
+      "Job 24:22"
     ]
   },
   {
@@ -125861,6 +126620,10 @@
       {
         "english": "be arranged",
         "condition": "When the passive form describes the organization of construction work (2Ch 8:16)."
+      },
+      {
+        "english": "give attention",
+        "condition": "When the imperative with ל directs someone to consider the inquiry of earlier generations (Job 8:8)."
       }
     ],
     "reason": "",
@@ -125879,7 +126642,8 @@
       "1Sa 23:22",
       "1Sa 23:23",
       "1Sa 26:4",
-      "2Ch 8:16"
+      "2Ch 8:16",
+      "Job 8:8"
     ]
   },
   {
@@ -126138,11 +126902,16 @@
       {
         "english": "make forget",
         "condition": "When the intensive form describes God causing someone to forget former trouble (Gen 41:51)."
+      },
+      {
+        "english": "cause to be forgotten",
+        "condition": "When the causative form with ל and partitive מן describes setting aside some of another person's guilt (Job 11:6)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 41:51"
+      "Gen 41:51",
+      "Job 11:6"
     ]
   },
   {
@@ -127447,12 +128216,17 @@
       {
         "english": "shift",
         "condition": "When the plural describes groups of workers replacing one another (1Ki 5:14)."
+      },
+      {
+        "english": "replacements",
+        "condition": "When the plural is paired with a host in an image of successive attacks (Job 10:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 45:22",
-      "1Ki 5:14"
+      "1Ki 5:14",
+      "Job 10:17"
     ]
   },
   {
@@ -127489,6 +128263,14 @@
       {
         "english": "rage",
         "condition": "When the reflexive form describes angry behavior against a person (2Ki 19:27, 19:28)."
+      },
+      {
+        "english": "shake",
+        "condition": "When the causative participle describes moving the earth from its place (Job 9:6)."
+      },
+      {
+        "english": "provoke",
+        "condition": "When the causative participle describes people provoking God (Job 12:6)."
       }
     ],
     "reason": "",
@@ -127496,7 +128278,9 @@
       "Gen 45:24",
       "1Sa 28:15",
       "2Ki 19:27",
-      "2Ki 19:28"
+      "2Ki 19:28",
+      "Job 9:6",
+      "Job 12:6"
     ]
   },
   {
@@ -128188,6 +128972,10 @@
       {
         "english": "complete",
         "condition": "When the verb takes the silver as its object and describes bringing the amount to its full total (2Ki 22:4)."
+      },
+      {
+        "english": "make blameless",
+        "condition": "When the causative form takes a person's ways as its object (Job 22:3)."
       }
     ],
     "reason": "",
@@ -128200,7 +128988,8 @@
       "Deu 2:16",
       "Jos 4:10",
       "2Sa 22:26",
-      "2Ki 22:4"
+      "2Ki 22:4",
+      "Job 22:3"
     ]
   },
   {
@@ -128255,13 +129044,18 @@
       {
         "english": "destroy",
         "condition": "When the causative form describes the destruction of a people (Exo 23:23)."
+      },
+      {
+        "english": "destroyed",
+        "condition": "When the passive participle qualifies cities whose houses are destined to become heaps (Job 15:28)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 47:18",
       "Exo 9:15",
-      "Exo 23:23"
+      "Exo 23:23",
+      "Job 15:28"
     ]
   },
   {
@@ -128312,6 +129106,14 @@
       {
         "english": "custom",
         "condition": "When the noun identifies an established annual practice of the people (Jdg 11:39)."
+      },
+      {
+        "english": "limit",
+        "condition": "When the noun describes a boundary fixed for human life or a period of waiting (Job 14:5, 14:13)."
+      },
+      {
+        "english": "[what is] decreed for me",
+        "condition": "When the possessive noun identifies what God has appointed for the speaker and will carry out (Job 23:14)."
       }
     ],
     "reason": "",
@@ -128319,7 +129121,10 @@
       "Gen 47:22",
       "Gen 47:26",
       "Exo 5:14",
-      "Jdg 11:39"
+      "Jdg 11:39",
+      "Job 14:5",
+      "Job 14:13",
+      "Job 23:14"
     ]
   },
   {
@@ -128507,10 +129312,16 @@
       "H0202"
     ],
     "default_english": "vigor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wealth",
+        "condition": "When the noun identifies possessions that a person's hands return (Job 20:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:3"
+      "Gen 49:3",
+      "Job 20:10"
     ]
   },
   {
@@ -128533,6 +129344,14 @@
       {
         "english": "rest",
         "condition": "When the noun introduces the remainder of a group or of the matters of a king (2Ki 24:5, 25:11)."
+      },
+      {
+        "english": "tent cord",
+        "condition": "When the cord pulled out of a tent represents the support of human life (Job 4:21)."
+      },
+      {
+        "english": "what remained",
+        "condition": "When the possessive noun identifies the remainder of a group consumed by fire (Job 22:20)."
       }
     ],
     "reason": "",
@@ -128542,7 +129361,9 @@
       "Jdg 16:8",
       "Jdg 16:9",
       "2Ki 24:5",
-      "2Ki 25:11"
+      "2Ki 25:11",
+      "Job 4:21",
+      "Job 22:20"
     ]
   },
   {
@@ -128557,6 +129378,10 @@
       {
         "english": "swelling",
         "condition": "When the noun identifies a raised area of skin (Lev 13:2, 13:10, 13:19, 13:28, 13:43). When the noun identifies a raised area of skin among the signs of disease (Lev 14:56)."
+      },
+      {
+        "english": "majesty",
+        "condition": "When the noun describes God's exalted dignity as a cause of terror (Job 13:11)."
       }
     ],
     "reason": "",
@@ -128564,7 +129389,8 @@
       "Gen 49:3",
       "Lev 13:2",
       "Lev 13:10",
-      "Lev 14:56"
+      "Lev 14:56",
+      "Job 13:11"
     ]
   },
   {
@@ -128851,13 +129677,18 @@
       {
         "english": "kneel",
         "condition": "When the verb describes lowering oneself in worship before a separate verb for bowing down (2Ch 29:29)."
+      },
+      {
+        "english": "bend",
+        "condition": "When the participle describes knees giving way through weakness (Job 4:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 49:9",
       "Jdg 11:35",
-      "2Ch 29:29"
+      "2Ch 29:29",
+      "Job 4:4"
     ]
   },
   {
@@ -128930,6 +129761,10 @@
       {
         "english": "commander",
         "condition": "When the participle identifies leaders who issue orders in battle (Jdg 5:9, 5:14)."
+      },
+      {
+        "english": "inscribe",
+        "condition": "When the passive form describes recording words in a book (Job 19:23)."
       }
     ],
     "reason": "",
@@ -128937,7 +129772,8 @@
       "Gen 49:10",
       "Deu 33:21",
       "Jdg 5:9",
-      "Jdg 5:14"
+      "Jdg 5:14",
+      "Job 19:23"
     ]
   },
   {
@@ -129428,11 +130264,16 @@
       {
         "english": "climb",
         "condition": "When the image describes branches growing over a wall (Gen 49:22)."
+      },
+      {
+        "english": "make march",
+        "condition": "When the causative form describes forcing someone to move toward the king of terrors (Job 18:14)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 49:22"
+      "Gen 49:22",
+      "Job 18:14"
     ]
   },
   {
@@ -129493,13 +130334,18 @@
       {
         "english": "continually flowing",
         "condition": "When the adjective describes the enduring flow of water in a valley (Deu 21:4)."
+      },
+      {
+        "english": "firmly established",
+        "condition": "When the plural adjective identifies people secure in their position who are overthrown (Job 12:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 49:24",
       "Exo 14:27",
-      "Deu 21:4"
+      "Deu 21:4",
+      "Job 12:19"
     ]
   },
   {
@@ -129846,6 +130692,14 @@
       {
         "english": "object of instruct",
         "condition": "When יסד על identifies those who receive the king's instruction and English expresses them as the direct object of 'instruct' (Est 1:8)."
+      },
+      {
+        "english": "despite",
+        "condition": "When the preposition introduces knowledge contrary to what the preceding action suggests (Job 10:7)."
+      },
+      {
+        "english": "to him",
+        "condition": "When the suffixed preposition identifies the recipient of a benefit after סכן (Job 22:2)."
       }
     ],
     "reason": "",
@@ -129924,7 +130778,9 @@
       "Ezr 3:9",
       "Neh 10:32",
       "Neh 12:22",
-      "Est 1:8"
+      "Est 1:8",
+      "Job 10:7",
+      "Job 22:2"
     ]
   },
   {
@@ -130357,11 +131213,27 @@
       "H6845"
     ],
     "default_english": "hide",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be stored up",
+        "condition": "When the passive form describes years allotted to someone (Job 15:20)."
+      },
+      {
+        "english": "store up",
+        "condition": "When God reserves the consequences of wrongdoing for someone's descendants (Job 21:19)."
+      },
+      {
+        "english": "treasure",
+        "condition": "When someone stores up words that he values highly (Job 23:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 2:2",
-      "Exo 2:3"
+      "Exo 2:3",
+      "Job 15:20",
+      "Job 21:19",
+      "Job 23:12"
     ]
   },
   {
@@ -130400,10 +131272,16 @@
       "H2560"
     ],
     "default_english": "coat",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow red",
+        "condition": "When the repeated form describes the effect of weeping on the face (Job 16:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 2:3"
+      "Exo 2:3",
+      "Job 16:16"
     ]
   },
   {
@@ -130476,12 +131354,17 @@
       {
         "english": "be unwilling",
         "condition": "When the verb with an infinitive describes reluctance to use one's own property (2Sa 12:4)."
+      },
+      {
+        "english": "spare",
+        "condition": "When the verb with על describes preserving something pleasant to taste (Job 20:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 2:6",
-      "2Sa 12:4"
+      "2Sa 12:4",
+      "Job 20:13"
     ]
   },
   {
@@ -130998,6 +131881,10 @@
       {
         "english": "leave",
         "condition": "When the causative form takes a suffix referring to unfinished work (Neh 6:3)."
+      },
+      {
+        "english": "loosen",
+        "condition": "When the intensive form takes a belt as its object (Job 12:21)."
       }
     ],
     "reason": "",
@@ -131010,7 +131897,8 @@
       "Jos 10:6",
       "Jos 18:3",
       "1Sa 15:16",
-      "Neh 6:3"
+      "Neh 6:3",
+      "Job 12:21"
     ]
   },
   {
@@ -131181,6 +132069,10 @@
       {
         "english": "take away",
         "condition": "When the active verb with מן prohibits removing anything from a command (Deu 4:2)."
+      },
+      {
+        "english": "reserve",
+        "condition": "When אל with a personal suffix describes restricting wisdom to oneself (Job 15:8)."
       }
     ],
     "reason": "",
@@ -131190,7 +132082,8 @@
       "Exo 5:19",
       "Lev 27:18",
       "Num 9:7",
-      "Deu 4:2"
+      "Deu 4:2",
+      "Job 15:8"
     ]
   },
   {
@@ -132027,6 +132920,10 @@
       {
         "english": "abuse",
         "condition": "When the reflexive form with ב describes prolonged violence against a woman (Jdg 19:25)."
+      },
+      {
+        "english": "thrust",
+        "condition": "When the verb describes putting one's horn into the dust as an expression of humiliation (Job 16:15)."
       }
     ],
     "reason": "",
@@ -132034,7 +132931,8 @@
       "Exo 10:2",
       "Lev 19:10",
       "Num 22:29",
-      "Jdg 19:25"
+      "Jdg 19:25",
+      "Job 16:15"
     ]
   },
   {
@@ -132257,13 +133155,18 @@
       {
         "english": "decide",
         "condition": "When the verb describes determining a sentence or a judgment (1Ki 20:40)."
+      },
+      {
+        "english": "determined",
+        "condition": "When the passive participle describes the fixed duration of human life (Job 14:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 11:7",
       "2Sa 5:24",
-      "1Ki 20:40"
+      "1Ki 20:40",
+      "Job 14:5"
     ]
   },
   {
@@ -133216,11 +134119,22 @@
       "H1342"
     ],
     "default_english": "be exalted",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow tall",
+        "condition": "When the subject is a plant growing in a marsh (Job 8:11)."
+      },
+      {
+        "english": "rise",
+        "condition": "When the subject is the head mentioned in the preceding verse (Job 10:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 15:1",
-      "Exo 15:21"
+      "Exo 15:21",
+      "Job 8:11",
+      "Job 10:16"
     ]
   },
   {
@@ -133423,10 +134337,16 @@
       "H7087"
     ],
     "default_english": "congeal",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make congeal",
+        "condition": "When the causative form compares the formation of a body to making cheese (Job 10:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 15:8"
+      "Exo 15:8",
+      "Job 10:10"
     ]
   },
   {
@@ -133530,7 +134450,8 @@
     "reason": "",
     "source_examples": [
       "Exo 15:13",
-      "2Sa 7:8"
+      "2Sa 7:8",
+      "Job 8:6"
     ]
   },
   {
@@ -133661,12 +134582,17 @@
       {
         "english": "forever",
         "condition": "When לָעַד expresses the indefinite duration of God's rejection of someone (1Ch 28:9)."
+      },
+      {
+        "english": "ancient times",
+        "condition": "When מִנִּי introduces the distant past and the following clause refers to the placement of humankind on earth (Job 20:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:18",
-      "1Ch 28:9"
+      "1Ch 28:9",
+      "Job 20:4"
     ]
   },
   {
@@ -133711,10 +134637,16 @@
       "H4985"
     ],
     "default_english": "become sweet",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "feed sweetly on",
+        "condition": "When maggots are the subject and a dead person is the object of the verb expressing sweetness (Job 24:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 15:25"
+      "Exo 15:25",
+      "Job 24:20"
     ]
   },
   {
@@ -134161,11 +135093,16 @@
       {
         "english": "defeat",
         "condition": "When the verb takes the opposing people as its direct object in battle (Exo 17:13)."
+      },
+      {
+        "english": "become weak",
+        "condition": "When the verb describes a person's loss of strength at death (Job 14:10)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 17:13"
+      "Exo 17:13",
+      "Job 14:10"
     ]
   },
   {
@@ -134295,11 +135232,16 @@
       {
         "english": "treat with contempt",
         "condition": "When the intensive form describes disrespect toward God (Deu 32:15)."
+      },
+      {
+        "english": "crumble",
+        "condition": "When the subject is a falling mountain (Job 14:18)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 18:18"
+      "Exo 18:18",
+      "Job 14:18"
     ]
   },
   {
@@ -134877,6 +135819,14 @@
       {
         "english": "meet",
         "condition": "When the Niphal describes people arranging to meet at a specified location (Neh 6:2, 6:10)."
+      },
+      {
+        "english": "agree",
+        "condition": "When the reciprocal form with יחדו and an infinitive describes people arranging a joint visit (Job 2:11)."
+      },
+      {
+        "english": "summon",
+        "condition": "When the causative verb takes a personal object in a question about a judicial hearing (Job 9:19)."
       }
     ],
     "reason": "",
@@ -134889,7 +135839,9 @@
       "Num 14:35",
       "Num 16:11",
       "Neh 6:2",
-      "Neh 6:10"
+      "Neh 6:10",
+      "Job 2:11",
+      "Job 9:19"
     ],
     "status": "draft"
   },
@@ -135143,10 +136095,16 @@
       "H1430"
     ],
     "default_english": "heap of sheaves",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "burial mound",
+        "condition": "When the heap is associated with burial places and someone keeps watch over it (Job 21:32)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 22:6"
+      "Exo 22:6",
+      "Job 21:32"
     ]
   },
   {
@@ -135222,12 +136180,17 @@
       {
         "english": "act wickedly",
         "condition": "When the causative form occurs without an expressed object and describes the subject's conduct wherever he turns (1Sa 14:47)."
+      },
+      {
+        "english": "be found guilty",
+        "condition": "When the simple imperfect expresses the verdict expected by a party to a dispute (Job 9:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 22:9",
-      "1Sa 14:47"
+      "1Sa 14:47",
+      "Job 9:29"
     ]
   },
   {
@@ -135328,12 +136291,17 @@
       {
         "english": "act corruptly",
         "condition": "When the verb with ל describes misconduct against God and the following clause specifies disobedience to his commandments (Neh 1:7)."
+      },
+      {
+        "english": "break",
+        "condition": "When the passive form describes the destruction of a person's spirit (Job 17:1)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 22:26",
-      "Neh 1:7"
+      "Neh 1:7",
+      "Job 17:1"
     ]
   },
   {
@@ -135441,10 +136409,16 @@
       "H7810"
     ],
     "default_english": "bribe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bribery",
+        "condition": "When the noun characterizes the practice associated with the occupants of tents (Job 15:34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 23:8"
+      "Exo 23:8",
+      "Job 15:34"
     ]
   },
   {
@@ -135469,10 +136443,16 @@
       "H5557"
     ],
     "default_english": "distort",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "overthrow",
+        "condition": "When the object is people firmly established in positions of authority (Job 12:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 23:8"
+      "Exo 23:8",
+      "Job 12:19"
     ]
   },
   {
@@ -135613,6 +136593,10 @@
       {
         "english": "give an inheritance",
         "condition": "When the intensive form takes the recipients of an inheritance as its direct object (Num 34:29)."
+      },
+      {
+        "english": "be given as my inheritance",
+        "condition": "When the passive causative form with לי describes the speaker receiving months of suffering as his assigned portion (Job 7:3)."
       }
     ],
     "reason": "",
@@ -135621,7 +136605,8 @@
       "Lev 25:46",
       "Num 34:17",
       "Num 34:18",
-      "Num 34:29"
+      "Num 34:29",
+      "Job 7:3"
     ]
   },
   {
@@ -136061,7 +137046,12 @@
       "H5526"
     ],
     "default_english": "cover",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hedge in",
+        "condition": "When God surrounds a person whose way is hidden and prevents his escape (Job 3:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 25:20"
@@ -138668,10 +139658,16 @@
       "H7833"
     ],
     "default_english": "grind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grind away",
+        "condition": "When flowing water gradually erodes stones (Job 14:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 30:36"
+      "Exo 30:36",
+      "Job 14:19"
     ]
   },
   {
@@ -139947,11 +140943,17 @@
       "H3689"
     ],
     "default_english": "loins",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "confidence",
+        "condition": "When the noun parallels trust and describes what a person relies on (Job 8:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Lev 3:4",
-      "Lev 7:4"
+      "Lev 7:4",
+      "Job 8:14"
     ]
   },
   {
@@ -140309,10 +141311,16 @@
       "H4055"
     ],
     "default_english": "garment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "measure",
+        "condition": "When a possessive form identifies the dimensions compared with the earth and sea (Job 11:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 6:10"
+      "Lev 6:10",
+      "Job 11:9"
     ]
   },
   {
@@ -140378,10 +141386,16 @@
       "H2789"
     ],
     "default_english": "earthenware",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "piece of earthenware",
+        "condition": "When the noun identifies an individual fragment used for scraping the body (Job 2:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 6:28"
+      "Lev 6:28",
+      "Job 2:8"
     ]
   },
   {
@@ -140416,12 +141430,17 @@
       {
         "english": "flow",
         "condition": "When the active participle describes a stream flowing through the land (2Ch 32:4)."
+      },
+      {
+        "english": "wash away",
+        "condition": "When overflowing water removes the dust of the earth (Job 14:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 6:28",
-      "2Ch 32:4"
+      "2Ch 32:4",
+      "Job 14:19"
     ]
   },
   {
@@ -141017,12 +142036,17 @@
       {
         "english": "open",
         "condition": "When the causative form describes freeing a person's way from obstacles (2Sa 22:33)."
+      },
+      {
+        "english": "loosen",
+        "condition": "When the causative form takes a hand as its object and describes freeing it to act (Job 6:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 11:21",
-      "2Sa 22:33"
+      "2Sa 22:33",
+      "Job 6:9"
     ]
   },
   {
@@ -141785,11 +142809,21 @@
       {
         "english": "brow",
         "condition": "When the plural construct is followed by eyes and identifies the hair above them (Lev 14:9)."
+      },
+      {
+        "english": "defense",
+        "condition": "When the plural describes protective structures made of clay in a comparison with arguments (Job 13:12)."
+      },
+      {
+        "english": "boss",
+        "condition": "When the construct plural identifies the raised central parts of shields (Job 15:26)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Lev 14:9"
+      "Lev 14:9",
+      "Job 13:12",
+      "Job 15:26"
     ]
   },
   {
@@ -141979,11 +143013,21 @@
       {
         "english": "be blocked",
         "condition": "When the causative form describes flesh obstructed by a bodily discharge (Lev 15:3)."
+      },
+      {
+        "english": "seal up",
+        "condition": "When the verb with בעד describes preventing the stars from appearing (Job 9:7)."
+      },
+      {
+        "english": "seal in",
+        "condition": "When the verb with למו describes people shutting themselves away during daylight (Job 24:16)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Lev 15:3"
+      "Lev 15:3",
+      "Job 9:7",
+      "Job 24:16"
     ]
   },
   {
@@ -142151,12 +143195,18 @@
       "H2154"
     ],
     "default_english": "wickedness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "plan",
+        "condition": "When the plural identifies intentions that have been frustrated and parallels the wishes of the heart (Job 17:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Lev 18:17",
       "Lev 19:29",
-      "Lev 20:14"
+      "Lev 20:14",
+      "Job 17:11"
     ]
   },
   {
@@ -142213,10 +143263,16 @@
       "H0457"
     ],
     "default_english": "idol",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "worthless",
+        "condition": "When the noun qualifies physicians whose treatment offers no benefit (Job 13:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 19:4"
+      "Lev 19:4",
+      "Job 13:4"
     ]
   },
   {
@@ -142302,12 +143358,22 @@
       {
         "english": "surround",
         "condition": "When the causative form takes a person as its object (2Ki 11:8)."
+      },
+      {
+        "english": "close around",
+        "condition": "When the causative form describes enclosing a person in a net (Job 19:6)."
+      },
+      {
+        "english": "strip off",
+        "condition": "When the intensive form describes the removal of a person's skin (Job 19:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 19:27",
-      "2Ki 11:8"
+      "2Ki 11:8",
+      "Job 19:6",
+      "Job 19:26"
     ]
   },
   {
@@ -142829,12 +143895,17 @@
       {
         "english": "shout",
         "condition": "When the noun describes a royal acclamation among a people (Num 23:21)."
+      },
+      {
+        "english": "shout of joy",
+        "condition": "When the noun describes a sound from the lips in parallel with laughter (Job 8:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 23:24",
-      "Num 23:21"
+      "Num 23:21",
+      "Job 8:21"
     ]
   },
   {
@@ -142968,12 +144039,17 @@
       {
         "english": "grain that grows by itself",
         "condition": "When the noun is qualified by the preceding harvest from which the grain grows (Lev 25:5)."
+      },
+      {
+        "english": "floods",
+        "condition": "When the plural describes overflowing water that washes soil away (Job 14:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 25:5",
-      "Lev 25:11"
+      "Lev 25:11",
+      "Job 14:19"
     ]
   },
   {
@@ -143246,6 +144322,10 @@
       {
         "english": "be defiled",
         "condition": "When the passive form describes the condition of a warrior's shield after battle (2Sa 1:21)."
+      },
+      {
+        "english": "fail",
+        "condition": "When the negated verb describes a bull breeding successfully (Job 21:10)."
       }
     ],
     "reason": "",
@@ -143255,7 +144335,8 @@
       "Lev 26:30",
       "Lev 26:43",
       "Lev 26:44",
-      "2Sa 1:21"
+      "2Sa 1:21",
+      "Job 21:10"
     ]
   },
   {
@@ -143294,12 +144375,18 @@
       "H3988"
     ],
     "default_english": "reject",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ooze",
+        "condition": "When the subject is diseased skin and the verb describes fluid running from it (Job 7:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Lev 26:15",
       "Lev 26:43",
-      "Lev 26:44"
+      "Lev 26:44",
+      "Job 7:5"
     ]
   },
   {
@@ -143399,6 +144486,10 @@
       {
         "english": "give instruction",
         "condition": "When an official directs others in a task that he understands (1Ch 15:22)."
+      },
+      {
+        "english": "instruct",
+        "condition": "When the verb describes counsel and encouragement given to many people (Job 4:3)."
       }
     ],
     "reason": "",
@@ -143406,7 +144497,8 @@
       "Lev 26:18",
       "Lev 26:23",
       "Lev 26:28",
-      "1Ch 15:22"
+      "1Ch 15:22",
+      "Job 4:3"
     ]
   },
   {
@@ -143860,6 +144952,10 @@
       {
         "english": "responsible for",
         "condition": "When לְנֶגֶד introduces the work for which the singers are responsible (Neh 11:22)."
+      },
+      {
+        "english": "against",
+        "condition": "When the preposition identifies the person opposed by witnesses (Job 10:17)."
       }
     ],
     "reason": "",
@@ -143871,7 +144967,8 @@
       "Jos 6:5",
       "Jos 6:20",
       "Jdg 9:17",
-      "Neh 11:22"
+      "Neh 11:22",
+      "Job 10:17"
     ]
   },
   {
@@ -144623,10 +145720,16 @@
       "H6035"
     ],
     "default_english": "humble",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "poor",
+        "condition": "When the plural identifies people deprived of material support and forced into hiding (Job 24:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 12:3"
+      "Num 12:3",
+      "Job 24:4"
     ]
   },
   {
@@ -145134,6 +146237,10 @@
       {
         "english": "disobey",
         "condition": "When the verb is paired with מרד to distinguish disobedience from rebellion (Neh 9:26)."
+      },
+      {
+        "english": "rebellion",
+        "condition": "When the infinitive with a possessive suffix identifies the conduct of people who mock the speaker (Job 17:2)."
       }
     ],
     "reason": "",
@@ -145144,7 +146251,8 @@
       "Deu 21:20",
       "1Sa 30:6",
       "2Ki 14:26",
-      "Neh 9:26"
+      "Neh 9:26",
+      "Job 17:2"
     ]
   },
   {
@@ -145361,10 +146469,16 @@
       "H8300"
     ],
     "default_english": "survivor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "remnant",
+        "condition": "When the noun identifies what remains available for a person to eat (Job 20:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 21:35"
+      "Num 21:35",
+      "Job 20:21"
     ]
   },
   {
@@ -145493,13 +146607,23 @@
       {
         "english": "attendant",
         "condition": "When the feminine participle identifies a woman who attends to the king's personal needs (1Ki 1:2, 1:4)."
+      },
+      {
+        "english": "be of use",
+        "condition": "When the subject is a word whose usefulness is questioned (Job 15:3)."
+      },
+      {
+        "english": "be reconciled",
+        "condition": "When the causative imperative with עם urges someone to restore a relationship with God and is paired with a command to be at peace (Job 22:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 22:30",
       "1Ki 1:2",
-      "1Ki 1:4"
+      "1Ki 1:4",
+      "Job 15:3",
+      "Job 22:21"
     ]
   },
   {
@@ -145510,7 +146634,12 @@
       "H3399"
     ],
     "default_english": "be reckless",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cast",
+        "condition": "When the verb describes throwing someone into the hands of wicked people (Job 16:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Num 22:32"
@@ -145617,10 +146746,16 @@
       "H3576"
     ],
     "default_english": "lie",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "prove a liar",
+        "condition": "When the causative form challenges someone to establish that the speaker's account is false (Job 24:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 23:19"
+      "Num 23:19",
+      "Job 24:25"
     ]
   },
   {
@@ -145639,12 +146774,17 @@
       {
         "english": "mourning",
         "condition": "When the noun with a possessive suffix describes the speaker's condition in connection with a death (Deu 26:14)."
+      },
+      {
+        "english": "hardship",
+        "condition": "When the noun parallels trouble in a description of suffering that does not grow from the ground (Job 5:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 23:21",
-      "Deu 26:14"
+      "Deu 26:14",
+      "Job 5:6"
     ]
   },
   {
@@ -145663,12 +146803,17 @@
       {
         "english": "horn",
         "condition": "When the plural describes the prominent horns of a wild ox (Num 24:8)."
+      },
+      {
+        "english": "heap",
+        "condition": "When the plural describes an abundance of silver (Job 22:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 23:22",
-      "Num 24:8"
+      "Num 24:8",
+      "Job 22:25"
     ]
   },
   {
@@ -146444,11 +147589,16 @@
       {
         "english": "quickly",
         "condition": "When the plural participle describes how the men will arm themselves (Num 32:17)."
+      },
+      {
+        "english": "agitation",
+        "condition": "When the infinitive with a personal suffix describes an inward urge to respond quickly (Job 20:2)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Num 32:17"
+      "Num 32:17",
+      "Job 20:2"
     ]
   },
   {
@@ -146738,10 +147888,16 @@
       "H2865"
     ],
     "default_english": "be dismayed",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dismay",
+        "condition": "When the intensive form describes causing someone distress through dreams (Job 7:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 1:21"
+      "Deu 1:21",
+      "Job 7:14"
     ]
   },
   {
@@ -146766,10 +147922,16 @@
       "H6206"
     ],
     "default_english": "be terrified",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "terrify",
+        "condition": "When the verb takes a direct object representing a helpless person (Job 13:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 1:29"
+      "Deu 1:29",
+      "Job 13:25"
     ]
   },
   {
@@ -146881,12 +148043,17 @@
       {
         "english": "prepare",
         "condition": "When the object כֵּרָה names a feast (2Ki 6:23)."
+      },
+      {
+        "english": "bargain",
+        "condition": "When the verb with על describes negotiating over a person as property (Job 6:27)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 2:6",
-      "2Ki 6:23"
+      "2Ki 6:23",
+      "Job 6:27"
     ]
   },
   {
@@ -146935,6 +148102,10 @@
       {
         "english": "rope",
         "condition": "When the noun identifies the object used to lower people through a window (Jos 2:15). When the plural identifies cords worn on the head as a sign of surrender (1Ki 20:31, 20:32)."
+      },
+      {
+        "english": "pain",
+        "condition": "When the plural identifies suffering that God allots in anger (Job 21:17)."
       }
     ],
     "reason": "",
@@ -147193,13 +148364,18 @@
       {
         "english": "stonecutter",
         "condition": "When the participle identifies workers who cut stone for construction (1Ch 22:2, 22:15)."
+      },
+      {
+        "english": "cut into",
+        "condition": "When the passive form describes carving words into rock (Job 19:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 6:11",
       "1Ch 22:2",
-      "1Ch 22:15"
+      "1Ch 22:15",
+      "Job 19:24"
     ]
   },
   {
@@ -147338,13 +148514,18 @@
       {
         "english": "be abhorrent",
         "condition": "When the Niphal describes how a king's word affects the person who must carry it out (1Ch 21:6)."
+      },
+      {
+        "english": "abhorrent",
+        "condition": "When the passive form qualifies a corrupt person who practices injustice (Job 15:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 7:26",
       "1Ki 21:26",
-      "1Ch 21:6"
+      "1Ch 21:6",
+      "Job 15:16"
     ]
   },
   {
@@ -147510,10 +148691,16 @@
       "H4148"
     ],
     "default_english": "discipline",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bonds",
+        "condition": "When the noun is the object of loosening in parallel with binding a belt around kings' waists (Job 12:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 11:2"
+      "Deu 11:2",
+      "Job 12:18"
     ]
   },
   {
@@ -147755,6 +148942,10 @@
       {
         "english": "cover",
         "condition": "When a mountain conceals a traveler from view (1Sa 25:20)."
+      },
+      {
+        "english": "covering",
+        "condition": "When the construct noun identifies something used to conceal a person's face (Job 24:15)."
       }
     ],
     "reason": "",
@@ -147762,7 +148953,8 @@
       "Deu 13:6",
       "Jdg 3:19",
       "1Sa 19:2",
-      "1Sa 25:20"
+      "1Sa 25:20",
+      "Job 24:15"
     ]
   },
   {
@@ -149403,11 +150595,16 @@
       {
         "english": "have rest",
         "condition": "When the negative prediction describes the absence of rest among foreign nations (Deu 28:65)."
+      },
+      {
+        "english": "harden",
+        "condition": "When the subject is diseased skin and the verb precedes a description of discharge (Job 7:5)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Deu 28:65"
+      "Deu 28:65",
+      "Job 7:5"
     ]
   },
   {
@@ -149478,12 +150675,17 @@
       {
         "english": "feel",
         "condition": "When the cognate noun פחד already expresses the fear experienced by the subject (Deu 28:67)."
+      },
+      {
+        "english": "make tremble",
+        "condition": "When the causative form describes fear making a person's bones tremble (Job 4:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 28:66",
-      "Deu 28:67"
+      "Deu 28:67",
+      "Job 4:14"
     ]
   },
   {
@@ -149791,13 +150993,18 @@
       {
         "english": "wield",
         "condition": "When the verb describes using a spear against enemies (2Sa 23:18)."
+      },
+      {
+        "english": "be roused",
+        "condition": "When the passive form describes being awakened from sleep in an image of death (Job 14:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 32:11",
       "Jdg 5:12",
-      "2Sa 23:18"
+      "2Sa 23:18",
+      "Job 14:12"
     ]
   },
   {
@@ -149957,6 +151164,18 @@
       {
         "english": "provoke to anger",
         "condition": "When the noun with a causal prefix describes what the sons and daughters did to the LORD (Deu 32:19)."
+      },
+      {
+        "english": "resentment",
+        "condition": "When the noun describes the destructive emotion of a fool in parallel with jealousy (Job 5:2)."
+      },
+      {
+        "english": "grief",
+        "condition": "When the speaker describes his own distress as something to be weighed alongside his calamity (Job 6:2)."
+      },
+      {
+        "english": "anger",
+        "condition": "When the noun describes God's increasing anger toward the speaker (Job 10:17)."
       }
     ],
     "reason": "",
@@ -150007,10 +151226,21 @@
       "H1892"
     ],
     "default_english": "vanity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "breath",
+        "condition": "When the noun illustrates the brevity of a person's remaining days (Job 7:16)."
+      },
+      {
+        "english": "in vain",
+        "condition": "When the noun functions adverbially to describe effort that achieves nothing (Job 9:29)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 32:21"
+      "Deu 32:21",
+      "Job 7:16",
+      "Job 9:29"
     ]
   },
   {
@@ -150181,11 +151411,21 @@
       {
         "english": "bitter",
         "condition": "When the plural describes the quality of grape clusters (Deu 32:32)."
+      },
+      {
+        "english": "venom",
+        "condition": "When the construct noun identifies the poisonous substance of cobras (Job 20:14)."
+      },
+      {
+        "english": "gallbladder",
+        "condition": "When the possessive noun identifies an internal organ penetrated by a weapon (Job 20:25)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Deu 32:32"
+      "Deu 32:32",
+      "Job 20:14",
+      "Job 20:25"
     ]
   },
   {
@@ -150291,10 +151531,16 @@
       "H0235"
     ],
     "default_english": "be exhausted",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "disappear",
+        "condition": "When water is the subject and מן identifies the body of water from which it disappears (Job 14:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 32:36"
+      "Deu 32:36",
+      "Job 14:11"
     ]
   },
   {
@@ -151984,10 +153230,16 @@
       "H7878"
     ],
     "default_english": "speak",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "complain",
+        "condition": "When the verb expresses speaking from bitterness of soul in parallel with speaking in distress (Job 7:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 5:10"
+      "Jdg 5:10",
+      "Job 7:11"
     ]
   },
   {
@@ -152002,11 +153254,16 @@
       {
         "english": "archer",
         "condition": "When the participle identifies people associated with shooting arrows in a military song (Jdg 5:11)."
+      },
+      {
+        "english": "be cut off",
+        "condition": "When the passive form describes the end of the allotted months of a person's life (Job 21:21)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Jdg 5:11"
+      "Jdg 5:11",
+      "Job 21:21"
     ]
   },
   {
@@ -152093,10 +153350,16 @@
       "H2714"
     ],
     "default_english": "searching",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "depths",
+        "condition": "When the noun is the object of finding and parallels the limits of the Almighty in a question about the extent of divine wisdom (Job 11:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 5:16"
+      "Jdg 5:16",
+      "Job 11:7"
     ]
   },
   {
@@ -152248,10 +153511,16 @@
       "H6001"
     ],
     "default_english": "workman",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "suffering",
+        "condition": "When the adjective describes a person in distress in parallel with those bitter in soul (Job 3:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 5:26"
+      "Jdg 5:26",
+      "Job 3:20"
     ]
   },
   {
@@ -152276,10 +153545,16 @@
       "H7703"
     ],
     "default_english": "destroy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "destroyer",
+        "condition": "When the active participle identifies someone who attacks a person during peace (Job 15:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 5:27"
+      "Jdg 5:27",
+      "Job 15:21"
     ]
   },
   {
@@ -153181,10 +154456,16 @@
       "H0708"
     ],
     "default_english": "loom",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "weaver's shuttle",
+        "condition": "When the noun identifies the moving part of a loom in a comparison of speed (Job 7:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 16:14"
+      "Jdg 16:14",
+      "Job 7:6"
     ]
   },
   {
@@ -153894,12 +155175,18 @@
       {
         "english": "bend",
         "condition": "When the arms exert force on a bow (2Sa 22:35)."
+      },
+      {
+        "english": "descend",
+        "condition": "When movement toward the dust parallels going down to Sheol (Job 17:16). When Sheol is the destination of people who die (Job 21:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 2:10",
-      "2Sa 22:35"
+      "2Sa 22:35",
+      "Job 17:16",
+      "Job 21:13"
     ]
   },
   {
@@ -154259,10 +155546,16 @@
       "H8666"
     ],
     "default_english": "return",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "answer",
+        "condition": "When the plural identifies spoken replies in a dispute (Job 21:34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 7:17"
+      "1Sa 7:17",
+      "Job 21:34"
     ]
   },
   {
@@ -155027,13 +156320,18 @@
       {
         "english": "make high",
         "condition": "When the causative form describes increasing the height of a city wall (2Ch 33:14)."
+      },
+      {
+        "english": "high",
+        "condition": "When the causative form modifies the height of flight expressed by עוף (Job 5:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 10:23",
       "2Ch 26:16",
-      "2Ch 33:14"
+      "2Ch 33:14",
+      "Job 5:7"
     ]
   },
   {
@@ -155072,10 +156370,16 @@
       "H3276"
     ],
     "default_english": "benefit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "gain benefit",
+        "condition": "When speakers ask what advantage an action will bring them (Job 21:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 12:21"
+      "1Sa 12:21",
+      "Job 21:15"
     ]
   },
   {
@@ -155462,10 +156766,16 @@
       "H7388"
     ],
     "default_english": "saliva",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slime",
+        "condition": "When the noun describes the slimy liquid of a plant in a question about taste (Job 6:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 21:13"
+      "1Sa 21:13",
+      "Job 6:6"
     ]
   },
   {
@@ -155634,10 +156944,16 @@
       "H6931"
     ],
     "default_english": "ancient",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "earlier",
+        "condition": "When the plural contrasts people of earlier generations with those of later generations (Job 18:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 24:13"
+      "1Sa 24:13",
+      "Job 18:20"
     ]
   },
   {
@@ -155908,10 +157224,16 @@
       "H5399"
     ],
     "default_english": "twilight",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "morning twilight",
+        "condition": "When the noun identifies the end of a night spent awake (Job 7:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 30:17"
+      "1Sa 30:17",
+      "Job 7:4"
     ]
   },
   {
@@ -156621,6 +157943,10 @@
       {
         "english": "make",
         "condition": "When the verb takes an explicit number of cakes as its object (2Sa 13:6)."
+      },
+      {
+        "english": "gain understanding",
+        "condition": "When the passive form describes a hollow person becoming intelligent (Job 11:12)."
       }
     ],
     "reason": "",
@@ -157316,10 +158642,16 @@
       "H0650"
     ],
     "default_english": "channel",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "strong",
+        "condition": "When the plural describes people whose belt is loosened in parallel with nobles who receive contempt (Job 12:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Sa 22:16"
+      "2Sa 22:16",
+      "Job 12:21"
     ]
   },
   {
@@ -157768,11 +159100,16 @@
       {
         "english": "severe",
         "condition": "When the feminine passive participle qualifies a curse (1Ki 2:8)."
+      },
+      {
+        "english": "provoke",
+        "condition": "When the causative form asks what compels someone to answer (Job 16:3)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "1Ki 2:8"
+      "1Ki 2:8",
+      "Job 16:3"
     ]
   },
   {
@@ -159306,7 +160643,12 @@
       "H5587"
     ],
     "default_english": "branch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "disturbing thought",
+        "condition": "When the plural describes thoughts arising from visions of the night (Job 4:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Ki 18:21"
@@ -159320,10 +160662,16 @@
       "H6937"
     ],
     "default_english": "grow dark",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "mourn",
+        "condition": "When the participle describes people in grief whom God raises to safety (Job 5:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ki 18:45"
+      "1Ki 18:45",
+      "Job 5:11"
     ]
   },
   {
@@ -159874,10 +161222,16 @@
       "H6398"
     ],
     "default_english": "slice",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slice open",
+        "condition": "When the kidneys are the object of a violent attack (Job 16:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 4:39"
+      "2Ki 4:39",
+      "Job 16:13"
     ]
   },
   {
@@ -160058,10 +161412,16 @@
       "H8229"
     ],
     "default_english": "crowd",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "flood",
+        "condition": "When the construct noun describes an overwhelming quantity of water covering someone (Job 22:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 9:17"
+      "2Ki 9:17",
+      "Job 22:11"
     ]
   },
   {
@@ -160220,10 +161580,16 @@
       "H1443"
     ],
     "default_english": "mason",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wall up",
+        "condition": "When the finite verb describes blocking a path so that a person cannot pass (Job 19:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 12:12"
+      "2Ki 12:12",
+      "Job 19:8"
     ]
   },
   {
@@ -160408,7 +161774,12 @@
       "H8433"
     ],
     "default_english": "rebuke",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "argument",
+        "condition": "When the noun identifies the speaker's argument in a dispute (Job 13:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "2Ki 19:3"
@@ -160492,10 +161863,16 @@
       "H7600"
     ],
     "default_english": "arrogance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "at ease",
+        "condition": "When the adjective describes a person secure enough to look with contempt on another person's disaster (Job 12:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 19:28"
+      "2Ki 19:28",
+      "Job 12:5"
     ]
   },
   {
@@ -160939,10 +162316,16 @@
       "H7961"
     ],
     "default_english": "secure",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rest",
+        "condition": "When the adjective functions as the object of knowing and describes inner calm in the belly (Job 20:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ch 4:40"
+      "1Ch 4:40",
+      "Job 20:20"
     ]
   },
   {
@@ -167382,6 +168765,3227 @@
     "source_examples": [
       "Est 9:29",
       "Est 10:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׂוּךְ",
+    "transliteration": "sukh",
+    "strong_numbers": [
+      "H7753"
+    ],
+    "default_english": "put a hedge around",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 1:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תִּפְלָה",
+    "transliteration": "tiflah",
+    "strong_numbers": [
+      "H8604"
+    ],
+    "default_english": "wrongdoing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 1:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֻּמָּה",
+    "transliteration": "tummah",
+    "strong_numbers": [
+      "H8538"
+    ],
+    "default_english": "integrity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 2:3",
+      "Job 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּרַד",
+    "transliteration": "garad",
+    "strong_numbers": [
+      "H1623"
+    ],
+    "default_english": "scrape",
+    "alternatives": [
+      {
+        "english": "scrape oneself",
+        "condition": "When the reflexive form describes scraping one's own skin with earthenware (Job 2:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 2:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּאֵב",
+    "transliteration": "ke'ev",
+    "strong_numbers": [
+      "H3511"
+    ],
+    "default_english": "pain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 2:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְהָרָה",
+    "transliteration": "neharah",
+    "strong_numbers": [
+      "H5105"
+    ],
+    "default_english": "daylight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַלְמָוֶת",
+    "transliteration": "tsalmavet",
+    "strong_numbers": [
+      "H6757"
+    ],
+    "default_english": "deep darkness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲנָנָה",
+    "transliteration": "ananah",
+    "strong_numbers": [
+      "H6053"
+    ],
+    "default_english": "cloud",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּמְרִיר",
+    "transliteration": "kimrir",
+    "strong_numbers": [
+      "H3650"
+    ],
+    "default_english": "darkening [force]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹפֶל",
+    "transliteration": "ofel",
+    "strong_numbers": [
+      "H0652"
+    ],
+    "default_english": "darkness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּלְמוּד",
+    "transliteration": "galmud",
+    "strong_numbers": [
+      "H1565"
+    ],
+    "default_english": "barren",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְנָנָה",
+    "transliteration": "renanah",
+    "strong_numbers": [
+      "H7445"
+    ],
+    "default_english": "cry of joy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַפְעַף",
+    "transliteration": "af'af",
+    "strong_numbers": [
+      "H6079"
+    ],
+    "default_english": "eyelid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵפֶל",
+    "transliteration": "nefel",
+    "strong_numbers": [
+      "H5309"
+    ],
+    "default_english": "miscarriage",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹגֶז",
+    "transliteration": "rogez",
+    "strong_numbers": [
+      "H7267"
+    ],
+    "default_english": "turmoil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:17",
+      "Job 3:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגִיעַ",
+    "transliteration": "yagia",
+    "strong_numbers": [
+      "H3019"
+    ],
+    "default_english": "exhausted",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁאַן",
+    "transliteration": "sha'an",
+    "strong_numbers": [
+      "H7599"
+    ],
+    "default_english": "be at ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גִּיל",
+    "transliteration": "gil",
+    "strong_numbers": [
+      "H1524"
+    ],
+    "default_english": "exultation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲנָחָה",
+    "transliteration": "anachah",
+    "strong_numbers": [
+      "H0585"
+    ],
+    "default_english": "sighing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאָגָה",
+    "transliteration": "she'agah",
+    "strong_numbers": [
+      "H7581"
+    ],
+    "default_english": "roar",
+    "alternatives": [
+      {
+        "english": "cry",
+        "condition": "When the plural describes a suffering person's cries of distress (Job 3:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 3:24",
+      "Job 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלָה",
+    "transliteration": "shalah",
+    "strong_numbers": [
+      "H7951"
+    ],
+    "default_english": "be at ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 3:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּסְלָה",
+    "transliteration": "kislah",
+    "strong_numbers": [
+      "H3690"
+    ],
+    "default_english": "confidence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁחַל",
+    "transliteration": "shachal",
+    "strong_numbers": [
+      "H7826"
+    ],
+    "default_english": "lion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָתַע",
+    "transliteration": "nata",
+    "strong_numbers": [
+      "H5421"
+    ],
+    "default_english": "break out",
+    "alternatives": [
+      {
+        "english": "be broken out",
+        "condition": "When the passive form describes the loss of young lions' teeth (Job 4:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לַיִשׁ",
+    "transliteration": "layish",
+    "strong_numbers": [
+      "H3918"
+    ],
+    "default_english": "lion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׁמֶץ",
+    "transliteration": "shemets",
+    "strong_numbers": [
+      "H8102"
+    ],
+    "default_english": "whisper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָמַר",
+    "transliteration": "samar",
+    "strong_numbers": [
+      "H5568"
+    ],
+    "default_english": "stand on end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תׇּהֳלָה",
+    "transliteration": "toholah",
+    "strong_numbers": [
+      "H8417"
+    ],
+    "default_english": "error",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּכָא",
+    "transliteration": "dakha",
+    "strong_numbers": [
+      "H1792"
+    ],
+    "default_english": "crush",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:19",
+      "Job 5:4",
+      "Job 6:9"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשׁ",
+    "transliteration": "ash",
+    "strong_numbers": [
+      "H6211"
+    ],
+    "default_english": "moth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 4:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֱוִיל",
+    "transliteration": "ewil",
+    "strong_numbers": [
+      "H0191"
+    ],
+    "default_english": "fool",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:2",
+      "Job 5:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁרַשׁ",
+    "transliteration": "sharash",
+    "strong_numbers": [
+      "H8327"
+    ],
+    "default_english": "take root",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צֵן",
+    "transliteration": "tsen",
+    "strong_numbers": [
+      "H6791"
+    ],
+    "default_english": "thorn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁאַף",
+    "transliteration": "shaaph",
+    "strong_numbers": [
+      "H7602"
+    ],
+    "default_english": "pant for",
+    "alternatives": [
+      {
+        "english": "long for",
+        "condition": "When a personified snare eagerly seeks possessions (Job 5:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 5:5",
+      "Job 7:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַמִּים",
+    "transliteration": "tsammim",
+    "strong_numbers": [
+      "H6782"
+    ],
+    "default_english": "snare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דִּבְרָה",
+    "transliteration": "divrah",
+    "strong_numbers": [
+      "H1700"
+    ],
+    "default_english": "plea",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תּוּשִׁיָּה",
+    "transliteration": "tushiyyah",
+    "strong_numbers": [
+      "H8454"
+    ],
+    "default_english": "sound wisdom",
+    "alternatives": [
+      {
+        "english": "success",
+        "condition": "When the noun is the object of עשה and describes the result of carrying out plans (Job 5:12)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 5:12",
+      "Job 6:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָפַץ",
+    "transliteration": "qaphats",
+    "strong_numbers": [
+      "H7092"
+    ],
+    "default_english": "shut",
+    "alternatives": [
+      {
+        "english": "be gathered in",
+        "condition": "When the passive form describes people sharing the common fate of death (Job 24:24)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 5:16",
+      "Job 24:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׁד",
+    "transliteration": "shod",
+    "strong_numbers": [
+      "H7701"
+    ],
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:21",
+      "Job 5:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּפָן",
+    "transliteration": "kaphan",
+    "strong_numbers": [
+      "H3720"
+    ],
+    "default_english": "hunger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צֶאֱצָא",
+    "transliteration": "tseetsa",
+    "strong_numbers": [
+      "H6631"
+    ],
+    "default_english": "descendant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֶּלַח",
+    "transliteration": "kelach",
+    "strong_numbers": [
+      "H3624"
+    ],
+    "default_english": "full strength",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 5:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הַוָּה",
+    "transliteration": "hawwah",
+    "strong_numbers": [
+      "H1942"
+    ],
+    "default_english": "calamity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:2",
+      "Job 6:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לוּעַ",
+    "transliteration": "lua",
+    "strong_numbers": [
+      "H3886"
+    ],
+    "default_english": "be rash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּעוּתִים",
+    "transliteration": "biuth",
+    "strong_numbers": [
+      "H1161"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָהַק",
+    "transliteration": "nahaq",
+    "strong_numbers": [
+      "H5101"
+    ],
+    "default_english": "bray",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּלִיל",
+    "transliteration": "belil",
+    "strong_numbers": [
+      "H1098"
+    ],
+    "default_english": "fodder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּפֵל",
+    "transliteration": "taphel",
+    "strong_numbers": [
+      "H8602"
+    ],
+    "default_english": "tasteless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַלָּמוּת",
+    "transliteration": "challamuth",
+    "strong_numbers": [
+      "H2495"
+    ],
+    "default_english": "purslane",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דְּוַי",
+    "transliteration": "devay",
+    "strong_numbers": [
+      "H1741"
+    ],
+    "default_english": "sickness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּצַע",
+    "transliteration": "batsa",
+    "strong_numbers": [
+      "H1214"
+    ],
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶחָמָה",
+    "transliteration": "nechamah",
+    "strong_numbers": [
+      "H5165"
+    ],
+    "default_english": "comfort",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָלַד",
+    "transliteration": "salad",
+    "strong_numbers": [
+      "H5539"
+    ],
+    "default_english": "leap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָחוּשׁ",
+    "transliteration": "nachush",
+    "strong_numbers": [
+      "H5153"
+    ],
+    "default_english": "bronze",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָס",
+    "transliteration": "mas",
+    "strong_numbers": [
+      "H4523"
+    ],
+    "default_english": "despairing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָרַב",
+    "transliteration": "zarav",
+    "strong_numbers": [
+      "H2215"
+    ],
+    "default_english": "grow warm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּעַךְ",
+    "transliteration": "daakh",
+    "strong_numbers": [
+      "H1846"
+    ],
+    "default_english": "go out",
+    "alternatives": [
+      {
+        "english": "vanish",
+        "condition": "When the subject is a stream that disappears in the heat (Job 6:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֲלִיכָה",
+    "transliteration": "halikhah",
+    "strong_numbers": [
+      "H1979"
+    ],
+    "default_english": "journey",
+    "alternatives": [
+      {
+        "english": "travelers",
+        "condition": "When the plural identifies groups traveling from Sheba in parallel with caravans (Job 6:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 6:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָפֵר",
+    "transliteration": "chapher",
+    "strong_numbers": [
+      "H2659"
+    ],
+    "default_english": "be humiliated",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲתַת",
+    "transliteration": "chathath",
+    "strong_numbers": [
+      "H2866"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחַד",
+    "transliteration": "shachad",
+    "strong_numbers": [
+      "H7809"
+    ],
+    "default_english": "offer a bribe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָרִיץ",
+    "transliteration": "arits",
+    "strong_numbers": [
+      "H6184"
+    ],
+    "default_english": "ruthless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵךְ",
+    "transliteration": "chekh",
+    "strong_numbers": [
+      "H2441"
+    ],
+    "default_english": "palate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 6:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְדוּד",
+    "transliteration": "nedudim",
+    "strong_numbers": [
+      "H5076"
+    ],
+    "default_english": "tossing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 7:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גּוּשׁ",
+    "transliteration": "gush",
+    "strong_numbers": [
+      "H1487"
+    ],
+    "default_english": "clod",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 7:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחֲנָק",
+    "transliteration": "machanaq",
+    "strong_numbers": [
+      "H4267"
+    ],
+    "default_english": "strangling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 7:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹק",
+    "transliteration": "roq",
+    "strong_numbers": [
+      "H7536"
+    ],
+    "default_english": "saliva",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 7:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִפְגָּע",
+    "transliteration": "miphga",
+    "strong_numbers": [
+      "H4645"
+    ],
+    "default_english": "target",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 7:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחַר",
+    "transliteration": "shachar",
+    "strong_numbers": [
+      "H7836"
+    ],
+    "default_english": "seek",
+    "alternatives": [
+      {
+        "english": "earnestly seek",
+        "condition": "When the verb describes an earnest appeal to God in parallel with seeking favor (Job 8:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 7:21",
+      "Job 8:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּבִּיר",
+    "transliteration": "kabbir",
+    "strong_numbers": [
+      "H3524"
+    ],
+    "default_english": "mighty",
+    "alternatives": [
+      {
+        "english": "greater",
+        "condition": "When מן introduces a comparison of the number of days two people have lived (Job 15:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 8:2",
+      "Job 15:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָוַת",
+    "transliteration": "awath",
+    "strong_numbers": [
+      "H5791"
+    ],
+    "default_english": "distort",
+    "alternatives": [
+      {
+        "english": "wrong",
+        "condition": "When a person is the direct object and complains of unjust treatment (Job 19:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 8:3",
+      "Job 19:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂגָה",
+    "transliteration": "sagah",
+    "strong_numbers": [
+      "H7685"
+    ],
+    "default_english": "grow",
+    "alternatives": [
+      {
+        "english": "grow great",
+        "condition": "When the subject is a person's future prosperity (Job 8:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 8:7",
+      "Job 8:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּצָּה",
+    "transliteration": "bitsah",
+    "strong_numbers": [
+      "H1207"
+    ],
+    "default_english": "marsh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵב",
+    "transliteration": "ev",
+    "strong_numbers": [
+      "H0003"
+    ],
+    "default_english": "greenness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָנֵף",
+    "transliteration": "chaneph",
+    "strong_numbers": [
+      "H2611"
+    ],
+    "default_english": "godless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קוֹט",
+    "transliteration": "qut",
+    "strong_numbers": [
+      "H6990"
+    ],
+    "default_english": "snap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַכָּבִישׁ",
+    "transliteration": "akkavish",
+    "strong_numbers": [
+      "H5908"
+    ],
+    "default_english": "spider",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִבְטָח",
+    "transliteration": "mivtach",
+    "strong_numbers": [
+      "H4009"
+    ],
+    "default_english": "trust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָטֹב",
+    "transliteration": "ratov",
+    "strong_numbers": [
+      "H7373"
+    ],
+    "default_english": "fresh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יוֹנֶקֶת",
+    "transliteration": "yoneqeth",
+    "strong_numbers": [
+      "H3127"
+    ],
+    "default_english": "shoot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָבַךְ",
+    "transliteration": "savakh",
+    "strong_numbers": [
+      "H5440"
+    ],
+    "default_english": "intertwine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָשׂוֹשׂ",
+    "transliteration": "masos",
+    "strong_numbers": [
+      "H4885"
+    ],
+    "default_english": "joy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂחֹק",
+    "transliteration": "sechoq",
+    "strong_numbers": [
+      "H7814"
+    ],
+    "default_english": "laughter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 8:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּלַץ",
+    "transliteration": "palats",
+    "strong_numbers": [
+      "H6426"
+    ],
+    "default_english": "tremble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁחַח",
+    "transliteration": "shachach",
+    "strong_numbers": [
+      "H7817"
+    ],
+    "default_english": "bow down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂעָרָה",
+    "transliteration": "searah",
+    "strong_numbers": [
+      "H8183"
+    ],
+    "default_english": "storm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַמְרוֹר",
+    "transliteration": "mamror",
+    "strong_numbers": [
+      "H4472"
+    ],
+    "default_english": "bitter [thing]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָקַשׁ",
+    "transliteration": "aqash",
+    "strong_numbers": [
+      "H6140"
+    ],
+    "default_english": "make crooked",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵבֶה",
+    "transliteration": "eveh",
+    "strong_numbers": [
+      "H0016"
+    ],
+    "default_english": "reed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טוּשׂ",
+    "transliteration": "tus",
+    "strong_numbers": [
+      "H2907"
+    ],
+    "default_english": "swoop down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּלַג",
+    "transliteration": "balag",
+    "strong_numbers": [
+      "H1082"
+    ],
+    "default_english": "be cheerful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:27",
+      "Job 10:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַצֶּבֶת",
+    "transliteration": "atsevet",
+    "strong_numbers": [
+      "H6094"
+    ],
+    "default_english": "pain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָכַךְ",
+    "transliteration": "zakhakh",
+    "strong_numbers": [
+      "H2141"
+    ],
+    "default_english": "be clean",
+    "alternatives": [
+      {
+        "english": "cleanse",
+        "condition": "When the causative form describes cleaning the palms with potash (Job 9:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 9:30",
+      "Job 15:15"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֹּר",
+    "transliteration": "bor",
+    "strong_numbers": [
+      "H1253"
+    ],
+    "default_english": "potash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁחַת",
+    "transliteration": "shachat",
+    "strong_numbers": [
+      "H7845"
+    ],
+    "default_english": "pit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 9:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָקַט",
+    "transliteration": "naqat",
+    "strong_numbers": [
+      "H5354"
+    ],
+    "default_english": "loathe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 10:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּבִינָה",
+    "transliteration": "gevinnah",
+    "strong_numbers": [
+      "H1385"
+    ],
+    "default_english": "cheese",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 10:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלוֹן",
+    "transliteration": "qalon",
+    "strong_numbers": [
+      "H7036"
+    ],
+    "default_english": "shame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 10:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָבַל",
+    "transliteration": "yaval",
+    "strong_numbers": [
+      "H2986"
+    ],
+    "default_english": "bring",
+    "alternatives": [
+      {
+        "english": "be carried",
+        "condition": "When the passive form describes the transport of a body from the womb to a burial place (Job 10:19)."
+      },
+      {
+        "english": "be brought away",
+        "condition": "When the passive form describes people being taken out of danger on a day of wrath (Job 21:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 10:19",
+      "Job 21:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵיפָה",
+    "transliteration": "ephah",
+    "strong_numbers": [
+      "H5890"
+    ],
+    "default_english": "gloom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 10:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֵדֶר",
+    "transliteration": "seder",
+    "strong_numbers": [
+      "H5468"
+    ],
+    "default_english": "order",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 10:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּד",
+    "transliteration": "bad",
+    "strong_numbers": [
+      "H0907"
+    ],
+    "default_english": "empty boast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 11:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּר",
+    "transliteration": "bar",
+    "strong_numbers": [
+      "H1249"
+    ],
+    "default_english": "clean",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 11:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּעֲלֻמָּהֿ",
+    "transliteration": "taalumah",
+    "strong_numbers": [
+      "H8587"
+    ],
+    "default_english": "secret",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 11:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֶּפֶל",
+    "transliteration": "kefel",
+    "strong_numbers": [
+      "H3718"
+    ],
+    "default_english": "double",
+    "alternatives": [
+      {
+        "english": "twofold",
+        "condition": "When the dual describes the nature of sound wisdom (Job 11:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 11:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶלֶד",
+    "transliteration": "cheled",
+    "strong_numbers": [
+      "H2465"
+    ],
+    "default_english": "life",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 11:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַפָּח",
+    "transliteration": "mappach",
+    "strong_numbers": [
+      "H4646"
+    ],
+    "default_english": "gasp",
+    "alternatives": [
+      {
+        "english": "last gasp",
+        "condition": "When the construct phrase מפח נפש describes death as the final hope of wicked people (Job 11:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 11:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּיד",
+    "transliteration": "pid",
+    "strong_numbers": [
+      "H6365"
+    ],
+    "default_english": "disaster",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַשְׁתּוּת",
+    "transliteration": "ashtut",
+    "strong_numbers": [
+      "H6248"
+    ],
+    "default_english": "thought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּטֻּחוֹת",
+    "transliteration": "battuchah",
+    "strong_numbers": [
+      "H0987"
+    ],
+    "default_english": "security",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָשִׁישׁ",
+    "transliteration": "yashish",
+    "strong_numbers": [
+      "H3453"
+    ],
+    "default_english": "aged",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:12",
+      "Job 15:10"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוֹלָל",
+    "transliteration": "sholal",
+    "strong_numbers": [
+      "H7758"
+    ],
+    "default_english": "barefoot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:17",
+      "Job 12:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְזִיחַ",
+    "transliteration": "meziach",
+    "strong_numbers": [
+      "H4206"
+    ],
+    "default_english": "belt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 12:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂגָא",
+    "transliteration": "saga",
+    "strong_numbers": [
+      "H7679"
+    ],
+    "default_english": "be great",
+    "alternatives": [
+      {
+        "english": "make great",
+        "condition": "When the causative participle describes God increasing the greatness of nations (Job 12:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 12:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָפַל",
+    "transliteration": "tafal",
+    "strong_numbers": [
+      "H2950"
+    ],
+    "default_english": "smear",
+    "alternatives": [
+      {
+        "english": "plaster",
+        "condition": "When the verb with על describes covering guilt as with plaster (Job 14:17)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 13:4",
+      "Job 14:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְמִיָּה",
+    "transliteration": "remiyyah",
+    "strong_numbers": [
+      "H7423"
+    ],
+    "default_english": "deceit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 13:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָטַל",
+    "transliteration": "qatal",
+    "strong_numbers": [
+      "H6991"
+    ],
+    "default_english": "kill",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 13:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַחְוָה",
+    "transliteration": "achavah",
+    "strong_numbers": [
+      "H0262"
+    ],
+    "default_english": "declaration",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 13:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַד",
+    "transliteration": "sad",
+    "strong_numbers": [
+      "H5465"
+    ],
+    "default_english": "stocks",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 13:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקָב",
+    "transliteration": "raqav",
+    "strong_numbers": [
+      "H7538"
+    ],
+    "default_english": "rottenness",
+    "alternatives": [
+      {
+        "english": "something rotten",
+        "condition": "When the noun identifies something decaying in a comparison with a mortal person (Job 13:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 13:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָצֵר",
+    "transliteration": "qatser",
+    "strong_numbers": [
+      "H7116"
+    ],
+    "default_english": "short",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 14:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָלַל",
+    "transliteration": "malal",
+    "strong_numbers": [
+      "H5243"
+    ],
+    "default_english": "wither",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 14:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֶּזַע",
+    "transliteration": "geza",
+    "strong_numbers": [
+      "H1503"
+    ],
+    "default_english": "stump",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 14:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶטַע",
+    "transliteration": "neta",
+    "strong_numbers": [
+      "H5194"
+    ],
+    "default_english": "plant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 14:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּקֵף",
+    "transliteration": "taqaf",
+    "strong_numbers": [
+      "H8630"
+    ],
+    "default_english": "overpower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 14:20",
+      "Job 15:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָעַר",
+    "transliteration": "tsaar",
+    "strong_numbers": [
+      "H6819"
+    ],
+    "default_english": "be insignificant",
+    "alternatives": [
+      {
+        "english": "become insignificant",
+        "condition": "When the verb describes a decline in the standing of someone's children (Job 14:21)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 14:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂיחָה",
+    "transliteration": "sichah",
+    "strong_numbers": [
+      "H7881"
+    ],
+    "default_english": "meditation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָלַף",
+    "transliteration": "alaf",
+    "strong_numbers": [
+      "H0502"
+    ],
+    "default_english": "teach",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּנְחוּם",
+    "transliteration": "tanchum",
+    "strong_numbers": [
+      "H8575"
+    ],
+    "default_english": "consolation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָזַם",
+    "transliteration": "razam",
+    "strong_numbers": [
+      "H7335"
+    ],
+    "default_english": "flash",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָכָה",
+    "transliteration": "zakhah",
+    "strong_numbers": [
+      "H2135"
+    ],
+    "default_english": "be pure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָלַח",
+    "transliteration": "alach",
+    "strong_numbers": [
+      "H0444"
+    ],
+    "default_english": "be corrupt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָוָה",
+    "transliteration": "chavah",
+    "strong_numbers": [
+      "H2331"
+    ],
+    "default_english": "tell",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְצוּקָה",
+    "transliteration": "metsuqah",
+    "strong_numbers": [
+      "H4691"
+    ],
+    "default_english": "anguish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּידוֹר",
+    "transliteration": "kidor",
+    "strong_numbers": [
+      "H3593"
+    ],
+    "default_english": "battle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּימָה",
+    "transliteration": "pimah",
+    "strong_numbers": [
+      "H6371"
+    ],
+    "default_english": "folds of fat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָתֹד",
+    "transliteration": "atad",
+    "strong_numbers": [
+      "H6257"
+    ],
+    "default_english": "prepare",
+    "alternatives": [
+      {
+        "english": "be destined",
+        "condition": "When the reflexive form with ל describes houses destined to become heaps (Job 15:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 15:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִנְלֶה",
+    "transliteration": "minleh",
+    "strong_numbers": [
+      "H4512"
+    ],
+    "default_english": "property",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁלְהֶבֶת",
+    "transliteration": "shalhevet",
+    "strong_numbers": [
+      "H7957"
+    ],
+    "default_english": "flame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּפָּה",
+    "transliteration": "kippah",
+    "strong_numbers": [
+      "H3712"
+    ],
+    "default_english": "palm branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָמַס",
+    "transliteration": "chamas",
+    "strong_numbers": [
+      "H2554"
+    ],
+    "default_english": "do violence to",
+    "alternatives": [
+      {
+        "english": "shed",
+        "condition": "When a vine loses its unripe grapes in a comparison with premature loss (Job 15:33)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 15:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּסֶר",
+    "transliteration": "boser",
+    "strong_numbers": [
+      "H1154"
+    ],
+    "default_english": "unripe grapes",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נִצָּה",
+    "transliteration": "nitstsah",
+    "strong_numbers": [
+      "H5328"
+    ],
+    "default_english": "blossom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 15:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נִיד",
+    "transliteration": "nid",
+    "strong_numbers": [
+      "H5205"
+    ],
+    "default_english": "comfort",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָמַט",
+    "transliteration": "qamat",
+    "strong_numbers": [
+      "H7059"
+    ],
+    "default_english": "seize",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּחַשׁ",
+    "transliteration": "kachash",
+    "strong_numbers": [
+      "H3585"
+    ],
+    "default_english": "thinness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַק",
+    "transliteration": "charaq",
+    "strong_numbers": [
+      "H2786"
+    ],
+    "default_english": "grind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּעַר",
+    "transliteration": "paar",
+    "strong_numbers": [
+      "H6473"
+    ],
+    "default_english": "open wide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲוִיל",
+    "transliteration": "avil",
+    "strong_numbers": [
+      "H5760"
+    ],
+    "default_english": "unjust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַב",
+    "transliteration": "rav",
+    "strong_numbers": [
+      "H7228"
+    ],
+    "default_english": "archer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְרֵרָה",
+    "transliteration": "mererah",
+    "strong_numbers": [
+      "H4845"
+    ],
+    "default_english": "gall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֶּלֶד",
+    "transliteration": "geled",
+    "strong_numbers": [
+      "H1539"
+    ],
+    "default_english": "skin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 16:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂהֵד",
+    "transliteration": "sahed",
+    "strong_numbers": [
+      "H7717"
+    ],
+    "default_english": "witness",
+    "alternatives": [
+      {
+        "english": "testify for",
+        "condition": "When the possessive noun parallels another word for witness and identifies someone giving testimony for the speaker (Job 16:19)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 16:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּלַף",
+    "transliteration": "dalaf",
+    "strong_numbers": [
+      "H1811"
+    ],
+    "default_english": "drip",
+    "alternatives": [
+      {
+        "english": "pour out",
+        "condition": "When an eye is the subject and tears are the implied object (Job 16:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 16:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָעַךְ",
+    "transliteration": "za'akh",
+    "strong_numbers": [
+      "H2193"
+    ],
+    "default_english": "be extinguished",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 17:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֲתֻלִֿים",
+    "transliteration": "hatullim",
+    "strong_numbers": [
+      "H2049"
+    ],
+    "default_english": "mockeries",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 17:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְשֹׁל",
+    "transliteration": "mashal",
+    "strong_numbers": [
+      "H4914"
+    ],
+    "default_english": "use a proverb",
+    "alternatives": [
+      {
+        "english": "proverb",
+        "condition": "When the infinitive describes what someone has become among peoples (Job 17:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 17:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תֹּפֶת",
+    "transliteration": "topheth",
+    "strong_numbers": [
+      "H8611"
+    ],
+    "default_english": "spitting",
+    "alternatives": [
+      {
+        "english": "[one] they spit [on]",
+        "condition": "When the noun describes the person whose face receives the spitting (Job 17:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 17:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְצֻרִים",
+    "transliteration": "yetsur",
+    "strong_numbers": [
+      "H3338"
+    ],
+    "default_english": "limb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 17:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹמֶץ",
+    "transliteration": "omets",
+    "strong_numbers": [
+      "H0555"
+    ],
+    "default_english": "strength",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 17:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹרָשׁ",
+    "transliteration": "morash",
+    "strong_numbers": [
+      "H4180"
+    ],
+    "default_english": "possession",
+    "alternatives": [
+      {
+        "english": "wish",
+        "condition": "When the plural construct identifies the contents of the heart in parallel with plans (Job 17:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 17:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָפַד",
+    "transliteration": "raphad",
+    "strong_numbers": [
+      "H7502"
+    ],
+    "default_english": "spread out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 17:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֵנֶץ",
+    "transliteration": "qenets",
+    "strong_numbers": [
+      "H7078"
+    ],
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָמָה",
+    "transliteration": "tamah",
+    "strong_numbers": [
+      "H2933"
+    ],
+    "default_english": "be considered stupid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁבִיב",
+    "transliteration": "shaviv",
+    "strong_numbers": [
+      "H7632"
+    ],
+    "default_english": "flame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַלְכֹּדֶת",
+    "transliteration": "malkodeth",
+    "strong_numbers": [
+      "H4434"
+    ],
+    "default_english": "trap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּלָּהָה",
+    "transliteration": "ballahah",
+    "strong_numbers": [
+      "H1091"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:11",
+      "Job 18:14",
+      "Job 24:17"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "צֶלַע",
+    "transliteration": "tsela",
+    "strong_numbers": [
+      "H6761"
+    ],
+    "default_english": "stumbling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׂעַר",
+    "transliteration": "sa'ar",
+    "strong_numbers": [
+      "H8178"
+    ],
+    "default_english": "shudder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַוָּל",
+    "transliteration": "avval",
+    "strong_numbers": [
+      "H5767"
+    ],
+    "default_english": "evildoer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 18:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגָה",
+    "transliteration": "yagah",
+    "strong_numbers": [
+      "H3013"
+    ],
+    "default_english": "cause grief",
+    "alternatives": [
+      {
+        "english": "torment",
+        "condition": "When the causative form describes repeatedly causing distress to another person's soul through words (Job 19:2)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 19:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָכַר",
+    "transliteration": "hakhar",
+    "strong_numbers": [
+      "H1970"
+    ],
+    "default_english": "mistreat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְשׁוּגָה",
+    "transliteration": "meshugah",
+    "strong_numbers": [
+      "H4879"
+    ],
+    "default_english": "error",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָצוֹד",
+    "transliteration": "matsud",
+    "strong_numbers": [
+      "H4685"
+    ],
+    "default_english": "net",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁוַע",
+    "transliteration": "shava",
+    "strong_numbers": [
+      "H7768"
+    ],
+    "default_english": "cry for help",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:7",
+      "Job 24:12"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲוִיל",
+    "transliteration": "avil",
+    "strong_numbers": [
+      "H5759"
+    ],
+    "default_english": "young boy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:18",
+      "Job 21:11"
+    ],
+    "status": "draft"
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵט",
+    "transliteration": "et",
+    "strong_numbers": [
+      "H5842"
+    ],
+    "default_english": "stylus",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 19:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּלִמָּה",
+    "transliteration": "kelimmah",
+    "strong_numbers": [
+      "H3639"
+    ],
+    "default_english": "disgrace",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂיא",
+    "transliteration": "si",
+    "strong_numbers": [
+      "H7863"
+    ],
+    "default_english": "height",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּל",
+    "transliteration": "gelel",
+    "strong_numbers": [
+      "H1561"
+    ],
+    "default_english": "dung",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁזַף",
+    "transliteration": "shazaph",
+    "strong_numbers": [
+      "H7805"
+    ],
+    "default_english": "see",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָלוּמִים",
+    "transliteration": "alumim",
+    "strong_numbers": [
+      "H5934"
+    ],
+    "default_english": "youthful vigor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶפְעֶה",
+    "transliteration": "eph'eh",
+    "strong_numbers": [
+      "H0660"
+    ],
+    "default_english": "viper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּלַגָּה",
+    "transliteration": "pelaggah",
+    "strong_numbers": [
+      "H6390"
+    ],
+    "default_english": "channel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָגָע",
+    "transliteration": "yaga",
+    "strong_numbers": [
+      "H3022"
+    ],
+    "default_english": "gain of labor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָלַס",
+    "transliteration": "alas",
+    "strong_numbers": [
+      "H5965"
+    ],
+    "default_english": "rejoice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׂפֶק",
+    "transliteration": "sepheq",
+    "strong_numbers": [
+      "H5607"
+    ],
+    "default_english": "supply",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לְחוּם",
+    "transliteration": "lechum",
+    "strong_numbers": [
+      "H3894"
+    ],
+    "default_english": "food",
+    "alternatives": [
+      {
+        "english": "while he eats",
+        "condition": "When the prefixed noun with a possessive suffix describes the occasion of punishment as a man fills his belly (Job 20:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 20:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּוָה",
+    "transliteration": "gevah",
+    "strong_numbers": [
+      "H1465"
+    ],
+    "default_english": "back",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 20:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּלָּצוּת",
+    "transliteration": "pallatsut",
+    "strong_numbers": [
+      "H6427"
+    ],
+    "default_english": "shuddering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוֹץ",
+    "transliteration": "mots",
+    "strong_numbers": [
+      "H4671"
+    ],
+    "default_english": "chaff",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סוּפָה",
+    "transliteration": "sufah",
+    "strong_numbers": [
+      "H5492"
+    ],
+    "default_english": "storm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּיד",
+    "transliteration": "kid",
+    "strong_numbers": [
+      "H3589"
+    ],
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁלְאֲנָן",
+    "transliteration": "shal'anan",
+    "strong_numbers": [
+      "H7946"
+    ],
+    "default_english": "at ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲטִין",
+    "transliteration": "atin",
+    "strong_numbers": [
+      "H5845"
+    ],
+    "default_english": "pail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹחַ",
+    "transliteration": "moach",
+    "strong_numbers": [
+      "H4221"
+    ],
+    "default_english": "marrow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְזִמָּה",
+    "transliteration": "mezimmah",
+    "strong_numbers": [
+      "H4209"
+    ],
+    "default_english": "scheme",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶגֶב",
+    "transliteration": "regev",
+    "strong_numbers": [
+      "H7263"
+    ],
+    "default_english": "clod",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 21:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חוּג",
+    "transliteration": "chug",
+    "strong_numbers": [
+      "H2329"
+    ],
+    "default_english": "circle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 22:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִים",
+    "transliteration": "qim",
+    "strong_numbers": [
+      "H7009"
+    ],
+    "default_english": "adversary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 22:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶּצֶר",
+    "transliteration": "betser",
+    "strong_numbers": [
+      "H1220"
+    ],
+    "default_english": "gold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 22:24",
+      "Job 22:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹמֶר",
+    "transliteration": "omer",
+    "strong_numbers": [
+      "H0562"
+    ],
+    "default_english": "utterance",
+    "alternatives": [
+      {
+        "english": "matter",
+        "condition": "When the noun identifies the content of a decision that someone decrees (Job 22:28)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 22:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּוָה",
+    "transliteration": "gevah",
+    "strong_numbers": [
+      "H1466"
+    ],
+    "default_english": "exaltation",
+    "alternatives": [
+      {
+        "english": "Up",
+        "condition": "When the noun stands alone as an exclamation in response to someone being brought low (Job 22:29)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 22:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁח",
+    "transliteration": "shach",
+    "strong_numbers": [
+      "H7807"
+    ],
+    "default_english": "low",
+    "alternatives": [
+      {
+        "english": "lowered",
+        "condition": "When the adjective describes the eyes of a humble person (Job 22:29)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Job 22:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּכוּנָה",
+    "transliteration": "tekhunah",
+    "strong_numbers": [
+      "H8499"
+    ],
+    "default_english": "place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 23:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲשׁוּר",
+    "transliteration": "ashshur",
+    "strong_numbers": [
+      "H0838"
+    ],
+    "default_english": "step",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 23:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָקַשׁ",
+    "transliteration": "laqash",
+    "strong_numbers": [
+      "H3953"
+    ],
+    "default_english": "glean",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרָה",
+    "transliteration": "qarah",
+    "strong_numbers": [
+      "H7135"
+    ],
+    "default_english": "cold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֶרֶם",
+    "transliteration": "zerem",
+    "strong_numbers": [
+      "H2230"
+    ],
+    "default_english": "downpour",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָטֵב",
+    "transliteration": "ratav",
+    "strong_numbers": [
+      "H7372"
+    ],
+    "default_english": "get wet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחְסֶּה",
+    "transliteration": "machseh",
+    "strong_numbers": [
+      "H4268"
+    ],
+    "default_english": "shelter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָהַר",
+    "transliteration": "tsahar",
+    "strong_numbers": [
+      "H6671"
+    ],
+    "default_english": "press out oil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָאַק",
+    "transliteration": "na'aq",
+    "strong_numbers": [
+      "H5008"
+    ],
+    "default_english": "groan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָתַר",
+    "transliteration": "chatar",
+    "strong_numbers": [
+      "H2864"
+    ],
+    "default_english": "dig into",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִיָּה",
+    "transliteration": "tsiyyah",
+    "strong_numbers": [
+      "H6723"
+    ],
+    "default_english": "drought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָכַךְ",
+    "transliteration": "makhakh",
+    "strong_numbers": [
+      "H4355"
+    ],
+    "default_english": "be brought low",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Job 24:24"
     ]
   }
 ]
