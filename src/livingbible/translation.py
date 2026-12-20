@@ -390,6 +390,19 @@ def _glossary_reference(entry, example):
     return f"{source}:{example}"
 
 
+def _psalm_title_rows(db, example):
+    """TAHOT rows of a Psalm title (verse 0). Lookup treats titles as headings, not verse text."""
+    match = re.fullmatch(r"Psa (\d+):0", example)
+    if not match:
+        return []
+    cursor = db.cursor()
+    cursor.row_factory = sqlite3.Row
+    return [dict(row) for row in cursor.execute(
+        "SELECT * FROM verses WHERE source_id = 'tahot' AND source_book = 'Psa'"
+        " AND source_chapter = ? AND source_verse = '0'"
+        " AND EXISTS (SELECT 1 FROM crosswalk WHERE verse_id = verses.id AND kind = 'heading')", (match[1],))]
+
+
 def check_glossary(root, database):
     """Check documented glossary evidence and classify every curated TAHOT Strong number."""
     folder = root.joinpath(*_TRANSLATION_DIR)
@@ -418,6 +431,8 @@ def check_glossary(root, database):
             for example in examples:
                 try:
                     rows = lookup(db, canon, _glossary_reference(entry, example), context=0)["matches"]
+                    if not rows and entry["source_language"] == "he":
+                        rows = _psalm_title_rows(db, example)
                 except ValueError as exc:
                     problems.append(f"{lemma}: {example}: {exc}")
                     continue
