@@ -572,12 +572,17 @@
       {
         "english": "Spirit",
         "condition": "When the referent is God's Spirit."
+      },
+      {
+        "english": "side",
+        "condition": "When the four compass directions specify the positions of the gatekeepers (1Ch 9:24)."
       }
     ],
     "reason": "Keep physical and personal senses distinct.",
     "source_examples": [
       "Pro 11:13",
-      "Gen 1:2"
+      "Gen 1:2",
+      "1Ch 9:24"
     ]
   },
   {
@@ -6375,6 +6380,10 @@
       {
         "english": "take into exile",
         "condition": "When the causative form with a personal suffix describes carrying people away to another land (2Ki 15:29). When the causative form takes a people, a city, or its inhabitants as its object and describes removing them to another land (2Ki 16:9, 17:6, 17:11, 17:26, 17:27, 17:28, 17:33)."
+      },
+      {
+        "english": "be taken into exile",
+        "condition": "When the passive causative form describes the removal of a people to another land (1Ch 9:1)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6394,7 +6403,8 @@
       "2Ki 17:26",
       "2Ki 17:27",
       "2Ki 17:28",
-      "2Ki 17:33"
+      "2Ki 17:33",
+      "1Ch 9:1"
     ]
   },
   {
@@ -24096,6 +24106,38 @@
       {
         "english": "17,200",
         "condition": "When the noun identifies the thousands in the total for Jediael's line (1Ch 7:11)."
+      },
+      {
+        "english": "1,760",
+        "condition": "When the singular specifies the thousands in the total for the priests (1Ch 9:13)."
+      },
+      {
+        "english": "6,800",
+        "condition": "When the plural specifies the thousands in Judah's contingent (1Ch 12:24)."
+      },
+      {
+        "english": "7,100",
+        "condition": "When the plural specifies the thousands in Simeon's contingent (1Ch 12:25)."
+      },
+      {
+        "english": "4,600",
+        "condition": "When the plural specifies the thousands in the Levites' contingent (1Ch 12:26)."
+      },
+      {
+        "english": "3,700",
+        "condition": "When the plural specifies the thousands in Jehoiada's contingent (1Ch 12:27)."
+      },
+      {
+        "english": "20,800",
+        "condition": "When the singular specifies the thousands in Ephraim's contingent (1Ch 12:30)."
+      },
+      {
+        "english": "37,000",
+        "condition": "When the singular combines with שלשים ושבעה to count Naphtali's fighters (1Ch 12:34)."
+      },
+      {
+        "english": "28,600",
+        "condition": "When the singular specifies the thousands in the Danites' contingent (1Ch 12:35)."
       }
     ],
     "reason": "The verse has a plural numeral without a counted noun.",
@@ -24215,7 +24257,15 @@
       "1Ch 7:5",
       "1Ch 7:7",
       "1Ch 7:9",
-      "1Ch 7:11"
+      "1Ch 7:11",
+      "1Ch 9:13",
+      "1Ch 12:24",
+      "1Ch 12:25",
+      "1Ch 12:26",
+      "1Ch 12:27",
+      "1Ch 12:30",
+      "1Ch 12:34",
+      "1Ch 12:35"
     ]
   },
   {
@@ -24544,12 +24594,17 @@
       {
         "english": "now",
         "condition": "When כעת identifies the present time in a statement about guilt (Jdg 21:22)."
+      },
+      {
+        "english": "day by day",
+        "condition": "When לעת יום ביום describes people arriving on successive days (1Ch 12:22)."
       }
     ],
     "reason": "The verse describes a word spoken at its time.",
     "source_examples": [
       "Pro 15:23",
-      "Jdg 21:22"
+      "Jdg 21:22",
+      "1Ch 12:22"
     ]
   },
   {
@@ -100506,6 +100561,10 @@
       {
         "english": "entrance",
         "condition": "When the infinitive with ל identifies the point of entry into the wilderness (1Ch 5:9)."
+      },
+      {
+        "english": "bring in",
+        "condition": "When the causative form describes bringing vessels in and is paired with the causative of יצא (1Ch 9:28)."
       }
     ],
     "reason": "",
@@ -100539,7 +100598,8 @@
       "1Sa 17:12",
       "1Sa 20:41",
       "1Ch 4:10",
-      "1Ch 5:9"
+      "1Ch 5:9",
+      "1Ch 9:28"
     ]
   },
   {
@@ -101221,10 +101281,16 @@
       "H5401"
     ],
     "default_english": "kiss",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "armed with",
+        "condition": "When the participle with קשת describes men equipped with bows (1Ch 12:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:9"
+      "Rut 1:9",
+      "1Ch 12:2"
     ]
   },
   {
@@ -103321,6 +103387,10 @@
       {
         "english": "distinguish",
         "condition": "When the verb with בין expresses the ability to recognize the difference between good and bad (2Sa 19:35)."
+      },
+      {
+        "english": "have",
+        "condition": "When the participle takes בינה as its object and describes possessing understanding of the times (1Ch 12:32)."
       }
     ],
     "reason": "",
@@ -103338,7 +103408,8 @@
       "1Sa 14:38",
       "1Sa 21:2",
       "2Sa 19:35",
-      "2Ki 10:11"
+      "2Ki 10:11",
+      "1Ch 12:32"
     ]
   },
   {
@@ -106272,6 +106343,10 @@
       {
         "english": "22,034",
         "condition": "When the numeral specifies the units of thousands in the total for Bela's line (1Ch 7:7)."
+      },
+      {
+        "english": "212",
+        "condition": "When the numeral combines with עשר to specify the 12 added to 200 gatekeepers (1Ch 9:22)."
       }
     ],
     "reason": "",
@@ -106304,7 +106379,8 @@
       "2Sa 8:2",
       "2Ki 6:10",
       "1Ch 7:2",
-      "1Ch 7:7"
+      "1Ch 7:7",
+      "1Ch 9:22"
     ]
   },
   {
@@ -106355,11 +106431,16 @@
       {
         "english": "young",
         "condition": "When the adjective describes the age of a son without comparing him with other children (2Sa 9:12)."
+      },
+      {
+        "english": "least",
+        "condition": "When the definite adjective identifies the fighter of least ability in contrast to the greatest (1Ch 12:14)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 1:16"
+      "Gen 1:16",
+      "1Ch 12:14"
     ]
   },
   {
@@ -106740,6 +106821,10 @@
       {
         "english": "fulfill",
         "condition": "When the intensive infinitive describes bringing about what the LORD has spoken (1Ki 2:27)."
+      },
+      {
+        "english": "overflow",
+        "condition": "When the intensive participle with על describes a river exceeding its banks (1Ch 12:15)."
       }
     ],
     "reason": "",
@@ -106759,7 +106844,8 @@
       "1Sa 18:27",
       "2Sa 23:7",
       "1Ki 1:14",
-      "1Ki 2:27"
+      "1Ki 2:27",
+      "1Ch 12:15"
     ]
   },
   {
@@ -107515,6 +107601,10 @@
       {
         "english": "22,034",
         "condition": "When the numeral specifies the units in the total for Bela's line (1Ch 7:7)."
+      },
+      {
+        "english": "4,600",
+        "condition": "When the numeral specifies the thousands in the Levites' contingent of 4,600 men (1Ch 12:26)."
       }
     ],
     "reason": "",
@@ -107547,7 +107637,8 @@
       "1Sa 4:2",
       "1Ki 6:1",
       "1Ch 5:18",
-      "1Ch 7:7"
+      "1Ch 7:7",
+      "1Ch 12:26"
     ]
   },
   {
@@ -107618,6 +107709,10 @@
       {
         "english": "change",
         "condition": "When the intensive infinitive takes the face of a matter as its object (2Sa 14:20). When the causative form describes a king changing a person's name (2Ki 23:34, 24:17)."
+      },
+      {
+        "english": "transfer",
+        "condition": "When the causative form describes transferring kingship or a kingdom to another person (1Ch 10:14, 12:23)."
       }
     ],
     "reason": "",
@@ -107642,7 +107737,9 @@
       "1Sa 22:22",
       "2Sa 14:20",
       "2Sa 18:30",
-      "1Ki 21:4"
+      "1Ki 21:4",
+      "1Ch 10:14",
+      "1Ch 12:23"
     ]
   },
   {
@@ -108518,6 +108615,10 @@
       {
         "english": "let live",
         "condition": "When the intensive form describes preserving a person's life in contrast to killing another person (Gen 12:12). When the intensive form describes allowing a person to remain alive in a prohibition (Exo 22:18). When the intensive or causative form describes sparing people instead of killing them (Jos 9:15, 9:20)."
+      },
+      {
+        "english": "restore",
+        "condition": "When the intensive form describes restoring a city (1Ch 11:8)."
       }
     ],
     "reason": "",
@@ -108537,7 +108638,8 @@
       "Deu 32:39",
       "Jos 5:8",
       "2Ki 8:1",
-      "2Ki 8:5"
+      "2Ki 8:5",
+      "1Ch 11:8"
     ],
     "status": "draft"
   },
@@ -112259,7 +112361,12 @@
       "H3162"
     ],
     "default_english": "together",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "united",
+        "condition": "When ליחד describes the unity of a person's heart with others (1Ch 12:17)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 13:6"
@@ -112364,10 +112471,16 @@
       "H3231"
     ],
     "default_english": "go to the right",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "use the right [hand]",
+        "condition": "When the causative participle describes handling weapons with the right hand (1Ch 12:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 13:9"
+      "Gen 13:9",
+      "1Ch 12:2"
     ]
   },
   {
@@ -112399,10 +112512,16 @@
       "H8041"
     ],
     "default_english": "go to the left",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "use the left [hand]",
+        "condition": "When the causative participle describes handling weapons with the left hand (1Ch 12:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 13:9"
+      "Gen 13:9",
+      "1Ch 12:2"
     ]
   },
   {
@@ -112531,12 +112650,17 @@
       {
         "english": "number",
         "condition": "When the passive verb is paired with ספר to describe a population too large to count (1Ki 3:8)."
+      },
+      {
+        "english": "appoint",
+        "condition": "When the passive participle identifies people assigned responsibility for property (1Ch 9:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 13:16",
-      "1Ki 3:8"
+      "1Ki 3:8",
+      "1Ch 9:29"
     ]
   },
   {
@@ -112550,7 +112674,7 @@
     "alternatives": [
       {
         "english": "battle",
-        "condition": "When the verb describes arranging forces for an encounter (Gen 14:8)."
+        "condition": "When the verb describes arranging forces for an encounter (Gen 14:8). When the noun refers to one particular engagement at a stated place or time, including forces gathering for it or the fighting during it (1Ch 10:3, 1Ch 11:13)."
       }
     ],
     "reason": "",
@@ -113520,13 +113644,19 @@
       {
         "english": "run away",
         "condition": "When the verb follows נוס as a second verb describing the same escape (Jdg 9:21)."
+      },
+      {
+        "english": "make flee",
+        "condition": "When the causative form describes forcing the inhabitants of a city to flee (1Ch 8:13). When the causative form describes forcing other people to flee (1Ch 12:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 16:6",
       "Exo 26:28",
-      "Jdg 9:21"
+      "Jdg 9:21",
+      "1Ch 8:13",
+      "1Ch 12:15"
     ]
   },
   {
@@ -114000,13 +114130,18 @@
       {
         "english": "immediately",
         "condition": "When the verb precedes a second narrative verb and describes the sudden occurrence of an involuntary fall (1Sa 28:20)."
+      },
+      {
+        "english": "speed",
+        "condition": "When the infinitive with ל expresses the quality in which fighters resemble gazelles (1Ch 12:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 18:6",
       "Gen 18:7",
-      "1Sa 28:20"
+      "1Sa 28:20",
+      "1Ch 12:8"
     ]
   },
   {
@@ -114967,6 +115102,10 @@
       {
         "english": "repair",
         "condition": "When the verb has the damage of a house or the house itself as its object and describes repairing a building (2Ki 12:5-8, 12:12, 12:14)."
+      },
+      {
+        "english": "stand strong",
+        "condition": "When the reflexive participle with עם describes supporting a king in his kingdom (1Ch 11:10)."
       }
     ],
     "reason": "",
@@ -115003,7 +115142,8 @@
       "2Ki 12:8",
       "2Ki 12:12",
       "2Ki 12:14",
-      "2Ki 15:19"
+      "2Ki 15:19",
+      "1Ch 11:10"
     ]
   },
   {
@@ -117485,6 +117625,10 @@
       {
         "english": "confinement",
         "condition": "When בית משמרת identifies a house where people are kept under guard (2Sa 20:3)."
+      },
+      {
+        "english": "guard duty",
+        "condition": "When the plural identifies the duties of gatekeepers (1Ch 9:23)."
       }
     ],
     "reason": "",
@@ -117495,7 +117639,8 @@
       "Exo 16:33",
       "Exo 16:34",
       "Num 19:9",
-      "2Sa 20:3"
+      "2Sa 20:3",
+      "1Ch 9:23"
     ]
   },
   {
@@ -118733,13 +118878,18 @@
       {
         "english": "throw",
         "condition": "When the verb describes casting a horse and its rider into the sea (Exo 15:1, 15:21)."
+      },
+      {
+        "english": "betray",
+        "condition": "When the intensive infinitive describes delivering a person to his enemies by deception (1Ch 12:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 29:25",
       "Exo 15:1",
-      "Exo 15:21"
+      "Exo 15:21",
+      "1Ch 12:17"
     ]
   },
   {
@@ -120565,6 +120715,46 @@
       {
         "english": "17,200",
         "condition": "When the dual specifies the hundreds in the total for Jediael's line (1Ch 7:11)."
+      },
+      {
+        "english": "690",
+        "condition": "When the plural specifies the hundreds in the total for Zerah's line (1Ch 9:6)."
+      },
+      {
+        "english": "956",
+        "condition": "When the plural specifies the hundreds in the total for Benjamin's line (1Ch 9:9)."
+      },
+      {
+        "english": "1,760",
+        "condition": "When the plural specifies the hundreds in the total for the priests (1Ch 9:13)."
+      },
+      {
+        "english": "212",
+        "condition": "When the dual specifies the hundreds in the total for the gatekeepers (1Ch 9:22)."
+      },
+      {
+        "english": "6,800",
+        "condition": "When the plural specifies the hundreds in Judah's contingent (1Ch 12:24)."
+      },
+      {
+        "english": "7,100",
+        "condition": "When the singular adds 100 to Simeon's 7,000 men (1Ch 12:25)."
+      },
+      {
+        "english": "4,600",
+        "condition": "When the plural specifies the hundreds in the Levites' contingent (1Ch 12:26)."
+      },
+      {
+        "english": "3,700",
+        "condition": "When the plural specifies the hundreds in Jehoiada's contingent (1Ch 12:27)."
+      },
+      {
+        "english": "20,800",
+        "condition": "When the plural specifies the hundreds in Ephraim's contingent (1Ch 12:30)."
+      },
+      {
+        "english": "28,600",
+        "condition": "When the plural specifies the hundreds in the Danites' contingent (1Ch 12:35)."
       }
     ],
     "reason": "",
@@ -120671,7 +120861,17 @@
       "1Ch 5:21",
       "1Ch 7:2",
       "1Ch 7:9",
-      "1Ch 7:11"
+      "1Ch 7:11",
+      "1Ch 9:6",
+      "1Ch 9:9",
+      "1Ch 9:13",
+      "1Ch 9:22",
+      "1Ch 12:24",
+      "1Ch 12:25",
+      "1Ch 12:26",
+      "1Ch 12:27",
+      "1Ch 12:30",
+      "1Ch 12:35"
     ]
   },
   {
@@ -120868,6 +121068,14 @@
       {
         "english": "20,200",
         "condition": "When the numeral specifies the tens of thousands in the total for Becher's line (1Ch 7:9)."
+      },
+      {
+        "english": "20,800",
+        "condition": "When the numeral specifies the tens of thousands in Ephraim's contingent of 20,800 men (1Ch 12:30)."
+      },
+      {
+        "english": "28,600",
+        "condition": "When the numeral specifies the tens of thousands in the Danites' contingent of 28,600 men (1Ch 12:35)."
       }
     ],
     "reason": "",
@@ -120897,7 +121105,9 @@
       "2Sa 10:6",
       "1Ch 7:2",
       "1Ch 7:7",
-      "1Ch 7:9"
+      "1Ch 7:9",
+      "1Ch 12:30",
+      "1Ch 12:35"
     ]
   },
   {
@@ -121008,6 +121218,10 @@
       {
         "english": "22,034",
         "condition": "When the numeral specifies the tens in the total for Bela's line (1Ch 7:7)."
+      },
+      {
+        "english": "37,000",
+        "condition": "When the numeral specifies the tens of thousands in Naphtali's contingent of 37,000 men (1Ch 12:34)."
       }
     ],
     "reason": "",
@@ -121040,7 +121254,8 @@
       "Jos 8:3",
       "Jos 12:24",
       "2Sa 23:39",
-      "1Ch 7:7"
+      "1Ch 7:7",
+      "1Ch 12:34"
     ]
   },
   {
@@ -121473,6 +121688,22 @@
       {
         "english": "17,200",
         "condition": "When the numeral combines with עשר to specify the thousands in the total for Jediael's line (1Ch 7:11)."
+      },
+      {
+        "english": "1,760",
+        "condition": "When the numeral specifies the hundreds in the total for the priests (1Ch 9:13)."
+      },
+      {
+        "english": "7,100",
+        "condition": "When the numeral specifies the thousands in Simeon's contingent of 7,100 men (1Ch 12:25)."
+      },
+      {
+        "english": "3,700",
+        "condition": "When the numeral specifies the hundreds in Jehoiada's contingent of 3,700 men (1Ch 12:27)."
+      },
+      {
+        "english": "37,000",
+        "condition": "When the numeral specifies the units of thousands in Naphtali's contingent of 37,000 men (1Ch 12:34)."
       }
     ],
     "reason": "",
@@ -121507,7 +121738,11 @@
       "1Ki 6:6",
       "1Ch 5:18",
       "1Ch 7:5",
-      "1Ch 7:11"
+      "1Ch 7:11",
+      "1Ch 9:13",
+      "1Ch 12:25",
+      "1Ch 12:27",
+      "1Ch 12:34"
     ]
   },
   {
@@ -124309,6 +124544,10 @@
       {
         "english": "third",
         "condition": "When the numeral in construct with שָׁנָה identifies the third year of a reign (1Ki 15:28, 15:33)."
+      },
+      {
+        "english": "3,700",
+        "condition": "When the numeral specifies the thousands in Jehoiada's contingent of 3,700 men (1Ch 12:27)."
       }
     ],
     "reason": "",
@@ -124345,7 +124584,8 @@
       "1Sa 11:8",
       "1Sa 13:21",
       "2Sa 2:31",
-      "1Ki 5:16"
+      "1Ki 5:16",
+      "1Ch 12:27"
     ],
     "status": "draft"
   },
@@ -125375,6 +125615,26 @@
       {
         "english": "22,600",
         "condition": "When the numeral specifies the hundreds in the total for Tola's line (1Ch 7:2)."
+      },
+      {
+        "english": "690",
+        "condition": "When the numeral specifies the hundreds in the total for Zerah's line (1Ch 9:6)."
+      },
+      {
+        "english": "956",
+        "condition": "When the numeral specifies the units in the total for Benjamin's line (1Ch 9:9)."
+      },
+      {
+        "english": "6,800",
+        "condition": "When the numeral specifies the thousands in Judah's contingent of 6,800 men (1Ch 12:24)."
+      },
+      {
+        "english": "4,600",
+        "condition": "When the numeral specifies the hundreds in the Levites' contingent of 4,600 men (1Ch 12:26)."
+      },
+      {
+        "english": "28,600",
+        "condition": "When the numeral specifies the hundreds in the Danites' contingent of 28,600 men (1Ch 12:35)."
       }
     ],
     "reason": "",
@@ -125410,7 +125670,12 @@
       "1Sa 13:5",
       "1Ki 6:6",
       "2Ki 18:10",
-      "1Ch 7:2"
+      "1Ch 7:2",
+      "1Ch 9:6",
+      "1Ch 9:9",
+      "1Ch 12:24",
+      "1Ch 12:26",
+      "1Ch 12:35"
     ]
   },
   {
@@ -125501,6 +125766,10 @@
       {
         "english": "17,200",
         "condition": "When the numeral combines with שבעה to specify the thousands in the total for Jediael's line (1Ch 7:11)."
+      },
+      {
+        "english": "212",
+        "condition": "When the numeral combines with שנים to specify the 12 added to 200 gatekeepers (1Ch 9:22)."
       }
     ],
     "reason": "",
@@ -125529,7 +125798,8 @@
       "Jdg 8:10",
       "Jdg 20:25",
       "Jdg 20:44",
-      "1Ch 7:11"
+      "1Ch 7:11",
+      "1Ch 9:22"
     ]
   },
   {
@@ -125580,6 +125850,10 @@
       {
         "english": "44,760",
         "condition": "When the numeral specifies the tens in the total of fighting men (1Ch 5:18)."
+      },
+      {
+        "english": "1,760",
+        "condition": "When the numeral specifies the tens in the total for the priests (1Ch 9:13)."
       }
     ],
     "reason": "",
@@ -125594,7 +125868,8 @@
       "Num 31:34",
       "Num 31:39",
       "2Sa 2:31",
-      "1Ch 5:18"
+      "1Ch 5:18",
+      "1Ch 9:13"
     ]
   },
   {
@@ -127114,10 +127389,6 @@
     "default_english": "above",
     "alternatives": [
       {
-        "english": "over",
-        "condition": "When a hand covers the eyes, officials exercise authority over property, branches extend over a wall, or someone weeps over another person (Gen 46:4, Gen 47:6, Gen 49:22, Gen 50:1). When a garment is thrown over a body (2Sa 20:12)."
-      },
-      {
         "english": "against",
         "condition": "When the preposition identifies those who suffer from a famine or the intended target of harm (Gen 47:20, Gen 50:20)."
       },
@@ -127324,6 +127595,10 @@
       {
         "english": "as far as",
         "condition": "When the preposition introduces the outer limits of pastureland (1Ch 5:16)."
+      },
+      {
+        "english": "over",
+        "condition": "When a hand covers the eyes, officials exercise authority over property, branches extend over a wall, or someone weeps over another person (Gen 46:4, Gen 47:6, Gen 49:22, Gen 50:1). When a garment is thrown over a body (2Sa 20:12). When the preposition identifies responsibility for work, a camp, or gates, or authority over other people (1Ch 9:19, 1Ch 9:20, 1Ch 9:23)."
       }
     ],
     "reason": "",
@@ -129223,10 +129498,16 @@
       "H3245"
     ],
     "default_english": "found",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "appoint",
+        "condition": "When the verb takes people as its object and establishes them in an office (1Ch 9:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 9:18"
+      "Exo 9:18",
+      "1Ch 9:22"
     ]
   },
   {
@@ -131457,11 +131738,22 @@
       {
         "english": "steady",
         "condition": "When the noun describes hands remaining in a fixed position (Exo 17:12)."
+      },
+      {
+        "english": "trust",
+        "condition": "When the noun with ב identifies the responsibility assigned to gatekeepers (1Ch 9:22, 9:26)."
+      },
+      {
+        "english": "entrusted",
+        "condition": "When באמונה with על describes a Levite's responsibility for a particular task (1Ch 9:31)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 17:12"
+      "Exo 17:12",
+      "1Ch 9:22",
+      "1Ch 9:26",
+      "1Ch 9:31"
     ]
   },
   {
@@ -131738,6 +132030,10 @@
       {
         "english": "250,000",
         "condition": "When the numeral specifies the tens of thousands in the count of captured sheep (1Ch 5:21)."
+      },
+      {
+        "english": "956",
+        "condition": "When the numeral specifies the tens in the total for Benjamin's line (1Ch 9:9)."
       }
     ],
     "reason": "",
@@ -131764,7 +132060,8 @@
       "Num 26:34",
       "Num 31:52",
       "1Sa 6:19",
-      "1Ch 5:21"
+      "1Ch 5:21",
+      "1Ch 9:9"
     ],
     "status": "draft"
   },
@@ -133656,6 +133953,18 @@
       {
         "english": "8",
         "condition": "When the numeral specifies a measurement in cubits (1Ki 7:10)."
+      },
+      {
+        "english": "6,800",
+        "condition": "When the numeral specifies the hundreds in Judah's contingent of 6,800 men (1Ch 12:24)."
+      },
+      {
+        "english": "20,800",
+        "condition": "When the numeral specifies the hundreds in Ephraim's contingent of 20,800 men (1Ch 12:30)."
+      },
+      {
+        "english": "28,600",
+        "condition": "When the numeral specifies the units of thousands in the Danites' contingent of 28,600 men (1Ch 12:35)."
       }
     ],
     "reason": "",
@@ -133673,7 +133982,10 @@
       "1Sa 4:15",
       "2Sa 23:8",
       "2Sa 24:9",
-      "1Ki 7:10"
+      "1Ki 7:10",
+      "1Ch 12:24",
+      "1Ch 12:30",
+      "1Ch 12:35"
     ]
   },
   {
@@ -136552,6 +136864,10 @@
       {
         "english": "ninth",
         "condition": "When the numeral in construct with שְׁנַת gives a regnal year (2Ki 18:10)."
+      },
+      {
+        "english": "956",
+        "condition": "When the numeral specifies the hundreds in the total for Benjamin's line (1Ch 9:9)."
       }
     ],
     "reason": "",
@@ -136563,7 +136879,8 @@
       "Jos 19:38",
       "Jdg 4:3",
       "Jdg 4:13",
-      "2Ki 18:10"
+      "2Ki 18:10",
+      "1Ch 9:9"
     ]
   },
   {
@@ -140167,11 +140484,16 @@
       {
         "english": "profit",
         "condition": "When the noun describes the gain sought from providing food to an impoverished person (Lev 25:37)."
+      },
+      {
+        "english": "most",
+        "condition": "When the noun with a possessive suffix identifies the greater part of a group (1Ch 12:29)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Lev 25:37"
+      "Lev 25:37",
+      "1Ch 12:29"
     ]
   },
   {
@@ -141805,12 +142127,17 @@
       {
         "english": "here or there",
         "condition": "When the repeated adverb joined by a conjunction describes alternative directions of escape in a negative statement (Jos 8:20)."
+      },
+      {
+        "english": "then",
+        "condition": "When עד הנה identifies a past point in the narrative up to which a condition continued (1Ch 12:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 14:19",
-      "Jos 8:20"
+      "Jos 8:20",
+      "1Ch 12:29"
     ]
   },
   {
@@ -150881,11 +151208,16 @@
       {
         "english": "98",
         "condition": "When the numeral combines with שמנה to express an age of 98 years (1Sa 4:15)."
+      },
+      {
+        "english": "690",
+        "condition": "When the numeral specifies the tens in the total for Zerah's line (1Ch 9:6)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "1Sa 4:15"
+      "1Sa 4:15",
+      "1Ch 9:6"
     ]
   },
   {
@@ -152661,10 +152993,21 @@
       "H5737"
     ],
     "default_english": "be missing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "form ranks",
+        "condition": "When the infinitive describes soldiers assembling in military formation without an expressed object (1Ch 12:33)."
+      },
+      {
+        "english": "form",
+        "condition": "When the participle takes מערכה as its object and describes soldiers forming a battle line (1Ch 12:38)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 30:19"
+      "1Sa 30:19",
+      "1Ch 12:33",
+      "1Ch 12:38"
     ]
   },
   {
@@ -157514,6 +157857,76 @@
     "reason": "",
     "source_examples": [
       "1Ch 7:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְתִינִים",
+    "transliteration": "natin",
+    "strong_numbers": [
+      "H5411"
+    ],
+    "default_english": "temple servant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Ch 9:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹאֶה",
+    "transliteration": "ro'eh",
+    "strong_numbers": [
+      "H7203"
+    ],
+    "default_english": "seer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Ch 9:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲבִתִּים",
+    "transliteration": "chavet",
+    "strong_numbers": [
+      "H2281"
+    ],
+    "default_english": "flat cake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Ch 9:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גּוּפָה",
+    "transliteration": "gufah",
+    "strong_numbers": [
+      "H1480"
+    ],
+    "default_english": "body",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Ch 10:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאָר",
+    "transliteration": "she'ar",
+    "strong_numbers": [
+      "H7605"
+    ],
+    "default_english": "rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "1Ch 11:8"
     ]
   }
 ]
