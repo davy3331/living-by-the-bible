@@ -25527,6 +25527,10 @@
       {
         "english": "ascent",
         "condition": "When the infinitive construct identifies the route leading up to the armory (Neh 3:19)."
+      },
+      {
+        "english": "be lifted up",
+        "condition": "When the passive (Niphal) form has God as the subject (Psa 47:9)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -101678,6 +101682,10 @@
       {
         "english": "be to die",
         "condition": "When the definite participle identifies the person subject to a sentence of death (Deu 17:6)."
+      },
+      {
+        "english": "death",
+        "condition": "When the form after עַל is a noun (Psa 48:14)."
       }
     ],
     "reason": "",
@@ -101691,7 +101699,8 @@
       "Exo 12:33",
       "Exo 21:29",
       "Num 6:9",
-      "Deu 17:6"
+      "Deu 17:6",
+      "Psa 48:14"
     ]
   },
   {
@@ -103520,6 +103529,10 @@
       {
         "english": "troops",
         "condition": "When the noun identifies soldiers requested alongside horsemen to protect travelers (Ezr 8:22)."
+      },
+      {
+        "english": "resources",
+        "condition": "When the noun with a possessive suffix names the means of people who trust in them or leave them to others (Psa 49:6, 49:10)."
       }
     ],
     "reason": "",
@@ -103539,7 +103552,9 @@
       "1Ki 1:52",
       "1Ki 10:2",
       "Ezr 8:22",
-      "Psa 33:17"
+      "Psa 33:17",
+      "Psa 49:6",
+      "Psa 49:10"
     ]
   },
   {
@@ -108811,6 +108826,10 @@
       {
         "english": "soil",
         "condition": "When the noun identifies loose earth placed on a person's head as a sign of grief (2Sa 15:32)."
+      },
+      {
+        "english": "lands",
+        "condition": "When the plural noun names territories that people name after themselves (Psa 49:11)."
       }
     ],
     "reason": "",
@@ -108820,7 +108839,8 @@
       "Gen 7:4",
       "Gen 12:3",
       "Num 11:12",
-      "2Sa 15:32"
+      "2Sa 15:32",
+      "Psa 49:11"
     ],
     "status": "draft"
   },
@@ -113838,6 +113858,10 @@
       {
         "english": "brickmaking",
         "condition": "When the infinitive identifies the work required by a quota (Exo 5:14)."
+      },
+      {
+        "english": "become white",
+        "condition": "When the causative form with מִן describes becoming whiter than snow (Psa 51:7)."
       }
     ],
     "reason": "",
@@ -116068,10 +116092,6 @@
     "default_english": "great number",
     "alternatives": [
       {
-        "english": "abundance",
-        "condition": "When the noun describes quantities of grain and new wine (Gen 27:28)."
-      },
-      {
         "english": "greatness",
         "condition": "When the noun describes the magnitude of an attribute (Exo 15:7)."
       },
@@ -116106,6 +116126,10 @@
       {
         "english": "great",
         "condition": "When the noun in construct with חַיִל describes the size of an army (Psa 33:16)."
+      },
+      {
+        "english": "abundance",
+        "condition": "When the noun describes quantities of grain and new wine (Gen 27:28). When the construct noun is followed by a word for wealth (Psa 49:6, 52:7)."
       }
     ],
     "reason": "",
@@ -116709,6 +116733,10 @@
       {
         "english": "inner parts",
         "condition": "When the noun identifies the internal organs of an animal (Exo 12:9)."
+      },
+      {
+        "english": "inner [thought]",
+        "condition": "When the noun with a possessive suffix is the subject and names what people think within themselves (Psa 49:11)."
       }
     ],
     "reason": "",
@@ -116716,7 +116744,8 @@
       "Gen 18:12",
       "Gen 18:24",
       "Gen 41:21",
-      "Exo 12:9"
+      "Exo 12:9",
+      "Psa 49:11"
     ]
   },
   {
@@ -120443,11 +120472,17 @@
       "H5640"
     ],
     "default_english": "stop up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "secret",
+        "condition": "When the passive participle with ב is used as a noun for a hidden place (Psa 51:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 26:15",
-      "Gen 26:18"
+      "Gen 26:18",
+      "Psa 51:6"
     ]
   },
   {
@@ -122446,6 +122481,10 @@
       {
         "english": "mate",
         "condition": "When the verb describes breeding by the branches or the purpose of placing them there (Gen 30:38-39, 30:41). When the verb describes the time when the flock mated (Gen 31:10)."
+      },
+      {
+        "english": "conceive",
+        "condition": "When the verb has a mother as its subject and a person as its object and describes conception (Psa 51:5)."
       }
     ],
     "reason": "",
@@ -122453,7 +122492,8 @@
       "Gen 30:38",
       "Gen 30:39",
       "Gen 30:41",
-      "Gen 31:10"
+      "Gen 31:10",
+      "Psa 51:5"
     ]
   },
   {
@@ -125029,6 +125069,10 @@
       {
         "english": "be pleased",
         "condition": "When the imperative addresses the LORD and an infinitive names the act he is asked to do (Psa 40:13)."
+      },
+      {
+        "english": "were pleased",
+        "condition": "When the verb with עִם describes agreeing with a thief and taking pleasure in his company (Psa 50:18)."
       }
     ],
     "reason": "",
@@ -125039,7 +125083,8 @@
       "1Ch 29:3",
       "1Ch 29:17",
       "Job 20:10",
-      "Psa 40:13"
+      "Psa 40:13",
+      "Psa 50:18"
     ]
   },
   {
@@ -132159,12 +132204,17 @@
       {
         "english": "grow red",
         "condition": "When the repeated form describes the effect of weeping on the face (Job 16:16)."
+      },
+      {
+        "english": "foam",
+        "condition": "When the verb describes moving water (Psa 46:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 2:3",
-      "Job 16:16"
+      "Job 16:16",
+      "Psa 46:3"
     ]
   },
   {
@@ -132782,6 +132832,10 @@
       {
         "english": "let go",
         "condition": "When the causative form takes a suffix referring to righteousness that the speaker is determined to retain (Job 27:6)."
+      },
+      {
+        "english": "be still",
+        "condition": "When the causative imperative calls people to stop and be quiet (Psa 46:10)."
       }
     ],
     "reason": "",
@@ -132796,7 +132850,8 @@
       "1Sa 15:16",
       "Neh 6:3",
       "Job 12:21",
-      "Job 27:6"
+      "Job 27:6",
+      "Psa 46:10"
     ]
   },
   {
@@ -135989,13 +136044,18 @@
       {
         "english": "flint",
         "condition": "When the noun identifies the stone used to make cutting instruments for circumcision (Jos 5:2, 5:3)."
+      },
+      {
+        "english": "form",
+        "condition": "When the noun with a possessive suffix names the outward shape of people who go down to Sheol (Psa 49:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 17:6",
       "Jos 5:2",
-      "Jos 5:3"
+      "Jos 5:3",
+      "Psa 49:14"
     ]
   },
   {
@@ -137888,6 +137948,10 @@
       {
         "english": "dwelling place",
         "condition": "When the noun identifies the residence of Korah, Dathan and Abiram (Num 16:24, 16:27)."
+      },
+      {
+        "english": "dwelling places",
+        "condition": "When the plural noun with a possessive suffix names the places where people live (Psa 49:11)."
       }
     ],
     "reason": "",
@@ -137895,7 +137959,8 @@
       "Exo 25:9",
       "Exo 26:1",
       "Num 16:24",
-      "Num 16:27"
+      "Num 16:27",
+      "Psa 49:11"
     ]
   },
   {
@@ -148823,13 +148888,18 @@
       {
         "english": "imagine",
         "condition": "When the intensive form with an infinitive describes what someone believes will happen (Est 4:13)."
+      },
+      {
+        "english": "reflect",
+        "condition": "When the intensive form describes thought about the faithful kindness of God (Psa 48:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 33:56",
       "2Sa 21:5",
-      "Est 4:13"
+      "Est 4:13",
+      "Psa 48:9"
     ]
   },
   {
@@ -152347,12 +152417,17 @@
       {
         "english": "whirl away",
         "condition": "When an east wind displaces a person from his home (Job 27:21)."
+      },
+      {
+        "english": "stormy",
+        "condition": "When the Niphal verb describes the surroundings of God as a storm (Psa 50:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 32:17",
-      "Job 27:21"
+      "Job 27:21",
+      "Psa 50:3"
     ]
   },
   {
@@ -152845,7 +152920,12 @@
       "H3313"
     ],
     "default_english": "shine",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shone forth",
+        "condition": "When the hiphil perfect of יָפַע describes God appearing from Zion (Psa 50:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Deu 33:2"
@@ -153143,6 +153223,10 @@
       {
         "english": "pride",
         "condition": "When the noun describes the arrogance of a wicked person who pursues the afflicted (Psa 10:2). When the noun describes the arrogance of speakers or doers against the righteous (Psa 31:18, 31:23)."
+      },
+      {
+        "english": "swelling",
+        "condition": "When the noun describes the rising of the sea (Psa 46:3)."
       }
     ],
     "reason": "",
@@ -153151,7 +153235,8 @@
       "Deu 33:29",
       "Psa 10:2",
       "Psa 31:18",
-      "Psa 31:23"
+      "Psa 31:23",
+      "Psa 46:3"
     ]
   },
   {
@@ -157914,10 +157999,16 @@
       "H3365"
     ],
     "default_english": "be highly esteemed",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "is costly",
+        "condition": "When the verb has the redemption price as its subject and states that it is too high to pay (Psa 49:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 18:30"
+      "1Sa 18:30",
+      "Psa 49:8"
     ]
   },
   {
@@ -160355,6 +160446,10 @@
       {
         "english": "high",
         "condition": "When the noun describes the position to which a man was raised (2Sa 23:1)."
+      },
+      {
+        "english": "from above",
+        "condition": "When מֵעָל names the direction from which God calls to the heavens (Psa 50:4)."
       }
     ],
     "reason": "",
@@ -171896,10 +171991,16 @@
       "H2465"
     ],
     "default_english": "life",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "world",
+        "condition": "When the noun in construct with יֹשְׁבֵי names the world where people live (Psa 49:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 11:17"
+      "Job 11:17",
+      "Psa 49:1"
     ]
   },
   {
@@ -177339,6 +177440,190 @@
     "reason": "",
     "source_examples": [
       "Psa 45:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נוֹף",
+    "transliteration": "nof",
+    "strong_numbers": [
+      "H5131"
+    ],
+    "default_english": "height",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 48:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּסַג",
+    "transliteration": "pasag",
+    "strong_numbers": [
+      "H6448"
+    ],
+    "default_english": "walk through",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 48:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵילָה",
+    "transliteration": "chelah",
+    "strong_numbers": [
+      "H2430"
+    ],
+    "default_english": "rampart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 48:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשְׂכִּיל",
+    "transliteration": "maskil",
+    "strong_numbers": [
+      "H4905"
+    ],
+    "default_english": "maskil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 47:7",
+      "Psa 52:0"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָגוּת",
+    "transliteration": "hagut",
+    "strong_numbers": [
+      "H1900"
+    ],
+    "default_english": "meditation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 49:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בַּעַר",
+    "transliteration": "ba'ar",
+    "strong_numbers": [
+      "H1198"
+    ],
+    "default_english": "senseless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 49:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּמָה",
+    "transliteration": "dama",
+    "strong_numbers": [
+      "H1820"
+    ],
+    "default_english": "be destroyed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 49:12",
+      "Psa 49:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְלָל",
+    "transliteration": "miklal",
+    "strong_numbers": [
+      "H4359"
+    ],
+    "default_english": "perfection",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 50:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְלָה",
+    "transliteration": "mikla",
+    "strong_numbers": [
+      "H4356"
+    ],
+    "default_english": "fold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 50:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זִיז",
+    "transliteration": "ziz",
+    "strong_numbers": [
+      "H2123"
+    ],
+    "default_english": "moving [creature]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 50:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֳּפִי",
+    "transliteration": "dofi",
+    "strong_numbers": [
+      "H1848"
+    ],
+    "default_english": "slander",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 50:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֶלַע",
+    "transliteration": "bela'",
+    "strong_numbers": [
+      "H1105"
+    ],
+    "default_english": "swallowing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 52:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָתָה",
+    "transliteration": "chatah",
+    "strong_numbers": [
+      "H2846"
+    ],
+    "default_english": "snatch up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 52:5"
     ]
   }
 ]
