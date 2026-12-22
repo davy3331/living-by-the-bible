@@ -140,6 +140,10 @@
       {
         "english": "mighty [one]",
         "condition": "When the plural identifies powerful beings frightened by a creature's rising (Job 41:25)."
+      },
+      {
+        "english": "gods",
+        "condition": "When the plural אֵלִים in בְּנֵי אֵלִים identifies divine beings (Psa 29:1)."
       }
     ],
     "reason": "Distinguish the divine referent from other uses.",
@@ -147,7 +151,8 @@
       "Gen 35:3",
       "Gen 31:29",
       "Gen 33:20",
-      "Job 41:25"
+      "Job 41:25",
+      "Psa 29:1"
     ]
   },
   {
@@ -21883,7 +21888,7 @@
     "alternatives": [
       {
         "english": "trust",
-        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5)."
+        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5). When the verb with אֶל or עַל names the LORD as the object of trust (Psa 31:6, 31:14)."
       },
       {
         "english": "rely",
@@ -21901,7 +21906,9 @@
       "2Ki 18:24",
       "2Ki 18:30",
       "Psa 22:4",
-      "Psa 22:5"
+      "Psa 22:5",
+      "Psa 31:6",
+      "Psa 31:14"
     ]
   },
   {
@@ -23131,7 +23138,7 @@
     "alternatives": [
       {
         "english": "holy",
-        "condition": "When the noun qualifies ground as sacred (Exo 3:5). When the noun qualifies a gathering set apart for worship (Exo 12:16). When the noun qualifies God's dwelling in a construct expression (Exo 15:13). When the noun with a possessive suffix qualifies the heavens of God (Psa 20:6)."
+        "condition": "When the noun qualifies ground as sacred (Exo 3:5). When the noun qualifies a gathering set apart for worship (Exo 12:16). When the noun qualifies God's dwelling in a construct expression (Exo 15:13). When the noun with a possessive suffix qualifies the heavens of God (Psa 20:6). When the noun qualifies splendor, a memorial, or a name as an attribute (Psa 29:2, 30:4, 33:21)."
       },
       {
         "english": "holiness",
@@ -23197,7 +23204,10 @@
       "2Ch 31:14",
       "Psa 20:2",
       "Psa 20:6",
-      "Psa 24:3"
+      "Psa 24:3",
+      "Psa 29:2",
+      "Psa 30:4",
+      "Psa 33:21"
     ]
   },
   {
@@ -101874,7 +101884,7 @@
       },
       {
         "english": "entrust",
-        "condition": "When the causative form with עַל־יַד describes placing goods in the care of persons (1Ki 14:27)."
+        "condition": "When the causative form with עַל־יַד describes placing goods in the care of persons (1Ki 14:27). When the verb takes the spirit as its object and the hand of the LORD is the place of safekeeping (Psa 31:5)."
       },
       {
         "english": "deposit",
@@ -101923,7 +101933,8 @@
       "2Ki 9:34",
       "Neh 7:1",
       "Job 35:15",
-      "Job 36:23"
+      "Job 36:23",
+      "Psa 31:5"
     ]
   },
   {
@@ -102207,7 +102218,7 @@
       },
       {
         "english": "speak",
-        "condition": "When the verb is the first of two successive introductions to the same speech (Gen 22:7). When the verb introduces speech followed by לאמר (Gen 27:6)."
+        "condition": "When the verb is the first of two successive introductions to the same speech (Gen 22:7). When the verb introduces speech followed by לאמר (Gen 27:6). When the verb has no quoted words and is followed by וַיְהִי (Psa 33:9)."
       },
       {
         "english": "be called",
@@ -102275,7 +102286,8 @@
       "1Ch 14:12",
       "2Ch 2:1",
       "2Ch 32:17",
-      "Est 2:13"
+      "Est 2:13",
+      "Psa 33:9"
     ]
   },
   {
@@ -103471,7 +103483,7 @@
       },
       {
         "english": "strength",
-        "condition": "When בני חיל identifies men able to fight (Deu 3:18)."
+        "condition": "When בני חיל identifies men able to fight (Deu 3:18). When the noun with a possessive suffix names the power of the horse (Psa 33:17)."
       },
       {
         "english": "valor",
@@ -103506,7 +103518,8 @@
       "1Ki 1:42",
       "1Ki 1:52",
       "1Ki 10:2",
-      "Ezr 8:22"
+      "Ezr 8:22",
+      "Psa 33:17"
     ]
   },
   {
@@ -109626,7 +109639,7 @@
       },
       {
         "english": "surround",
-        "condition": "When people gather around a house on all sides (Gen 19:4). When an army is around a person or a city (2Ki 6:15, 8:21)."
+        "condition": "When people gather around a house on all sides (Gen 19:4). When an army is around a person or a city (2Ki 6:15, 8:21). When the verb describes protection around a person (Psa 32:7, 32:10)."
       },
       {
         "english": "change",
@@ -109661,7 +109674,9 @@
       "2Sa 18:30",
       "1Ki 21:4",
       "1Ch 10:14",
-      "1Ch 12:23"
+      "1Ch 12:23",
+      "Psa 32:7",
+      "Psa 32:10"
     ]
   },
   {
@@ -110550,10 +110565,6 @@
     "default_english": "live",
     "alternatives": [
       {
-        "english": "keep alive",
-        "condition": "When the causative form describes preserving the lives of creatures (Gen 6:19-20). When the intensive form describes preserving offspring alive (Gen 7:3). When the causative form describes keeping people alive (Gen 50:20)."
-      },
-      {
         "english": "preserve",
         "condition": "When the causative form takes a person's life as its object and describes saving it from danger (Gen 19:19)."
       },
@@ -110584,6 +110595,10 @@
       {
         "english": "bring back to life",
         "condition": "When the intensive form describes making burned stones usable again as if restoring them to life (Neh 4:2)."
+      },
+      {
+        "english": "keep alive",
+        "condition": "When the causative form describes preserving the lives of creatures (Gen 6:19-20). When the intensive form describes preserving offspring alive (Gen 7:3). When the causative form describes keeping people alive (Gen 50:20). When the intensive form describes God preserving a person's life from death (Psa 30:3)."
       }
     ],
     "reason": "",
@@ -114163,7 +114178,7 @@
       },
       {
         "english": "incline",
-        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58)."
+        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When the causative imperative takes the ear as its object (Psa 31:2)."
       },
       {
         "english": "bend down",
@@ -114183,7 +114198,8 @@
       "Num 22:23",
       "Jdg 19:8",
       "1Ki 8:58",
-      "Psa 17:11"
+      "Psa 17:11",
+      "Psa 31:2"
     ]
   },
   {
@@ -116033,6 +116049,10 @@
       {
         "english": "many",
         "condition": "When the construct noun expresses the great number of a person's bones (Job 33:19)."
+      },
+      {
+        "english": "great",
+        "condition": "When the noun in construct with חַיִל describes the size of an army (Psa 33:16)."
       }
     ],
     "reason": "",
@@ -116046,7 +116066,8 @@
       "1Ch 22:8",
       "1Ch 22:14",
       "2Ch 27:3",
-      "Job 33:19"
+      "Job 33:19",
+      "Psa 33:16"
     ]
   },
   {
@@ -124992,12 +125013,17 @@
       {
         "english": "sustain",
         "condition": "When someone provides bread to keep people alive during a famine (Gen 47:17)."
+      },
+      {
+        "english": "guide",
+        "condition": "When the verb stands in the same verse as נחה 'lead' (Psa 31:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 33:14",
-      "Gen 47:17"
+      "Gen 47:17",
+      "Psa 31:3"
     ]
   },
   {
@@ -130056,6 +130082,10 @@
       {
         "english": "string",
         "condition": "When the singular noun identifies the string of a bow on which an arrow is set (Psa 11:2)."
+      },
+      {
+        "english": "to excess",
+        "condition": "When עַל־יֶתֶר is an adverbial phrase of degree (Psa 31:23)."
       }
     ],
     "reason": "",
@@ -130068,7 +130098,8 @@
       "2Ki 25:11",
       "Job 4:21",
       "Job 22:20",
-      "Psa 11:2"
+      "Psa 11:2",
+      "Psa 31:23"
     ]
   },
   {
@@ -131349,7 +131380,7 @@
       },
       {
         "english": "on",
-        "condition": "When the preposition indicates physical contact with a body part, a position on a bed, or a position on a road or path (Gen 46:29, Gen 47:31, Gen 48:2, Gen 48:14, Gen 48:17, Gen 48:18, Gen 49:17, Gen 50:1). When מֵת עַל describes a death that falls on someone (Gen 48:7). When the preposition identifies people on whom garments or valuables are placed (Exo 3:22). When the preposition indicates physical contact with the body of an animal, such as a yoke on a cow (Num 19:2). When the preposition indicates contact with a body part, a bed, a road or path, a death falling on someone, garments or valuables placed on people, or contact with an animal's body. When the preposition indicates a position on the surface of the ground or a field (2Ki 9:37)."
+        "condition": "When the preposition indicates physical contact with a body part, a position on a bed, or a position on a road or path (Gen 46:29, Gen 47:31, Gen 48:2, Gen 48:14, Gen 48:17, Gen 48:18, Gen 49:17, Gen 50:1). When מֵת עַל describes a death that falls on someone (Gen 48:7). When the preposition identifies people on whom garments or valuables are placed (Exo 3:22). When the preposition indicates physical contact with the body of an animal, such as a yoke on a cow (Num 19:2). When the preposition indicates contact with a body part, a bed, a road or path, a death falling on someone, garments or valuables placed on people, or contact with an animal's body. When the preposition indicates a position on the surface of the ground or a field (2Ki 9:37). When the preposition marks the person on whom a hand, a face, or an eye rests (Psa 31:16, 32:4, 32:8)."
       },
       {
         "english": "at",
@@ -131361,11 +131392,11 @@
       },
       {
         "english": "in",
-        "condition": "When the preposition introduces the class of legal disputes to which a rule applies (Exo 22:9). When the preposition introduces a legal case in which a person testifies (Exo 23:2). When עַל־לֵב with a verb of speaking describes silent speech in one's heart (1Sa 1:13). When the preposition identifies the book in which something is written (2Sa 1:18, 2Ki 23:21, 23:24, 23:28)."
+        "condition": "When the preposition introduces the class of legal disputes to which a rule applies (Exo 22:9). When the preposition introduces a legal case in which a person testifies (Exo 23:2). When עַל־לֵב with a verb of speaking describes silent speech in one's heart (1Sa 1:13). When the preposition identifies the book in which something is written (2Sa 1:18, 2Ki 23:21, 23:24, 23:28). When the preposition follows בטח and names the person trusted (Psa 31:14)."
       },
       {
         "english": "over",
-        "condition": "When a hand covers the eyes, officials exercise authority over property, branches extend over a wall, or someone weeps over another person (Gen 46:4, Gen 47:6, Gen 49:22, Gen 50:1). When a garment is thrown over a body (2Sa 20:12). When the preposition identifies responsibility for work, a camp, or gates, or authority over other people (1Ch 9:19, 1Ch 9:20, 1Ch 9:23)."
+        "condition": "When a hand covers the eyes, officials exercise authority over property, branches extend over a wall, or someone weeps over another person (Gen 46:4, Gen 47:6, Gen 49:22, Gen 50:1). When a garment is thrown over a body (2Sa 20:12). When the preposition identifies responsibility for work, a camp, or gates, or authority over other people (1Ch 9:19, 1Ch 9:20, 1Ch 9:23). When the preposition locates a voice above the waters (Psa 29:3)."
       },
       {
         "english": "subject",
@@ -131520,7 +131551,12 @@
       "Job 10:7",
       "Job 22:2",
       "Job 30:17",
-      "Psa 19:6"
+      "Psa 19:6",
+      "Psa 29:3",
+      "Psa 31:16",
+      "Psa 32:4",
+      "Psa 32:8",
+      "Psa 31:14"
     ]
   },
   {
@@ -135310,13 +135346,19 @@
       {
         "english": "become silent",
         "condition": "When the verb describes ceasing to speak because of fear of public contempt (Job 31:34)."
+      },
+      {
+        "english": "be silent",
+        "condition": "When the verb describes ceasing to make sound without a stated cause (Psa 30:12, 31:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:16",
       "1Sa 14:9",
-      "Job 31:34"
+      "Job 31:34",
+      "Psa 30:12",
+      "Psa 31:17"
     ]
   },
   {
@@ -146549,10 +146591,16 @@
       "H3955"
     ],
     "default_english": "cake",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "moisture",
+        "condition": "When the noun with a possessive suffix names the sap of the body dried by summer heat (Psa 32:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 11:8"
+      "Num 11:8",
+      "Psa 32:4"
     ]
   },
   {
@@ -148310,6 +148358,10 @@
       {
         "english": "turn away",
         "condition": "When the causative verb takes לב as its object and describes discouraging people from entering the land (Num 32:7, 32:9)."
+      },
+      {
+        "english": "frustrate",
+        "condition": "When the causative verb takes plans as its object (Psa 33:10)."
       }
     ],
     "reason": "",
@@ -148318,7 +148370,8 @@
       "Num 30:8",
       "Num 30:11",
       "Num 32:7",
-      "Num 32:9"
+      "Num 32:9",
+      "Psa 33:10"
     ]
   },
   {
@@ -149949,7 +150002,7 @@
       },
       {
         "english": "hiding place",
-        "condition": "When the noun identifies a location where a person is instructed to stay hidden (1Sa 19:2)."
+        "condition": "When the noun identifies a location where a person is instructed to stay hidden (1Sa 19:2). When the noun names a place of protection in a construct or predicate use (Psa 31:20, 32:7)."
       },
       {
         "english": "cover",
@@ -149966,7 +150019,9 @@
       "Jdg 3:19",
       "1Sa 19:2",
       "1Sa 25:20",
-      "Job 24:15"
+      "Job 24:15",
+      "Psa 31:20",
+      "Psa 32:7"
     ]
   },
   {
@@ -152219,7 +152274,7 @@
       },
       {
         "english": "grief",
-        "condition": "When the speaker describes his own distress as something to be weighed alongside his calamity (Job 6:2)."
+        "condition": "When the speaker describes his own distress as something to be weighed alongside his calamity (Job 6:2). When the noun with בְּ names the cause of the eye wasting away (Psa 31:9)."
       },
       {
         "english": "anger",
@@ -152229,7 +152284,8 @@
     "reason": "",
     "source_examples": [
       "Deu 32:19",
-      "Deu 32:27"
+      "Deu 32:27",
+      "Psa 31:9"
     ]
   },
   {
@@ -152972,14 +153028,16 @@
     "alternatives": [
       {
         "english": "pride",
-        "condition": "When the noun describes the arrogance of a wicked person who pursues the afflicted (Psa 10:2)."
+        "condition": "When the noun describes the arrogance of a wicked person who pursues the afflicted (Psa 10:2). When the noun describes the arrogance of speakers or doers against the righteous (Psa 31:18, 31:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 33:26",
       "Deu 33:29",
-      "Psa 10:2"
+      "Psa 10:2",
+      "Psa 31:18",
+      "Psa 31:23"
     ]
   },
   {
@@ -163194,7 +163252,7 @@
     "alternatives": [
       {
         "english": "so that",
-        "condition": "When לְמַעַן introduces the purpose of keeping and seeking God's commandments (1Ch 28:8)."
+        "condition": "When לְמַעַן introduces the purpose of keeping and seeking God's commandments (1Ch 28:8). When לְמַעַן introduces a purpose clause with a finite verb (Psa 30:12)."
       },
       {
         "english": "to",
@@ -163216,7 +163274,8 @@
       "2Ch 34:25",
       "Neh 6:13",
       "Psa 5:8",
-      "Psa 8:2"
+      "Psa 8:2",
+      "Psa 30:12"
     ]
   },
   {
@@ -173925,10 +173984,16 @@
       "H7448"
     ],
     "default_english": "bridle",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "halter",
+        "condition": "When רֶסֶן stands in the same verse as מֶתֶג (Psa 32:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 30:11"
+      "Job 30:11",
+      "Psa 32:9"
     ]
   },
   {
@@ -176449,6 +176514,216 @@
     "reason": "",
     "source_examples": [
       "Psa 26:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָשַׂף",
+    "transliteration": "chasaf",
+    "strong_numbers": [
+      "H2834"
+    ],
+    "default_english": "strip bare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 29:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁלוּ",
+    "transliteration": "shalwah",
+    "strong_numbers": [
+      "H7959"
+    ],
+    "default_english": "prosperity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 30:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָחוֹל",
+    "transliteration": "machol",
+    "strong_numbers": [
+      "H4234"
+    ],
+    "default_english": "dancing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 30:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָגוֹר",
+    "transliteration": "magor",
+    "strong_numbers": [
+      "H4032"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 31:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּרַז",
+    "transliteration": "garaz",
+    "strong_numbers": [
+      "H1629"
+    ],
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 31:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּלֵּט",
+    "transliteration": "pelet",
+    "strong_numbers": [
+      "H6405"
+    ],
+    "default_english": "deliverance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 32:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֹן",
+    "transliteration": "ron",
+    "strong_numbers": [
+      "H7438"
+    ],
+    "default_english": "shout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 32:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵרָבוֹן",
+    "transliteration": "charbon",
+    "strong_numbers": [
+      "H2725"
+    ],
+    "default_english": "dry heat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 32:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּלַם",
+    "transliteration": "balam",
+    "strong_numbers": [
+      "H1102"
+    ],
+    "default_english": "restrain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 32:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָאוֶה",
+    "transliteration": "naah",
+    "strong_numbers": [
+      "H5000"
+    ],
+    "default_english": "be fitting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 33:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פּוּר",
+    "transliteration": "parar",
+    "strong_numbers": [
+      "H6331"
+    ],
+    "default_english": "make ineffective",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 33:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁגַח",
+    "transliteration": "shagach",
+    "strong_numbers": [
+      "H7688"
+    ],
+    "default_english": "look",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 33:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְגוֹרָה",
+    "transliteration": "megurah",
+    "strong_numbers": [
+      "H4034"
+    ],
+    "default_english": "fear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 34:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָהַר",
+    "transliteration": "nahar",
+    "strong_numbers": [
+      "H5102"
+    ],
+    "default_english": "be radiant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 34:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּכָּא",
+    "transliteration": "dakka",
+    "strong_numbers": [
+      "H1793"
+    ],
+    "default_english": "crushed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 34:18"
     ]
   }
 ]
