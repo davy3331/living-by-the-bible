@@ -418,7 +418,8 @@
       "1Ki 4:28",
       "2Ki 1:7",
       "1Ch 6:32",
-      "2Ch 4:7"
+      "2Ch 4:7",
+      "Psa 25:9"
     ]
   },
   {
@@ -6134,16 +6135,16 @@
         "condition": "When the simple form with מן compares the strength of two peoples (Gen 25:23)."
       },
       {
-        "english": "be courageous",
-        "condition": "When the simple imperative is paired with the command to be strong (Deu 31:6, 31:7, 31:23)."
-      },
-      {
         "english": "exert oneself",
         "condition": "When the reflexive verb describes making an effort to escape (2Ch 10:18)."
       },
       {
         "english": "grow strong",
         "condition": "When the simple form describes a people gaining strength in battle (2Ch 13:18)."
+      },
+      {
+        "english": "be courageous",
+        "condition": "When the simple imperative is paired with the command to be strong (Deu 31:6, 31:7, 31:23). When the causative form has the heart as its subject and is paired with the command to be strong (Psa 27:14)."
       }
     ],
     "reason": "Retain the image of the heart.",
@@ -8360,7 +8361,8 @@
       "1Ch 16:42",
       "Neh 8:15",
       "Job 37:2",
-      "Job 42:5"
+      "Job 42:5",
+      "Psa 26:7"
     ]
   },
   {
@@ -23390,7 +23392,8 @@
     "reason": "The freed worker is not to be sent away without provision.",
     "source_examples": [
       "Deu 15:13",
-      "Psa 7:4"
+      "Psa 7:4",
+      "Psa 25:3"
     ]
   },
   {
@@ -25280,7 +25283,8 @@
       "Ezr 10:19",
       "Neh 3:25",
       "Neh 3:26",
-      "Neh 3:27"
+      "Neh 3:27",
+      "Psa 25:15"
     ]
   },
   {
@@ -107666,7 +107670,11 @@
     "source_examples": [
       "Gen 1:9",
       "Gen 49:18",
-      "Job 17:13"
+      "Job 17:13",
+      "Psa 25:3",
+      "Psa 25:5",
+      "Psa 25:21",
+      "Psa 27:14"
     ]
   },
   {
@@ -110611,10 +110619,6 @@
     "default_english": "forever",
     "alternatives": [
       {
-        "english": "long ago",
-        "condition": "When prefixed with מן and describing people of ancient times (Gen 6:4)."
-      },
-      {
         "english": "everlasting",
         "condition": "When the noun qualifies a covenant, a possession, or another lasting arrangement as enduring without an end (Gen 9:16, 17:7, 17:8). When the noun qualifies the entrances of the house (Psa 24:7, 24:9)."
       },
@@ -110629,6 +110633,10 @@
       {
         "english": "for ever",
         "condition": "When לעלם ועד expresses the unending duration of the LORD's reign (Exo 15:18)."
+      },
+      {
+        "english": "long ago",
+        "condition": "When prefixed with מן and describing people of ancient times (Gen 6:4). When prefixed with מן and describing the compassion and faithful kindnesses of the LORD as existing from ancient times (Psa 25:6)."
       }
     ],
     "reason": "",
@@ -115249,7 +115257,8 @@
       "Num 22:26",
       "Deu 4:30",
       "Est 7:6",
-      "Job 41:15"
+      "Job 41:15",
+      "Psa 27:2"
     ]
   },
   {
@@ -116734,7 +116743,8 @@
       "Deu 28:59",
       "Jdg 13:19",
       "2Ch 26:15",
-      "Job 10:16"
+      "Job 10:16",
+      "Psa 26:7"
     ]
   },
   {
@@ -118576,6 +118586,10 @@
       {
         "english": "testimony",
         "condition": "When the plural identifies declarations of covenant obligations alongside statutes and ordinances (Deu 4:45). When the plural names divine instructions alongside statutes and commandments or ordinances (Deu 6:17, 6:20)."
+      },
+      {
+        "english": "testimonies",
+        "condition": "When the plural names divine instructions beside the covenant (Psa 25:10)."
       }
     ],
     "reason": "",
@@ -118584,7 +118598,8 @@
       "Gen 31:52",
       "Deu 4:45",
       "Deu 6:17",
-      "Deu 6:20"
+      "Deu 6:20",
+      "Psa 25:10"
     ]
   },
   {
@@ -118670,12 +118685,18 @@
       "H3173"
     ],
     "default_english": "only",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "alone",
+        "condition": "When the word describes a person who has no companion (Psa 25:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 22:2",
       "Gen 22:12",
-      "Gen 22:16"
+      "Gen 22:16",
+      "Psa 25:16"
     ]
   },
   {
@@ -143378,12 +143399,17 @@
       {
         "english": "distinguish",
         "condition": "When the verb with בין describes selecting between good and bad animals for the tithe (Lev 27:33)."
+      },
+      {
+        "english": "inquire",
+        "condition": "When the infinitive describes consulting God in his temple (Psa 27:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 13:36",
-      "Lev 27:33"
+      "Lev 27:33",
+      "Psa 27:4"
     ]
   },
   {
@@ -147991,12 +148017,18 @@
       {
         "english": "bend",
         "condition": "When the object is a bow prepared for shooting (1Ch 5:18)."
+      },
+      {
+        "english": "lead",
+        "condition": "When the causative form describes God guiding a person in his truth or in justice (Psa 25:5, 25:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 24:17",
-      "1Ch 5:18"
+      "1Ch 5:18",
+      "Psa 25:5",
+      "Psa 25:9"
     ]
   },
   {
@@ -175258,10 +175290,16 @@
       "H5520"
     ],
     "default_english": "lair",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shelter",
+        "condition": "When the noun names a place of protection from harm (Psa 27:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 10:9"
+      "Psa 10:9",
+      "Psa 27:5"
     ]
   },
   {
@@ -176369,6 +176407,48 @@
     "reason": "",
     "source_examples": [
       "Psa 24:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹעַם",
+    "transliteration": "no'am",
+    "strong_numbers": [
+      "H5278"
+    ],
+    "default_english": "pleasantness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 27:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָפֵחַ",
+    "transliteration": "yafeach",
+    "strong_numbers": [
+      "H3307"
+    ],
+    "default_english": "breathe out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 27:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַקְהֵל",
+    "transliteration": "maqhel",
+    "strong_numbers": [
+      "H4721"
+    ],
+    "default_english": "assembly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 26:12"
     ]
   }
 ]
