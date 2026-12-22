@@ -556,6 +556,14 @@
       {
         "english": "breath",
         "condition": "When the noun describes the air from a creature's mouth that sets coals ablaze (Job 41:21)."
+      },
+      {
+        "english": "neck",
+        "condition": "When the noun names the throat or neck as the place that water reaches (Psa 69:1)."
+      },
+      {
+        "english": "myself",
+        "condition": "When the noun with a first-person possessive suffix emphasizes the speaker as the person who weeps with fasting (Psa 69:10)."
       }
     ],
     "reason": "Preserve the sense required by the context.",
@@ -595,7 +603,9 @@
       "1Sa 20:3",
       "2Sa 11:11",
       "Est 9:31",
-      "Job 41:21"
+      "Job 41:21",
+      "Psa 69:1",
+      "Psa 69:10"
     ]
   },
   {
@@ -8211,10 +8221,6 @@
         "condition": "When the verb precedes another finite verb to express repetition of an action (Gen 26:18)."
       },
       {
-        "english": "turn back",
-        "condition": "When anger or fury is the subject and the emotion subsides (Gen 27:44, 27:45)."
-      },
-      {
         "english": "draw back",
         "condition": "When the causative form describes withdrawing an extended hand (Gen 38:29)."
       },
@@ -8269,6 +8275,14 @@
       {
         "english": "turn him back",
         "condition": "When the causative form with a personal suffix describes an attempt to change God's settled purpose (Job 23:13)."
+      },
+      {
+        "english": "pay",
+        "condition": "When the causative form takes מִנְחָה as its object and describes giving tribute to a ruler (Psa 72:10)."
+      },
+      {
+        "english": "turn back",
+        "condition": "When anger or fury is the subject and the emotion subsides (Gen 27:44, 27:45). When the verb describes enemies who retreat in shame (Psa 70:3)."
       }
     ],
     "reason": "Distinguish returning from repaying an obligation.",
@@ -8296,7 +8310,8 @@
       "Est 8:5",
       "Est 8:8",
       "Job 20:2",
-      "Job 23:13"
+      "Job 23:13",
+      "Psa 72:10"
     ]
   },
   {
@@ -102327,6 +102342,10 @@
       {
         "english": "ask for",
         "condition": "When the speaker specifies what she wishes to receive and take with her (Est 2:13)."
+      },
+      {
+        "english": "speak about",
+        "condition": "When the verb is followed by לִי and the words are quoted only in the next verse (Psa 71:10)."
       }
     ],
     "reason": "",
@@ -102351,7 +102370,8 @@
       "2Ch 2:1",
       "2Ch 32:17",
       "Est 2:13",
-      "Psa 33:9"
+      "Psa 33:9",
+      "Psa 71:10"
     ]
   },
   {
@@ -102727,10 +102747,6 @@
         "condition": "When children reach adulthood (Rut 1:13)."
       },
       {
-        "english": "grow great",
-        "condition": "When the simple form describes a person's increase in wealth and standing (Gen 24:35). When an outcry or a matter increases in size or seriousness (Gen 19:13)."
-      },
-      {
         "english": "be greater",
         "condition": "When the verb with מן compares one person's authority with another person's authority (Gen 41:40)."
       },
@@ -102761,6 +102777,10 @@
       {
         "english": "raise",
         "condition": "When the intensive participle describes bringing up children (2Ki 10:6)."
+      },
+      {
+        "english": "grow great",
+        "condition": "When the simple form describes a person's increase in wealth and standing (Gen 24:35). When an outcry or a matter increases in size or seriousness (Gen 19:13). When the verb in a wish states that God is great (Psa 70:4)."
       }
     ],
     "reason": "",
@@ -103661,12 +103681,18 @@
       {
         "english": "Shibboleth",
         "condition": "When the pronunciation of the word serves as a test of a speaker's origin (Jdg 12:6)."
+      },
+      {
+        "english": "flood",
+        "condition": "When the noun describes rushing water that overwhelms a person (Psa 69:2, 69:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:2",
-      "Jdg 12:6"
+      "Jdg 12:6",
+      "Psa 69:2",
+      "Psa 69:15"
     ]
   },
   {
@@ -103803,6 +103829,10 @@
       {
         "english": "smooth [things]",
         "condition": "When the plural noun follows שָׂפָה and describes flattering speech (Psa 12:2, 12:3)."
+      },
+      {
+        "english": "slippery [places]",
+        "condition": "When the plural noun with ב names ground on which a person slips (Psa 73:18)."
       }
     ],
     "reason": "",
@@ -103813,7 +103843,8 @@
       "2Sa 14:30",
       "2Sa 14:31",
       "Psa 12:2",
-      "Psa 12:3"
+      "Psa 12:3",
+      "Psa 73:18"
     ]
   },
   {
@@ -104125,6 +104156,10 @@
       {
         "english": "brief",
         "condition": "When כמעט qualifies רגע to describe the short duration of a moment (Ezr 9:8)."
+      },
+      {
+        "english": "almost",
+        "condition": "When כִּמְעַט introduces a verb that states what nearly happened, in parallel with כְּאַיִן (Psa 73:2)."
       }
     ],
     "reason": "",
@@ -104136,7 +104171,8 @@
       "Num 26:56",
       "Deu 7:7",
       "2Ch 29:34",
-      "Ezr 9:8"
+      "Ezr 9:8",
+      "Psa 73:2"
     ]
   },
   {
@@ -104381,6 +104417,10 @@
       {
         "english": "happen",
         "condition": "When the causative form with אל describes events experienced by people (Est 9:26)."
+      },
+      {
+        "english": "be stricken",
+        "condition": "When the passive form describes people who are afflicted (Psa 73:5, 73:14)."
       }
     ],
     "reason": "",
@@ -104392,7 +104432,9 @@
       "Jos 8:15",
       "Ezr 3:1",
       "Est 9:1",
-      "Est 9:26"
+      "Est 9:26",
+      "Psa 73:5",
+      "Psa 73:14"
     ]
   },
   {
@@ -107321,7 +107363,7 @@
     "alternatives": [
       {
         "english": "gray hair",
-        "condition": "When the noun represents an elderly person through the image of gray hair being brought down to Sheol (Gen 42:38, 44:29, 44:31). When gray hair represents an elderly person before whom someone rises (Lev 19:32). When אִישׁ שֵׂיבָה describes an elderly man (Deu 32:25)."
+        "condition": "When the noun represents an elderly person through the image of gray hair being brought down to Sheol (Gen 42:38, 44:29, 44:31). When gray hair represents an elderly person before whom someone rises (Lev 19:32). When אִישׁ שֵׂיבָה describes an elderly man (Deu 32:25). When the noun is paired with זִקְנָה (old age) (Psa 71:18)."
       }
     ],
     "reason": "",
@@ -110715,6 +110757,10 @@
       {
         "english": "keep alive",
         "condition": "When the causative form describes preserving the lives of creatures (Gen 6:19-20). When the intensive form describes preserving offspring alive (Gen 7:3). When the causative form describes keeping people alive (Gen 50:20). When the intensive form describes God preserving a person's life from death (Psa 30:3)."
+      },
+      {
+        "english": "give life",
+        "condition": "When the intensive form with a personal suffix describes God restoring the life of the speaker (Psa 71:20)."
       }
     ],
     "reason": "",
@@ -110736,7 +110782,8 @@
       "2Ki 8:1",
       "2Ki 8:5",
       "1Ch 11:8",
-      "Neh 4:2"
+      "Neh 4:2",
+      "Psa 71:20"
     ],
     "status": "draft"
   },
@@ -114542,6 +114589,10 @@
       {
         "english": "boast",
         "condition": "When the reflexive form describes speaking proudly about oneself (1Ki 20:11). When the reflexive form describes boasting in God (Psa 63:11, 64:10)."
+      },
+      {
+        "english": "boastful [people]",
+        "condition": "When the plural participle with ב names people who speak proudly (Psa 73:3)."
       }
     ],
     "reason": "",
@@ -114552,7 +114603,8 @@
       "1Ki 20:11",
       "Job 12:17",
       "Job 29:3",
-      "Job 31:26"
+      "Job 31:26",
+      "Psa 73:3"
     ]
   },
   {
@@ -115659,6 +115711,10 @@
       {
         "english": "think about",
         "condition": "When the verb with ל describes God's concern for a person in need (Psa 40:17)."
+      },
+      {
+        "english": "think",
+        "condition": "When the verb with an infinitive of knowing describes trying to understand (Psa 73:16)."
       }
     ],
     "reason": "",
@@ -115673,7 +115729,8 @@
       "Lev 27:18",
       "Lev 27:23",
       "2Ch 26:15",
-      "Psa 40:17"
+      "Psa 40:17",
+      "Psa 73:16"
     ]
   },
   {
@@ -122662,13 +122719,18 @@
       {
         "english": "cover themselves",
         "condition": "When valleys are the subject and grain is what covers them (Psa 65:13)."
+      },
+      {
+        "english": "cover",
+        "condition": "When a garment of violence is the object of the simple form (Psa 73:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 30:42",
       "Job 23:9",
-      "Psa 65:13"
+      "Psa 65:13",
+      "Psa 73:6"
     ]
   },
   {
@@ -131737,6 +131799,10 @@
       {
         "english": "within me",
         "condition": "When the preposition with a first-person suffix follows a verb that describes the soul bowed down or in turmoil (Psa 42:5, 42:6, 42:11, 43:5)."
+      },
+      {
+        "english": "because of you",
+        "condition": "When the preposition with a second-person suffix identifies the person on whose account disgrace is borne (Psa 69:7)."
       }
     ],
     "reason": "",
@@ -131832,7 +131898,8 @@
       "Psa 61:6",
       "Psa 62:3",
       "Psa 62:7",
-      "Psa 63:10"
+      "Psa 63:10",
+      "Psa 69:7"
     ]
   },
   {
@@ -134683,12 +134750,21 @@
       {
         "english": "be leavened",
         "condition": "When the Qal verb describes dough undergoing leavening (Exo 12:34, 12:39)."
+      },
+      {
+        "english": "ruthless [person]",
+        "condition": "When the participle describes a person who treats others with violent cruelty (Psa 71:4)."
+      },
+      {
+        "english": "be embittered",
+        "condition": "When the reflexive form has the heart as its subject (Psa 73:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 12:19",
-      "Exo 12:20"
+      "Exo 12:20",
+      "Psa 73:21"
     ]
   },
   {
@@ -142240,6 +142316,10 @@
       {
         "english": "offense",
         "condition": "When the noun follows עון and identifies the offense that incurs guilt through eating holy things (Lev 22:16)."
+      },
+      {
+        "english": "acts of guilt",
+        "condition": "When the plural noun identifies the individual offenses of the speaker (Psa 69:5)."
       }
     ],
     "reason": "",
@@ -142247,7 +142327,8 @@
       "Lev 4:3",
       "Lev 6:5",
       "Lev 6:7",
-      "Lev 22:16"
+      "Lev 22:16",
+      "Psa 69:5"
     ]
   },
   {
@@ -142656,13 +142737,19 @@
       {
         "english": "wash away",
         "condition": "When overflowing water removes the dust of the earth (Job 14:19)."
+      },
+      {
+        "english": "overflow",
+        "condition": "When the verb describes a flood sweeping over a person (Psa 69:2, 69:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 6:28",
       "2Ch 32:4",
-      "Job 14:19"
+      "Job 14:19",
+      "Psa 69:2",
+      "Psa 69:15"
     ]
   },
   {
@@ -145530,10 +145617,16 @@
       "H4906"
     ],
     "default_english": "carved design",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "imaginations",
+        "condition": "When the plural construct with לֵבָב describes ideas formed in the heart (Psa 73:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 26:1"
+      "Lev 26:1",
+      "Psa 73:7"
     ]
   },
   {
@@ -149784,11 +149877,16 @@
       {
         "english": "repeat",
         "condition": "When the intensive form describes impressing instructions on children through repeated teaching (Deu 6:7)."
+      },
+      {
+        "english": "be pierced",
+        "condition": "When the reflexive form describes the speaker's inner being, with the kidneys as the place (Psa 73:21)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Deu 6:7"
+      "Deu 6:7",
+      "Psa 73:21"
     ]
   },
   {
@@ -150577,10 +150675,16 @@
       "H6059"
     ],
     "default_english": "provide",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "[is] a necklace for",
+        "condition": "When the verb is formed from the noun for necklace and pride is its subject (Psa 73:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 15:14"
+      "Deu 15:14",
+      "Psa 73:6"
     ]
   },
   {
@@ -173316,10 +173420,16 @@
       "H3639"
     ],
     "default_english": "disgrace",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dishonor",
+        "condition": "When the noun follows חֶרְפָּה in the same phrase (Psa 71:13). When the noun follows חֶרְפָּה in the same phrase (Psa 69:19, 71:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 20:3"
+      "Job 20:3",
+      "Psa 71:13"
     ]
   },
   {
@@ -178572,6 +178682,273 @@
     "reason": "",
     "source_examples": [
       "Psa 68:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מׇעֳמָד",
+    "transliteration": "maamad",
+    "strong_numbers": [
+      "H4613"
+    ],
+    "default_english": "foothold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲמַקִּים",
+    "transliteration": "maamaqqim",
+    "strong_numbers": [
+      "H4615"
+    ],
+    "default_english": "depths",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:2",
+      "Psa 69:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַר",
+    "transliteration": "charar",
+    "strong_numbers": [
+      "H2787"
+    ],
+    "default_english": "be parched",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נוּשׁ",
+    "transliteration": "anash",
+    "strong_numbers": [
+      "H5136"
+    ],
+    "default_english": "be sick",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּרוּת",
+    "transliteration": "barut",
+    "strong_numbers": [
+      "H1267"
+    ],
+    "default_english": "food",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָטַר",
+    "transliteration": "atar",
+    "strong_numbers": [
+      "H0332"
+    ],
+    "default_english": "close",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 69:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָוַל",
+    "transliteration": "'aval",
+    "strong_numbers": [
+      "H5765"
+    ],
+    "default_english": "unjust [person]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 71:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גָּזָה",
+    "transliteration": "gazah",
+    "strong_numbers": [
+      "H1491"
+    ],
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 71:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זַרְזִיף",
+    "transliteration": "zarzif",
+    "strong_numbers": [
+      "H2222"
+    ],
+    "default_english": "dripping",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 72:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִי",
+    "transliteration": "tsi",
+    "strong_numbers": [
+      "H6728"
+    ],
+    "default_english": "desert-dweller",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 72:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶשְׁכָּר",
+    "transliteration": "'eshkar",
+    "strong_numbers": [
+      "H0814"
+    ],
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 72:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּסָּה",
+    "transliteration": "pissah",
+    "strong_numbers": [
+      "H6451"
+    ],
+    "default_english": "abundance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 72:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נוּן",
+    "transliteration": "nun",
+    "strong_numbers": [
+      "H5125"
+    ],
+    "default_english": "increase",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 72:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַרְצֻבָּה",
+    "transliteration": "chartsubbah",
+    "strong_numbers": [
+      "H2784"
+    ],
+    "default_english": "pang",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אוּל",
+    "transliteration": "ulam",
+    "strong_numbers": [
+      "H0193"
+    ],
+    "default_english": "body",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מוּק",
+    "transliteration": "muq",
+    "strong_numbers": [
+      "H4167"
+    ],
+    "default_english": "mock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁית",
+    "transliteration": "shit",
+    "strong_numbers": [
+      "H7897"
+    ],
+    "default_english": "garment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַשּׁוּאָה",
+    "transliteration": "mashshu'ah",
+    "strong_numbers": [
+      "H4876"
+    ],
+    "default_english": "deception",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִרְבָה",
+    "transliteration": "qirvah",
+    "strong_numbers": [
+      "H7132"
+    ],
+    "default_english": "nearness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 73:28"
     ]
   }
 ]
