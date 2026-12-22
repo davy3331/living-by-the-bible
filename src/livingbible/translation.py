@@ -3,6 +3,7 @@
 from collections import defaultdict
 from contextlib import closing
 from datetime import date
+from functools import lru_cache
 from hashlib import sha256
 import json
 import re
@@ -35,13 +36,21 @@ def load_records(root):
     folder = root.joinpath(*_TRANSLATION_DIR, "records")
     for path in sorted(folder.glob("*.json")):
         try:
-            records = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError) as exc:
+            content = path.read_bytes()
+        except OSError as exc:
             raise ValueError(f"{path.name}: {exc}") from exc
-        if not isinstance(records, list):
-            raise ValueError(f"{path.name}: expected a list of translation records.")
-        for index, record in enumerate(records, 1):
-            yield f"translation/records/{path.name} record {index}", record
+        yield from _parse_records(path.name, content)
+
+
+def _parse_records(name, content):
+    try:
+        records = json.loads(content.decode("utf-8"))
+    except ValueError as exc:
+        raise ValueError(f"{name}: {exc}") from exc
+    if not isinstance(records, list):
+        raise ValueError(f"{name}: expected a list of translation records.")
+    for index, record in enumerate(records, 1):
+        yield f"translation/records/{name} record {index}", record
 
 
 def _record_key(record):
@@ -52,10 +61,23 @@ def _record_key(record):
 
 
 def load_display_records(root):
-    """Index records once for a reading. Ignore ambiguous or unusable records."""
-    records, seen = {}, set()
+    """Index records once for a reading. Ignore ambiguous or unusable records.
+
+    The caller must not change the result: identical file content reuses it.
+    """
+    folder = root.joinpath(*_TRANSLATION_DIR, "records")
     try:
-        for _, record in load_records(root):
+        return _display_index(tuple((path.name, path.read_bytes()) for path in sorted(folder.glob("*.json"))))
+    except (OSError, ValueError):
+        # check-data reports the file error. A reading can still show the original text.
+        return {}
+
+
+@lru_cache(maxsize=1)
+def _display_index(files):
+    records, seen = {}, set()
+    for name, content in files:
+        for _, record in _parse_records(name, content):
             key = _record_key(record) if isinstance(record, dict) else None
             if key is None:
                 continue
@@ -64,9 +86,6 @@ def load_display_records(root):
             elif _display_fields_valid(record):
                 records[key] = record
             seen.add(key)
-    except ValueError:
-        # check-data reports the file error. A reading can still show the original text.
-        return {}
     return records
 
 

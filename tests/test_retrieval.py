@@ -403,7 +403,23 @@ class CuratedDataTests(unittest.TestCase):
             self.assertTrue(verify_claim(db, {}, claim, reference="swete:31 7:10-13"))
 
     @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
-    def test_full_corpus_source_lookups_and_citations_respect_source_intervals(self):
+    def test_full_corpus_source_lookups_and_citations_respect_source_intervals_part_0(self):
+        self.check_source_intervals(0)
+
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
+    def test_full_corpus_source_lookups_and_citations_respect_source_intervals_part_1(self):
+        self.check_source_intervals(1)
+
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
+    def test_full_corpus_source_lookups_and_citations_respect_source_intervals_part_2(self):
+        self.check_source_intervals(2)
+
+    @unittest.skipUnless((ROOT / "data" / "corpus.sqlite").is_file(), "Run the full corpus import first.")
+    def test_full_corpus_source_lookups_and_citations_respect_source_intervals_part_3(self):
+        self.check_source_intervals(3)
+
+    def check_source_intervals(self, part, parts=4):
+        """Check every source book whose position modulo `parts` is `part`. The parts cover all books."""
         from bisect import bisect_left
         from collections import defaultdict
         from contextlib import closing
@@ -434,7 +450,10 @@ class CuratedDataTests(unittest.TestCase):
             rows = cursor.execute("""
                 SELECT * FROM verses ORDER BY source_id, source_book, source_path, source_block, source_order
             """)
-            for (source, book), locations in groupby(rows, key=lambda row: (row["source_id"], row["source_book"])):
+            books = groupby(rows, key=lambda row: (row["source_id"], row["source_book"]))
+            for position, ((source, book), locations) in enumerate(books):
+                if position % parts != part:
+                    continue
                 streams, chapters = defaultdict(list), defaultdict(list)
                 eligible, positions, citations = set(), {}, {}
                 for row in _evidence(db, [dict(location) for location in locations]):
