@@ -270,10 +270,12 @@ def _source_occurrences(root):
 def _occurrence_rows(db, labels, repeated):
     cursor = db.cursor()
     cursor.row_factory = sqlite3.Row
+    # The unary + stops SQLite from sorting with the (source_id, source_path, source_order) index,
+    # which scans a complete source file. SQLite then uses the source_reference index.
     rows = cursor.execute("""
         SELECT * FROM verses WHERE source_id = ? AND source_path = ? AND source_book = ?
                                AND source_chapter = ? AND source_verse = ?
-        ORDER BY source_order
+        ORDER BY +source_order
     """, labels).fetchall()
     if repeated is None:
         return dict(enumerate(rows, 1))
