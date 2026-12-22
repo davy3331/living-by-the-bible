@@ -8340,10 +8340,6 @@
         "condition": "When the causative form describes people making their own voices audible (Jos 6:10)."
       },
       {
-        "english": "listen to",
-        "condition": "When the verb with לְקוֹל describes acting on what another person said (Gen 3:17). When the verb with לְקוֹל describes accepting another person's request (Gen 16:2). When the verb with לְקוֹל describes obeying the voice of the LORD (Jdg 2:20)."
-      },
-      {
         "english": "be heard",
         "condition": "When a prohibition against making one's voice audible is expressed in English with 'let' and a passive infinitive (Jdg 18:25)."
       },
@@ -8370,6 +8366,10 @@
       {
         "english": "hear of",
         "condition": "When the verb takes a personal suffix and describes knowledge gained through a report (Job 42:5)."
+      },
+      {
+        "english": "listen to",
+        "condition": "When the verb with לְקוֹל describes acting on what another person said (Gen 3:17). When the verb with לְקוֹל describes accepting another person's request (Gen 16:2). When the verb with לְקוֹל describes obeying the voice of the LORD (Jdg 2:20). When the participle with לְ and a person describes heeding God (Psa 81:13)."
       }
     ],
     "reason": "Distinguish auditory attention from obedience.",
@@ -22348,16 +22348,16 @@
         "condition": "When the verb takes נפש as its object and למות specifies exposure to death in battle (Jdg 5:18)."
       },
       {
-        "english": "taunt",
-        "condition": "When the intensive form describes mocking someone with a question about his ability to capture his enemies (Jdg 8:15)."
-      },
-      {
         "english": "defy",
         "condition": "When the intensive form describes a fighter publicly challenging an opposing people, their battle lines, or their God (1Sa 17:10, 17:25, 17:26, 17:36, 17:45)."
       },
       {
         "english": "reproach",
         "condition": "When the intensive form describes using alleged wrongdoing to damage someone's reputation (Neh 6:13)."
+      },
+      {
+        "english": "taunt",
+        "condition": "When the intensive form describes mocking someone with a question about his ability to capture his enemies (Jdg 8:15). When the verb describes enemies who mock God (Psa 74:10, 74:18, 79:12)."
       }
     ],
     "reason": "The passive participle describes the woman's relationship to a man. The precise legal status is uncertain.",
@@ -23410,6 +23410,10 @@
       {
         "english": "be high",
         "condition": "When the finite verb describes the elevation of stars (Job 22:12)."
+      },
+      {
+        "english": "exaltation",
+        "condition": "When הָרִים is a noun that names being lifted up to honor (Psa 75:6)."
       }
     ],
     "reason": "A city's being lifted up is contrasted with being torn down.",
@@ -23433,7 +23437,8 @@
       "2Ch 35:9",
       "Ezr 9:9",
       "Job 21:22",
-      "Job 22:12"
+      "Job 22:12",
+      "Psa 75:6"
     ]
   },
   {
@@ -25805,7 +25810,7 @@
       },
       {
         "english": "satisfy",
-        "condition": "When the causative infinitive describes rain meeting the needs of dry land (Job 38:27)."
+        "condition": "When the causative infinitive describes rain meeting the needs of dry land (Job 38:27). When the causative form describes God satisfying his people with food (Psa 81:16)."
       }
     ],
     "reason": "Eating precedes being satisfied.",
@@ -101834,6 +101839,10 @@
       {
         "english": "marry",
         "condition": "When the causative form describes bringing women into a household as wives (Ezr 10:2, 10:10, 10:14, 10:17, 10:18)."
+      },
+      {
+        "english": "inhabitants",
+        "condition": "When the plural participle with כָּל and a possessive suffix names the people who live in a land (Psa 75:3)."
       }
     ],
     "reason": "",
@@ -101863,7 +101872,8 @@
       "Ezr 10:10",
       "Ezr 10:14",
       "Ezr 10:17",
-      "Ezr 10:18"
+      "Ezr 10:18",
+      "Psa 75:3"
     ]
   },
   {
@@ -103497,13 +103507,18 @@
       {
         "english": "shoots",
         "condition": "When the noun identifies new growth produced by a tree (Job 14:9)."
+      },
+      {
+        "english": "branches",
+        "condition": "When the noun names the limbs of a vine (Psa 80:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:22",
       "Rut 2:23",
-      "Job 14:9"
+      "Job 14:9",
+      "Psa 80:11"
     ]
   },
   {
@@ -105363,7 +105378,7 @@
       },
       {
         "english": "feed",
-        "condition": "When the causative imperative directs someone to provide food and water to a prisoner (2Ch 18:26)."
+        "condition": "When the causative imperative directs someone to provide food and water to a prisoner (2Ch 18:26). When the causative form describes God giving food to his people (Psa 81:16)."
       }
     ],
     "reason": "",
@@ -105558,10 +105573,16 @@
       "H7997"
     ],
     "default_english": "pull out",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be plundered",
+        "condition": "When the Hithpolel form has a passive sense and the subject is warriors (Psa 76:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 2:16"
+      "Rut 2:16",
+      "Psa 76:5"
     ]
   },
   {
@@ -109450,6 +109471,10 @@
       {
         "english": "ancient time",
         "condition": "When the noun in a construct chain describes the age of the heavens (Psa 68:33)."
+      },
+      {
+        "english": "from long ago",
+        "condition": "When מִקֶּדֶם refers to the distant past (Psa 77:5, 77:11)."
       }
     ],
     "reason": "",
@@ -109461,7 +109486,9 @@
       "Deu 33:27",
       "Neh 12:46",
       "Job 23:8",
-      "Psa 68:33"
+      "Psa 68:33",
+      "Psa 77:5",
+      "Psa 77:11"
     ],
     "status": "draft"
   },
@@ -110556,10 +110583,16 @@
       "H6119"
     ],
     "default_english": "heel",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "footprints",
+        "condition": "When the plural with a possessive suffix names the marks left by feet (Psa 77:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:15"
+      "Gen 3:15",
+      "Psa 77:19"
     ]
   },
   {
@@ -110815,6 +110848,10 @@
       {
         "english": "long ago",
         "condition": "When prefixed with מן and describing people of ancient times (Gen 6:4). When prefixed with מן and describing the compassion and faithful kindnesses of the LORD as existing from ancient times (Psa 25:6)."
+      },
+      {
+        "english": "ancient ages",
+        "condition": "When the plural describes years of the distant past (Psa 77:5)."
       }
     ],
     "reason": "",
@@ -110833,7 +110870,8 @@
       "Exo 14:13",
       "Exo 15:18",
       "Psa 24:7",
-      "Psa 24:9"
+      "Psa 24:9",
+      "Psa 77:5"
     ],
     "status": "draft"
   },
@@ -113265,12 +113303,17 @@
       {
         "english": "terrors",
         "condition": "When the plural identifies events that caused great fear (Deu 4:34)."
+      },
+      {
+        "english": "the Fear",
+        "condition": "When the noun with ל names God as the one who is feared (Psa 76:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 9:2",
-      "Deu 4:34"
+      "Deu 4:34",
+      "Psa 76:11"
     ]
   },
   {
@@ -120796,12 +120839,17 @@
       {
         "english": "widen",
         "condition": "When the causative form describes the extension of a border (Exo 34:24)."
+      },
+      {
+        "english": "open wide",
+        "condition": "When the causative imperative takes the mouth as its object (Psa 81:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 26:22",
-      "Exo 34:24"
+      "Exo 34:24",
+      "Psa 81:10"
     ]
   },
   {
@@ -129039,6 +129087,10 @@
       {
         "english": "be lit",
         "condition": "When the passive infinitive describes receiving the light of life (Job 33:30)."
+      },
+      {
+        "english": "radiant",
+        "condition": "When the Niphal participle describes God as shining (Psa 76:4)."
       }
     ],
     "reason": "",
@@ -129050,7 +129102,8 @@
       "1Sa 14:27",
       "1Sa 14:29",
       "Job 33:30",
-      "Psa 19:8"
+      "Psa 19:8",
+      "Psa 76:4"
     ]
   },
   {
@@ -130251,6 +130304,10 @@
       {
         "english": "be wounded",
         "condition": "When the Hophal form describes harm caused by a blow in battle (1Ki 22:34)."
+      },
+      {
+        "english": "sickness",
+        "condition": "When the noun with a possessive suffix names the speaker's sickness (Psa 77:10)."
       }
     ],
     "reason": "",
@@ -130266,7 +130323,8 @@
       "2Sa 13:2",
       "2Sa 13:5",
       "2Sa 13:6",
-      "1Ki 22:34"
+      "1Ki 22:34",
+      "Psa 77:10"
     ]
   },
   {
@@ -135169,13 +135227,18 @@
       {
         "english": "three-stringed instrument",
         "condition": "When the plural names musical instruments accompanying tambourines in a celebration (1Sa 18:6)."
+      },
+      {
+        "english": "third [measure]",
+        "condition": "When the noun follows a plural noun for a liquid and names a third part of an unnamed measure (Psa 80:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 14:7",
       "Exo 15:4",
-      "1Sa 18:6"
+      "1Sa 18:6",
+      "Psa 80:5"
     ]
   },
   {
@@ -146173,16 +146236,16 @@
         "condition": "When the passive form describes a nation's military defeat (Jdg 3:30)."
       },
       {
-        "english": "subdue",
-        "condition": "When the causative form describes bringing about a king's military defeat (Jdg 4:23)."
-      },
-      {
         "english": "humble oneself",
         "condition": "When the Niphal form with מִפְּנֵי or מִלְּפָנֵי describes a person humbling himself before the LORD (1Ki 21:29)."
       },
       {
         "english": "humble themselves",
         "condition": "When the plural Niphal describes the people's voluntary response to God's correction alongside prayer and repentance (2Ch 7:14)."
+      },
+      {
+        "english": "subdue",
+        "condition": "When the causative form describes bringing about a king's military defeat (Jdg 4:23). When the causative form describes God defeating the enemies of Israel (Psa 81:14)."
       }
     ],
     "reason": "",
@@ -146770,12 +146833,17 @@
       {
         "english": "sound a loud blast",
         "condition": "When the causative form describes a distinctive trumpet signal for departure or war (Num 10:7, 10:9)."
+      },
+      {
+        "english": "shout aloud",
+        "condition": "When the causative imperative stands in parallel with רנן 'shout' in a call to praise (Psa 81:1)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 10:7",
-      "Num 10:9"
+      "Num 10:9",
+      "Psa 81:1"
     ]
   },
   {
@@ -156942,6 +157010,10 @@
       {
         "english": "baskets",
         "condition": "When the plural names containers in which heads are placed (2Ki 10:7)."
+      },
+      {
+        "english": "basket",
+        "condition": "When the noun names a container that a laborer carries (Psa 81:6)."
       }
     ],
     "reason": "",
@@ -157596,6 +157668,10 @@
       {
         "english": "never",
         "condition": "When לָנֶצַח with a negative denies that God will ever see an act of wrongdoing (Psa 10:11)."
+      },
+      {
+        "english": "perpetual",
+        "condition": "When the noun follows a plural noun and qualifies it as lasting without end (Psa 74:3)."
       }
     ],
     "reason": "",
@@ -157604,7 +157680,8 @@
       "2Sa 2:26",
       "1Ch 29:11",
       "Job 34:36",
-      "Psa 10:11"
+      "Psa 10:11",
+      "Psa 74:3"
     ]
   },
   {
@@ -178931,10 +179008,16 @@
       "H4876"
     ],
     "default_english": "deception",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ruins",
+        "condition": "When the plural noun with לְ names places destroyed by an enemy (Psa 74:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 73:18"
+      "Psa 73:18",
+      "Psa 74:3"
     ]
   },
   {
@@ -178949,6 +179032,244 @@
     "reason": "",
     "source_examples": [
       "Psa 73:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַחְשָׁךְ",
+    "transliteration": "machshak",
+    "strong_numbers": [
+      "H4285"
+    ],
+    "default_english": "dark place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 74:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּשִּׁיל",
+    "transliteration": "kashshil",
+    "strong_numbers": [
+      "H3781"
+    ],
+    "default_english": "axe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 74:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֵּילַפּוֹת",
+    "transliteration": "keilapot",
+    "strong_numbers": [
+      "H3597"
+    ],
+    "default_english": "hatchet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 74:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׁמֶר",
+    "transliteration": "shemer",
+    "strong_numbers": [
+      "H8105"
+    ],
+    "default_english": "dregs",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 75:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֶסֶךְ",
+    "transliteration": "mesekh",
+    "strong_numbers": [
+      "H4538"
+    ],
+    "default_english": "mixture",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 75:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נוּם",
+    "transliteration": "num",
+    "strong_numbers": [
+      "H5123"
+    ],
+    "default_english": "sleep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 76:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמֻרָה",
+    "transliteration": "shemurah",
+    "strong_numbers": [
+      "H8109"
+    ],
+    "default_english": "watch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 77:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָרַם",
+    "transliteration": "zaram",
+    "strong_numbers": [
+      "H2229"
+    ],
+    "default_english": "pour forth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 77:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּלְגַּל",
+    "transliteration": "galgal",
+    "strong_numbers": [
+      "H1534"
+    ],
+    "default_english": "whirlwind",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 77:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁבוּל",
+    "transliteration": "shevil",
+    "strong_numbers": [
+      "H7635"
+    ],
+    "default_english": "path",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 77:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָדוֹן",
+    "transliteration": "madon",
+    "strong_numbers": [
+      "H4066"
+    ],
+    "default_english": "strife",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 80:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּנָּה",
+    "transliteration": "kannah",
+    "strong_numbers": [
+      "H3657"
+    ],
+    "default_english": "stock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 80:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּסַח",
+    "transliteration": "kasach",
+    "strong_numbers": [
+      "H3683"
+    ],
+    "default_english": "cut down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 80:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּרְסֵם",
+    "transliteration": "kirsem",
+    "strong_numbers": [
+      "H3765"
+    ],
+    "default_english": "eat away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 80:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרָה",
+    "transliteration": "arah",
+    "strong_numbers": [
+      "H0717"
+    ],
+    "default_english": "pluck",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 80:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זִמְרָה",
+    "transliteration": "zimrah",
+    "strong_numbers": [
+      "H2172"
+    ],
+    "default_english": "song",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 81:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֶּסֶא",
+    "transliteration": "keseh",
+    "strong_numbers": [
+      "H3677"
+    ],
+    "default_english": "full moon",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 81:3"
     ]
   }
 ]
