@@ -6826,10 +6826,6 @@
         "condition": "When the causative form describes depriving others of their possessions (Exo 15:9)."
       },
       {
-        "english": "drive out",
-        "condition": "When the causative form takes nations as its object and מִלִּפְנֵי or מִפְּנֵי identifies the people from whose presence they are removed (Deu 11:23, 18:12)."
-      },
-      {
         "english": "cause to possess",
         "condition": "When the causative form has a personal suffix identifying the recipient of a possession granted by a deity (Jdg 11:24)."
       },
@@ -6848,6 +6844,10 @@
       {
         "english": "make inherit",
         "condition": "When the causative form describes making someone inherit the consequences of earlier offenses (Job 13:26)."
+      },
+      {
+        "english": "drive out",
+        "condition": "When the causative form takes nations as its object and מִלִּפְנֵי or מִפְּנֵי identifies the people from whose presence they are removed (Deu 11:23, 18:12). When the causative form has nations as its object and God as the subject, without a phrase for the people from whose presence they are removed (Psa 44:2)."
       }
     ],
     "reason": "Preserve the connection between the land and the inheritance.",
@@ -7926,6 +7926,10 @@
       {
         "english": "endure",
         "condition": "When the verb parallels עמד and describes whether a house remains standing under pressure (Job 8:15)."
+      },
+      {
+        "english": "set",
+        "condition": "When the causative form takes feet as its object and describes placing them on a rock (Psa 40:2)."
       }
     ],
     "reason": "Retain the source image where the English supports it.",
@@ -7957,7 +7961,8 @@
       "Est 9:27",
       "Est 9:31",
       "Job 8:15",
-      "Psa 24:3"
+      "Psa 24:3",
+      "Psa 40:2"
     ]
   },
   {
@@ -24406,12 +24411,17 @@
       {
         "english": "rejoice",
         "condition": "When the simple form describes someone experiencing joy (Exo 4:14)."
+      },
+      {
+        "english": "be glad",
+        "condition": "When the simple form describes joy in the LORD and is paired with שׂוּשׂ (Psa 40:16)."
       }
     ],
     "reason": "The wise son is the cause of the father's joy.",
     "source_examples": [
       "Pro 15:20",
-      "Exo 4:14"
+      "Exo 4:14",
+      "Psa 40:16"
     ]
   },
   {
@@ -110144,7 +110154,7 @@
       },
       {
         "english": "put to shame",
-        "condition": "When the causative form takes the faces of other people as its direct object (2Sa 19:5)."
+        "condition": "When the causative form takes the faces of other people as its direct object (2Sa 19:5). When the causative form takes enemies as its direct object (Psa 44:7)."
       }
     ],
     "reason": "",
@@ -111227,7 +111237,7 @@
       },
       {
         "english": "guilty acts",
-        "condition": "When the plural identifies the individual offenses of the fathers in contrast to the survivors' collective guilt (Lev 26:39)."
+        "condition": "When the plural identifies the individual offenses of the fathers in contrast to the survivors' collective guilt (Lev 26:39). When the plural with a plural verb describes the speaker's own offenses as many (Psa 40:12)."
       }
     ],
     "reason": "",
@@ -114206,6 +114216,10 @@
       {
         "english": "bend down",
         "condition": "When the infinitive describes eyes lowered toward the ground while watching for a victim (Psa 17:11)."
+      },
+      {
+        "english": "bend toward",
+        "condition": "When the verb with אֶל and a pronominal suffix describes God turning toward the speaker to listen (Psa 40:1)."
       }
     ],
     "reason": "",
@@ -114222,7 +114236,8 @@
       "Jdg 19:8",
       "1Ki 8:58",
       "Psa 17:11",
-      "Psa 31:2"
+      "Psa 31:2",
+      "Psa 40:1"
     ]
   },
   {
@@ -115513,6 +115528,10 @@
       {
         "english": "designer",
         "condition": "When the active participle identifies the person who designs military machines (2Ch 26:15)."
+      },
+      {
+        "english": "think about",
+        "condition": "When the verb with ל describes God's concern for a person in need (Psa 40:17)."
       }
     ],
     "reason": "",
@@ -115526,7 +115545,8 @@
       "Exo 31:4",
       "Lev 27:18",
       "Lev 27:23",
-      "2Ch 26:15"
+      "2Ch 26:15",
+      "Psa 40:17"
     ]
   },
   {
@@ -120438,10 +120458,21 @@
       "H6105"
     ],
     "default_english": "become powerful",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be too numerous",
+        "condition": "When the verb with מִן describes a quantity beyond counting (Psa 40:5)."
+      },
+      {
+        "english": "be more numerous",
+        "condition": "When the verb with מִן compares one quantity with another (Psa 40:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 26:16"
+      "Gen 26:16",
+      "Psa 40:5",
+      "Psa 40:12"
     ]
   },
   {
@@ -124994,6 +125025,10 @@
       {
         "english": "seek the favor of",
         "condition": "When the intensive form describes children trying to gain acceptance from poor people (Job 20:10)."
+      },
+      {
+        "english": "be pleased",
+        "condition": "When the imperative addresses the LORD and an infinitive names the act he is asked to do (Psa 40:13)."
       }
     ],
     "reason": "",
@@ -125003,7 +125038,8 @@
       "1Ch 28:4",
       "1Ch 29:3",
       "1Ch 29:17",
-      "Job 20:10"
+      "Job 20:10",
+      "Psa 40:13"
     ]
   },
   {
@@ -131522,6 +131558,10 @@
       {
         "english": "out of",
         "condition": "When מעל with a personal suffix identifies the person from whose body bones are gouged (Job 30:17)."
+      },
+      {
+        "english": "within me",
+        "condition": "When the preposition with a first-person suffix follows a verb that describes the soul bowed down or in turmoil (Psa 42:5, 42:6, 42:11, 43:5)."
       }
     ],
     "reason": "",
@@ -131609,7 +131649,11 @@
       "Psa 31:16",
       "Psa 32:4",
       "Psa 32:8",
-      "Psa 31:14"
+      "Psa 31:14",
+      "Psa 42:5",
+      "Psa 42:6",
+      "Psa 42:11",
+      "Psa 43:5"
     ]
   },
   {
@@ -149267,11 +149311,17 @@
       "H4334"
     ],
     "default_english": "plain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "uprightness",
+        "condition": "When the noun describes the character of a ruler's scepter (Psa 45:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Deu 3:10",
-      "Deu 4:43"
+      "Deu 4:43",
+      "Psa 45:6"
     ]
   },
   {
@@ -155868,7 +155918,12 @@
       "H3520"
     ],
     "default_english": "valuables",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "glorious",
+        "condition": "When the passive form describes the royal bride (Psa 45:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Jdg 18:21"
@@ -158363,10 +158418,16 @@
       "H2878"
     ],
     "default_english": "meat",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slaughter",
+        "condition": "When the noun follows 'flock' and identifies animals destined to be killed (Psa 44:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 25:11"
+      "1Sa 25:11",
+      "Psa 44:22"
     ]
   },
   {
@@ -177049,6 +177110,235 @@
     "reason": "",
     "source_examples": [
       "Psa 39:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁאוֹן",
+    "transliteration": "sha'on",
+    "strong_numbers": [
+      "H7588"
+    ],
+    "default_english": "roaring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 40:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָוֵן",
+    "transliteration": "yaven",
+    "strong_numbers": [
+      "H3121"
+    ],
+    "default_english": "mire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 40:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָהָב",
+    "transliteration": "rahav",
+    "strong_numbers": [
+      "H7295"
+    ],
+    "default_english": "proud one",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 40:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׂוּט",
+    "transliteration": "sut",
+    "strong_numbers": [
+      "H7750"
+    ],
+    "default_english": "fall away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 40:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְגִלָּה",
+    "transliteration": "megillah",
+    "strong_numbers": [
+      "H4039"
+    ],
+    "default_english": "scroll",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 40:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָרַג",
+    "transliteration": "'arag",
+    "strong_numbers": [
+      "H6165"
+    ],
+    "default_english": "pant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 42:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַךְ",
+    "transliteration": "sakh",
+    "strong_numbers": [
+      "H5519"
+    ],
+    "default_english": "throng",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 42:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּדָה",
+    "transliteration": "dadah",
+    "strong_numbers": [
+      "H1718"
+    ],
+    "default_english": "lead slowly",
+    "alternatives": [
+      {
+        "english": "lead",
+        "condition": "When the verb describes guiding a festive procession to the house of God (Psa 42:4)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Psa 42:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶצַח",
+    "transliteration": "retsakh",
+    "strong_numbers": [
+      "H7524"
+    ],
+    "default_english": "shattering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 42:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הוֹן",
+    "transliteration": "hon",
+    "strong_numbers": [
+      "H1952"
+    ],
+    "default_english": "wealth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 44:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶלֶס",
+    "transliteration": "keles",
+    "strong_numbers": [
+      "H7047"
+    ],
+    "default_english": "derision",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 44:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָנוֹד",
+    "transliteration": "menod",
+    "strong_numbers": [
+      "H4493"
+    ],
+    "default_english": "shaking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 44:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָחַשׁ",
+    "transliteration": "rahash",
+    "strong_numbers": [
+      "H7370"
+    ],
+    "default_english": "stir",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 45:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָפָה",
+    "transliteration": "yafah",
+    "strong_numbers": [
+      "H3302"
+    ],
+    "default_english": "be beautiful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 45:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְצִיעָה",
+    "transliteration": "qetsi'ah",
+    "strong_numbers": [
+      "H7102"
+    ],
+    "default_english": "cassia",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 45:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵן",
+    "transliteration": "minni",
+    "strong_numbers": [
+      "H4482"
+    ],
+    "default_english": "stringed instrument",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 45:8"
     ]
   }
 ]
