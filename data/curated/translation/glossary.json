@@ -412,7 +412,7 @@
       },
       {
         "english": "justice",
-        "condition": "When the text refers to fair legal practice. When justice is paired with righteousness as the place of God's throne (Psa 89:14). When the noun is paired with faithful kindness as the subject of a song (Psa 101:1)."
+        "condition": "When the text refers to fair legal practice. When justice is paired with righteousness as the place of God's throne (Psa 89:14). When the noun is paired with faithful kindness as the subject of a song (Psa 101:1). When the noun is paired with truth as a description of the works of God (Psa 111:7). When the noun describes the way in which a man manages his matters (Psa 112:5)."
       }
     ],
     "reason": "Distinguish a judgment from a rule or standard.",
@@ -6114,6 +6114,10 @@
       {
         "english": "stand still",
         "condition": "When the negated causative form describes a horse's response to a battle signal (Job 39:24)."
+      },
+      {
+        "english": "believed",
+        "condition": "When the causative form stands without a preposition and describes trust that the speaker then expresses in speech (Psa 116:10)."
       }
     ],
     "reason": "Keep the contrast with disclosing a confidence.",
@@ -6131,7 +6135,8 @@
       "2Ki 10:1",
       "2Ki 10:5",
       "Job 15:31",
-      "Job 39:24"
+      "Job 39:24",
+      "Psa 116:10"
     ]
   },
   {
@@ -7602,10 +7607,6 @@
         "condition": "When the passive verb describes granting honor and greatness to someone (Est 6:3)."
       },
       {
-        "english": "Maker",
-        "condition": "When the participle with a personal suffix identifies God as the one who made a human being (Job 4:17)."
-      },
-      {
         "english": "achieve",
         "condition": "When the object is תושיה and the subject is the hands of people attempting to carry out their plans (Job 5:12)."
       },
@@ -7624,6 +7625,10 @@
       {
         "english": "uphold",
         "condition": "When the objects משפט and דין identify the speaker's legal claim before God (Psa 9:4)."
+      },
+      {
+        "english": "Maker",
+        "condition": "When the participle with a personal suffix identifies God as the one who made a human being (Job 4:17). When the participle identifies the LORD as the one who made heaven and earth (Psa 115:15)."
       }
     ],
     "reason": "Keep observance distinct from making something.",
@@ -109876,10 +109881,6 @@
         "condition": "When the passive causative participle with שֵׁם describes cities whose names have been changed (Num 32:38)."
       },
       {
-        "english": "turn",
-        "condition": "When a territorial border changes direction (Num 34:4, 34:5)."
-      },
-      {
         "english": "pass",
         "condition": "When an inheritance changes ownership from one tribe to another (Num 36:7, 36:9)."
       },
@@ -109918,6 +109919,10 @@
       {
         "english": "transfer",
         "condition": "When the causative form describes transferring kingship or a kingdom to another person (1Ch 10:14, 12:23)."
+      },
+      {
+        "english": "turn",
+        "condition": "When a territorial border changes direction (Num 34:4, 34:5). When a river changes direction (Psa 114:3, 114:5)."
       }
     ],
     "reason": "",
@@ -113509,10 +113514,6 @@
         "condition": "When the verb with בְּ describes seeking information through a medium (1Sa 28:7)."
       },
       {
-        "english": "seek out",
-        "condition": "When the passive describes a search for members of a family available for service (1Ch 26:31)."
-      },
-      {
         "english": "search",
         "condition": "When God examines all hearts to understand people's intentions (1Ch 28:9)."
       },
@@ -113527,6 +113528,10 @@
       {
         "english": "study",
         "condition": "When the object is the law that someone seeks to understand in order to observe and teach it (Ezr 7:10)."
+      },
+      {
+        "english": "seek out",
+        "condition": "When the passive describes a search for members of a family available for service (1Ch 26:31). When the passive describes the works of the LORD as the object of study by those who delight in them (Psa 111:2)."
       }
     ],
     "reason": "",
@@ -114546,7 +114551,7 @@
       },
       {
         "english": "incline",
-        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When the causative imperative takes the ear as its object (Psa 31:2, 88:2)."
+        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When a causative form takes the ear as its object (Psa 31:2, 88:2, 116:2)."
       }
     ],
     "reason": "",
@@ -116623,12 +116628,12 @@
         "condition": "When the passive form refers to the flesh of the foreskin in the covenant command (Gen 17:11)."
       },
       {
-        "english": "cut off",
-        "condition": "When the reflexive stem יִתְמֹלָלוּ describes enemies in a curse who are cut off, not circumcised (Psa 58:7)."
-      },
-      {
         "english": "wither",
         "condition": "When the Pulal imperfect has a plant as its subject and describes drying up toward evening (Psa 90:6)."
+      },
+      {
+        "english": "cut off",
+        "condition": "When the reflexive stem יִתְמֹלָלוּ describes enemies in a curse who are cut off, not circumcised (Psa 58:7). When the causative form has surrounding enemies as its object (Psa 118:10, 118:11, 118:12)."
       }
     ],
     "reason": "",
@@ -116643,7 +116648,10 @@
       "Gen 17:26",
       "Gen 17:27",
       "Gen 17:11",
-      "Psa 90:6"
+      "Psa 90:6",
+      "Psa 118:10",
+      "Psa 118:11",
+      "Psa 118:12"
     ]
   },
   {
@@ -123122,10 +123130,16 @@
       "H6239"
     ],
     "default_english": "wealth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "riches",
+        "condition": "When the noun stands in the same clause as הוֹן 'wealth' and must be kept distinct from it (Psa 112:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 31:16"
+      "Gen 31:16",
+      "Psa 112:3"
     ]
   },
   {
@@ -130968,7 +130982,12 @@
       "H2964"
     ],
     "default_english": "prey",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "food",
+        "condition": "When the noun names what God or a person gives to people to eat (Psa 111:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 49:9"
@@ -132047,6 +132066,10 @@
       {
         "english": "because of you",
         "condition": "When the preposition with a second-person suffix identifies the person on whose account disgrace is borne (Psa 69:7)."
+      },
+      {
+        "english": "to me",
+        "condition": "When the preposition with a first-person suffix names the speaker as the one to whom benefits are directed (Psa 116:12)."
       }
     ],
     "reason": "",
@@ -132144,7 +132167,8 @@
       "Psa 62:7",
       "Psa 63:10",
       "Psa 69:7",
-      "Psa 86:13"
+      "Psa 86:13",
+      "Psa 116:12"
     ]
   },
   {
@@ -135624,7 +135648,7 @@
     "alternatives": [
       {
         "english": "strength",
-        "condition": "When זמרת is paired with עזי in the declaration of divine deliverance (Exo 15:2)."
+        "condition": "When זמרת is paired with עזי in the declaration of divine deliverance (Exo 15:2, Psa 118:14)."
       }
     ],
     "reason": "",
@@ -136070,7 +136094,7 @@
       },
       {
         "english": "forever",
-        "condition": "When לָעַד expresses the indefinite duration of God's rejection of someone (1Ch 28:9). When לָעַד completes a wish for lasting life (Psa 22:26). When לָעַד follows a verb of singing praise and states how long the singing lasts (Psa 61:8)."
+        "condition": "When לָעַד expresses the indefinite duration of God's rejection of someone (1Ch 28:9). When לָעַד completes a wish for lasting life (Psa 22:26). When לָעַד follows a verb of singing praise and states how long the singing lasts (Psa 61:8). When לָעַד expresses the unending duration of God's work or of righteousness or praise (Psa 111:3, 111:8, 111:10, 112:3, 112:9)."
       }
     ],
     "reason": "",
@@ -148509,6 +148533,10 @@
       {
         "english": "prove a lie",
         "condition": "When the passive form describes the failure of a person's hope (Job 41:9)."
+      },
+      {
+        "english": "liar",
+        "condition": "When the participle (כֹּזֵב) is used as a noun for a person who speaks falsely (Psalm 116:11)."
       }
     ],
     "reason": "",
@@ -149936,6 +149964,10 @@
       {
         "english": "measured portions",
         "condition": "When the plural noun describes allotted portions that fall to a person (Psa 16:6)."
+      },
+      {
+        "english": "cords",
+        "condition": "When the plural construct with מָוֶת describes what binds a person in the image of death (Psa 116:3)."
       }
     ],
     "reason": "",
@@ -149949,7 +149981,8 @@
       "1Sa 10:10",
       "2Sa 8:2",
       "2Sa 22:6",
-      "Psa 16:6"
+      "Psa 16:6",
+      "Psa 116:3"
     ]
   },
   {
@@ -153961,13 +153994,18 @@
       {
         "english": "devise",
         "condition": "When the verb takes deceit as its object and describes plotting (Psa 38:12)."
+      },
+      {
+        "english": "make a sound",
+        "condition": "When the negated verb with בְּ and 'throat' describes producing a sound in the throat (Psa 115:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jos 1:8",
       "Job 27:4",
-      "Psa 38:12"
+      "Psa 38:12",
+      "Psa 115:7"
     ]
   },
   {
@@ -177241,7 +177279,12 @@
       "H6612"
     ],
     "default_english": "simple [person]",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "simple [people]",
+        "condition": "When the word is plural (פְּתָאיִם) and refers to a group (Psalm 116:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Psa 19:7"
@@ -180437,6 +180480,63 @@
     "reason": "",
     "source_examples": [
       "Psa 110:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָעַז",
+    "transliteration": "lo'ez",
+    "strong_numbers": [
+      "H3937"
+    ],
+    "default_english": "strange speech",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 114:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דּוּמָה",
+    "transliteration": "dumah",
+    "strong_numbers": [
+      "H1745"
+    ],
+    "default_english": "silence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 115:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵצַר",
+    "transliteration": "metsar",
+    "strong_numbers": [
+      "H4712"
+    ],
+    "default_english": "distress",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 116:3",
+      "Psa 118:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּגְמוּל",
+    "transliteration": "tagmul",
+    "strong_numbers": [
+      "H8408"
+    ],
+    "default_english": "benefit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 116:12"
     ]
   }
 ]
