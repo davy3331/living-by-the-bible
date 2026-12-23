@@ -7212,6 +7212,10 @@
       {
         "english": "strip",
         "condition": "When the intensive form describes taking possessions from defeated enemies (2Ch 20:25)."
+      },
+      {
+        "english": "deliver",
+        "condition": "When the causative form has righteousness as subject and death as the thing from which it delivers (Pro 10:2). When the causative form describes righteousness or the mouth of upright people delivering from death or harm (Pro 11:4, 11:6, 12:6)."
       }
     ],
     "reason": "Preserve the action of removing someone from danger.",
@@ -7226,7 +7230,11 @@
       "Jdg 11:26",
       "2Sa 14:6",
       "2Sa 20:6",
-      "2Ch 20:25"
+      "2Ch 20:25",
+      "Pro 10:2",
+      "Pro 11:4",
+      "Pro 11:6",
+      "Pro 12:6"
     ]
   },
   {
@@ -21952,16 +21960,16 @@
     "default_english": "be secure",
     "alternatives": [
       {
-        "english": "trust",
-        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5). When the verb with אֶל or עַל names the LORD as the object of trust (Psa 31:6, 31:14). When the participle with ב names idols as the object of trust (Psa 135:18)."
-      },
-      {
         "english": "rely",
         "condition": "When the verb with עַל names the object of reliance (2Ki 18:24)."
       },
       {
         "english": "make trust",
         "condition": "When the causative verb with אֶל names the object of reliance (2Ki 18:30)."
+      },
+      {
+        "english": "trust",
+        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5). When the verb with אֶל or עַל names the LORD as the object of trust (Psa 31:6, 31:14). When the participle with ב names idols as the object of trust (Psa 135:18). When the object of the trust is wealth (Pro 11:28)."
       }
     ],
     "reason": "The proverb describes the security of avoiding debt guarantees.",
@@ -22065,6 +22073,10 @@
       {
         "english": "observe",
         "condition": "When the cohortative form with ב describes noticing one person among a group (Pro 7:7)."
+      },
+      {
+        "english": "discerning",
+        "condition": "When the participle names a person who has discernment and the verse also uses understanding for other words (Pro 10:13)."
       }
     ],
     "reason": "Lack of understanding is paired with lack of knowledge.",
@@ -22090,7 +22102,8 @@
       "Job 32:12",
       "Job 38:18",
       "Psa 119:73",
-      "Pro 7:7"
+      "Pro 7:7",
+      "Pro 10:13"
     ]
   },
   {
@@ -22931,6 +22944,10 @@
       {
         "english": "be free of",
         "condition": "When the passive form with מִן describes release from great transgression (Psa 19:13)."
+      },
+      {
+        "english": "be left unpunished",
+        "condition": "When the passive form is negated and means that the wrongdoer does not escape punishment (Pro 11:21)."
       }
     ],
     "reason": "The negated verb describes how the LORD will respond to misuse of his name.",
@@ -23957,7 +23974,7 @@
       },
       {
         "english": "falsehood",
-        "condition": "When the noun is the second element of the phrase רוּחַ שֶׁקֶר (1Ki 22:22, 22:23). When the noun follows the participle of דָּבַר and names what is spoken (Psa 63:11). When the noun is the object of the verb שָׂנֵא and names what the speaker hates (Psa 119:163). When the noun follows a construct noun for a tongue or a witness (Pro 6:17, 6:19)."
+        "condition": "When the noun is the second element of the phrase רוּחַ שֶׁקֶר (1Ki 22:22, 22:23). When the noun follows the participle of דָּבַר and names what is spoken (Psa 63:11). When the noun is the object of the verb שָׂנֵא and names what the speaker hates (Psa 119:163). When the noun follows a construct noun for a tongue or a witness (Pro 6:17, 6:19). When the noun follows a construct noun for wages or lips (Pro 11:18, 12:22)."
       }
     ],
     "reason": "The noun of falsehood characterizes the witness.",
@@ -105041,6 +105058,10 @@
       {
         "english": "report",
         "condition": "When the causative form introduces the spoken report of a watchman or lookout, with no recipient stated (2Ki 9:18, 9:20)."
+      },
+      {
+        "english": "declare",
+        "condition": "When the causative verb takes righteousness as its object (Pro 12:17)."
       }
     ],
     "reason": "",
@@ -105048,7 +105069,8 @@
       "Rut 2:11",
       "Rut 3:4",
       "Rut 4:4",
-      "2Sa 15:13"
+      "2Sa 15:13",
+      "Pro 12:17"
     ]
   },
   {
@@ -110546,13 +110568,18 @@
       {
         "english": "put to shame",
         "condition": "When the causative form takes the faces of other people as its direct object (2Sa 19:5). When the causative form takes enemies as its direct object (Psa 44:7)."
+      },
+      {
+        "english": "acts shamefully",
+        "condition": "When the causative participle describes a son whose conduct brings shame (Pro 10:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 2:25",
       "Exo 32:1",
-      "2Sa 19:5"
+      "2Sa 19:5",
+      "Pro 10:5"
     ]
   },
   {
@@ -111241,6 +111268,10 @@
       {
         "english": "overturn",
         "condition": "When released waters are the subject and the earth is the object (Job 12:15)."
+      },
+      {
+        "english": "an overthrow",
+        "condition": "When the infinitive absolute stands as a noun at the start of a clause and names the overthrow of wicked people (Pro 12:7)."
       }
     ],
     "reason": "",
@@ -111253,7 +111284,8 @@
       "1Sa 25:12",
       "Est 9:1",
       "Job 9:5",
-      "Job 12:15"
+      "Job 12:15",
+      "Pro 12:7"
     ]
   },
   {
@@ -113708,6 +113740,10 @@
       {
         "english": "seek out",
         "condition": "When the passive describes a search for members of a family available for service (1Ch 26:31). When the passive describes the works of the LORD as the object of study by those who delight in them (Psa 111:2)."
+      },
+      {
+        "english": "search for",
+        "condition": "When the participle takes evil as its object and stands with שָׁחַר and בָּקַשׁ for good in one verse (Pro 11:27)."
       }
     ],
     "reason": "",
@@ -113723,7 +113759,8 @@
       "1Ch 28:9",
       "2Ch 24:6",
       "2Ch 31:9",
-      "Ezr 7:10"
+      "Ezr 7:10",
+      "Pro 11:27"
     ]
   },
   {
@@ -118818,12 +118855,12 @@
         "condition": "When the causative form describes causing someone to wander away from home (Gen 20:13)."
       },
       {
-        "english": "cause to wander",
-        "condition": "When the causative form describes a king leading the people into wrong conduct (2Ki 21:9)."
-      },
-      {
         "english": "be led astray",
         "condition": "When the passive form describes someone misled into trusting emptiness (Job 15:31)."
+      },
+      {
+        "english": "cause to wander",
+        "condition": "When the causative form describes a king leading the people into wrong conduct (2Ki 21:9). When the subject is the way of wicked people (Pro 12:26)."
       }
     ],
     "reason": "",
@@ -119005,6 +119042,10 @@
       {
         "english": "deal well with",
         "condition": "When the verb with עַל describes the kindness of the LORD toward the speaker (Psa 13:6)."
+      },
+      {
+        "english": "deal with",
+        "condition": "When the participle takes נֶפֶשׁ as its object and the subject is a man of faithful kindness (Pro 11:17)."
       }
     ],
     "reason": "",
@@ -119015,7 +119056,8 @@
       "Num 17:8",
       "Deu 32:6",
       "2Sa 22:21",
-      "Psa 13:6"
+      "Psa 13:6",
+      "Pro 11:17"
     ]
   },
   {
@@ -123935,6 +123977,10 @@
       {
         "english": "point",
         "condition": "When the participle with בְּ names a sign made with the fingers (Pro 6:13)."
+      },
+      {
+        "english": "be given water",
+        "condition": "When the passive causative form follows the causative participle of רָוָה, so that the one who gives water is himself given water (Pro 11:25)."
       }
     ],
     "reason": "",
@@ -136497,13 +136543,18 @@
       {
         "english": "make sweet",
         "condition": "When the causative form takes סוֹד as its object and describes shared intimacy (Psa 55:14)."
+      },
+      {
+        "english": "is sweet",
+        "condition": "When the verb states a general fact about the taste of a thing (Pro 9:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:25",
       "Job 24:20",
-      "Psa 55:14"
+      "Psa 55:14",
+      "Pro 9:17"
     ]
   },
   {
@@ -137650,11 +137701,17 @@
       "H1610"
     ],
     "default_english": "body",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tops",
+        "condition": "When the construct plural names the high tops of the heights of a city (Pro 9:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 21:3",
-      "Exo 21:4"
+      "Exo 21:4",
+      "Pro 9:3"
     ]
   },
   {
@@ -140158,7 +140215,8 @@
     "source_examples": [
       "Exo 28:3",
       "1Ch 28:21",
-      "Pro 1:20"
+      "Pro 1:20",
+      "Pro 9:1"
     ]
   },
   {
@@ -145544,10 +145602,16 @@
       "H3976"
     ],
     "default_english": "balances",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "scales",
+        "condition": "When the construct plural describes the scales of deceit used in trade (Pro 11:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 19:36"
+      "Lev 19:36",
+      "Pro 11:1"
     ]
   },
   {
@@ -145830,13 +145894,20 @@
       {
         "english": "gold",
         "condition": "When the noun follows יְרַקְרַק and names gold (Psa 68:13)."
+      },
+      {
+        "english": "diligent",
+        "condition": "When the plural adjective names people who work hard (Pro 10:4). When the adjective describes a person who works with determination (Pro 12:24, 12:27)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 22:22",
       "Job 41:30",
-      "Psa 68:13"
+      "Psa 68:13",
+      "Pro 10:4",
+      "Pro 12:24",
+      "Pro 12:27"
     ]
   },
   {
@@ -148976,16 +149047,16 @@
     "default_english": "iniquity",
     "alternatives": [
       {
-        "english": "disaster",
-        "condition": "When the noun stands parallel to trouble in an oracle concerning the failure of a curse (Num 23:21)."
-      },
-      {
         "english": "mourning",
         "condition": "When the noun with a possessive suffix describes the speaker's condition in connection with a death (Deu 26:14)."
       },
       {
         "english": "hardship",
         "condition": "When the noun parallels trouble in a description of suffering that does not grow from the ground (Job 5:6). When the noun parallels trouble in a description of the short human life (Psa 90:10)."
+      },
+      {
+        "english": "disaster",
+        "condition": "When the noun stands parallel to trouble in an oracle concerning the failure of a curse (Num 23:21). When the noun names harm that happens to a person (Pro 12:21)."
       }
     ],
     "reason": "",
@@ -152528,12 +152599,17 @@
       {
         "english": "treasure",
         "condition": "When the plural construct describes the stored goods of the house of the LORD or the house of the king (1Ki 14:26)."
+      },
+      {
+        "english": "treasures",
+        "condition": "When the plural construct names wealth gained by wicked conduct (Pro 10:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 28:12",
-      "1Ki 14:26"
+      "1Ki 14:26",
+      "Pro 10:2"
     ]
   },
   {
@@ -153006,13 +153082,18 @@
       {
         "english": "stir up",
         "condition": "When the verb describes God's action on the sea in parallel with shattering Rahab (Job 26:12)."
+      },
+      {
+        "english": "moment",
+        "condition": "When the first-person form follows עַד and describes a very short time (Pro 12:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 28:65",
       "Job 7:5",
-      "Job 26:12"
+      "Job 26:12",
+      "Pro 12:19"
     ]
   },
   {
@@ -172282,11 +172363,17 @@
       "H1942"
     ],
     "default_english": "calamity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "craving",
+        "condition": "When the noun names the desire of a person or of treacherous people (Pro 10:3, 11:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Job 6:2",
-      "Job 6:30"
+      "Job 6:30",
+      "Pro 10:3"
     ]
   },
   {
@@ -173418,10 +173505,18 @@
       "H7423"
     ],
     "default_english": "deceit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slackness",
+        "condition": "When the noun describes laziness in work (Pro 10:4). When the noun names laziness in work, in contrast to diligent people (Pro 12:24, 12:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 13:7"
+      "Job 13:7",
+      "Pro 10:4",
+      "Pro 12:24",
+      "Pro 12:27"
     ]
   },
   {
@@ -175433,10 +175528,16 @@
       "H1460"
     ],
     "default_english": "community",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "back",
+        "condition": "When the noun names the back of a person who is struck (Pro 10:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 30:5"
+      "Job 30:5",
+      "Pro 10:13"
     ]
   },
   {
@@ -178446,10 +178547,16 @@
       "H7301"
     ],
     "default_english": "be filled",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "give water",
+        "condition": "When the causative participle describes one who gives water to others (Pro 11:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 36:8"
+      "Psa 36:8",
+      "Pro 11:25"
     ]
   },
   {
@@ -181246,11 +181353,16 @@
       {
         "english": "why",
         "condition": "When לָמָּה (the preposition ל with מָה) asks for a reason (Pro 5:20)."
+      },
+      {
+        "english": "anything",
+        "condition": "When מָה follows a negated verb of knowing and means anything (Pro 9:13)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Psa 119:84"
+      "Psa 119:84",
+      "Pro 9:13"
     ]
   },
   {
@@ -182323,10 +182435,17 @@
       "H3426"
     ],
     "default_english": "substance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "there is",
+        "condition": "When the word introduces a person who is described by a participle (Pro 11:24, 12:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Pro 8:21"
+      "Pro 8:21",
+      "Pro 11:24",
+      "Pro 12:18"
     ]
   },
   {
@@ -182341,6 +182460,147 @@
     "reason": "",
     "source_examples": [
       "Pro 8:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּתַיּוּת",
+    "transliteration": "petayyut",
+    "strong_numbers": [
+      "H6615"
+    ],
+    "default_english": "simplicity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 9:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּסִילוּת",
+    "transliteration": "kesilut",
+    "strong_numbers": [
+      "H3687"
+    ],
+    "default_english": "foolishness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 9:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָקֵב",
+    "transliteration": "raqav",
+    "strong_numbers": [
+      "H7537"
+    ],
+    "default_english": "rot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 10:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָבַט",
+    "transliteration": "lavat",
+    "strong_numbers": [
+      "H3832"
+    ],
+    "default_english": "be ruined",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 10:8",
+      "Pro 10:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְדָן",
+    "transliteration": "madon",
+    "strong_numbers": [
+      "H4090"
+    ],
+    "default_english": "contention",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 10:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָנוּעַ",
+    "transliteration": "tsanua",
+    "strong_numbers": [
+      "H6800"
+    ],
+    "default_english": "modest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 11:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סֶלֶף",
+    "transliteration": "selef",
+    "strong_numbers": [
+      "H5558"
+    ],
+    "default_english": "crookedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 11:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֶׂכֶר",
+    "transliteration": "sekhar",
+    "strong_numbers": [
+      "H7938"
+    ],
+    "default_english": "reward",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 11:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַדְקָרָה",
+    "transliteration": "madqerah",
+    "strong_numbers": [
+      "H4094"
+    ],
+    "default_english": "thrust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 12:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָרַךְ",
+    "transliteration": "charak",
+    "strong_numbers": [
+      "H2760"
+    ],
+    "default_english": "roast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 12:27"
     ]
   }
 ]
