@@ -1417,12 +1417,17 @@
       {
         "english": "wicked",
         "condition": "When the definite plural adjective identifies people in contrast to the righteous one (Exo 9:27)."
+      },
+      {
+        "english": "wicked [people]",
+        "condition": "When the plural noun names people (Pro 2:22)."
       }
     ],
     "reason": "State the kind of wrongdoing as the context allows.",
     "source_examples": [
       "Psa 82:4",
-      "Exo 9:27"
+      "Exo 9:27",
+      "Pro 2:22"
     ]
   },
   {
@@ -23722,7 +23727,7 @@
       },
       {
         "english": "insight",
-        "condition": "When the causative infinitive describes the understanding evident in someone's words (Job 34:35). When the causative perfect compares the speaker with his teachers (Psa 119:99)."
+        "condition": "When the causative infinitive describes the understanding evident in someone's words (Job 34:35). When the causative perfect compares the speaker with his teachers (Psa 119:99). When the causative infinitive with the article is a noun that names the understanding taught by discipline (Pro 1:3)."
       }
     ],
     "reason": "The participle describes the person for whom the path of life goes upward.",
@@ -23735,7 +23740,8 @@
       "1Ch 28:19",
       "2Ch 30:22",
       "Job 34:27",
-      "Job 34:35"
+      "Job 34:35",
+      "Pro 1:3"
     ]
   },
   {
@@ -26013,12 +26019,17 @@
       {
         "english": "harvest",
         "condition": "When the plural identifies successive harvests counted in a sale of land (Lev 25:16)."
+      },
+      {
+        "english": "gain",
+        "condition": "When the noun with a possessive suffix names the yield that wisdom brings, in a comparison with gold (Pro 3:14)."
       }
     ],
     "reason": "The tithe comes from what was produced that year.",
     "source_examples": [
       "Deu 14:28",
-      "Lev 25:16"
+      "Lev 25:16",
+      "Pro 3:14"
     ]
   },
   {
@@ -106167,13 +106178,18 @@
       {
         "english": "scatter",
         "condition": "When material ground into fine particles is spread over water (Exo 32:20). When the infinitive has people as its object (Psa 106:27)."
+      },
+      {
+        "english": "spread out",
+        "condition": "When the passive participle has a net as its subject (Pro 1:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:2",
       "Exo 32:20",
-      "Psa 106:27"
+      "Psa 106:27",
+      "Pro 1:17"
     ]
   },
   {
@@ -122247,7 +122263,12 @@
       "H2600"
     ],
     "default_english": "for nothing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "without cause",
+        "condition": "When the adverb describes harm or a dispute that has no just reason (Pro 1:11, 3:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 29:15"
@@ -122537,10 +122558,16 @@
       "H0833"
     ],
     "default_english": "call happy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "advance",
+        "condition": "When the Piel verb with ב describes going forward along a way (Pro 4:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 30:13"
+      "Gen 30:13",
+      "Pro 4:14"
     ]
   },
   {
@@ -125654,6 +125681,10 @@
       {
         "english": "were pleased",
         "condition": "When the verb with עִם describes agreeing with a thief and taking pleasure in his company (Psa 50:18)."
+      },
+      {
+        "english": "delight",
+        "condition": "When the verb takes בֵּן as its direct object and describes a father's pleasure in a son (Pro 3:12)."
       }
     ],
     "reason": "",
@@ -125665,7 +125696,8 @@
       "1Ch 29:17",
       "Job 20:10",
       "Psa 40:13",
-      "Psa 50:18"
+      "Psa 50:18",
+      "Pro 3:12"
     ]
   },
   {
@@ -126482,13 +126514,18 @@
       {
         "english": "cattle",
         "condition": "When the plural with a possessive suffix names domestic animals that carry loads (Psa 144:14)."
+      },
+      {
+        "english": "companion",
+        "condition": "When the noun names the close companion of a person's youth, meaning a husband (Pro 2:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 36:15",
       "Gen 36:30",
-      "Psa 144:14"
+      "Psa 144:14",
+      "Pro 2:17"
     ]
   },
   {
@@ -127365,6 +127402,10 @@
       {
         "english": "services",
         "condition": "When the plural with a suffix identifies the services performed in the house of God (Neh 13:14)."
+      },
+      {
+        "english": "guarded",
+        "condition": "When מִכָּל־מִשְׁמָר names what a person guards (Pro 4:23)."
       }
     ],
     "reason": "",
@@ -127374,7 +127415,8 @@
       "1Ch 26:16",
       "Neh 7:3",
       "Neh 12:24",
-      "Neh 13:14"
+      "Neh 13:14",
+      "Pro 4:23"
     ]
   },
   {
@@ -128785,13 +128827,18 @@
       {
         "english": "mediator",
         "condition": "When the causative participle identifies a messenger who intervenes on another person's behalf (Job 33:23)."
+      },
+      {
+        "english": "scoffer",
+        "condition": "When the participial noun לֵץ names a person who scoffs; the plural is 'scoffers' (Pro 1:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 42:23",
       "2Ch 32:31",
-      "Job 33:23"
+      "Job 33:23",
+      "Pro 1:22"
     ]
   },
   {
@@ -133607,13 +133654,22 @@
       {
         "english": "lead",
         "condition": "When the verb occurs with the related noun פרעות and describes leaders exercising leadership in Israel (Jdg 5:2)."
+      },
+      {
+        "english": "avoid",
+        "condition": "When the imperative with a suffix tells the hearer to stay away from a path (Pro 4:15)."
+      },
+      {
+        "english": "neglect",
+        "condition": "When the verb takes counsel or discipline as its object (Pro 1:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 5:4",
       "Exo 32:25",
-      "Jdg 5:2"
+      "Jdg 5:2",
+      "Pro 4:15"
     ]
   },
   {
@@ -137607,7 +137663,12 @@
       "H0898"
     ],
     "default_english": "deal treacherously",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "treacherous",
+        "condition": "When the participle is used as a noun for those who deal treacherously (Pro 2:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 21:8"
@@ -137698,10 +137759,16 @@
       "H6195"
     ],
     "default_english": "cunning",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shrewdness",
+        "condition": "When the noun describes a good ability that wisdom gives (Pro 1:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 21:14"
+      "Exo 21:14",
+      "Pro 1:4"
     ]
   },
   {
@@ -138361,6 +138428,10 @@
       {
         "english": "be given as my inheritance",
         "condition": "When the passive causative form with לי describes the speaker receiving months of suffering as his assigned portion (Job 7:3)."
+      },
+      {
+        "english": "inherit",
+        "condition": "When the verb takes glory as its object and describes what wise people receive (Pro 3:35)."
       }
     ],
     "reason": "",
@@ -138370,7 +138441,8 @@
       "Num 34:17",
       "Num 34:18",
       "Num 34:29",
-      "Job 7:3"
+      "Job 7:3",
+      "Pro 3:35"
     ]
   },
   {
@@ -140004,7 +140076,8 @@
     "reason": "",
     "source_examples": [
       "Exo 28:3",
-      "1Ch 28:21"
+      "1Ch 28:21",
+      "Pro 1:20"
     ]
   },
   {
@@ -141884,12 +141957,17 @@
       {
         "english": "watchmen",
         "condition": "When the participle names the people who guard (2Ki 18:8)."
+      },
+      {
+        "english": "guard",
+        "condition": "When the verb occurs in the same verse as שָׁמַר and the two verbs are rendered with different English words (Pro 4:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 34:7",
-      "2Ki 18:8"
+      "2Ki 18:8",
+      "Pro 4:6"
     ]
   },
   {
@@ -146901,6 +146979,10 @@
       {
         "english": "before",
         "condition": "When לנגדי expresses the speaker's judgment of another person's conduct (Num 22:32). When the preposition describes public exposure to the sun (Num 25:4). When the preposition marks the presence of people (Psa 22:25). When the preposition marks the presence of the LORD (Psa 109:15)."
+      },
+      {
+        "english": "in front of",
+        "condition": "When the noun with a suffix locates the gaze in front of the person (Pro 4:25)."
       }
     ],
     "reason": "",
@@ -146915,7 +146997,8 @@
       "Neh 11:22",
       "Job 10:17",
       "Psa 10:5",
-      "Psa 22:25"
+      "Psa 22:25",
+      "Pro 4:25"
     ]
   },
   {
@@ -149788,6 +149871,10 @@
       {
         "english": "way out",
         "condition": "When the plural noun describes escape from death (Psa 68:20)."
+      },
+      {
+        "english": "outflows",
+        "condition": "When the plural noun names what flows out from the heart (Pro 4:23)."
       }
     ],
     "reason": "",
@@ -149796,7 +149883,8 @@
       "Num 34:5",
       "Num 34:8",
       "Num 34:9",
-      "Num 34:12"
+      "Num 34:12",
+      "Pro 4:23"
     ]
   },
   {
@@ -153428,10 +153516,17 @@
       "H8419"
     ],
     "default_english": "perversity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "perverse things",
+        "condition": "When the plural noun names what a person speaks or what people enjoy (Pro 2:12, 2:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 32:20"
+      "Deu 32:20",
+      "Pro 2:12",
+      "Pro 2:14"
     ]
   },
   {
@@ -154784,12 +154879,17 @@
       {
         "english": "before",
         "condition": "When the word describes the position of a person's road in relation to the LORD (Jdg 18:6)."
+      },
+      {
+        "english": "straight ahead",
+        "condition": "When לְנֹכַח with a verb of looking describes the direction of the eyes (Pro 4:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jos 15:7",
-      "Jdg 18:6"
+      "Jdg 18:6",
+      "Pro 4:25"
     ]
   },
   {
@@ -161357,6 +161457,10 @@
       {
         "english": "make calm",
         "condition": "When the intensive form takes the soul as its object and describes bringing it to calm (Psa 131:2)."
+      },
+      {
+        "english": "equal",
+        "condition": "When the verb with ב states that desires do not equal wisdom in value (Pro 3:15)."
       }
     ],
     "reason": "",
@@ -161368,7 +161472,8 @@
       "Job 33:27",
       "Psa 16:8",
       "Psa 21:5",
-      "Psa 131:2"
+      "Psa 131:2",
+      "Pro 3:15"
     ]
   },
   {
@@ -172192,12 +172297,17 @@
       {
         "english": "greedy for unjust gain",
         "condition": "When the active participle identifies a person who seeks unjust gain (Psa 10:3)."
+      },
+      {
+        "english": "greedy for profit",
+        "condition": "When the participle takes the noun בֶּצַע as its object (Pro 1:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 6:9",
-      "Psa 10:3"
+      "Psa 10:3",
+      "Pro 1:19"
     ]
   },
   {
@@ -174427,12 +174537,19 @@
       {
         "english": "purpose",
         "condition": "When the noun describes what God intends to accomplish (Job 42:2)."
+      },
+      {
+        "english": "discretion",
+        "condition": "When the noun describes a good quality that wisdom gives (Pro 1:4, 2:11). When the noun describes a good ability that wisdom gives (Pro 3:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 21:27",
-      "Job 42:2"
+      "Job 42:2",
+      "Pro 1:4",
+      "Pro 2:11",
+      "Pro 3:21"
     ]
   },
   {
@@ -177616,11 +177733,16 @@
       {
         "english": "simple [people]",
         "condition": "When the word is plural (פְּתָאיִם) and refers to a group (Psalm 116:6)."
+      },
+      {
+        "english": "simplicity",
+        "condition": "When the noun is an abstract quality and not a person (Pro 1:22)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Psa 19:7"
+      "Psa 19:7",
+      "Pro 1:22"
     ]
   },
   {
@@ -178321,13 +178443,18 @@
       {
         "english": "growl",
         "condition": "When the verb is parallel to the comparison with a dog and describes enemies moving about a city (Psa 59:6, 59:14)."
+      },
+      {
+        "english": "noisy [places]",
+        "condition": "When the feminine plural participle names busy places in a city (Pro 1:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 39:6",
       "Psa 59:6",
-      "Psa 59:14"
+      "Psa 59:14",
+      "Pro 1:21"
     ]
   },
   {
@@ -178763,6 +178890,10 @@
       {
         "english": "whole",
         "condition": "When the noun stands before a definite singular noun and means the complete thing."
+      },
+      {
+        "english": "none",
+        "condition": "When the noun stands before a participle and the verb of the clause is negated, so that no member of the class is meant (Pro 2:19)."
       }
     ],
     "reason": "",
@@ -181320,12 +181451,17 @@
       {
         "english": "provide",
         "condition": "When the causative participle with מִן and אֶל describes granaries giving out supplies of every kind (Psa 144:13)."
+      },
+      {
+        "english": "obtain",
+        "condition": "When the causative verb takes תְּבוּנָה as its object and describes gaining understanding (Pro 3:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 140:8",
-      "Psa 144:13"
+      "Psa 144:13",
+      "Pro 3:13"
     ]
   },
   {
@@ -181556,6 +181692,245 @@
     "reason": "",
     "source_examples": [
       "Psa 149:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְלִיצָה",
+    "transliteration": "melitsah",
+    "strong_numbers": [
+      "H4426"
+    ],
+    "default_english": "figurative saying",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לִוְיָה",
+    "transliteration": "livyah",
+    "strong_numbers": [
+      "H3880"
+    ],
+    "default_english": "wreath",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:9",
+      "Pro 4:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּרְגְּרוֹת",
+    "transliteration": "gargeret",
+    "strong_numbers": [
+      "H1621"
+    ],
+    "default_english": "neck",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:9",
+      "Pro 3:3",
+      "Pro 3:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָצוֹן",
+    "transliteration": "latson",
+    "strong_numbers": [
+      "H3944"
+    ],
+    "default_english": "scoffing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צוּקָה",
+    "transliteration": "tsuqah",
+    "strong_numbers": [
+      "H6695"
+    ],
+    "default_english": "anguish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְשׁוּבָה",
+    "transliteration": "meshuvah",
+    "strong_numbers": [
+      "H4878"
+    ],
+    "default_english": "turning away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 1:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לוּז",
+    "transliteration": "luz",
+    "strong_numbers": [
+      "H3868"
+    ],
+    "default_english": "devious",
+    "alternatives": [
+      {
+        "english": "crooked",
+        "condition": "When the Niphal participle describes a devious person (Pro 3:32)."
+      },
+      {
+        "english": "depart",
+        "condition": "When the verb has the eyes as its source and means to go out of sight (Pro 3:21; Pro 4:21)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Pro 2:15",
+      "Pro 3:21",
+      "Pro 3:32",
+      "Pro 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוּחַ",
+    "transliteration": "shuach",
+    "strong_numbers": [
+      "H7743"
+    ],
+    "default_english": "sink down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 2:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִפְאוּת",
+    "transliteration": "rif'ut",
+    "strong_numbers": [
+      "H7500"
+    ],
+    "default_english": "healing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׁר",
+    "transliteration": "shor",
+    "strong_numbers": [
+      "H8270"
+    ],
+    "default_english": "navel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁקּוּי",
+    "transliteration": "shiqquy",
+    "strong_numbers": [
+      "H8250"
+    ],
+    "default_english": "refreshment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂבָע",
+    "transliteration": "sava'",
+    "strong_numbers": [
+      "H7647"
+    ],
+    "default_english": "plenty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַחַר",
+    "transliteration": "sachar",
+    "strong_numbers": [
+      "H5504"
+    ],
+    "default_english": "profit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֶכֶד",
+    "transliteration": "lekhed",
+    "strong_numbers": [
+      "H3921"
+    ],
+    "default_english": "capture",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 3:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִקְּשׁוּת",
+    "transliteration": "iqqeshut",
+    "strong_numbers": [
+      "H6143"
+    ],
+    "default_english": "crookedness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 4:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָזוּת",
+    "transliteration": "lezut",
+    "strong_numbers": [
+      "H3891"
+    ],
+    "default_english": "deviousness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 4:24"
     ]
   }
 ]
