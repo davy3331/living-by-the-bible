@@ -1249,12 +1249,17 @@
       {
         "english": "stumble",
         "condition": "When cattle pulling a cart lose their footing and the verb has no expressed object (2Sa 6:6)."
+      },
+      {
+        "english": "be thrown down",
+        "condition": "When the Niphal takes judges as its subject and describes their being thrown down (Psa 141:6)."
       }
     ],
     "reason": "Keep the verb consistent with release of debts.",
     "source_examples": [
       "Deu 15:2-3",
-      "2Sa 6:6"
+      "2Sa 6:6",
+      "Psa 141:6"
     ]
   },
   {
@@ -21942,7 +21947,7 @@
     "alternatives": [
       {
         "english": "trust",
-        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5). When the verb with אֶל or עַל names the LORD as the object of trust (Psa 31:6, 31:14)."
+        "condition": "When the verb with ב identifies the defenses on which people rely (Deu 28:52). When the verb with ב describes trust in a person (Psa 22:4, 22:5). When the verb with אֶל or עַל names the LORD as the object of trust (Psa 31:6, 31:14). When the participle with ב names idols as the object of trust (Psa 135:18)."
       },
       {
         "english": "rely",
@@ -21962,7 +21967,8 @@
       "Psa 22:4",
       "Psa 22:5",
       "Psa 31:6",
-      "Psa 31:14"
+      "Psa 31:14",
+      "Psa 135:18"
     ]
   },
   {
@@ -23810,7 +23816,7 @@
       },
       {
         "english": "send",
-        "condition": "When the simple form describes commissioning messengers or dispatching someone to bring another person (Gen 19:13, 20:2). When dispatching a messenger on a mission (Gen 24:7, 24:40). When the simple form describes dispatching an unnamed messenger to call or retrieve another person (Gen 27:42, 27:45). When someone is sent to summon other people (Gen 31:4). When the intensive form describes dispatching messengers through a land (1Sa 31:9). When the verb takes help as its object and describes sending it to a person (Psa 20:2). When the object is a disease that the LORD sends on people (Psa 106:15). When the verb takes the word of the LORD as its object (Psa 107:20)."
+        "condition": "When the simple form describes commissioning messengers or dispatching someone to bring another person (Gen 19:13, 20:2). When dispatching a messenger on a mission (Gen 24:7, 24:40). When the simple form describes dispatching an unnamed messenger to call or retrieve another person (Gen 27:42, 27:45). When someone is sent to summon other people (Gen 31:4). When the intensive form describes dispatching messengers through a land (1Sa 31:9). When the verb takes help as its object and describes sending it to a person (Psa 20:2). When the object is a disease that the LORD sends on people (Psa 106:15). When the verb takes the word of the LORD as its object (Psa 107:20). When the object is signs and wonders that the LORD sends against Egypt (Psa 135:9)."
       },
       {
         "english": "send for",
@@ -23857,7 +23863,8 @@
       "Job 30:12",
       "Psa 20:2",
       "Psa 106:15",
-      "Psa 107:20"
+      "Psa 107:20",
+      "Psa 135:9"
     ]
   },
   {
@@ -25604,7 +25611,7 @@
       },
       {
         "english": "bring up",
-        "condition": "When the causative form describes raising someone from a lower place (Gen 37:28). When the causative form describes bringing an object up to a person (Jdg 16:8, 16:18)."
+        "condition": "When the causative form describes raising someone from a lower place (Gen 37:28). When the causative form describes bringing an object up to a person (Jdg 16:8, 16:18). When the causative participle takes clouds as its object (Psa 135:7)."
       },
       {
         "english": "give up",
@@ -25641,6 +25648,10 @@
       {
         "english": "be lifted up",
         "condition": "When the passive (Niphal) form has God as the subject (Psa 47:9)."
+      },
+      {
+        "english": "lift up",
+        "condition": "When the causative form takes a city as its object and describes ranking it above the head of the speaker's joy (Psa 137:6)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -25662,7 +25673,9 @@
       "1Ki 10:17",
       "2Ch 20:34",
       "Ezr 1:11",
-      "Neh 3:19"
+      "Neh 3:19",
+      "Psa 135:7",
+      "Psa 137:6"
     ]
   },
   {
@@ -25909,7 +25922,7 @@
       },
       {
         "english": "set",
-        "condition": "When the verb takes the heart as its object in an expression describing attention to something (Exo 7:23). When the verb takes guilty acts as its object and describes placing them before someone (Psa 90:8)."
+        "condition": "When the verb takes the heart as its object in an expression describing attention to something (Exo 7:23). When the verb takes guilty acts as its object and describes placing them before someone (Psa 90:8). When the verb takes snares or a guard as its object and describes placing them (Psa 140:5, 141:3)."
       },
       {
         "english": "perform",
@@ -25946,7 +25959,9 @@
       "Psa 21:9",
       "Psa 21:12",
       "Psa 84:3",
-      "Psa 90:8"
+      "Psa 90:8",
+      "Psa 140:5",
+      "Psa 141:3"
     ]
   },
   {
@@ -102482,10 +102497,6 @@
         "condition": "When prefixed with מן and contrasted with the outside of a structure (Gen 6:14)."
       },
       {
-        "english": "household",
-        "condition": "When the noun identifies the people belonging to someone's house (Gen 35:2, 36:6)."
-      },
-      {
         "english": "holder",
         "condition": "When the plural describes rings that receive and hold carrying poles (Exo 25:27)."
       },
@@ -102516,6 +102527,10 @@
       {
         "english": "home",
         "condition": "When the noun identifies the natural habitat assigned to a wild animal (Job 39:6)."
+      },
+      {
+        "english": "household",
+        "condition": "When the noun identifies the people belonging to someone's house (Gen 35:2, 36:6)."
       }
     ],
     "reason": "",
@@ -102970,6 +102985,10 @@
       {
         "english": "completely",
         "condition": "When עַד־מְאֹד states the extent of an action of leaving or removal (Psa 119:8, 119:43)."
+      },
+      {
+        "english": "very well",
+        "condition": "When the adverb describes how well a person knows something (Psa 139:14)."
       }
     ],
     "reason": "",
@@ -105323,14 +105342,16 @@
       },
       {
         "english": "Lord",
-        "condition": "When the noun is a divine title immediately preceding the name יהוה (Exo 23:17). When the noun is the divine title 'the Lord of all the earth' (Jos 3:11, Psa 97:5)."
+        "condition": "When the noun is a divine title immediately preceding the name יהוה (Exo 23:17). When the noun is the divine title 'the Lord of all the earth' (Jos 3:11, Psa 97:5). When the noun, alone or with a possessive suffix, is a divine title in comparison with other gods or in the title 'Lord of lords' (Psa 135:5, 136:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:13",
       "Exo 23:17",
-      "Deu 23:15"
+      "Deu 23:15",
+      "Psa 135:5",
+      "Psa 136:3"
     ]
   },
   {
@@ -106705,7 +106726,7 @@
       },
       {
         "english": "desire",
-        "condition": "When the verb takes an infinitive describing an outcome that the LORD wants to bring about (1Sa 2:25)."
+        "condition": "When the verb takes an infinitive describing an outcome that the LORD wants to bring about (1Sa 2:25). When the verb has the LORD as subject and takes a relative clause with אֲשֶׁר for what he wills (Psa 135:6)."
       },
       {
         "english": "stiffen",
@@ -106716,7 +106737,8 @@
     "source_examples": [
       "Rut 3:13",
       "Gen 34:19",
-      "1Sa 2:25"
+      "1Sa 2:25",
+      "Psa 135:6"
     ]
   },
   {
@@ -106795,6 +106817,10 @@
       {
         "english": "cover",
         "condition": "When the intensive form describes concealing the face of the throne with a cloud (Job 26:9)."
+      },
+      {
+        "english": "seize",
+        "condition": "When the verb describes taking hold of children in order to smash them (Psa 137:9)."
       }
     ],
     "reason": "",
@@ -106806,7 +106832,8 @@
       "Num 31:47",
       "1Ki 6:6",
       "1Ki 6:10",
-      "Job 26:9"
+      "Job 26:9",
+      "Psa 137:9"
     ]
   },
   {
@@ -107165,6 +107192,10 @@
       {
         "english": "buy back",
         "condition": "When the object is fellow members of the community previously sold to other nations (Neh 5:8)."
+      },
+      {
+        "english": "create",
+        "condition": "When God is the subject and the object is a part of a human being before birth (Psa 139:13)."
       }
     ],
     "reason": "",
@@ -107905,7 +107936,7 @@
       },
       {
         "english": "midst",
-        "condition": "When the noun with a possessive suffix identifies the interior of the explored land (Num 13:32). When the noun with a possessive suffix identifies the interior of the land in which Israel lives (Num 35:34). When מִתּוֹךְ means \"from the midst of\" a place or thing (1Ki 8:51)."
+        "condition": "When the noun with a possessive suffix identifies the interior of the explored land (Num 13:32). When the noun with a possessive suffix identifies the interior of the land in which Israel lives (Num 35:34). When מִתּוֹךְ means \"from the midst of\" a place or thing (1Ki 8:51). When בְּתוֹךְ with a possessive suffix addresses Egypt as the place into which the LORD sent signs (Psa 135:9)."
       },
       {
         "english": "through",
@@ -107920,7 +107951,8 @@
       "Gen 18:24",
       "Gen 18:26",
       "Num 13:32",
-      "2Ch 23:20"
+      "2Ch 23:20",
+      "Psa 135:9"
     ],
     "status": "draft"
   },
@@ -109623,6 +109655,10 @@
       {
         "english": "from long ago",
         "condition": "When מִקֶּדֶם refers to the distant past (Psa 77:5, 77:11)."
+      },
+      {
+        "english": "before",
+        "condition": "When the noun is paired with אָחוֹר and describes the front of a person (Psa 139:5)."
       }
     ],
     "reason": "",
@@ -109636,7 +109672,8 @@
       "Job 23:8",
       "Psa 68:33",
       "Psa 77:5",
-      "Psa 77:11"
+      "Psa 77:11",
+      "Psa 139:5"
     ],
     "status": "draft"
   },
@@ -114608,7 +114645,7 @@
       },
       {
         "english": "incline",
-        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When a causative form takes the ear as its object (Psa 31:2, 88:2, 116:2)."
+        "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When a causative form takes the ear as its object (Psa 31:2, 88:2, 116:2). When the causative jussive with a negative takes the heart as its object and describes turning it toward a matter (Psa 141:4)."
       }
     ],
     "reason": "",
@@ -114627,7 +114664,8 @@
       "Psa 17:11",
       "Psa 31:2",
       "Psa 40:1",
-      "Psa 62:3"
+      "Psa 62:3",
+      "Psa 141:4"
     ]
   },
   {
@@ -116843,10 +116881,16 @@
       "H5387"
     ],
     "default_english": "prince",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "clouds",
+        "condition": "When the plural names what the LORD brings up from the end of the earth (Psa 135:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 17:20"
+      "Gen 17:20",
+      "Psa 135:7"
     ]
   },
   {
@@ -119825,6 +119869,14 @@
       {
         "english": "spread himself out",
         "condition": "When the reflexive participle describes a wicked person spreading like a tree (Psa 37:35)."
+      },
+      {
+        "english": "lay bare",
+        "condition": "When the repeated imperative describes tearing a city down to its foundation (Psa 137:7)."
+      },
+      {
+        "english": "pour out",
+        "condition": "When the object is the life of a person (Psa 141:8)."
       }
     ],
     "reason": "",
@@ -119832,7 +119884,8 @@
       "Gen 24:20",
       "Lev 20:18",
       "Lev 20:19",
-      "Psa 37:35"
+      "Psa 37:35",
+      "Psa 137:7"
     ]
   },
   {
@@ -120951,13 +121004,18 @@
       {
         "english": "make more powerful",
         "condition": "When the causative verb with מִן means to cause one group to be stronger than another group (Psa 105:24)."
+      },
+      {
+        "english": "vast",
+        "condition": "When the verb with מָה describes the great size of a total (Psa 139:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 26:16",
       "Psa 40:5",
-      "Psa 40:12"
+      "Psa 40:12",
+      "Psa 139:17"
     ]
   },
   {
@@ -121608,12 +121666,17 @@
       {
         "english": "tear away",
         "condition": "When the participle describes a lion tearing away its prey (Psa 7:2)."
+      },
+      {
+        "english": "rescue",
+        "condition": "When the verb has the people as its object and their enemies as the source of danger (Psa 136:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 27:40",
-      "Psa 7:2"
+      "Psa 7:2",
+      "Psa 136:24"
     ]
   },
   {
@@ -129083,6 +129146,10 @@
       {
         "english": "gifts",
         "condition": "When the king distributes presents at a celebration (Est 2:18)."
+      },
+      {
+        "english": "lifting up",
+        "condition": "When the construct noun names the raising of the palms in prayer (Psa 141:2)."
       }
     ],
     "reason": "",
@@ -129092,7 +129159,8 @@
       "Jdg 20:40",
       "2Ch 24:6",
       "2Ch 24:9",
-      "Est 2:18"
+      "Est 2:18",
+      "Psa 141:2"
     ]
   },
   {
@@ -132575,6 +132643,10 @@
       {
         "english": "consume",
         "condition": "When the passive form describes the destructive effect of plague (Deu 32:24)."
+      },
+      {
+        "english": "eat",
+        "condition": "When the first-person verb with ב describes eating of delicacies (Psa 141:4)."
       }
     ],
     "reason": "",
@@ -132582,7 +132654,8 @@
       "Exo 1:10",
       "Exo 14:14",
       "Exo 14:25",
-      "Deu 32:24"
+      "Deu 32:24",
+      "Psa 141:4"
     ],
     "status": "draft"
   },
@@ -133980,6 +134053,10 @@
       {
         "english": "show wonderfully",
         "condition": "When the causative imperative takes faithful kindnesses as its object (Psa 17:7)."
+      },
+      {
+        "english": "be made extraordinary",
+        "condition": "When the passive form describes how God made a person (Psa 139:14)."
       }
     ],
     "reason": "",
@@ -134451,6 +134528,10 @@
       {
         "english": "thrust",
         "condition": "When the verb describes putting one's horn into the dust as an expression of humiliation (Job 16:15)."
+      },
+      {
+        "english": "practice",
+        "condition": "When the reflexive infinitive takes deeds as its object (Psa 141:4)."
       }
     ],
     "reason": "",
@@ -134459,7 +134540,8 @@
       "Lev 19:10",
       "Num 22:29",
       "Jdg 19:25",
-      "Job 16:15"
+      "Job 16:15",
+      "Psa 141:4"
     ]
   },
   {
@@ -141423,6 +141505,10 @@
       {
         "english": "attack",
         "condition": "When the participle describes armed forces acting against a population (Est 8:11)."
+      },
+      {
+        "english": "enclose",
+        "condition": "When the verb takes a person as its object and describes surrounding him on all sides (Psa 139:5)."
       }
     ],
     "reason": "",
@@ -141435,7 +141521,8 @@
       "Deu 20:19",
       "Jdg 9:31",
       "2Ki 6:25",
-      "Est 8:11"
+      "Est 8:11",
+      "Psa 139:5"
     ]
   },
   {
@@ -148464,6 +148551,10 @@
       {
         "english": "gain",
         "condition": "When the verb describes the benefit a person receives from taking pleasure in God (Job 34:9)."
+      },
+      {
+        "english": "be familiar with",
+        "condition": "When the causative form takes the ways of a person as its object (Psa 139:3)."
       }
     ],
     "reason": "",
@@ -148473,7 +148564,8 @@
       "1Ki 1:4",
       "Job 15:3",
       "Job 22:21",
-      "Job 34:9"
+      "Job 34:9",
+      "Psa 139:3"
     ]
   },
   {
@@ -150057,6 +150149,10 @@
       {
         "english": "cords",
         "condition": "When the plural construct with מָוֶת describes what binds a person in the image of death (Psa 116:3)."
+      },
+      {
+        "english": "ropes",
+        "condition": "When the plural describes the cords of a hunter's trap (Psa 140:5)."
       }
     ],
     "reason": "",
@@ -150071,7 +150167,8 @@
       "2Sa 8:2",
       "2Sa 22:6",
       "Psa 16:6",
-      "Psa 116:3"
+      "Psa 116:3",
+      "Psa 140:5"
     ]
   },
   {
@@ -150460,11 +150557,16 @@
       {
         "english": "be caught in a snare",
         "condition": "When the passive form describes the danger of taking precious metal from an image (Deu 7:25)."
+      },
+      {
+        "english": "lay",
+        "condition": "When the verb takes a trap as its antecedent object and describes setting it (Psa 141:9)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Deu 7:25"
+      "Deu 7:25",
+      "Psa 141:9"
     ]
   },
   {
@@ -150575,10 +150677,16 @@
       "H6108"
     ],
     "default_english": "might",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bones",
+        "condition": "When the noun with a possessive suffix names the frame of the speaker's body (Psa 139:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 8:17"
+      "Deu 8:17",
+      "Psa 139:15"
     ]
   },
   {
@@ -158817,6 +158925,10 @@
       {
         "english": "is costly",
         "condition": "When the verb has the redemption price as its subject and states that it is too high to pay (Psa 49:8)."
+      },
+      {
+        "english": "be precious",
+        "condition": "When the thoughts of God are the subject (Psa 139:17)."
       }
     ],
     "reason": "",
@@ -170173,12 +170285,17 @@
       {
         "english": "farthest end",
         "condition": "When לכל תכלית describes the full extent of a miner's search (Job 28:3)."
+      },
+      {
+        "english": "complete",
+        "condition": "When the noun in a construct with hatred describes the full degree of hatred (Psa 139:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Neh 3:21",
-      "Job 28:3"
+      "Job 28:3",
+      "Psa 139:22"
     ]
   },
   {
@@ -176365,10 +176482,16 @@
       "H1584"
     ],
     "default_english": "end",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "complete",
+        "condition": "When God is the subject and the verb describes bringing a matter to its end for the speaker (Psa 138:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 7:9"
+      "Psa 7:9",
+      "Psa 138:8"
     ]
   },
   {
@@ -180981,6 +181104,217 @@
     "reason": "",
     "source_examples": [
       "Psa 126:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׁפֶל",
+    "transliteration": "shefel",
+    "strong_numbers": [
+      "H8216"
+    ],
+    "default_english": "low condition",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 136:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תּוֹלָל",
+    "transliteration": "tolal",
+    "strong_numbers": [
+      "H8437"
+    ],
+    "default_english": "mocker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 137:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֵעַ",
+    "transliteration": "rea",
+    "strong_numbers": [
+      "H7454"
+    ],
+    "default_english": "thought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 139:2",
+      "Psa 139:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶבַע",
+    "transliteration": "reva",
+    "strong_numbers": [
+      "H7252"
+    ],
+    "default_english": "lying down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 139:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֹּלֶם",
+    "transliteration": "golem",
+    "strong_numbers": [
+      "H1564"
+    ],
+    "default_english": "shapeless form",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 139:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָהַב",
+    "transliteration": "rahav",
+    "strong_numbers": [
+      "H7292"
+    ],
+    "default_english": "make bold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 138:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַכְשׁוּב",
+    "transliteration": "akshuv",
+    "strong_numbers": [
+      "H5919"
+    ],
+    "default_english": "viper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַאֲוַי",
+    "transliteration": "ma'avayyim",
+    "strong_numbers": [
+      "H3970"
+    ],
+    "default_english": "desire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָמָם",
+    "transliteration": "zamam",
+    "strong_numbers": [
+      "H2162"
+    ],
+    "default_english": "plot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פּוּק",
+    "transliteration": "puk",
+    "strong_numbers": [
+      "H6329"
+    ],
+    "default_english": "further",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַהֲמֹרָה",
+    "transliteration": "mahamorah",
+    "strong_numbers": [
+      "H4113"
+    ],
+    "default_english": "pit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַדְחֵפָה",
+    "transliteration": "madchefah",
+    "strong_numbers": [
+      "H4073"
+    ],
+    "default_english": "blow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 140:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׇׁמְרָה",
+    "transliteration": "shomrah",
+    "strong_numbers": [
+      "H8108"
+    ],
+    "default_english": "guard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 141:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַנְעַמִּים",
+    "transliteration": "man'ammim",
+    "strong_numbers": [
+      "H4516"
+    ],
+    "default_english": "delicacy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 141:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַכְמֹר",
+    "transliteration": "makhmor",
+    "strong_numbers": [
+      "H4364"
+    ],
+    "default_english": "net",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 141:10"
     ]
   }
 ]
