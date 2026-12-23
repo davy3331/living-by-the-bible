@@ -6354,7 +6354,8 @@
       "1Ch 3:21",
       "1Ch 3:23",
       "1Ch 4:17",
-      "Psa 2:12"
+      "Psa 2:12",
+      "Pro 31:2"
     ]
   },
   {
@@ -8356,7 +8357,7 @@
       },
       {
         "english": "turn back",
-        "condition": "When anger or fury is the subject and the emotion subsides (Gen 27:44, 27:45). When the verb describes enemies who retreat in shame (Psa 70:3). When the causative form with מן describes God withdrawing from the burning of his anger (Psa 85:3)."
+        "condition": "When anger or fury is the subject and the emotion subsides (Gen 27:44, 27:45). When the verb describes enemies who retreat in shame (Psa 70:3). When the causative form with מן describes God withdrawing from the burning of his anger (Psa 85:3). When the verb with מן and a negative describes a lion that does not retreat from anything (Pro 30:30)."
       }
     ],
     "reason": "Distinguish returning from repaying an obligation.",
@@ -23194,7 +23195,8 @@
       "Jdg 18:14",
       "1Sa 18:7",
       "Job 11:2",
-      "Psa 147:7"
+      "Psa 147:7",
+      "Pro 29:19"
     ]
   },
   {
@@ -112354,13 +112356,18 @@
       {
         "english": "argue",
         "condition": "When the Niphal participle describes people disputing among themselves (2Sa 19:9)."
+      },
+      {
+        "english": "plead the cause of",
+        "condition": "When the imperative takes the afflicted and the needy as objects and calls for speaking in their legal matter (Pro 31:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 6:3",
       "Gen 15:14",
-      "2Sa 19:9"
+      "2Sa 19:9",
+      "Pro 31:9"
     ],
     "status": "draft"
   },
@@ -116038,6 +116045,10 @@
       {
         "english": "be smooth",
         "condition": "When the simple form with a plural subject describes smooth speech (Psa 55:21)."
+      },
+      {
+        "english": "share",
+        "condition": "When the participle with עִם names a person who takes a share with a thief (Pro 29:24)."
       }
     ],
     "reason": "",
@@ -116049,7 +116060,8 @@
       "Psa 5:9",
       "Job 39:17",
       "Psa 36:2",
-      "Psa 55:21"
+      "Psa 55:21",
+      "Pro 29:24"
     ]
   },
   {
@@ -127313,7 +127325,12 @@
       "H2963"
     ],
     "default_english": "tear to pieces",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "feed",
+        "condition": "When the verb is in the Hiphil stem and has food as its object (Proverbs 30:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 37:33"
@@ -131046,6 +131063,10 @@
       {
         "english": "decree",
         "condition": "When the noun identifies the LORD's royal declaration concerning his son (Psa 2:7)."
+      },
+      {
+        "english": "portion",
+        "condition": "When the noun with a possessive suffix names a fixed provision of bread (Pro 30:8)."
       }
     ],
     "reason": "",
@@ -131057,7 +131078,8 @@
       "Job 14:5",
       "Job 14:13",
       "Job 23:14",
-      "Psa 2:7"
+      "Psa 2:7",
+      "Pro 30:8"
     ]
   },
   {
@@ -132948,10 +132970,16 @@
       "H7998"
     ],
     "default_english": "plunder",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "gain",
+        "condition": "When the noun is the subject of חָסֵר and names the benefit that the husband receives (Pro 31:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:27"
+      "Gen 49:27",
+      "Pro 31:11"
     ]
   },
   {
@@ -134085,6 +134113,10 @@
       {
         "english": "neglect",
         "condition": "When the verb takes counsel or discipline as its object (Pro 1:25)."
+      },
+      {
+        "english": "unrestrained",
+        "condition": "When the Niphal describes a people without a vision (Pro 29:18)."
       }
     ],
     "reason": "",
@@ -134092,7 +134124,8 @@
       "Exo 5:4",
       "Exo 32:25",
       "Jdg 5:2",
-      "Pro 4:15"
+      "Pro 4:15",
+      "Pro 29:18"
     ]
   },
   {
@@ -134668,11 +134701,16 @@
       {
         "english": "both hands",
         "condition": "When the dual form with מְלֹא describes the amount held in both hands (Exo 9:8)."
+      },
+      {
+        "english": "hands",
+        "condition": "When the dual form with a possessive suffix names the hands that gather the wind (Pro 30:4)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 9:8"
+      "Exo 9:8",
+      "Pro 30:4"
     ]
   },
   {
@@ -137474,6 +137512,10 @@
       {
         "english": "crumble",
         "condition": "When the subject is a falling mountain (Job 14:18)."
+      },
+      {
+        "english": "act foolishly",
+        "condition": "When the simple form describes foolish self-exaltation (Pro 30:32)."
       }
     ],
     "reason": "",
@@ -152004,12 +152046,17 @@
       {
         "english": "case",
         "condition": "When the noun describes a legal matter awaiting God's decision (Job 35:14)."
+      },
+      {
+        "english": "cause",
+        "condition": "When the noun with אֶל names the legal matter of people for whom a person speaks (Pro 31:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 17:8",
-      "Job 35:14"
+      "Job 35:14",
+      "Pro 31:8"
     ]
   },
   {
@@ -157258,10 +157305,16 @@
       "H4658"
     ],
     "default_english": "carcass",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "downfall",
+        "condition": "When the noun with a possessive suffix names the fall of wicked people (Pro 29:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 14:8"
+      "Jdg 14:8",
+      "Pro 29:16"
     ]
   },
   {
@@ -173097,11 +173150,16 @@
       {
         "english": "travelers",
         "condition": "When the plural identifies groups traveling from Sheba in parallel with caravans (Job 6:19)."
+      },
+      {
+        "english": "activities",
+        "condition": "When the plural construct before בֵּית names the conduct of a household that she watches over (Pro 31:27)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Job 6:19"
+      "Job 6:19",
+      "Pro 31:27"
     ]
   },
   {
@@ -178034,11 +178092,16 @@
       {
         "english": "merchant",
         "condition": "When the plural identifies people among whom a catch is divided for sale (Job 41:6)."
+      },
+      {
+        "english": "trader",
+        "condition": "When the singular with ל names the buyer to whom she gives belts (Pro 31:24)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Job 41:6"
+      "Job 41:6",
+      "Pro 31:24"
     ]
   },
   {
@@ -179369,10 +179432,17 @@
       "H1952"
     ],
     "default_english": "wealth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "enough",
+        "condition": "When the noun is the object of אָמַר in a negated statement about things that are never satisfied (Pro 30:15, 30:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 44:12"
+      "Psa 44:12",
+      "Pro 30:15",
+      "Pro 30:16"
     ]
   },
   {
@@ -181730,10 +181800,16 @@
       "H6115"
     ],
     "default_english": "pressure",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "restraint",
+        "condition": "When the noun is followed by רָחַם and names the closing of a womb (Pro 30:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 107:39"
+      "Psa 107:39",
+      "Pro 30:16"
     ]
   },
   {
@@ -184437,6 +184513,160 @@
     "reason": "",
     "source_examples": [
       "Pro 28:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּנַק",
+    "transliteration": "panaq",
+    "strong_numbers": [
+      "H6445"
+    ],
+    "default_english": "pamper",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 29:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָנוֹן",
+    "transliteration": "manon",
+    "strong_numbers": [
+      "H4497"
+    ],
+    "default_english": "trouble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 29:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲלוּקָה",
+    "transliteration": "'aluqah",
+    "strong_numbers": [
+      "H5936"
+    ],
+    "default_english": "leech",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 30:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂמָמִית",
+    "transliteration": "semamit",
+    "strong_numbers": [
+      "H8079"
+    ],
+    "default_english": "lizard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 30:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זַרְזִיר",
+    "transliteration": "zarzir",
+    "strong_numbers": [
+      "H2223"
+    ],
+    "default_english": "girded",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 30:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלְקוּם",
+    "transliteration": "alqum",
+    "strong_numbers": [
+      "H0510"
+    ],
+    "default_english": "no rising up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 30:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִיץ",
+    "transliteration": "mits",
+    "strong_numbers": [
+      "H4330"
+    ],
+    "default_english": "pressing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 30:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַי",
+    "transliteration": "ei",
+    "strong_numbers": [
+      "H0335"
+    ],
+    "default_english": "where",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 31:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲלוֹף",
+    "transliteration": "chalof",
+    "strong_numbers": [
+      "H2475"
+    ],
+    "default_english": "passing away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 31:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּישׁוֹר",
+    "transliteration": "kishor",
+    "strong_numbers": [
+      "H3601"
+    ],
+    "default_english": "distaff",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 31:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַצְלוּת",
+    "transliteration": "atslut",
+    "strong_numbers": [
+      "H6104"
+    ],
+    "default_english": "laziness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 31:27"
     ]
   }
 ]
