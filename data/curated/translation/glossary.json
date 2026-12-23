@@ -6739,6 +6739,10 @@
       {
         "english": "make lower",
         "condition": "When the intensive form with מן describes the relative standing given to humankind (Psa 8:5)."
+      },
+      {
+        "english": "deprive",
+        "condition": "When the intensive participle takes נֶפֶשׁ as its object and מִן names what is withheld (Ecc 4:8)."
       }
     ],
     "reason": "Keep the relation between a loan and actual need.",
@@ -6746,7 +6750,8 @@
       "Deu 15:8",
       "Gen 8:3",
       "Gen 8:5",
-      "Psa 8:5"
+      "Psa 8:5",
+      "Ecc 4:8"
     ]
   },
   {
@@ -7172,12 +7177,12 @@
     "default_english": "foreigner",
     "alternatives": [
       {
-        "english": "foreign",
-        "condition": "When the adjective describes a land (Exo 2:22)."
-      },
-      {
         "english": "foreigners",
         "condition": "When the singular identifies the inhabitants of a city collectively and a plural pronoun refers to them (Jdg 19:12)."
+      },
+      {
+        "english": "foreign",
+        "condition": "When the adjective describes a land (Exo 2:22). When the adjective describes a man who is not of the family or the people of the owner (Ecc 6:2)."
       }
     ],
     "reason": "Keep the contrast with the person's fellow Israelite.",
@@ -22347,12 +22352,21 @@
       {
         "english": "smoothness",
         "condition": "When the noun in construct with 'lips' describes flattering speech (Pro 7:21)."
+      },
+      {
+        "english": "portion",
+        "condition": "When the noun names what a person receives from his labor (Ecc 2:10, 2:21). When the noun with a possessive suffix names what belongs to a person who rejoices in his works (Ecc 3:22). When the noun with a possessive suffix names what God gives a person as his own (Ecc 5:18, 5:19)."
       }
     ],
     "reason": "The Levite lacks both a share and an inheritance.",
     "source_examples": [
       "Deu 14:29",
-      "Pro 7:21"
+      "Pro 7:21",
+      "Ecc 2:10",
+      "Ecc 2:21",
+      "Ecc 3:22",
+      "Ecc 5:18",
+      "Ecc 5:19"
     ]
   },
   {
@@ -22599,6 +22613,10 @@
       {
         "english": "young",
         "condition": "When the possessive plural identifies the offspring of a bird (Job 38:41)."
+      },
+      {
+        "english": "youth",
+        "condition": "When the noun names the young person who is wise and poor or who stands in the king's place (Ecc 4:13, 4:15)."
       }
     ],
     "reason": "The Hebrew uses a plural for the pregnant woman's offspring.",
@@ -22607,7 +22625,9 @@
       "1Ki 12:8",
       "1Ki 12:10",
       "1Ki 12:14",
-      "Job 38:41"
+      "Job 38:41",
+      "Ecc 4:13",
+      "Ecc 4:15"
     ]
   },
   {
@@ -104137,10 +104157,18 @@
       "H4745"
     ],
     "default_english": "chance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "what happens",
+        "condition": "When the noun names what happens to a person (Ecc 2:14, 2:15). When the noun names what comes to people and animals (Ecc 3:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 2:3"
+      "Rut 2:3",
+      "Ecc 2:14",
+      "Ecc 2:15",
+      "Ecc 3:19"
     ]
   },
   {
@@ -109067,10 +109095,6 @@
         "condition": "When the causative participle describes the number of feet a creature has (Lev 11:42)."
       },
       {
-        "english": "many",
-        "condition": "When the infinitive absolute expresses the number of cities (Deu 3:5)."
-      },
-      {
         "english": "be too long",
         "condition": "When the subject is a road and מן identifies the person for whom the distance is excessive (Deu 14:24)."
       },
@@ -109153,6 +109177,10 @@
       {
         "english": "often",
         "condition": "When the causative perfect with an infinitive describes doing an action many times (Psa 78:38)."
+      },
+      {
+        "english": "many",
+        "condition": "When the infinitive absolute expresses the number of cities (Deu 3:5). When the infinitive absolute describes a plural noun as numerous (Ecc 6:11)."
       }
     ],
     "reason": "",
@@ -109943,16 +109971,16 @@
     "default_english": "appearance",
     "alternatives": [
       {
-        "english": "sight",
-        "condition": "When the word identifies the faculty to which the trees are desirable (Gen 2:9)."
-      },
-      {
         "english": "as far as the eyes of the priest [can see]",
         "condition": "When לְכָל־מַרְאֵה עֵינֵי הַכֹּהֵן describes the full extent of the priest's visual examination (Lev 13:12)."
       },
       {
         "english": "in plain sight",
         "condition": "When the noun describes the visible manner of revelation to Moses in contrast to riddles (Num 12:8)."
+      },
+      {
+        "english": "sight",
+        "condition": "When the word identifies the faculty to which the trees are desirable (Gen 2:9). When the noun with eyes names the act of seeing (Ecc 6:9)."
       }
     ],
     "reason": "",
@@ -111312,6 +111340,10 @@
       {
         "english": "ages",
         "condition": "When the plural construct with כָּל describes a kingdom that lasts through all periods of time (Psa 145:13)."
+      },
+      {
+        "english": "eternity",
+        "condition": "When the noun has the article and is the object of God's putting it in the human heart (Ecc 3:11)."
       }
     ],
     "reason": "",
@@ -111333,7 +111365,8 @@
       "Psa 24:9",
       "Psa 77:5",
       "Psa 143:3",
-      "Psa 145:13"
+      "Psa 145:13",
+      "Ecc 3:11"
     ],
     "status": "draft"
   },
@@ -112360,6 +112393,10 @@
       {
         "english": "plead the cause of",
         "condition": "When the imperative takes the afflicted and the needy as objects and calls for speaking in their legal matter (Pro 31:9)."
+      },
+      {
+        "english": "contend",
+        "condition": "When the infinitive with עִם describes disputing with one who is stronger (Ecc 6:10)."
       }
     ],
     "reason": "",
@@ -112367,7 +112404,8 @@
       "Gen 6:3",
       "Gen 15:14",
       "2Sa 19:9",
-      "Pro 31:9"
+      "Pro 31:9",
+      "Ecc 6:10"
     ],
     "status": "draft"
   },
@@ -112731,6 +112769,10 @@
       {
         "english": "open places",
         "condition": "When the plural identifies outdoor areas receiving rain in parallel with the earth (Job 5:10). When the plural is parallel with the earth in a description of creation (Pro 8:26)."
+      },
+      {
+        "english": "apart from",
+        "condition": "When the noun with מִן and a personal suffix states who is excluded (Ecc 2:25)."
       }
     ],
     "reason": "",
@@ -112739,7 +112781,8 @@
       "Gen 9:22",
       "Gen 15:5",
       "2Sa 1:20",
-      "Job 5:10"
+      "Job 5:10",
+      "Ecc 2:25"
     ],
     "status": "draft"
   },
@@ -115195,6 +115238,10 @@
       {
         "english": "mock",
         "condition": "When the participle with a suffix names people who mock the speaker (Psa 102:8)."
+      },
+      {
+        "english": "mad",
+        "condition": "When the passive participle describes laughter as mad (Ecc 2:2)."
       }
     ],
     "reason": "",
@@ -115208,7 +115255,8 @@
       "Job 31:26",
       "Psa 73:3",
       "Psa 97:7",
-      "Psa 102:8"
+      "Psa 102:8",
+      "Ecc 2:2"
     ]
   },
   {
@@ -116131,10 +116179,16 @@
       "H2339"
     ],
     "default_english": "thread",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cord",
+        "condition": "When the noun is qualified by the passive participle of שָׁלַשׁ (Ecc 4:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 14:23"
+      "Gen 14:23",
+      "Ecc 4:12"
     ]
   },
   {
@@ -116614,6 +116668,14 @@
       {
         "english": "humble",
         "condition": "When the intensive form describes God using hardship to test his people's obedience (Deu 8:2, 8:3, 8:16)."
+      },
+      {
+        "english": "be occupied",
+        "condition": "When the infinitive with ב describes being busy with a task (Ecc 1:13). When the infinitive with בְּ describes the task that God gave to people to occupy them (Ecc 3:10)."
+      },
+      {
+        "english": "keep occupied",
+        "condition": "When the participle with בְּ and joy describes God occupying a person (Ecc 5:20)."
       }
     ],
     "reason": "",
@@ -116623,7 +116685,10 @@
       "Gen 34:2",
       "Deu 8:2",
       "Deu 8:3",
-      "Deu 8:16"
+      "Deu 8:16",
+      "Ecc 1:13",
+      "Ecc 3:10",
+      "Ecc 5:20"
     ]
   },
   {
@@ -120082,6 +120147,10 @@
       {
         "english": "on every side",
         "condition": "When מסביב describes the extent of the LORD's guidance after deliverance from enemies (2Ch 32:22)."
+      },
+      {
+        "english": "circuits",
+        "condition": "When the plural with a suffix names the circular paths of the wind (Ecc 1:6)."
       }
     ],
     "reason": "",
@@ -120091,7 +120160,8 @@
       "Exo 29:20",
       "Exo 30:3",
       "2Ch 23:7",
-      "2Ch 32:22"
+      "2Ch 32:22",
+      "Ecc 1:6"
     ]
   },
   {
@@ -122616,10 +122686,16 @@
       "H2263"
     ],
     "default_english": "embrace",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fold",
+        "condition": "When the participle takes hands as its object and describes idleness (Ecc 4:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 29:13"
+      "Gen 29:13",
+      "Ecc 4:5"
     ]
   },
   {
@@ -127752,6 +127828,10 @@
       {
         "english": "begin",
         "condition": "When the verb takes המלחמה as its direct object and describes initiating battle (2Ch 13:3)."
+      },
+      {
+        "english": "prisoners",
+        "condition": "When the plural passive participle with the article names the men held in a prison house, as in the written form הָסוּרִים with the reading הָאֲסוּרִים (Ecc 4:14)."
       }
     ],
     "reason": "",
@@ -128795,7 +128875,7 @@
     "alternatives": [
       {
         "english": "labor",
-        "condition": "When the noun names the product of work that other people take over (Psa 105:44)."
+        "condition": "When the noun names the work of a person, often with the verb of the same root or with the phrase under the sun (Ecc 1:3, 2:10, 2:11, 2:20, 2:22, 4:4). When the noun names the product of work that other people take over (Psa 105:44, Ecc 2:18, 2:19, 2:21)."
       }
     ],
     "reason": "",
@@ -129997,6 +130077,10 @@
       {
         "english": "in haste",
         "condition": "When the passive participle describes an inheritance gained quickly (Pro 20:21). When the niphal participle with ל describes hurrying toward wealth (Pro 28:22)."
+      },
+      {
+        "english": "be hasty",
+        "condition": "When the intensive form with עַל־פִּיךָ in a prohibition warns against speaking too quickly (Ecc 5:2)."
       }
     ],
     "reason": "",
@@ -130006,7 +130090,8 @@
       "2Ch 32:18",
       "2Ch 35:21",
       "Pro 20:21",
-      "Pro 28:22"
+      "Pro 28:22",
+      "Ecc 5:2"
     ]
   },
   {
@@ -131163,6 +131248,10 @@
       {
         "english": "sickness",
         "condition": "When the noun with a possessive suffix names the speaker's sickness (Psa 77:10)."
+      },
+      {
+        "english": "sickening",
+        "condition": "When the participle describes an evil that makes a person sick (Ecc 5:13, 5:16)."
       }
     ],
     "reason": "",
@@ -131180,7 +131269,9 @@
       "2Sa 13:6",
       "1Ki 22:34",
       "Psa 77:10",
-      "Pro 13:12"
+      "Pro 13:12",
+      "Ecc 5:13",
+      "Ecc 5:16"
     ]
   },
   {
@@ -134705,12 +134796,17 @@
       {
         "english": "hands",
         "condition": "When the dual form with a possessive suffix names the hands that gather the wind (Pro 30:4)."
+      },
+      {
+        "english": "two hands",
+        "condition": "When the dual form follows מִמְּלֹא and names the hands whose fullness is compared (Ecc 4:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 9:8",
-      "Pro 30:4"
+      "Pro 30:4",
+      "Ecc 4:6"
     ]
   },
   {
@@ -135179,6 +135275,10 @@
       {
         "english": "annihilate",
         "condition": "When the intensive infinitive follows verbs for destroying and killing in a decree against a people (Est 3:13)."
+      },
+      {
+        "english": "lose",
+        "condition": "When the intensive infinitive follows בַּקֵּשׁ in a pair of opposite times (Ecc 3:6)."
       }
     ],
     "reason": "",
@@ -135190,7 +135290,8 @@
       "Deu 28:63",
       "Deu 32:28",
       "2Ki 21:3",
-      "Est 3:13"
+      "Est 3:13",
+      "Ecc 3:6"
     ]
   },
   {
@@ -135707,11 +135808,18 @@
       "H2146"
     ],
     "default_english": "memorial",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "remembrance",
+        "condition": "When the noun means being remembered by later people (Ecc 1:11, 2:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 12:14",
-      "Exo 13:9"
+      "Exo 13:9",
+      "Ecc 1:11",
+      "Ecc 2:16"
     ]
   },
   {
@@ -137114,6 +137222,10 @@
       {
         "english": "keep warm",
         "condition": "When the intensive form describes a bird warming its eggs (Job 39:14)."
+      },
+      {
+        "english": "be warm",
+        "condition": "When the verb describes the warmth of people who lie down together (Ecc 4:11)."
       }
     ],
     "reason": "",
@@ -137121,7 +137233,8 @@
       "Exo 16:21",
       "1Ki 1:1",
       "1Ki 1:2",
-      "Job 39:14"
+      "Job 39:14",
+      "Ecc 4:11"
     ]
   },
   {
@@ -138630,6 +138743,10 @@
       {
         "english": "pledged",
         "condition": "When the Niphal with ל describes a person bound as a pledge for a word he despised (Pro 13:13)."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the intensive form has the work of the hands as its object and God is the one who destroys (Ecc 5:6)."
       }
     ],
     "reason": "",
@@ -138637,7 +138754,8 @@
       "Exo 22:26",
       "Neh 1:7",
       "Job 17:1",
-      "Psa 7:14"
+      "Psa 7:14",
+      "Ecc 5:6"
     ]
   },
   {
@@ -147716,6 +147834,10 @@
       {
         "english": "zeal",
         "condition": "When the noun describes intense devotion to the LORD (2Ki 10:16). When the noun describes the zeal of the LORD himself (2Ki 19:31)."
+      },
+      {
+        "english": "envy",
+        "condition": "When the construct noun names the feeling of a man toward his neighbor (Ecc 4:4)."
       }
     ],
     "reason": "",
@@ -147726,7 +147848,8 @@
       "Num 5:25",
       "Num 5:29",
       "Num 5:30",
-      "2Ki 10:16"
+      "2Ki 10:16",
+      "Ecc 4:4"
     ]
   },
   {
@@ -148091,7 +148214,7 @@
       },
       {
         "english": "desire",
-        "condition": "When the verb takes Zion as its object and describes the LORD choosing it as a dwelling (Psa 132:13, 132:14)."
+        "condition": "When the verb takes Zion as its object and describes the LORD choosing it as a dwelling (Psa 132:13, 132:14). When the verb describes what a person wants for himself (Ecc 6:2)."
       }
     ],
     "reason": "",
@@ -150315,12 +150438,17 @@
       {
         "english": "agitation",
         "condition": "When the infinitive with a personal suffix describes an inward urge to respond quickly (Job 20:2)."
+      },
+      {
+        "english": "enjoy",
+        "condition": "When the verb follows מִי and asks who can have enjoyment (Ecc 2:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 32:17",
-      "Job 20:2"
+      "Job 20:2",
+      "Ecc 2:25"
     ]
   },
   {
@@ -156580,12 +156708,20 @@
       {
         "english": "suffering",
         "condition": "When the adjective describes a person in distress in parallel with those bitter in soul (Job 3:20)."
+      },
+      {
+        "english": "labor",
+        "condition": "When the participle follows a pronoun and describes laboring under the sun (Ecc 2:18, 2:22). When the word names the person who labors, rendered with the verb 'labor' (Ecc 3:9, 4:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:26",
-      "Job 3:20"
+      "Job 3:20",
+      "Ecc 2:18",
+      "Ecc 2:22",
+      "Ecc 3:9",
+      "Ecc 4:8"
     ]
   },
   {
@@ -158942,12 +159078,18 @@
       {
         "english": "more",
         "condition": "When the adverb with מן compares the degree of honor shown to people (Est 6:6)."
+      },
+      {
+        "english": "advantage",
+        "condition": "When the noun in a question with מַה־ asks what benefit one has over another (Ecc 6:8, 6:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 15:15",
-      "Est 6:6"
+      "Est 6:6",
+      "Ecc 6:8",
+      "Ecc 6:11"
     ]
   },
   {
@@ -158978,6 +159120,10 @@
       {
         "english": "what they desired",
         "condition": "When the noun in construct with poor people identifies what they sought from the speaker (Job 31:16)."
+      },
+      {
+        "english": "matter",
+        "condition": "When the noun follows כָּל and names a matter or activity for which there is a time (Ecc 3:1, 3:17). When the noun with the article follows עַל and names the affair at which one must not be astonished (Ecc 5:8)."
       }
     ],
     "reason": "",
@@ -158987,7 +159133,10 @@
       "1Ki 5:9",
       "1Ki 5:10",
       "1Ki 10:13",
-      "Job 31:16"
+      "Job 31:16",
+      "Ecc 3:1",
+      "Ecc 3:17",
+      "Ecc 5:8"
     ]
   },
   {
@@ -162077,6 +162226,10 @@
       {
         "english": "clearly",
         "condition": "When the passive participle functions adverbially to describe how the lips communicate knowledge (Job 33:3)."
+      },
+      {
+        "english": "test",
+        "condition": "When the infinitive with a suffix describes God's action toward the sons of man (Ecc 3:18)."
       }
     ],
     "reason": "",
@@ -162084,7 +162237,8 @@
       "2Sa 22:27",
       "1Ch 7:40",
       "Neh 5:18",
-      "Job 33:3"
+      "Job 33:3",
+      "Ecc 3:18"
     ]
   },
   {
@@ -166092,10 +166246,16 @@
       "H3664"
     ],
     "default_english": "gather",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "collect",
+        "condition": "When the verb stands in the same verse as אָסַף and the two verbs need different English words (Ecc 2:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ch 22:2"
+      "1Ch 22:2",
+      "Ecc 2:26"
     ]
   },
   {
@@ -171528,11 +171688,16 @@
       {
         "english": "opposite",
         "condition": "When לְעֻמַּת joins two occurrences of מִשְׁמָר and describes one division across from another (Neh 12:24)."
+      },
+      {
+        "english": "exactly as",
+        "condition": "When כָּל־עֻמַּת introduces a comparison of manner before שֶׁ (Ecc 5:16)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Neh 12:24"
+      "Neh 12:24",
+      "Ecc 5:16"
     ]
   },
   {
@@ -172439,10 +172604,16 @@
       "H5309"
     ],
     "default_english": "miscarriage",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stillborn [child]",
+        "condition": "When the noun with the article names one born dead and compared with a living person (Ecc 6:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 3:16"
+      "Job 3:16",
+      "Ecc 6:3"
     ]
   },
   {
@@ -172791,10 +172962,16 @@
       "H1700"
     ],
     "default_english": "plea",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "matter",
+        "condition": "When the construct noun with עַל introduces the subject of a statement (Ecc 3:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 5:8"
+      "Job 5:8",
+      "Ecc 3:18"
     ]
   },
   {
@@ -176757,10 +176934,16 @@
       "H6217"
     ],
     "default_english": "act of oppression",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "the oppressed",
+        "condition": "When the plural with the article names the people who weep and have no comforter (Ecc 4:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 35:9"
+      "Job 35:9",
+      "Ecc 4:1"
     ]
   },
   {
@@ -183094,13 +183277,23 @@
       {
         "english": "there is",
         "condition": "When the word introduces a person who is described by a participle (Pro 11:24, 12:18)."
+      },
+      {
+        "english": "have",
+        "condition": "When יֵשׁ with ל expresses that people possess a reward (Ecc 4:9)."
+      },
+      {
+        "english": "there are",
+        "condition": "When the word introduces plural nouns in a statement of existence (Ecc 6:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Pro 8:21",
       "Pro 11:24",
-      "Pro 12:18"
+      "Pro 12:18",
+      "Ecc 4:9",
+      "Ecc 6:11"
     ]
   },
   {
@@ -183336,10 +183529,16 @@
       "H4195"
     ],
     "default_english": "profit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "advantage",
+        "condition": "When the noun is followed by מִן and compares man with the animal (Ecc 3:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Pro 14:23"
+      "Pro 14:23",
+      "Ecc 3:19"
     ]
   },
   {
@@ -184621,7 +184820,12 @@
       "H0335"
     ],
     "default_english": "where",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "which",
+        "condition": "When אֵי־זֶה introduces an indirect question about which option is good (Ecc 2:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Pro 31:4"
@@ -184667,6 +184871,248 @@
     "reason": "",
     "source_examples": [
       "Pro 31:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יִתְרוֹן",
+    "transliteration": "yitron",
+    "strong_numbers": [
+      "H3504"
+    ],
+    "default_english": "gain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:3",
+      "Ecc 2:11",
+      "Ecc 2:13",
+      "Ecc 3:9",
+      "Ecc 5:9",
+      "Ecc 5:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִנְיָן",
+    "transliteration": "inyan",
+    "strong_numbers": [
+      "H6045"
+    ],
+    "default_english": "task",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:13",
+      "Ecc 2:23",
+      "Ecc 2:26",
+      "Ecc 3:10",
+      "Ecc 4:8",
+      "Ecc 5:3",
+      "Ecc 5:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶסְרוֹן",
+    "transliteration": "chesron",
+    "strong_numbers": [
+      "H2642"
+    ],
+    "default_english": "lack",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּקַן",
+    "transliteration": "taqan",
+    "strong_numbers": [
+      "H8626"
+    ],
+    "default_english": "make straight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְעוּת",
+    "transliteration": "re'ut",
+    "strong_numbers": [
+      "H7469"
+    ],
+    "default_english": "pursuit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:14",
+      "Ecc 2:11",
+      "Ecc 2:17",
+      "Ecc 2:26",
+      "Ecc 4:4",
+      "Ecc 4:6",
+      "Ecc 6:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַעְיוֹן",
+    "transliteration": "ra'yon",
+    "strong_numbers": [
+      "H7475"
+    ],
+    "default_english": "striving",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:17",
+      "Ecc 2:22",
+      "Ecc 4:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הוֹלֵלָה",
+    "transliteration": "holelot",
+    "strong_numbers": [
+      "H1947"
+    ],
+    "default_english": "madness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:17",
+      "Ecc 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂכְלוּת",
+    "transliteration": "siklut",
+    "strong_numbers": [
+      "H5531"
+    ],
+    "default_english": "folly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 1:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָכָל",
+    "transliteration": "sakal",
+    "strong_numbers": [
+      "H5530"
+    ],
+    "default_english": "fool",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 2:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כִּשְׁרוֹן",
+    "transliteration": "kishron",
+    "strong_numbers": [
+      "H3788"
+    ],
+    "default_english": "skill",
+    "alternatives": [
+      {
+        "english": "benefit",
+        "condition": "When the noun in a question asks what profit the owners of goods have (Ecc 5:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ecc 2:21",
+      "Ecc 4:4",
+      "Ecc 5:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִסְכֵּן",
+    "transliteration": "misken",
+    "strong_numbers": [
+      "H4542"
+    ],
+    "default_english": "destitute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 4:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אִי",
+    "transliteration": "i",
+    "strong_numbers": [
+      "H0337"
+    ],
+    "default_english": "woe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 4:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְאוּת",
+    "transliteration": "re'ut",
+    "strong_numbers": [
+      "H7212"
+    ],
+    "default_english": "seeing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 5:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּקִּיף",
+    "transliteration": "taqqif",
+    "strong_numbers": [
+      "H8623"
+    ],
+    "default_english": "strong",
+    "alternatives": [
+      {
+        "english": "stronger",
+        "condition": "When the adjective is followed by מִן and compares one person with another (Ecc 6:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ecc 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּבָר",
+    "transliteration": "kevar",
+    "strong_numbers": [
+      "H3528"
+    ],
+    "default_english": "already",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ecc 6:10"
     ]
   }
 ]
