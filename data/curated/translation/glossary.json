@@ -23584,13 +23584,19 @@
       {
         "english": "emptiness",
         "condition": "When the noun describes months without purpose or benefit (Job 7:3)."
+      },
+      {
+        "english": "in vain",
+        "condition": "When the noun stands as an adverbial predicate and means without result (Psa 127:1, 127:2)."
       }
     ],
     "reason": "The term qualifies lifting up the divine name and can also denote emptiness.",
     "source_examples": [
       "Exo 20:7",
       "Exo 23:1",
-      "Job 7:3"
+      "Job 7:3",
+      "Psa 127:1",
+      "Psa 127:2"
     ]
   },
   {
@@ -25874,6 +25880,10 @@
       {
         "english": "satisfy",
         "condition": "When the causative infinitive describes rain meeting the needs of dry land (Job 38:27). When the causative form describes God satisfying his people with food (Psa 81:16)."
+      },
+      {
+        "english": "be filled",
+        "condition": "When the simple form describes people who receive too much contempt or mockery (Psa 123:3, 123:4)."
       }
     ],
     "reason": "Eating precedes being satisfied.",
@@ -102571,10 +102581,17 @@
       "H4496"
     ],
     "default_english": "rest",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "resting place",
+        "condition": "When the noun names the place where the LORD rests (Psa 132:8, 132:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:9"
+      "Rut 1:9",
+      "Psa 132:8",
+      "Psa 132:14"
     ]
   },
   {
@@ -103837,16 +103854,16 @@
     "default_english": "harvest",
     "alternatives": [
       {
-        "english": "harvester",
-        "condition": "When a participle identifies someone harvesting grain (Rut 2:3, 2:4, 2:5, 2:6, 2:7, 2:14)."
-      },
-      {
         "english": "grow short",
         "condition": "When the subject is the hand of the LORD in a question about his power (Num 11:23). When the subject is the soul of the people and the expression describes impatience (Num 21:4)."
       },
       {
         "english": "shorten",
         "condition": "When the causative form takes days as its object and means to make them fewer (Psa 89:45)."
+      },
+      {
+        "english": "harvester",
+        "condition": "When a participle identifies someone harvesting grain (Rut 2:3, 2:4, 2:5, 2:6, 2:7, 2:14; Psa 129:7)."
       }
     ],
     "reason": "",
@@ -107940,6 +107957,10 @@
       {
         "english": "hope for",
         "condition": "When the speaker identifies Sheol as the home he expects and subsequently asks about his hope (Job 17:13)."
+      },
+      {
+        "english": "wait",
+        "condition": "When the verb describes hopeful waiting for the LORD (Psa 130:5)."
       }
     ],
     "reason": "",
@@ -107950,7 +107971,8 @@
       "Psa 25:3",
       "Psa 25:5",
       "Psa 25:21",
-      "Psa 27:14"
+      "Psa 27:14",
+      "Psa 130:5"
     ]
   },
   {
@@ -112071,8 +112093,16 @@
         "condition": "When the adjective describes the quantity of seed brought to a field (Deu 28:38). When the adjective describes the quantity of a mass noun such as pure gold (Psa 19:10). When the feminine form follows a negated verb of being shaken and means to a great degree (Psa 62:2)."
       },
       {
+        "english": "often",
+        "condition": "When the feminine form רַבַּת stands before a verb and means many times (Psa 129:1, 129:2)."
+      },
+      {
+        "english": "long [time]",
+        "condition": "When the feminine form רַבַּת stands before the verb of dwelling and describes duration (Psa 120:6)."
+      },
+      {
         "english": "greatly",
-        "condition": "When the feminine form follows the Niphal participle of fear and states the degree (Psa 89:7)."
+        "condition": "When the feminine form follows the Niphal participle of fear and states the degree (Psa 89:7). When the adjective is an adverb of degree before a verb of being filled (Psa 123:3, 123:4)."
       }
     ],
     "reason": "",
@@ -112105,7 +112135,9 @@
       "2Ki 25:18",
       "2Ki 25:20",
       "Psa 62:2",
-      "Psa 89:7"
+      "Psa 89:7",
+      "Psa 129:1",
+      "Psa 129:2"
     ],
     "status": "draft"
   },
@@ -117742,7 +117774,12 @@
       "H6738"
     ],
     "default_english": "shadow",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shade",
+        "condition": "When the noun describes the protection that the LORD gives from heat (Psa 121:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 19:8"
@@ -139109,6 +139146,10 @@
       {
         "english": "tax",
         "condition": "When the construct with המלך identifies the payment owed to the king (Neh 5:4)."
+      },
+      {
+        "english": "robes",
+        "condition": "When the plural with a possessive suffix follows עַל־פִּי and names the garment of Aaron (Psa 133:2)."
       }
     ],
     "reason": "",
@@ -139122,7 +139163,8 @@
       "Neh 3:24",
       "Neh 3:27",
       "Neh 3:30",
-      "Neh 5:4"
+      "Neh 5:4",
+      "Psa 133:2"
     ]
   },
   {
@@ -147251,12 +147293,18 @@
       {
         "english": "feel a strong desire",
         "condition": "When the reflexive verb takes the related noun תאוה as its object to express intensity (Num 11:4; Psa 106:14)."
+      },
+      {
+        "english": "desire",
+        "condition": "When the verb takes Zion as its object and describes the LORD choosing it as a dwelling (Psa 132:13, 132:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 11:4",
-      "Num 11:34"
+      "Num 11:34",
+      "Psa 132:13",
+      "Psa 132:14"
     ]
   },
   {
@@ -151475,7 +151523,12 @@
       "H6014"
     ],
     "default_english": "treat as a slave",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bind sheaves",
+        "condition": "When the participle names the person who gathers cut grain into sheaves (Psa 129:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Deu 21:14",
@@ -161119,6 +161172,10 @@
       {
         "english": "lay",
         "condition": "When the verb describes placing majesty and splendor on a person (Psa 21:5)."
+      },
+      {
+        "english": "make calm",
+        "condition": "When the intensive form takes the soul as its object and describes bringing it to calm (Psa 131:2)."
       }
     ],
     "reason": "",
@@ -161129,7 +161186,8 @@
       "Est 7:4",
       "Job 33:27",
       "Psa 16:8",
-      "Psa 21:5"
+      "Psa 21:5",
+      "Psa 131:2"
     ]
   },
   {
@@ -164216,12 +164274,17 @@
       {
         "english": "at ease",
         "condition": "When the adjective describes a person secure enough to look with contempt on another person's disaster (Job 12:5)."
+      },
+      {
+        "english": "arrogant [people]",
+        "condition": "When the plural adjective with the article is used as a noun for people (Psa 123:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 19:28",
-      "Job 12:5"
+      "Job 12:5",
+      "Psa 123:4"
     ]
   },
   {
@@ -174778,10 +174841,16 @@
       "H4901"
     ],
     "default_english": "price",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bag",
+        "condition": "When the construct noun stands before seed and names what the sower carries (Psa 126:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 28:18"
+      "Job 28:18",
+      "Psa 126:6"
     ]
   },
   {
@@ -179535,10 +179604,17 @@
       "H5123"
     ],
     "default_english": "sleep",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "slumber",
+        "condition": "When the verb is negated and describes God not slumbering, in contrast to יָשֵׁן 'sleep' (Psa 121:3, 121:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 76:5"
+      "Psa 76:5",
+      "Psa 121:3",
+      "Psa 121:4"
     ]
   },
   {
@@ -180835,6 +180911,76 @@
     "reason": "",
     "source_examples": [
       "Psa 119:131"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁלְוָה",
+    "transliteration": "shalwah",
+    "strong_numbers": [
+      "H7962"
+    ],
+    "default_english": "ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 122:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֵידוֹן",
+    "transliteration": "zeidon",
+    "strong_numbers": [
+      "H2121"
+    ],
+    "default_english": "raging",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 124:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁתִיל",
+    "transliteration": "shatil",
+    "strong_numbers": [
+      "H8363"
+    ],
+    "default_english": "shoot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 128:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֵצֶן",
+    "transliteration": "chotsen",
+    "strong_numbers": [
+      "H2683"
+    ],
+    "default_english": "bosom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 129:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁיבָה",
+    "transliteration": "shivah",
+    "strong_numbers": [
+      "H7870"
+    ],
+    "default_english": "captivity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Psa 126:1"
     ]
   }
 ]
