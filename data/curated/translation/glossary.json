@@ -8077,10 +8077,6 @@
         "condition": "When the noun identifies the highest quality of spices (Exo 30:23)."
       },
       {
-        "english": "beginning",
-        "condition": "When the plural identifies the beginnings of months (Num 10:10)."
-      },
-      {
         "english": "best",
         "condition": "When the noun identifies the choicest produce of the mountains (Deu 33:15)."
       },
@@ -8107,6 +8103,10 @@
       {
         "english": "sum",
         "condition": "When the noun names the whole content of the word of God (Psa 119:160)."
+      },
+      {
+        "english": "beginning",
+        "condition": "When the plural identifies the beginnings of months (Num 10:10). When מֵרֹאשׁ marks the earliest time (Pro 8:23)."
       }
     ],
     "reason": "Distinguish the amount owed from the additional payment.",
@@ -22061,6 +22061,10 @@
       {
         "english": "consider",
         "condition": "When the reflexive form describes the speaker reflecting on his circumstances before God (Job 23:15). When the reflexive form takes the testimonies of God as its object (Psa 119:95)."
+      },
+      {
+        "english": "observe",
+        "condition": "When the cohortative form with ב describes noticing one person among a group (Pro 7:7)."
       }
     ],
     "reason": "Lack of understanding is paired with lack of knowledge.",
@@ -22085,7 +22089,8 @@
       "Job 31:1",
       "Job 32:12",
       "Job 38:18",
-      "Psa 119:73"
+      "Psa 119:73",
+      "Pro 7:7"
     ]
   },
   {
@@ -22285,10 +22290,16 @@
       "H2506"
     ],
     "default_english": "share",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "smoothness",
+        "condition": "When the noun in construct with 'lips' describes flattering speech (Pro 7:21)."
+      }
+    ],
     "reason": "The Levite lacks both a share and an inheritance.",
     "source_examples": [
-      "Deu 14:29"
+      "Deu 14:29",
+      "Pro 7:21"
     ]
   },
   {
@@ -22678,13 +22689,18 @@
       {
         "english": "be heavier",
         "condition": "When מן introduces a comparison between the weight of suffering and the weight of sand (Job 6:3)."
+      },
+      {
+        "english": "heavy",
+        "condition": "When the Niphal participle in construct with 'water' describes springs full of water (Pro 8:24)."
       }
     ],
     "reason": "The intensive imperative commands honor for father and mother.",
     "source_examples": [
       "Exo 20:12",
       "2Sa 6:20",
-      "Job 6:3"
+      "Job 6:3",
+      "Pro 8:24"
     ]
   },
   {
@@ -22980,12 +22996,17 @@
       {
         "english": "swarm",
         "condition": "When the construct noun identifies a group of bees (Jdg 14:8)."
+      },
+      {
+        "english": "congregation",
+        "condition": "When the noun stands in the same verse as קָהָל and the two nouns are rendered with different English words (Pro 5:14)."
       }
     ],
     "reason": "The psalm places God in the assembly.",
     "source_examples": [
       "Psa 82:1",
-      "Jdg 14:8"
+      "Jdg 14:8",
+      "Pro 5:14"
     ]
   },
   {
@@ -23815,10 +23836,6 @@
         "condition": "When the passive participle describes an animal released to move freely (Gen 49:21)."
       },
       {
-        "english": "send out",
-        "condition": "When burning anger is sent out to consume enemies (Exo 15:7)."
-      },
-      {
         "english": "set on fire",
         "condition": "When the intensive form with באש describes burning a captured city (Jdg 1:8)."
       },
@@ -23845,6 +23862,10 @@
       {
         "english": "push aside",
         "condition": "When the intensive form takes the feet of a person attacked as its object (Job 30:12)."
+      },
+      {
+        "english": "send out",
+        "condition": "When burning anger is sent out to consume enemies (Exo 15:7). When the object is contentions that a person causes between people (Pro 6:14, 6:19)."
       }
     ],
     "reason": "The verb describes sending a slave away free, or sending people outside the camp.",
@@ -23936,7 +23957,7 @@
       },
       {
         "english": "falsehood",
-        "condition": "When the noun is the second element of the phrase רוּחַ שֶׁקֶר (1Ki 22:22, 22:23). When the noun follows the participle of דָּבַר and names what is spoken (Psa 63:11). When the noun is the object of the verb שָׂנֵא and names what the speaker hates (Psa 119:163)."
+        "condition": "When the noun is the second element of the phrase רוּחַ שֶׁקֶר (1Ki 22:22, 22:23). When the noun follows the participle of דָּבַר and names what is spoken (Psa 63:11). When the noun is the object of the verb שָׂנֵא and names what the speaker hates (Psa 119:163). When the noun follows a construct noun for a tongue or a witness (Pro 6:17, 6:19)."
       }
     ],
     "reason": "The noun of falsehood characterizes the witness.",
@@ -25836,10 +25857,6 @@
         "condition": "When the adjective with בעיני expresses the unfavorable judgment of a person (Gen 28:8)."
       },
       {
-        "english": "evil",
-        "condition": "When the word is paired with good as the object of knowledge (Gen 2:9, 2:17, 3:5, 3:22). When the adjective describes the moral character of human intentions (Gen 6:5). When the adjective describes the moral character of a person's thoughts or inclinations (Gen 8:21). When the feminine noun in ברעה describes an evil motive attributed to God (Exo 32:12). When the noun in ברע describes a people's moral inclination toward evil (Exo 32:22). When הָרַע בְּעֵינֵי יְהוָה describes what is morally evil in the judgment of the LORD (Deu 4:25, 17:2, Jdg 2:11). When the word is paired with good and describes evil prophesied against a person (1Ki 22:8, 22:18). When the adjective qualifies דָּבָר and describes a harmful plan (Psa 64:5). When the noun is the object of the command to hate and names moral wrong (Psa 97:10)."
-      },
-      {
         "english": "distress",
         "condition": "When the feminine noun with ב describes suffering in a household after the deaths of family members (1Ch 7:23)."
       },
@@ -25850,6 +25867,10 @@
       {
         "english": "evil [deeds]",
         "condition": "When the feminine plural describes moral wrongs located among a group of people (Psa 55:15)."
+      },
+      {
+        "english": "evil",
+        "condition": "When the word is paired with good as the object of knowledge (Gen 2:9, 2:17, 3:5, 3:22). When the adjective describes the moral character of human intentions (Gen 6:5). When the adjective describes the moral character of a person's thoughts or inclinations (Gen 8:21). When the feminine noun in ברעה describes an evil motive attributed to God (Exo 32:12). When the noun in ברע describes a people's moral inclination toward evil (Exo 32:22). When הָרַע בְּעֵינֵי יְהוָה describes what is morally evil in the judgment of the LORD (Deu 4:25, 17:2, Jdg 2:11). When the word is paired with good and describes evil prophesied against a person (1Ki 22:8, 22:18). When the adjective qualifies דָּבָר and describes a harmful plan (Psa 64:5). When the noun is the object of the command to hate and names moral wrong (Psa 97:10). When the word names moral wrong that a person plans or does, or describes the moral character of a woman (Pro 6:14, 6:18, 6:24)."
       }
     ],
     "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
@@ -103987,6 +104008,10 @@
       {
         "english": "slippery [places]",
         "condition": "When the plural noun with ב names ground on which a person slips (Psa 73:18)."
+      },
+      {
+        "english": "smoothness",
+        "condition": "When the construct noun names the smooth speech of the tongue (Pro 6:24)."
       }
     ],
     "reason": "",
@@ -103998,7 +104023,8 @@
       "2Sa 14:31",
       "Psa 12:2",
       "Psa 12:3",
-      "Psa 73:18"
+      "Psa 73:18",
+      "Pro 6:24"
     ]
   },
   {
@@ -106250,10 +106276,6 @@
         "condition": "When the verb takes an object followed by a comparison describing what the object will become (Gen 13:16)."
       },
       {
-        "english": "set",
-        "condition": "When the object is a person's face directed toward a destination (Gen 31:21)."
-      },
-      {
         "english": "put out",
         "condition": "When the verb describes setting out food for a meal (Gen 43:31, 43:32)."
       },
@@ -106332,6 +106354,10 @@
       {
         "english": "store up",
         "condition": "When the object is anger accumulated by the godless (Job 36:13)."
+      },
+      {
+        "english": "set",
+        "condition": "When the object is a person's face directed toward a destination (Gen 31:21). When the object is a statute or a limit that God gives to the sea (Pro 8:29)."
       }
     ],
     "reason": "",
@@ -109693,7 +109719,8 @@
       "Psa 68:33",
       "Psa 77:5",
       "Psa 77:11",
-      "Psa 139:5"
+      "Psa 139:5",
+      "Pro 8:23"
     ],
     "status": "draft"
   },
@@ -110823,10 +110850,16 @@
       "H6089"
     ],
     "default_english": "pain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "toil",
+        "condition": "When the plural noun names what a person has labored to gain (Pro 5:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:16"
+      "Gen 3:16",
+      "Pro 5:10"
     ]
   },
   {
@@ -111419,6 +111452,10 @@
       {
         "english": "door",
         "condition": "When describing the place where an animal is pictured crouching (Gen 4:7)."
+      },
+      {
+        "english": "doorway",
+        "condition": "When the plural names the openings of a gate or a house, with מָבוֹא or a doorpost in the same verse (Pro 8:3, 8:34)."
       }
     ],
     "reason": "",
@@ -111427,7 +111464,9 @@
       "Gen 6:16",
       "Gen 18:1",
       "Gen 18:2",
-      "Gen 18:10"
+      "Gen 18:10",
+      "Pro 8:3",
+      "Pro 8:34"
     ],
     "status": "draft"
   },
@@ -112456,7 +112495,7 @@
       },
       {
         "english": "open places",
-        "condition": "When the plural identifies outdoor areas receiving rain in parallel with the earth (Job 5:10)."
+        "condition": "When the plural identifies outdoor areas receiving rain in parallel with the earth (Job 5:10). When the plural is parallel with the earth in a description of creation (Pro 8:26)."
       }
     ],
     "reason": "",
@@ -113198,6 +113237,10 @@
       {
         "english": "pouch",
         "condition": "When the noun identifies the part of a sling that holds a stone (1Sa 25:29)."
+      },
+      {
+        "english": "hands",
+        "condition": "When the plural with a suffix is the object of תָּקַע and names the hands struck as a sign of agreement (Pro 6:1)."
       }
     ],
     "reason": "",
@@ -113209,7 +113252,8 @@
       "Lev 11:27",
       "Lev 23:40",
       "Deu 25:12",
-      "1Sa 25:29"
+      "1Sa 25:29",
+      "Pro 6:1"
     ]
   },
   {
@@ -118887,10 +118931,16 @@
       "H4448"
     ],
     "default_english": "say",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "scrape",
+        "condition": "When the participle with בְּ names a sign made with the feet (Pro 6:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 21:7"
+      "Gen 21:7",
+      "Pro 6:13"
     ]
   },
   {
@@ -119072,6 +119122,10 @@
       {
         "english": "go far away",
         "condition": "When the causative form with the infinitive נָדֹד expresses a wish to travel far from the present place (Psa 55:7)."
+      },
+      {
+        "english": "put far",
+        "condition": "When the causative imperative takes a person's way as its object and commands keeping it distant from a place or person (Pro 5:8)."
       }
     ],
     "reason": "",
@@ -119082,7 +119136,8 @@
       "Exo 23:7",
       "Job 11:14",
       "Job 13:21",
-      "Psa 55:7"
+      "Psa 55:7",
+      "Pro 5:8"
     ]
   },
   {
@@ -123876,6 +123931,10 @@
       {
         "english": "lay",
         "condition": "When the verb takes a cornerstone as its object in a description of construction (Job 38:6)."
+      },
+      {
+        "english": "point",
+        "condition": "When the participle with בְּ names a sign made with the fingers (Pro 6:13)."
       }
     ],
     "reason": "",
@@ -123883,7 +123942,8 @@
       "Gen 31:51",
       "Gen 46:28",
       "Exo 4:12",
-      "Exo 4:15"
+      "Exo 4:15",
+      "Pro 6:13"
     ]
   },
   {
@@ -131341,6 +131401,10 @@
       {
         "english": "inscribe",
         "condition": "When the passive form describes recording words in a book (Job 19:23)."
+      },
+      {
+        "english": "marked out",
+        "condition": "When the infinitive with ב describes God drawing a circle on the deep or setting out the foundations of the earth (Pro 8:27, 8:29)."
       }
     ],
     "reason": "",
@@ -131349,7 +131413,9 @@
       "Deu 33:21",
       "Jdg 5:9",
       "Jdg 5:14",
-      "Job 19:23"
+      "Job 19:23",
+      "Pro 8:27",
+      "Pro 8:29"
     ]
   },
   {
@@ -136005,12 +136071,17 @@
       {
         "english": "pride",
         "condition": "When the noun describes confidence in one's own strength (Lev 26:19)."
+      },
+      {
+        "english": "arrogance",
+        "condition": "When the noun is paired with גֵּאָה in a list of what the LORD hates (Pro 8:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:7",
-      "Lev 26:19"
+      "Lev 26:19",
+      "Pro 8:13"
     ]
   },
   {
@@ -137532,13 +137603,18 @@
       {
         "english": "shake out",
         "condition": "When the verb takes rain as its object (Psa 68:9)."
+      },
+      {
+        "english": "sprinkle",
+        "condition": "When the verb takes a bed as its object and describes scattering perfume on it (Pro 7:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 20:25",
       "Deu 23:25",
-      "Psa 68:9"
+      "Psa 68:9",
+      "Pro 7:17"
     ]
   },
   {
@@ -137690,12 +137766,17 @@
       {
         "english": "relative",
         "condition": "When שאר בשרו identifies a blood relative eligible to redeem a person (Lev 25:49)."
+      },
+      {
+        "english": "body",
+        "condition": "When the noun stands in the same verse as בָּשָׂר and the two nouns are rendered with different English words (Pro 5:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 21:10",
-      "Lev 25:49"
+      "Lev 25:49",
+      "Pro 5:11"
     ]
   },
   {
@@ -141961,13 +142042,18 @@
       {
         "english": "guard",
         "condition": "When the verb occurs in the same verse as שָׁמַר and the two verbs are rendered with different English words (Pro 4:6)."
+      },
+      {
+        "english": "guarded",
+        "condition": "When the passive participle in construct with לֵב describes a woman whose intent is hidden (Pro 7:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 34:7",
       "2Ki 18:8",
-      "Pro 4:6"
+      "Pro 4:6",
+      "Pro 7:10"
     ]
   },
   {
@@ -143489,10 +143575,16 @@
       "H1730"
     ],
     "default_english": "uncle",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "love",
+        "condition": "When the plural describes the physical love of lovers (Pro 7:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 10:4"
+      "Lev 10:4",
+      "Pro 7:18"
     ]
   },
   {
@@ -150492,6 +150584,10 @@
       {
         "english": "push down",
         "condition": "When the causative infinitive with ל describes plotting to throw a person down from his high position (Psa 62:4)."
+      },
+      {
+        "english": "draw away",
+        "condition": "When the causative verb describes a person who leads another person into wrong conduct by speech (Pro 7:21)."
       }
     ],
     "reason": "",
@@ -156958,7 +157054,7 @@
       },
       {
         "english": "play",
-        "condition": "When the verb describes animals playing or a person playing with an animal (Job 40:20, 41:5)."
+        "condition": "When the verb describes animals playing or a person playing with an animal (Job 40:20, 41:5). When wisdom, pictured as a woman, is joyful before God and in the world (Pro 8:30, 8:31)."
       }
     ],
     "reason": "",
@@ -158810,12 +158906,18 @@
       "H5057"
     ],
     "default_english": "ruler",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "princely [things]",
+        "condition": "When the plural names what a speaker says as noble (Pro 8:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Sa 9:16",
       "1Sa 10:1",
-      "1Sa 13:14"
+      "1Sa 13:14",
+      "Pro 8:6"
     ]
   },
   {
@@ -175653,10 +175755,16 @@
       "H6029"
     ],
     "default_english": "bind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tie",
+        "condition": "When קָשַׁר stands in the same verse and the two verbs are rendered with different English words (Pro 6:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 31:36"
+      "Job 31:36",
+      "Pro 6:21"
     ]
   },
   {
@@ -176760,12 +176868,17 @@
       {
         "english": "pant",
         "condition": "When the imperfect with ל describes longing for salvation (Psa 12:5)."
+      },
+      {
+        "english": "breathe out",
+        "condition": "When the verb takes lies as its object and describes speaking them (Pro 6:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 10:5",
-      "Psa 12:5"
+      "Psa 12:5",
+      "Pro 6:19"
     ]
   },
   {
@@ -177767,10 +177880,16 @@
       "H5317"
     ],
     "default_english": "drippings",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "honey",
+        "condition": "When the noun is the object of dripping from the lips and names the honey of the honeycomb (Pro 5:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 19:10"
+      "Psa 19:10",
+      "Pro 5:3"
     ]
   },
   {
@@ -181123,6 +181242,10 @@
       {
         "english": "how",
         "condition": "When מָה introduces an exclamation about a quality or an action (Psa 119:97; Psa 119:103)."
+      },
+      {
+        "english": "why",
+        "condition": "When לָמָּה (the preposition ל with מָה) asks for a reason (Pro 5:20)."
       }
     ],
     "reason": "",
@@ -181391,10 +181514,16 @@
       "H7292"
     ],
     "default_english": "make bold",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "press urgently",
+        "condition": "When the imperative takes a person as its object and commands urging that person (Pro 6:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 138:3"
+      "Psa 138:3",
+      "Pro 6:3"
     ]
   },
   {
@@ -181454,7 +181583,7 @@
       },
       {
         "english": "obtain",
-        "condition": "When the causative verb takes תְּבוּנָה as its object and describes gaining understanding (Pro 3:13)."
+        "condition": "When the causative verb takes תְּבוּנָה as its object and describes gaining understanding (Pro 3:13). When the object is favor from the LORD (Pro 8:35)."
       }
     ],
     "reason": "",
@@ -181931,6 +182060,287 @@
     "reason": "",
     "source_examples": [
       "Pro 4:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַכְזָרִי",
+    "transliteration": "akhzari",
+    "strong_numbers": [
+      "H0394"
+    ],
+    "default_english": "cruel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 5:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַעֲלָה",
+    "transliteration": "ya'alah",
+    "strong_numbers": [
+      "H3280"
+    ],
+    "default_english": "mountain goat",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 5:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּד",
+    "transliteration": "dad",
+    "strong_numbers": [
+      "H1717"
+    ],
+    "default_english": "breast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 5:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָפַס",
+    "transliteration": "rafas",
+    "strong_numbers": [
+      "H7511"
+    ],
+    "default_english": "humble oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְמָלָה",
+    "transliteration": "nemalah",
+    "strong_numbers": [
+      "H5244"
+    ],
+    "default_english": "ant",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָצֵל",
+    "transliteration": "'atsel",
+    "strong_numbers": [
+      "H6102"
+    ],
+    "default_english": "sluggard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:6",
+      "Pro 6:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חִבֻּק",
+    "transliteration": "chibbuq",
+    "strong_numbers": [
+      "H2264"
+    ],
+    "default_english": "folding",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֵישׁ",
+    "transliteration": "re'sh",
+    "strong_numbers": [
+      "H7389"
+    ],
+    "default_english": "poverty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּוָה",
+    "transliteration": "kavah",
+    "strong_numbers": [
+      "H3554"
+    ],
+    "default_english": "be scorched",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 6:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָהַם",
+    "transliteration": "naham",
+    "strong_numbers": [
+      "H5098"
+    ],
+    "default_english": "groan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 5:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוּק",
+    "transliteration": "shuq",
+    "strong_numbers": [
+      "H7784"
+    ],
+    "default_english": "street",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְבָד",
+    "transliteration": "marbad",
+    "strong_numbers": [
+      "H4765"
+    ],
+    "default_english": "covering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָבַד",
+    "transliteration": "ravad",
+    "strong_numbers": [
+      "H7234"
+    ],
+    "default_english": "spread",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲטֻבוֹת",
+    "transliteration": "chatuvot",
+    "strong_numbers": [
+      "H2405"
+    ],
+    "default_english": "colored [cloths]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵטוּן",
+    "transliteration": "etun",
+    "strong_numbers": [
+      "H0330"
+    ],
+    "default_english": "linen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶכֶס",
+    "transliteration": "'eches",
+    "strong_numbers": [
+      "H5914"
+    ],
+    "default_english": "anklet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 7:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּאָה",
+    "transliteration": "ge'ah",
+    "strong_numbers": [
+      "H1344"
+    ],
+    "default_english": "pride",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 8:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָתֵק",
+    "transliteration": "'ateq",
+    "strong_numbers": [
+      "H6276"
+    ],
+    "default_english": "enduring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 8:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יֵשׁ",
+    "transliteration": "yesh",
+    "strong_numbers": [
+      "H3426"
+    ],
+    "default_english": "substance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 8:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָמוֹן",
+    "transliteration": "'amon",
+    "strong_numbers": [
+      "H0525"
+    ],
+    "default_english": "master worker",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Pro 8:30"
     ]
   }
 ]
