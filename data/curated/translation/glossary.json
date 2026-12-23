@@ -780,11 +780,16 @@
       {
         "english": "foreigner",
         "condition": "When residence is expressed by nearby wording."
+      },
+      {
+        "english": "sojourner",
+        "condition": "When the noun names a foreign resident who joins the house of Jacob (Isa 14:1)."
       }
     ],
     "reason": "Preserve the person's position in the community.",
     "source_examples": [
-      "Exo 20:10"
+      "Exo 20:10",
+      "Isa 14:1"
     ]
   },
   {
@@ -7136,6 +7141,10 @@
       {
         "english": "sending",
         "condition": "When the noun takes portions as its object in a description of gifts to neighbors (Est 9:19, 9:22)."
+      },
+      {
+        "english": "stretching out",
+        "condition": "When the construct noun is followed by יָד and describes reaching out the hand to take control (Isa 11:14)."
       }
     ],
     "reason": "Keep the sense of work that a person undertakes.",
@@ -7939,6 +7948,10 @@
       {
         "english": "purify oneself",
         "condition": "When the reflexive participle with מן describes purification from ritual uncleanness (2Sa 11:4)."
+      },
+      {
+        "english": "consecrated",
+        "condition": "When the passive participle with a suffix names those whom the speaker has set apart (Isa 13:3)."
       }
     ],
     "reason": "Preserve the relation to holiness.",
@@ -7951,7 +7964,8 @@
       "Lev 10:3",
       "Num 20:12",
       "Num 20:13",
-      "2Sa 11:4"
+      "2Sa 11:4",
+      "Isa 13:3"
     ]
   },
   {
@@ -21976,10 +21990,16 @@
       "H0490"
     ],
     "default_english": "widow",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "palaces",
+        "condition": "When the plural with a suffix names the buildings of a city in parallel with הֵיכְלֵי (Isa 13:22)."
+      }
+    ],
     "reason": "The verse lists the widow among those who may eat the tithe.",
     "source_examples": [
-      "Deu 14:29"
+      "Deu 14:29",
+      "Isa 13:22"
     ]
   },
   {
@@ -23270,6 +23290,10 @@
       {
         "english": "sing",
         "condition": "When the intensive infinitive identifies the sound heard from the camp in contrast to cries of battle (Exo 32:18). When the tongue is the subject and the word of God is the object (Psa 119:172). When the imperative with ל calls people to sing to the LORD with thanksgiving (Psa 147:7)."
+      },
+      {
+        "english": "cry out",
+        "condition": "When animals are the subject and the verb describes their calling (Isa 13:22)."
       }
     ],
     "reason": "The context concerns a false witness against a neighbor.",
@@ -24084,6 +24108,10 @@
       {
         "english": "send out",
         "condition": "When burning anger is sent out to consume enemies (Exo 15:7). When the object is contentions that a person causes between people (Pro 6:14, 6:19)."
+      },
+      {
+        "english": "shoots",
+        "condition": "When the feminine plural noun names the branches of a vine (Isa 16:8)."
       }
     ],
     "reason": "The verb describes sending a slave away free, or sending people outside the camp.",
@@ -25816,6 +25844,10 @@
       {
         "english": "remove",
         "condition": "When the causative form describes taking away a physical covering (Gen 8:13). When the causative form describes taking a person, people, or object away from a place or from the face of the LORD (2Ki 16:17, 17:18, 17:23). When the causative form describes people taking righteousness away from a person (Isa 5:23)."
+      },
+      {
+        "english": "is removed",
+        "condition": "When the passive causative participle with מִן describes a city that no longer is a city (Isa 17:1)."
       }
     ],
     "reason": "The purpose clause describes turning away from Sheol.",
@@ -25830,7 +25862,8 @@
       "Num 12:10",
       "Jos 11:15",
       "2Sa 7:15",
-      "1Ki 15:14"
+      "1Ki 15:14",
+      "Isa 17:1"
     ]
   },
   {
@@ -102224,6 +102257,10 @@
       {
         "english": "inhabitant",
         "condition": "When the singular participle names the people who live in a city or in houses (Isa 5:3, 5:9)."
+      },
+      {
+        "english": "be inhabited",
+        "condition": "When the feminine verb with a negative has a ruined city as subject and states that no one lives there (Isa 13:20)."
       }
     ],
     "reason": "",
@@ -102257,7 +102294,8 @@
       "Psa 75:3",
       "Sng 8:13",
       "Isa 5:3",
-      "Isa 5:9"
+      "Isa 5:9",
+      "Isa 13:20"
     ]
   },
   {
@@ -103561,6 +103599,10 @@
       {
         "english": "let go",
         "condition": "When the verb describes releasing something retained in the mouth (Job 20:13)."
+      },
+      {
+        "english": "forsake",
+        "condition": "When the subject or object is cities or places that have no people (Isa 17:2, 17:9)."
       }
     ],
     "reason": "",
@@ -107923,10 +107965,6 @@
         "condition": "When the negated causative form describes preserving a redeemer for someone (Rut 4:14)."
       },
       {
-        "english": "make cease",
-        "condition": "When the causative form describes causing workers to stop their labor (Exo 5:5)."
-      },
-      {
         "english": "omit",
         "condition": "When the negated causative form prohibits leaving an ingredient out of an offering (Lev 2:13)."
       },
@@ -107937,6 +107975,10 @@
       {
         "english": "remove",
         "condition": "When the causative form commands the elimination of leaven from houses (Exo 12:15). When the causative form describes God removing wicked people (Psa 119:119)."
+      },
+      {
+        "english": "make cease",
+        "condition": "When the causative form describes causing workers to stop their labor (Exo 5:5). When the causative form takes a shout as its object (Isa 16:10)."
       }
     ],
     "reason": "",
@@ -109213,6 +109255,10 @@
       {
         "english": "bear",
         "condition": "When the participle describes what a root produces (Deu 29:18)."
+      },
+      {
+        "english": "bear fruit",
+        "condition": "When a plant or a branch is the subject and the verb describes producing fruit (Isa 11:1)."
       }
     ],
     "reason": "",
@@ -109222,7 +109268,8 @@
       "Gen 9:1",
       "Gen 17:6",
       "Gen 17:20",
-      "Deu 29:18"
+      "Deu 29:18",
+      "Isa 11:1"
     ],
     "status": "draft"
   },
@@ -113965,10 +114012,16 @@
       "H7306"
     ],
     "default_english": "smell",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "delight",
+        "condition": "When a causative verb form with ב describes finding delight in the fear of the LORD (Isa 11:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 8:21"
+      "Gen 8:21",
+      "Isa 11:3"
     ]
   },
   {
@@ -115150,7 +115203,7 @@
       },
       {
         "english": "in the past",
-        "condition": "When מאז describes a former period of service contrasted with ועתה (2Sa 15:34)."
+        "condition": "When מאז describes a former period of service contrasted with ועתה (2Sa 15:34). When מֵאָז describes the earlier time of a spoken word (Isa 16:13)."
       }
     ],
     "reason": "",
@@ -115475,6 +115528,10 @@
       {
         "english": "make mad",
         "condition": "When the intensive form has oppression as subject and a wise person as object (Ecc 7:7)."
+      },
+      {
+        "english": "flash forth",
+        "condition": "When the verb has stars as its subject and light as its object (Isa 13:10)."
       }
     ],
     "reason": "",
@@ -115490,7 +115547,8 @@
       "Psa 97:7",
       "Psa 102:8",
       "Ecc 2:2",
-      "Ecc 7:7"
+      "Ecc 7:7",
+      "Isa 13:10"
     ]
   },
   {
@@ -115735,6 +115793,10 @@
       {
         "english": "keep company with",
         "condition": "When the participle takes foolish people as its object and describes association with them (Pro 13:20). When the participle takes gluttons as its object and describes association with them (Pro 28:7)."
+      },
+      {
+        "english": "shepherds",
+        "condition": "When the plural participle names people who tend flocks (Isa 13:20)."
       }
     ],
     "reason": "",
@@ -115747,7 +115809,8 @@
       "Job 24:21",
       "Psa 23:1",
       "Pro 13:20",
-      "Pro 28:7"
+      "Pro 28:7",
+      "Isa 13:20"
     ]
   },
   {
@@ -119268,6 +119331,10 @@
       {
         "english": "be spared",
         "condition": "When the passive form describes escaping disaster on a day of judgment (Job 21:30)."
+      },
+      {
+        "english": "restraint",
+        "condition": "When בְּלִי חָשָׂךְ describes persecution that no one restrained (Isa 14:6)."
       }
     ],
     "reason": "",
@@ -119276,7 +119343,8 @@
       "Gen 22:12",
       "Gen 22:16",
       "Job 16:6",
-      "Job 21:30"
+      "Job 21:30",
+      "Isa 14:6"
     ]
   },
   {
@@ -121368,7 +121436,7 @@
     "alternatives": [
       {
         "english": "nation",
-        "condition": "When the word stands in parallel with עַם and the two words are distinguished (Gen 27:29)."
+        "condition": "When the word stands in parallel with עַם and the two words are distinguished (Gen 27:29). When the word continues the parallel with עַם from the previous verse (Isa 17:13)."
       }
     ],
     "reason": "",
@@ -126868,6 +126936,10 @@
       {
         "english": "take",
         "condition": "When the verb takes the related noun בזה as its object in the expression 'take plunder' (2Ch 25:13). When the direct object is שלל rendered 'plunder' (2Ch 20:25)."
+      },
+      {
+        "english": "take plunder from",
+        "condition": "When the participle with a first-person plural suffix stands in parallel with שָׁסָה (Isa 17:14)."
       }
     ],
     "reason": "",
@@ -126876,7 +126948,8 @@
       "Gen 34:29",
       "Jos 11:14",
       "2Ch 25:13",
-      "2Ch 20:25"
+      "2Ch 20:25",
+      "Isa 17:14"
     ]
   },
   {
@@ -127705,6 +127778,10 @@
       {
         "english": "extend",
         "condition": "When the verb with על describes God's continuing patience toward the people over many years (Neh 9:30). When the verb takes אַף as its object and describes continuing anger over generations (Psa 85:5)."
+      },
+      {
+        "english": "be drawn out",
+        "condition": "When the passive verb has a period of time (days) as its subject (Isa 13:22)."
       }
     ],
     "reason": "",
@@ -128357,13 +128434,18 @@
       {
         "english": "break out",
         "condition": "When the participle describes the appearance of boils with blisters (Exo 9:9, 9:10)."
+      },
+      {
+        "english": "make bud",
+        "condition": "When the causative form takes seed as its object (Isa 17:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 40:10",
       "Exo 9:9",
-      "Exo 9:10"
+      "Exo 9:10",
+      "Isa 17:11"
     ]
   },
   {
@@ -131620,6 +131702,10 @@
       {
         "english": "sickening",
         "condition": "When the participle describes an evil that makes a person sick (Ecc 5:13, 5:16)."
+      },
+      {
+        "english": "be made weak",
+        "condition": "When the Pual form describes a ruler made weak like the dead (Isa 14:10)."
       }
     ],
     "reason": "",
@@ -131639,7 +131725,8 @@
       "Psa 77:10",
       "Pro 13:12",
       "Ecc 5:13",
-      "Ecc 5:16"
+      "Ecc 5:16",
+      "Isa 14:10"
     ]
   },
   {
@@ -132413,6 +132500,10 @@
       {
         "english": "innermost parts",
         "condition": "When the plural construct identifies the parts of a cave farthest from its entrance (1Sa 24:3)."
+      },
+      {
+        "english": "far parts",
+        "condition": "When the plural construct names the farthest parts of the north or of the pit (Isa 14:13, 14:15)."
       }
     ],
     "reason": "",
@@ -132423,7 +132514,9 @@
       "Exo 26:27",
       "Jdg 19:1",
       "Jdg 19:18",
-      "1Sa 24:3"
+      "1Sa 24:3",
+      "Isa 14:13",
+      "Isa 14:15"
     ]
   },
   {
@@ -132606,7 +132699,9 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Gen 49:18"
+      "Gen 49:18",
+      "Isa 12:2",
+      "Isa 12:3"
     ]
   },
   {
@@ -134707,6 +134802,10 @@
       {
         "english": "draw up",
         "condition": "When the object is drops of water taken up to form rain (Job 36:27)."
+      },
+      {
+        "english": "be cut off",
+        "condition": "When the passive participle describes a beard cut short (Isa 15:2)."
       }
     ],
     "reason": "",
@@ -134719,7 +134818,8 @@
       "Deu 4:2",
       "Job 15:8",
       "Job 36:7",
-      "Job 36:27"
+      "Job 36:27",
+      "Isa 15:2"
     ]
   },
   {
@@ -137868,6 +137968,10 @@
       {
         "english": "form",
         "condition": "When the noun with a possessive suffix names the outward shape of people who go down to Sheol (Psa 49:14)."
+      },
+      {
+        "english": "Rock",
+        "condition": "When the noun names God (Isa 17:10)."
       }
     ],
     "reason": "",
@@ -137875,7 +137979,8 @@
       "Exo 17:6",
       "Jos 5:2",
       "Jos 5:3",
-      "Psa 49:14"
+      "Psa 49:14",
+      "Isa 17:10"
     ]
   },
   {
@@ -137978,7 +138083,10 @@
       "Exo 17:15",
       "Num 21:8",
       "Num 21:9",
-      "Num 26:10"
+      "Num 26:10",
+      "Isa 11:10",
+      "Isa 11:12",
+      "Isa 13:2"
     ]
   },
   {
@@ -139289,7 +139397,7 @@
       },
       {
         "english": "oracle",
-        "condition": "When the noun identifies a prophetic pronouncement against a king (2Ch 24:27)."
+        "condition": "When the noun identifies a prophetic pronouncement against a king (2Ch 24:27). When the noun is the heading of a prophetic pronouncement against a nation or city (Isa 14:28, 15:1, 17:1)."
       }
     ],
     "reason": "",
@@ -142865,12 +142973,17 @@
       {
         "english": "mighty deeds",
         "condition": "When the plural describes acts that demonstrate God's strength (Deu 3:24)."
+      },
+      {
+        "english": "might",
+        "condition": "When the noun is joined with counsel in the list of qualities of the spirit of the LORD (Isa 11:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 32:18",
-      "Deu 3:24"
+      "Deu 3:24",
+      "Isa 11:2"
     ]
   },
   {
@@ -143186,6 +143299,10 @@
       {
         "english": "noble [person]",
         "condition": "When the adjective names a person of high rank before whom another person stands (Pro 25:7)."
+      },
+      {
+        "english": "noble [people]",
+        "condition": "When the plural names people of high rank whose gates are entered (Isa 13:2)."
       }
     ],
     "reason": "",
@@ -143194,7 +143311,8 @@
       "Exo 35:22",
       "Num 21:18",
       "Pro 19:6",
-      "Pro 25:7"
+      "Pro 25:7",
+      "Isa 13:2"
     ]
   },
   {
@@ -144590,12 +144708,17 @@
       {
         "english": "shout for joy",
         "condition": "When the causative form describes bringing joy to the heart of a widow (Job 29:13)."
+      },
+      {
+        "english": "sing for joy",
+        "condition": "When the passive form stands with יְרֹעָע in a description of silence in the vineyards (Isa 16:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 9:24",
-      "Job 29:13"
+      "Job 29:13",
+      "Isa 16:10"
     ]
   },
   {
@@ -148251,6 +148374,10 @@
       {
         "english": "muster",
         "condition": "When the noun with a possessive suffix identifies the registration of soldiers by military officials (2Ch 26:11)."
+      },
+      {
+        "english": "store",
+        "condition": "When the noun with a possessive suffix names goods kept in reserve (Isa 15:7)."
       }
     ],
     "reason": "",
@@ -148264,7 +148391,8 @@
       "1Ch 24:19",
       "2Ch 17:14",
       "2Ch 24:11",
-      "2Ch 26:11"
+      "2Ch 26:11",
+      "Isa 15:7"
     ]
   },
   {
@@ -149624,12 +149752,17 @@
       {
         "english": "seraphim",
         "condition": "When the plural (with or without the article) names the heavenly beings that stand above the throne (Isa 6:2, 6:6)."
+      },
+      {
+        "english": "serpent",
+        "condition": "When the noun is paired with the participle of עוּף and names a flying serpent (Isa 14:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 21:6",
-      "Num 21:8"
+      "Num 21:8",
+      "Isa 14:29"
     ]
   },
   {
@@ -151607,6 +151740,10 @@
       {
         "english": "ropes",
         "condition": "When the plural describes the cords of a hunter's trap (Psa 140:5)."
+      },
+      {
+        "english": "pangs",
+        "condition": "When the plural is paired with צִירִים and names the pains of a woman in labor (Isa 13:8)."
       }
     ],
     "reason": "",
@@ -151798,6 +151935,10 @@
       {
         "english": "draw away",
         "condition": "When the causative verb describes a person who leads another person into wrong conduct by speech (Pro 7:21)."
+      },
+      {
+        "english": "outcast",
+        "condition": "When the passive participle names people who are driven away (Isa 16:3, 16:4)."
       }
     ],
     "reason": "",
@@ -151807,7 +151948,9 @@
       "Deu 20:19",
       "Deu 22:1",
       "2Sa 15:14",
-      "Psa 62:4"
+      "Psa 62:4",
+      "Isa 16:3",
+      "Isa 16:4"
     ]
   },
   {
@@ -152057,6 +152200,10 @@
       {
         "english": "abhorrent",
         "condition": "When the passive form qualifies a corrupt person who practices injustice (Job 15:16)."
+      },
+      {
+        "english": "loathed",
+        "condition": "When the Niphal participle describes a rejected branch (Isa 14:19)."
       }
     ],
     "reason": "",
@@ -152064,7 +152211,8 @@
       "Deu 7:26",
       "1Ki 21:26",
       "1Ch 21:6",
-      "Job 15:16"
+      "Job 15:16",
+      "Isa 14:19"
     ]
   },
   {
@@ -152444,10 +152592,16 @@
       "H5627"
     ],
     "default_english": "rebellion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ceasing",
+        "condition": "When בִּלְתִּי סָרָה follows a blow and means without turning aside (Isa 14:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 13:5"
+      "Deu 13:5",
+      "Isa 14:6"
     ]
   },
   {
@@ -155684,6 +155838,10 @@
       {
         "english": "swelling",
         "condition": "When the noun describes the rising of the sea (Psa 46:3)."
+      },
+      {
+        "english": "arrogance",
+        "condition": "When the construct noun before עָרִיצִים names the haughtiness of ruthless people (Isa 13:11). When the noun stands with גָּאוֹן in a description of the pride of Moab (Isa 16:6)."
       }
     ],
     "reason": "",
@@ -155693,7 +155851,9 @@
       "Psa 10:2",
       "Psa 31:18",
       "Psa 31:23",
-      "Psa 46:3"
+      "Psa 46:3",
+      "Isa 13:11",
+      "Isa 16:6"
     ]
   },
   {
@@ -155787,6 +155947,10 @@
       {
         "english": "mutter",
         "condition": "When the Hiphil participle describes mediums and spiritists who speak in low sounds (Isa 8:19)."
+      },
+      {
+        "english": "moan",
+        "condition": "When the verb describes a low sound of grief (Isa 16:7)."
       }
     ],
     "reason": "",
@@ -155795,7 +155959,8 @@
       "Job 27:4",
       "Psa 38:12",
       "Psa 115:7",
-      "Isa 8:19"
+      "Isa 8:19",
+      "Isa 16:7"
     ]
   },
   {
@@ -157422,12 +157587,17 @@
       {
         "english": "destroyer",
         "condition": "When the active participle identifies someone who attacks a person during peace (Job 15:21)."
+      },
+      {
+        "english": "be laid waste",
+        "condition": "When the passive form stands with נִדְמָה in a lament over a city (Isa 15:1)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:27",
-      "Job 15:21"
+      "Job 15:21",
+      "Isa 15:1"
     ]
   },
   {
@@ -157595,10 +157765,16 @@
       "H4581"
     ],
     "default_english": "stronghold",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "refuge",
+        "condition": "When the noun with a feminine singular suffix follows צוּר and names God as the protection of the addressee (Isa 17:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 6:26"
+      "Jdg 6:26",
+      "Isa 17:10"
     ]
   },
   {
@@ -158211,13 +158387,18 @@
       {
         "english": "crevices",
         "condition": "When the plural construct names openings in the cliffs and the verse also has נְקָרָה (Isa 2:21)."
+      },
+      {
+        "english": "branches",
+        "condition": "When the plural with a feminine suffix names the boughs of a fruit tree (Isa 17:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 15:8",
       "Jdg 15:11",
-      "Isa 2:21"
+      "Isa 2:21",
+      "Isa 17:6"
     ]
   },
   {
@@ -158846,11 +159027,16 @@
       {
         "english": "be sad",
         "condition": "When the subject is the heart of a person experiencing grief (1Sa 1:8)."
+      },
+      {
+        "english": "tremble",
+        "condition": "When נֶפֶשׁ is the subject and the verb describes fear or grief (Isa 15:4)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "1Sa 1:8"
+      "1Sa 1:8",
+      "Isa 15:4"
     ]
   },
   {
@@ -160974,10 +161160,16 @@
       "H4928"
     ],
     "default_english": "bodyguard",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "subjects",
+        "condition": "When the noun with a possessive suffix names a people who obey another people (Isa 11:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 22:14"
+      "1Sa 22:14",
+      "Isa 11:14"
     ]
   },
   {
@@ -162267,12 +162459,17 @@
       {
         "english": "distant [places]",
         "condition": "When the plural construct stands before אֶרֶץ and names the far regions of the earth (Isa 8:9)."
+      },
+      {
+        "english": "distant",
+        "condition": "When the singular noun after אֶרֶץ describes a far country (Isa 13:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Sa 15:17",
-      "Isa 8:9"
+      "Isa 8:9",
+      "Isa 13:5"
     ]
   },
   {
@@ -166146,12 +166343,18 @@
       {
         "english": "be desolate",
         "condition": "When the simple form has cities as its subject (Isa 6:11)."
+      },
+      {
+        "english": "crash",
+        "condition": "When the verb describes the sound of nations in parallel with the noun שָׁאוֹן (Isa 17:12, 17:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 19:25",
-      "Isa 6:11"
+      "Isa 6:11",
+      "Isa 17:12",
+      "Isa 17:13"
     ]
   },
   {
@@ -166746,7 +166949,7 @@
     "alternatives": [
       {
         "english": "remnant",
-        "condition": "When the noun names the people who remain of Israel or Jacob (Isa 10:20, 10:21, 10:22)."
+        "condition": "When the noun names the people who remain of Israel, Jacob, Moab, or Aram, or what remains of Babylon (Isa 10:20, 10:21, 10:22, 14:22, 16:14, 17:3)."
       }
     ],
     "reason": "",
@@ -175232,10 +175435,16 @@
       "H5194"
     ],
     "default_english": "plant",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "planting",
+        "condition": "When the noun with a suffix follows יוֹם and names the time of planting (Isa 17:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 14:9"
+      "Job 14:9",
+      "Isa 17:11"
     ]
   },
   {
@@ -176780,10 +176989,16 @@
       "H1281"
     ],
     "default_english": "fleeing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fugitive",
+        "condition": "When the noun with a possessive suffix names people who flee (Isa 15:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 26:13"
+      "Job 26:13",
+      "Isa 15:5"
     ]
   },
   {
@@ -179518,13 +179733,18 @@
       {
         "english": "rising",
         "condition": "When the construct noun stands before עָשָׁן and describes the column of smoke (Isa 9:18)."
+      },
+      {
+        "english": "majestic [things]",
+        "condition": "When the noun is the object of עָשָׂה and names the deeds of the LORD (Isa 12:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 17:10",
       "Psa 93:1",
-      "Isa 9:18"
+      "Isa 9:18",
+      "Isa 12:5"
     ]
   },
   {
@@ -180279,12 +180499,17 @@
       {
         "english": "give water",
         "condition": "When the causative participle describes one who gives water to others (Pro 11:25)."
+      },
+      {
+        "english": "water",
+        "condition": "When the verb with a suffix describes soaking a place with tears (Isa 16:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 36:8",
-      "Pro 11:25"
+      "Pro 11:25",
+      "Isa 16:9"
     ]
   },
   {
@@ -180415,6 +180640,10 @@
       {
         "english": "were stirred",
         "condition": "When the verb describes the inner parts moved by strong feeling (Sng 5:4)."
+      },
+      {
+        "english": "make a sound",
+        "condition": "When the plural verb has inward parts as its subject and compares the sound to a lyre (Isa 16:11)."
       }
     ],
     "reason": "",
@@ -180424,7 +180653,8 @@
       "Psa 59:14",
       "Pro 1:21",
       "Pro 20:1",
-      "Sng 5:4"
+      "Sng 5:4",
+      "Isa 16:11"
     ]
   },
   {
@@ -181223,7 +181453,12 @@
       "H0947"
     ],
     "default_english": "tread down",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "trample",
+        "condition": "When the word describes a carcass or body treated with contempt (Isaiah 14:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Psa 60:12"
@@ -182595,13 +182830,18 @@
       {
         "english": "seal over",
         "condition": "When the causative imperative takes the eyes of the people as its object (Isa 6:10)."
+      },
+      {
+        "english": "play",
+        "condition": "When a child is the subject and the verb describes playing near a place of danger (Isa 11:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 94:19",
       "Psa 119:16",
-      "Isa 6:10"
+      "Isa 6:10",
+      "Isa 11:8"
     ]
   },
   {
@@ -188479,6 +188719,491 @@
     "reason": "",
     "source_examples": [
       "Isa 10:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֵצֶר",
+    "transliteration": "netser",
+    "strong_numbers": [
+      "H5342"
+    ],
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 11:1",
+      "Isa 14:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֻר",
+    "transliteration": "chor",
+    "strong_numbers": [
+      "H2352"
+    ],
+    "default_english": "hole",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 11:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְאוּרָה",
+    "transliteration": "me'urah",
+    "strong_numbers": [
+      "H3975"
+    ],
+    "default_english": "den",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 11:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָדָה",
+    "transliteration": "hadah",
+    "strong_numbers": [
+      "H1911"
+    ],
+    "default_english": "put out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 11:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עַלִּיז",
+    "transliteration": "alliz",
+    "strong_numbers": [
+      "H5947"
+    ],
+    "default_english": "exultant [one]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹחַ",
+    "transliteration": "oach",
+    "strong_numbers": [
+      "H0255"
+    ],
+    "default_english": "howling [creature]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אִי",
+    "transliteration": "i",
+    "strong_numbers": [
+      "H0338"
+    ],
+    "default_english": "hyena",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֹנֶג",
+    "transliteration": "oneg",
+    "strong_numbers": [
+      "H6027"
+    ],
+    "default_english": "delight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָלַל",
+    "transliteration": "yalal",
+    "strong_numbers": [
+      "H3213"
+    ],
+    "default_english": "wail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:6",
+      "Isa 14:31",
+      "Isa 15:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּסִיל",
+    "transliteration": "kesil",
+    "strong_numbers": [
+      "H3685"
+    ],
+    "default_english": "constellation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 13:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַדְהֵבָה",
+    "transliteration": "madhevah",
+    "strong_numbers": [
+      "H4062"
+    ],
+    "default_english": "raging",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֻרְדָּף",
+    "transliteration": "radaf",
+    "strong_numbers": [
+      "H4783"
+    ],
+    "default_english": "pursue",
+    "alternatives": [
+      {
+        "english": "persecution",
+        "condition": "When the Hophal participle names the pursuit of nations without restraint (Isa 14:6)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֶמְיָה",
+    "transliteration": "hemyah",
+    "strong_numbers": [
+      "H1998"
+    ],
+    "default_english": "sound",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֵילֵל",
+    "transliteration": "heilel",
+    "strong_numbers": [
+      "H1966"
+    ],
+    "default_english": "shining [one]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָעַן",
+    "transliteration": "ta'an",
+    "strong_numbers": [
+      "H2944"
+    ],
+    "default_english": "pierce",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטְבֵּחַ",
+    "transliteration": "matbeach",
+    "strong_numbers": [
+      "H4293"
+    ],
+    "default_english": "place of slaughter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קִפֹּד",
+    "transliteration": "qippod",
+    "strong_numbers": [
+      "H7090"
+    ],
+    "default_english": "hedgehog",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טֵאטֵא",
+    "transliteration": "te'te'",
+    "strong_numbers": [
+      "H2894"
+    ],
+    "default_english": "sweep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַטְאֲטֵא",
+    "transliteration": "mat'ate'",
+    "strong_numbers": [
+      "H4292"
+    ],
+    "default_english": "broom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 14:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְלָלָה",
+    "transliteration": "yelalah",
+    "strong_numbers": [
+      "H3215"
+    ],
+    "default_english": "wailing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 15:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יִתְרָה",
+    "transliteration": "yitrah",
+    "strong_numbers": [
+      "H3502"
+    ],
+    "default_english": "abundance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 15:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְשַׁמָּה",
+    "transliteration": "shemamah",
+    "strong_numbers": [
+      "H4923"
+    ],
+    "default_english": "desolate place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 15:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּלִילָה",
+    "transliteration": "pelilah",
+    "strong_numbers": [
+      "H6415"
+    ],
+    "default_english": "decision",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 16:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֵץ",
+    "transliteration": "mets",
+    "strong_numbers": [
+      "H4160"
+    ],
+    "default_english": "oppressor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 16:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּא",
+    "transliteration": "ge'eh",
+    "strong_numbers": [
+      "H1341"
+    ],
+    "default_english": "proud",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 16:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרֹק",
+    "transliteration": "serukkah",
+    "strong_numbers": [
+      "H8291"
+    ],
+    "default_english": "choice vine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 16:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֵידָד",
+    "transliteration": "hedad",
+    "strong_numbers": [
+      "H1959"
+    ],
+    "default_english": "cheer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 16:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְעִי",
+    "transliteration": "ʿi",
+    "strong_numbers": [
+      "H4596"
+    ],
+    "default_english": "heap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַפָּלָה",
+    "transliteration": "mappalah",
+    "strong_numbers": [
+      "H4654"
+    ],
+    "default_english": "ruins",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָזָה",
+    "transliteration": "razah",
+    "strong_numbers": [
+      "H7329"
+    ],
+    "default_english": "be made lean",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹקֶף",
+    "transliteration": "noqef",
+    "strong_numbers": [
+      "H5363"
+    ],
+    "default_english": "beating",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּרְגַּר",
+    "transliteration": "gargar",
+    "strong_numbers": [
+      "H1620"
+    ],
+    "default_english": "berry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָמִיר",
+    "transliteration": "amir",
+    "strong_numbers": [
+      "H0534"
+    ],
+    "default_english": "treetop",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:6",
+      "Isa 17:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׂוּג",
+    "transliteration": "sogseg",
+    "strong_numbers": [
+      "H7735"
+    ],
+    "default_english": "make grow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 17:11"
     ]
   }
 ]
