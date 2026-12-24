@@ -6104,6 +6104,10 @@
       {
         "english": "each",
         "condition": "When the singular distributes an action among corresponding objects (Gen 15:10). When the singular distributes the action of rescuing among the gods of the nations (2Ki 18:33)."
+      },
+      {
+        "english": "one",
+        "condition": "When אִישׁ with לֹא states that not one of a group is missing (Isa 40:26)."
       }
     ],
     "reason": "Retain the literal form under the pilot wording rule.",
@@ -6117,7 +6121,8 @@
       "Num 9:10",
       "1Sa 11:8",
       "1Sa 11:9",
-      "1Sa 13:6"
+      "1Sa 13:6",
+      "Isa 40:26"
     ]
   },
   {
@@ -6673,6 +6678,10 @@
       {
         "english": "disappear",
         "condition": "When the simple verb has grass as its subject and describes it vanishing from the field (Pro 27:25)."
+      },
+      {
+        "english": "be removed",
+        "condition": "When the passive form has a dwelling as its subject and describes its removal (Isa 38:12)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6696,7 +6705,8 @@
       "1Ch 9:1",
       "Est 3:14",
       "Job 20:28",
-      "Pro 27:25"
+      "Pro 27:25",
+      "Isa 38:12"
     ]
   },
   {
@@ -23410,6 +23420,10 @@
       {
         "english": "pledge",
         "condition": "When the active participle takes fields, vineyards and houses as security for a debt (Neh 5:3)."
+      },
+      {
+        "english": "be a guarantee for",
+        "condition": "When the imperative with a first-person suffix asks God to take responsibility for the speaker (Isa 38:14)."
       }
     ],
     "reason": "The proverb warns about taking responsibility for a stranger's debt.",
@@ -23419,7 +23433,8 @@
       "Gen 44:32",
       "2Ki 18:23",
       "Ezr 9:2",
-      "Neh 5:3"
+      "Neh 5:3",
+      "Isa 38:14"
     ]
   },
   {
@@ -102500,6 +102515,10 @@
       {
         "english": "prescribe",
         "condition": "When the verb with על takes a person's way as its object and describes determining how that person should act (Job 36:23)."
+      },
+      {
+        "english": "be deprived of",
+        "condition": "When the passive form takes the remainder of years as its object and states what the speaker lacks (Isa 38:10)."
       }
     ],
     "reason": "",
@@ -102529,7 +102548,8 @@
       "Neh 7:1",
       "Job 35:15",
       "Job 36:23",
-      "Psa 31:5"
+      "Psa 31:5",
+      "Isa 38:10"
     ]
   },
   {
@@ -105640,6 +105660,10 @@
       {
         "english": "take notice of",
         "condition": "When the verb with ב describes God's attention to wrongdoing (Job 35:15)."
+      },
+      {
+        "english": "inform",
+        "condition": "When the causative form with a pronominal suffix describes informing the LORD as a counselor (Isa 40:13, 40:14)."
       }
     ],
     "reason": "",
@@ -105660,7 +105684,9 @@
       "2Ki 10:11",
       "1Ch 12:32",
       "Job 19:14",
-      "Job 35:15"
+      "Job 35:15",
+      "Isa 40:13",
+      "Isa 40:14"
     ]
   },
   {
@@ -105743,6 +105769,10 @@
       {
         "english": "cause to be at peace",
         "condition": "When the causative form takes enemies as its object (Pro 16:7)."
+      },
+      {
+        "english": "make an end of",
+        "condition": "When the causative form with a personal suffix describes bringing a person's life to an end (Isa 38:12, 38:13)."
       }
     ],
     "reason": "",
@@ -105753,7 +105783,9 @@
       "1Ki 9:25",
       "Job 8:6",
       "Job 9:4",
-      "Psa 65:1"
+      "Psa 65:1",
+      "Isa 38:12",
+      "Isa 38:13"
     ]
   },
   {
@@ -111291,10 +111323,16 @@
       "H8384"
     ],
     "default_english": "fig",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fig tree",
+        "condition": "When the noun with a possessive suffix names the tree that a person owns (Isa 36:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:7"
+      "Gen 3:7",
+      "Isa 36:16"
     ]
   },
   {
@@ -111640,6 +111678,10 @@
       {
         "english": "give life",
         "condition": "When the intensive form with a personal suffix describes God restoring the life of the speaker (Psa 71:20)."
+      },
+      {
+        "english": "make live",
+        "condition": "When the causative imperative with a first-person suffix asks God to give life to the speaker (Isa 38:16)."
       }
     ],
     "reason": "",
@@ -111662,7 +111704,8 @@
       "2Ki 8:5",
       "1Ch 11:8",
       "Neh 4:2",
-      "Psa 71:20"
+      "Psa 71:20",
+      "Isa 38:16"
     ],
     "status": "draft"
   },
@@ -113079,7 +113122,12 @@
       "H1755"
     ],
     "default_english": "generation",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dwelling",
+        "condition": "When the noun with a first-person suffix is the subject of a verb of being pulled up and removed (Isa 38:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 6:9",
@@ -113088,7 +113136,8 @@
       "Gen 15:16",
       "Gen 17:7",
       "Gen 17:9",
-      "Gen 17:12"
+      "Gen 17:12",
+      "Isa 38:12"
     ],
     "status": "draft"
   },
@@ -118440,6 +118489,10 @@
       {
         "english": "Corner",
         "condition": "When the participle identifies the gate at the turn of the city wall (2Ch 25:23)."
+      },
+      {
+        "english": "prepare",
+        "condition": "When the intensive imperative takes a road as its object (Isa 40:3)."
       }
     ],
     "reason": "",
@@ -118448,7 +118501,8 @@
       "Gen 24:31",
       "Deu 23:11",
       "2Ch 4:4",
-      "2Ch 25:23"
+      "2Ch 25:23",
+      "Isa 40:3"
     ]
   },
   {
@@ -120677,12 +120731,17 @@
       {
         "english": "choicest",
         "condition": "When the construct noun stands before the valleys and names the best of them (Isa 22:7)."
+      },
+      {
+        "english": "choice",
+        "condition": "When the construct noun names the best of a kind of trees (Isa 37:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 23:6",
-      "Isa 22:7"
+      "Isa 22:7",
+      "Isa 37:24"
     ]
   },
   {
@@ -123022,12 +123081,17 @@
       {
         "english": "grow strong",
         "condition": "When the subject is young animals developing before leaving their mothers (Job 39:4)."
+      },
+      {
+        "english": "restore to health",
+        "condition": "When the causative form asks God to give health back to the speaker (Isa 38:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 28:12",
-      "Job 39:4"
+      "Job 39:4",
+      "Isa 38:16"
     ]
   },
   {
@@ -126929,6 +126993,10 @@
       {
         "english": "delight",
         "condition": "When the verb takes בֵּן as its direct object and describes a father's pleasure in a son (Pro 3:12)."
+      },
+      {
+        "english": "be paid for",
+        "condition": "When the Niphal has guilt as its subject and states that the debt of guilt is settled (Isa 40:2)."
       }
     ],
     "reason": "",
@@ -126941,7 +127009,8 @@
       "Job 20:10",
       "Psa 40:13",
       "Psa 50:18",
-      "Pro 3:12"
+      "Pro 3:12",
+      "Isa 40:2"
     ]
   },
   {
@@ -127122,6 +127191,10 @@
       {
         "english": "long",
         "condition": "When the verb takes an infinitive identifying what someone longs to do (2Ch 8:6)."
+      },
+      {
+        "english": "love",
+        "condition": "When God is the subject and the object is the soul that he takes out of the pit (Isa 38:17)."
       }
     ],
     "reason": "",
@@ -127129,7 +127202,8 @@
       "Gen 34:8",
       "Exo 27:17",
       "Exo 38:28",
-      "2Ch 8:6"
+      "2Ch 8:6",
+      "Isa 38:17"
     ]
   },
   {
@@ -129223,12 +129297,17 @@
       {
         "english": "hair",
         "condition": "When the construct noun names the hair of the head in a comparison with purple (Sng 7:5)."
+      },
+      {
+        "english": "threads",
+        "condition": "When the noun with מִן follows the weaver and names the threads of the loom (Isa 38:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 41:19",
-      "Sng 7:5"
+      "Sng 7:5",
+      "Isa 38:12"
     ]
   },
   {
@@ -131904,13 +131983,18 @@
       {
         "english": "horses",
         "condition": "When the singular refers collectively to horses as a group, including horses acquired by a king or the horses of an opposing army (Deu 17:16, 20:1)."
+      },
+      {
+        "english": "swallow",
+        "condition": "When כְּסוּס with עָגוּר names a bird in a comparison (Isa 38:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 47:17",
       "Gen 49:17",
-      "Deu 20:1"
+      "Deu 20:1",
+      "Isa 38:14"
     ]
   },
   {
@@ -132784,10 +132868,16 @@
       "H3526"
     ],
     "default_english": "wash",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "washer",
+        "condition": "When the participle names the person who washes cloth (Isa 36:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:11"
+      "Gen 49:11",
+      "Isa 36:2"
     ]
   },
   {
@@ -151784,6 +151874,10 @@
       {
         "english": "liken",
         "condition": "When the intensive form with a second-person suffix compares the person addressed with something (Sng 1:9)."
+      },
+      {
+        "english": "compare",
+        "condition": "When the intensive form with 'to whom' asks with what God can be compared (Isa 40:18, 40:25)."
       }
     ],
     "reason": "",
@@ -151792,7 +151886,9 @@
       "2Sa 21:5",
       "Est 4:13",
       "Psa 48:9",
-      "Sng 1:9"
+      "Sng 1:9",
+      "Isa 40:18",
+      "Isa 40:25"
     ]
   },
   {
@@ -155869,10 +155965,16 @@
       "H7709"
     ],
     "default_english": "terraced field",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "a field",
+        "condition": "When the noun stands before קָמָה and describes a field before standing grain (Isa 37:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 32:32"
+      "Deu 32:32",
+      "Isa 37:27"
     ]
   },
   {
@@ -156473,12 +156575,17 @@
       {
         "english": "sky",
         "condition": "When the plural identifies the expanse containing thick clouds (2Sa 22:12)."
+      },
+      {
+        "english": "dust",
+        "condition": "When the construct with מֹאזְנַיִם names the fine dust on a balance (Isa 40:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 33:26",
-      "2Sa 22:12"
+      "2Sa 22:12",
+      "Isa 40:15"
     ]
   },
   {
@@ -159828,10 +159935,17 @@
       "H8505"
     ],
     "default_english": "weigh",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "measure",
+        "condition": "When the verb describes measuring the heavens or the Spirit of the LORD (Isa 40:12, 40:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 2:3"
+      "1Sa 2:3",
+      "Isa 40:12",
+      "Isa 40:13"
     ]
   },
   {
@@ -166029,10 +166143,16 @@
       "H8168"
     ],
     "default_english": "handful",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hollow of the hand",
+        "condition": "When the noun with a suffix names the hand as a vessel that holds water (Isa 40:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ki 20:10"
+      "1Ki 20:10",
+      "Isa 40:12"
     ]
   },
   {
@@ -166215,10 +166335,16 @@
       "H5591"
     ],
     "default_english": "whirlwind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "storm wind",
+        "condition": "When the noun is the subject of the verb that carries plants away like stubble (Isa 40:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 2:1"
+      "2Ki 2:1",
+      "Isa 40:24"
     ]
   },
   {
@@ -181617,11 +181743,16 @@
       {
         "english": "lead",
         "condition": "When the verb describes guiding a festive procession to the house of God (Psa 42:4)."
+      },
+      {
+        "english": "walk slowly",
+        "condition": "When the first-person verb describes going slowly through the years of one's life (Isa 38:15)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Psa 42:4"
+      "Psa 42:4",
+      "Isa 38:15"
     ]
   },
   {
@@ -183347,10 +183478,16 @@
       "H1824"
     ],
     "default_english": "silence",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "quiet",
+        "condition": "When the construct noun with יָמַי describes the quiet of the speaker's days (Isa 38:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 83:1"
+      "Psa 83:1",
+      "Isa 38:10"
     ]
   },
   {
@@ -186317,11 +186454,16 @@
       {
         "english": "even",
         "condition": "When אַף precedes the pronoun אַתָּה and stresses the person addressed (Pro 22:19)."
+      },
+      {
+        "english": "hardly",
+        "condition": "When אף בל introduces a negated clause that states how little has happened before the next event (Isa 40:24)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Pro 23:28"
+      "Pro 23:28",
+      "Isa 40:24"
     ]
   },
   {
@@ -191680,6 +191822,239 @@
     "reason": "",
     "source_examples": [
       "Isa 32:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַךְ",
+    "transliteration": "ak",
+    "strong_numbers": [
+      "H0389"
+    ],
+    "default_english": "only",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 36:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֹּה",
+    "transliteration": "koh",
+    "strong_numbers": [
+      "H3541"
+    ],
+    "default_english": "thus",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 36:4",
+      "Isa 36:14",
+      "Isa 36:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָפַד",
+    "transliteration": "qafad",
+    "strong_numbers": [
+      "H7088"
+    ],
+    "default_english": "roll up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 38:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶדֶל",
+    "transliteration": "chadel",
+    "strong_numbers": [
+      "H2309"
+    ],
+    "default_english": "cessation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 38:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָגוּר",
+    "transliteration": "agur",
+    "strong_numbers": [
+      "H5693"
+    ],
+    "default_english": "crane",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 38:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָרַח",
+    "transliteration": "marach",
+    "strong_numbers": [
+      "H4799"
+    ],
+    "default_english": "rub",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 38:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עׇשְׁקָה",
+    "transliteration": "ashaq",
+    "strong_numbers": [
+      "H6234"
+    ],
+    "default_english": "oppression",
+    "alternatives": [
+      {
+        "english": "be oppressed",
+        "condition": "When the noun with לִי states that the speaker is under oppression (Isa 38:14)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Isa 38:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָעֵף",
+    "transliteration": "yaaph",
+    "strong_numbers": [
+      "H3286"
+    ],
+    "default_english": "become faint",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:28",
+      "Isa 40:30",
+      "Isa 40:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָעֵף",
+    "transliteration": "yaeph",
+    "strong_numbers": [
+      "H3287"
+    ],
+    "default_english": "faint [person]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עׇצְמָה",
+    "transliteration": "otsmah",
+    "strong_numbers": [
+      "H6109"
+    ],
+    "default_english": "might",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְלָא",
+    "transliteration": "taleh",
+    "strong_numbers": [
+      "H2922"
+    ],
+    "default_english": "lamb",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָקֹב",
+    "transliteration": "aqov",
+    "strong_numbers": [
+      "H6121"
+    ],
+    "default_english": "uneven [ground]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רֶכֶס",
+    "transliteration": "rekes",
+    "strong_numbers": [
+      "H7406"
+    ],
+    "default_english": "rugged [place]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְתֻקָה",
+    "transliteration": "rattuq",
+    "strong_numbers": [
+      "H7577"
+    ],
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֹּק",
+    "transliteration": "doq",
+    "strong_numbers": [
+      "H1852"
+    ],
+    "default_english": "thin cloth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָתַח",
+    "transliteration": "matach",
+    "strong_numbers": [
+      "H4969"
+    ],
+    "default_english": "spread out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Isa 40:22"
     ]
   }
 ]
