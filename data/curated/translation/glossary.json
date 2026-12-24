@@ -979,6 +979,10 @@
       {
         "english": "companion",
         "condition": "When the noun parallels brother in a comparison with wild animals (Job 30:29)."
+      },
+      {
+        "english": "companions",
+        "condition": "When the plural names the many partners of a woman who engages in prostitution (Jer 3:1)."
       }
     ],
     "reason": "The standard term links the law to the neighbor passages.",
@@ -988,7 +992,8 @@
       "Gen 38:20",
       "1Sa 30:26",
       "Job 30:29",
-      "Sng 5:1"
+      "Sng 5:1",
+      "Jer 3:1"
     ]
   },
   {
@@ -1127,11 +1132,17 @@
       {
         "english": "be avenged",
         "condition": "When a passive form makes the person affected by the vengeance the subject."
+      },
+      {
+        "english": "take vengeance",
+        "condition": "When the Hithpael has נֶפֶשׁ as its subject and the LORD speaks of himself (Jer 5:9). When the reflexive form with נַפְשִׁי as subject describes the LORD acting against a nation (Jer 5:29)."
       }
     ],
     "reason": "State the act explicitly and preserve who acts.",
     "source_examples": [
-      "Lev 19:18"
+      "Lev 19:18",
+      "Jer 5:9",
+      "Jer 5:29"
     ]
   },
   {
@@ -1154,6 +1165,10 @@
       {
         "english": "keepers",
         "condition": "When the plural participle names those who guard a vineyard (Sng 8:11, 8:12)."
+      },
+      {
+        "english": "hold [anger]",
+        "condition": "When the verb is used of the LORD and parallels שָׁמַר in a question or a denial about lasting anger (Jer 3:5, 3:12)."
       }
     ],
     "reason": "Use a phrase for continuing resentment in the prohibition.",
@@ -1161,7 +1176,9 @@
       "Lev 19:18",
       "Sng 1:6",
       "Sng 8:11",
-      "Sng 8:12"
+      "Sng 8:12",
+      "Jer 3:5",
+      "Jer 3:12"
     ]
   },
   {
@@ -1204,13 +1221,18 @@
       {
         "english": "intimate friendship",
         "condition": "When the noun describes God's close relationship with Job and his household (Job 29:4)."
+      },
+      {
+        "english": "council",
+        "condition": "When the construct noun before young men names a gathering of them (Jer 6:11)."
       }
     ],
     "reason": "The two proverb contexts call for different senses.",
     "source_examples": [
       "Pro 11:13",
       "Pro 15:22",
-      "Job 29:4"
+      "Job 29:4",
+      "Jer 6:11"
     ]
   },
   {
@@ -1436,10 +1458,16 @@
       "H3490"
     ],
     "default_english": "fatherless child",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "orphan",
+        "condition": "When the noun names the person whose legal cause is not judged (Jer 5:28)."
+      }
+    ],
     "reason": "Retain the family condition named in the text.",
     "source_examples": [
-      "Psa 82:3"
+      "Psa 82:3",
+      "Jer 5:28"
     ]
   },
   {
@@ -7547,6 +7575,10 @@
       {
         "english": "lofty",
         "condition": "When the Niphal participle follows רָם and describes the LORD as the high and lofty [One] (Isa 57:15)."
+      },
+      {
+        "english": "raise",
+        "condition": "When the imperative takes a banner (נֵס) as its object (Jer 4:6). When the imperative takes מַשְׂאֵת as its object and calls for a signal fire (Jer 6:1)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -7584,7 +7616,9 @@
       "Job 29:1",
       "Psa 7:6",
       "Psa 89:9",
-      "Isa 57:15"
+      "Isa 57:15",
+      "Jer 4:6",
+      "Jer 6:1"
     ]
   },
   {
@@ -7985,6 +8019,10 @@
       {
         "english": "justify",
         "condition": "When the intensive infinitive takes the speaker's own self as its object in a comparison with God (Job 32:2)."
+      },
+      {
+        "english": "show [to be] righteous",
+        "condition": "When the intensive form takes נֶפֶשׁ as its object and states who is more righteous than another (Jer 3:11)."
       }
     ],
     "reason": "Distinguish the just decision from personal righteousness.",
@@ -7993,7 +8031,8 @@
       "Gen 44:16",
       "Exo 23:7",
       "Job 13:18",
-      "Job 32:2"
+      "Job 32:2",
+      "Jer 3:11"
     ]
   },
   {
@@ -14074,6 +14113,10 @@
       {
         "english": "from their places",
         "condition": "When the plural possessive form accompanies עלות and identifies the positions from which peoples depart (Job 36:20)."
+      },
+      {
+        "english": "in return for",
+        "condition": "When תַּחַת with מֶה asks for the reason of an act (Jer 5:19)."
       }
     ],
     "reason": "Keep the relation of correspondence in the injury law.",
@@ -14094,7 +14137,8 @@
       "1Sa 14:9",
       "2Sa 7:10",
       "Job 34:26",
-      "Job 36:20"
+      "Job 36:20",
+      "Jer 5:19"
     ]
   },
   {
@@ -22722,10 +22766,16 @@
       "H2708"
     ],
     "default_english": "statute",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "appointed",
+        "condition": "When the plural construct names the weeks of the harvest that the LORD keeps (Jer 5:24)."
+      }
+    ],
     "reason": "The plural introduces requirements the hearers are to keep.",
     "source_examples": [
-      "Lev 19:19"
+      "Lev 19:19",
+      "Jer 5:24"
     ]
   },
   {
@@ -23279,10 +23329,16 @@
       "H4383"
     ],
     "default_english": "obstacle",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stumbling blocks",
+        "condition": "When the plural names things that the LORD places before a people so that they stumble (Jer 6:21)."
+      }
+    ],
     "reason": "The object is placed in front of the blind.",
     "source_examples": [
-      "Lev 19:14"
+      "Lev 19:14",
+      "Jer 6:21"
     ]
   },
   {
@@ -23837,6 +23893,10 @@
       {
         "english": "be accursed",
         "condition": "When the passive form states the fate of the one who sins at 100 years (Isa 65:20)."
+      },
+      {
+        "english": "move back and forth",
+        "condition": "When the reflexive form has hills as its subject and describes their shaking (Jer 4:24)."
       }
     ],
     "reason": "This is the action prohibited against the deaf.",
@@ -23856,7 +23916,8 @@
       "Job 40:4",
       "Pro 14:6",
       "Ecc 10:10",
-      "Isa 65:20"
+      "Isa 65:20",
+      "Jer 4:24"
     ]
   },
   {
@@ -24245,6 +24306,10 @@
       {
         "english": "act wisely",
         "condition": "When the causative imperfect has the servant as subject (Isa 52:13)."
+      },
+      {
+        "english": "understanding",
+        "condition": "When the Hiphil infinitive stands as a noun after דֵּעָה (Jer 3:15)."
       }
     ],
     "reason": "The participle describes the person for whom the path of life goes upward.",
@@ -24265,7 +24330,8 @@
       "Pro 21:11",
       "Isa 41:20",
       "Isa 44:18",
-      "Isa 52:13"
+      "Isa 52:13",
+      "Jer 3:15"
     ]
   },
   {
@@ -25000,12 +25066,17 @@
       {
         "english": "ruins",
         "condition": "When the participle describes ruined cities (2Ki 19:25)."
+      },
+      {
+        "english": "fall in ruins",
+        "condition": "When the subject is cities and the verb describes their becoming ruins (Jer 4:7)."
       }
     ],
     "reason": "The men fight each other when the pregnant woman is struck.",
     "source_examples": [
       "Exo 21:22",
-      "2Ki 19:25"
+      "2Ki 19:25",
+      "Jer 4:7"
     ]
   },
   {
@@ -26150,6 +26221,10 @@
       {
         "english": "is removed",
         "condition": "When the passive causative participle with מִן describes a city that no longer is a city (Isa 17:1)."
+      },
+      {
+        "english": "most stubborn",
+        "condition": "When the construct form stands before the plural of סָרַר and forms a superlative (Jer 6:28)."
       }
     ],
     "reason": "The purpose clause describes turning away from Sheol.",
@@ -26165,7 +26240,8 @@
       "Jos 11:15",
       "2Sa 7:15",
       "1Ki 15:14",
-      "Isa 17:1"
+      "Isa 17:1",
+      "Jer 6:28"
     ]
   },
   {
@@ -26439,6 +26515,10 @@
       {
         "english": "evil",
         "condition": "When the word is paired with good as the object of knowledge (Gen 2:9, 2:17, 3:5, 3:22). When the adjective describes the moral character of human intentions (Gen 6:5). When the adjective describes the moral character of a person's thoughts or inclinations (Gen 8:21). When the feminine noun in ברעה describes an evil motive attributed to God (Exo 32:12). When the noun in ברע describes a people's moral inclination toward evil (Exo 32:22). When הָרַע בְּעֵינֵי יְהוָה describes what is morally evil in the judgment of the LORD (Deu 4:25, 17:2, Jdg 2:11). When the word is paired with good and describes evil prophesied against a person (1Ki 22:8, 22:18). When the adjective qualifies דָּבָר and describes a harmful plan (Psa 64:5). When the noun is the object of the command to hate and names moral wrong (Psa 97:10). When the word names moral wrong that a person plans or does, or describes the moral character of a woman (Pro 6:14, 6:18, 6:24). When the word describes people or a way marked by moral wrong (Pro 28:5, 28:10)."
+      },
+      {
+        "english": "evil [people]",
+        "condition": "When the plural adjective stands as a noun for people marked by evil (Jer 6:29)."
       }
     ],
     "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
@@ -26469,7 +26549,8 @@
       "Psa 64:5",
       "Psa 97:10",
       "Pro 28:5",
-      "Pro 28:10"
+      "Pro 28:10",
+      "Jer 6:29"
     ]
   },
   {
@@ -103312,6 +103393,10 @@
       {
         "english": "sound",
         "condition": "When the word identifies the audible movement of the LORD God in the garden or the man's recollection of it (Gen 3:8, 3:10). When the word identifies the sound of feet or steps (1Ki 14:6). When the word names the sound of music or of an instrument (Psa 98:5, 98:6)."
+      },
+      {
+        "english": "lightness",
+        "condition": "When מִן with the noun introduces the cause and the noun names the light regard of an act (Jer 3:9)."
       }
     ],
     "reason": "",
@@ -103762,6 +103847,10 @@
       {
         "english": "accompanied by",
         "condition": "When על ידי introduces the musical instruments accompanying the song and trumpets (2Ch 29:27)."
+      },
+      {
+        "english": "area",
+        "condition": "When the noun with a possessive suffix names the part of the pasture that each shepherd tends (Jer 6:3)."
       }
     ],
     "reason": "",
@@ -103778,7 +103867,8 @@
       "1Sa 15:12",
       "1Ch 6:31",
       "1Ch 7:29",
-      "2Ch 29:27"
+      "2Ch 29:27",
+      "Jer 6:3"
     ]
   },
   {
@@ -103991,6 +104081,10 @@
       {
         "english": "cause to grumble",
         "condition": "When the causative form takes the assembly as its direct object and identifies the person against whom it grumbles (Num 14:36)."
+      },
+      {
+        "english": "stay the night",
+        "condition": "When the verb has thoughts as its subject and describes their remaining within a person (Jer 4:14)."
       }
     ],
     "reason": "",
@@ -103999,7 +104093,8 @@
       "Rut 3:13",
       "Exo 15:24",
       "Exo 23:18",
-      "Num 14:36"
+      "Num 14:36",
+      "Jer 4:14"
     ]
   },
   {
@@ -107971,6 +108066,10 @@
       {
         "english": "account",
         "condition": "When the construct introduces a description of a creature's strength (Job 41:12)."
+      },
+      {
+        "english": "deeds",
+        "condition": "When the plural construct before רָע names wicked actions (Jer 5:28)."
       }
     ],
     "reason": "",
@@ -108018,7 +108117,8 @@
       "Neh 8:4",
       "Est 1:13",
       "Est 5:14",
-      "Job 41:12"
+      "Job 41:12",
+      "Jer 5:28"
     ]
   },
   {
@@ -111062,6 +111162,10 @@
       {
         "english": "turn",
         "condition": "When a territorial border changes direction (Num 34:4, 34:5). When a river changes direction (Psa 114:3, 114:5)."
+      },
+      {
+        "english": "turn over",
+        "condition": "When the Niphal describes houses that pass into the hands of others (Jer 6:12)."
       }
     ],
     "reason": "",
@@ -111090,7 +111194,8 @@
       "1Ch 10:14",
       "1Ch 12:23",
       "Psa 32:7",
-      "Psa 32:10"
+      "Psa 32:10",
+      "Jer 6:12"
     ]
   },
   {
@@ -112750,6 +112855,10 @@
       {
         "english": "show sympathy",
         "condition": "When the verb takes a recipient introduced by ל and is paired with comforting that person (Job 2:11)."
+      },
+      {
+        "english": "waver",
+        "condition": "When the imperfect with לֹא in a conditional clause describes Israel not wavering from the LORD (Jer 4:1)."
       }
     ],
     "reason": "",
@@ -112757,7 +112866,8 @@
       "Gen 4:12",
       "Gen 4:14",
       "1Ki 14:15",
-      "Job 2:11"
+      "Job 2:11",
+      "Jer 4:1"
     ]
   },
   {
@@ -114301,10 +114411,16 @@
       "H7918"
     ],
     "default_english": "subside",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "crouch",
+        "condition": "When the word follows כְּ and describes fowlers lying in wait (Jer 5:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 8:1"
+      "Gen 8:1",
+      "Jer 5:26"
     ]
   },
   {
@@ -114590,12 +114706,17 @@
       {
         "english": "hope",
         "condition": "When the verb with אֶל describes hope in the arm of the LORD, in parallel with קָוָה (Isa 51:5)."
+      },
+      {
+        "english": "writhe",
+        "condition": "When the cohortative follows the cry about the speaker's inward parts and describes pain (Jer 4:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 8:12",
-      "Isa 51:5"
+      "Isa 51:5",
+      "Jer 4:19"
     ]
   },
   {
@@ -115001,11 +115122,16 @@
       {
         "english": "shed",
         "condition": "When the object is blood and the expression describes taking a life (Gen 9:6)."
+      },
+      {
+        "english": "build up",
+        "condition": "When the verb takes סֹלְלָה as its object and describes raising a siege ramp (Jer 6:6)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 9:6"
+      "Gen 9:6",
+      "Jer 6:6"
     ]
   },
   {
@@ -115800,6 +115926,10 @@
       {
         "english": "fortify",
         "condition": "When the intensive infinitive describes making a city wall strong (Isa 22:10)."
+      },
+      {
+        "english": "grape gatherer",
+        "condition": "When the participle names the person who gathers grapes (Jer 6:9)."
       }
     ],
     "reason": "",
@@ -115808,7 +115938,8 @@
       "Lev 25:5",
       "Lev 25:11",
       "Num 13:28",
-      "Isa 22:10"
+      "Isa 22:10",
+      "Jer 6:9"
     ]
   },
   {
@@ -116027,6 +116158,14 @@
       {
         "english": "incline",
         "condition": "When the causative infinitive takes the heart as its object and describes directing it toward the LORD (1Ki 8:58). When a causative form takes the ear as its object (Psa 31:2, 88:2, 116:2). When the causative jussive with a negative takes the heart as its object and describes turning it toward a matter (Psa 141:4)."
+      },
+      {
+        "english": "turn away",
+        "condition": "When the causative form with sins as subject describes blessings kept away from people (Jer 5:25)."
+      },
+      {
+        "english": "grow long",
+        "condition": "When the Niphal describes the shadows of evening that lengthen (Jer 6:4)."
       }
     ],
     "reason": "",
@@ -116046,7 +116185,9 @@
       "Psa 31:2",
       "Psa 40:1",
       "Psa 62:3",
-      "Psa 141:4"
+      "Psa 141:4",
+      "Jer 5:25",
+      "Jer 6:4"
     ]
   },
   {
@@ -116314,6 +116455,10 @@
       {
         "english": "calves",
         "condition": "When בני בקר identifies young animals of the herd in the plural expression פרים בני בקר (Num 29:13, 29:17)."
+      },
+      {
+        "english": "herds",
+        "condition": "When the noun with a possessive suffix is paired with flocks and names the livestock of a people (Jer 3:24)."
       }
     ],
     "reason": "",
@@ -116321,7 +116466,8 @@
       "Gen 12:16",
       "Gen 13:5",
       "Gen 18:7",
-      "Gen 18:8"
+      "Gen 18:8",
+      "Jer 3:24"
     ]
   },
   {
@@ -118221,6 +118367,10 @@
       {
         "english": "stirring",
         "condition": "When the noun in construct before the inner parts of God names his deep feeling (Isa 63:15)."
+      },
+      {
+        "english": "noise",
+        "condition": "When the noun stands in construct before הָרִים and parallels falsehood from the hills (Jer 3:23)."
       }
     ],
     "reason": "",
@@ -118229,7 +118379,8 @@
       "Gen 17:5",
       "1Sa 4:14",
       "1Ch 29:16",
-      "Isa 63:15"
+      "Isa 63:15",
+      "Jer 3:23"
     ]
   },
   {
@@ -119022,12 +119173,23 @@
       {
         "english": "destruction",
         "condition": "When the noun is the object of עֹשֶׂה and is joined to וְנֶחֱרָצָה (Isa 10:23)."
+      },
+      {
+        "english": "complete end",
+        "condition": "When the noun is the object of עָשָׂה with לֹא and describes total destruction (Jer 4:27)."
+      },
+      {
+        "english": "a complete end",
+        "condition": "When the noun is the object of עָשָׂה and the clause forbids or denies a complete end (Jer 5:10, 5:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 18:21",
-      "Isa 10:23"
+      "Isa 10:23",
+      "Jer 4:27",
+      "Jer 5:10",
+      "Jer 5:18"
     ]
   },
   {
@@ -119761,6 +119923,10 @@
       {
         "english": "make firm",
         "condition": "When the intensive form takes a sash as its object and describes fastening it on a person (Isa 22:21)."
+      },
+      {
+        "english": "make hard",
+        "condition": "When the intensive form takes faces as its object and מִן compares them to rock (Jer 5:3)."
       }
     ],
     "reason": "",
@@ -119823,7 +119989,8 @@
       "Neh 10:29",
       "Job 27:6",
       "Psa 64:5",
-      "Isa 22:21"
+      "Isa 22:21",
+      "Jer 5:3"
     ]
   },
   {
@@ -120164,13 +120331,18 @@
       {
         "english": "husband",
         "condition": "When the participle with a possessive suffix names the husband of a woman (Isa 54:5)."
+      },
+      {
+        "english": "be master over",
+        "condition": "When the verb with בְּ and a plural suffix names the authority of the LORD over his people (Jer 3:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 20:3",
       "1Ch 4:22",
-      "Isa 54:5"
+      "Isa 54:5",
+      "Jer 3:14"
     ]
   },
   {
@@ -121295,13 +121467,18 @@
       {
         "english": "beating",
         "condition": "When the participle with עַל and שָׁדַיִם describes beating on the breasts (Isa 32:12)."
+      },
+      {
+        "english": "lament",
+        "condition": "When the imperative follows the command to put on sackcloth (Jer 4:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 23:2",
       "Ecc 12:5",
-      "Isa 32:12"
+      "Isa 32:12",
+      "Jer 4:8"
     ]
   },
   {
@@ -121336,6 +121513,10 @@
       {
         "english": "graves",
         "condition": "When the plural names the places where people sit and spend the night (Isa 65:4)."
+      },
+      {
+        "english": "grave",
+        "condition": "When the singular noun with כְּ is the comparison for an open quiver (Jer 5:16)."
       }
     ],
     "reason": "",
@@ -121344,7 +121525,8 @@
       "Gen 23:6",
       "Gen 23:9",
       "Gen 23:20",
-      "Isa 65:4"
+      "Isa 65:4",
+      "Jer 5:16"
     ]
   },
   {
@@ -122500,6 +122682,10 @@
       {
         "english": "perfect [one]",
         "condition": "When the suffixed noun is a term of address or description for the beloved (Sng 5:2, 6:9)."
+      },
+      {
+        "english": "is used up",
+        "condition": "When the verb has lead as its subject and describes it being finished in the fire (Jer 6:29)."
       }
     ],
     "reason": "",
@@ -122507,7 +122693,8 @@
       "Gen 25:27",
       "Exo 26:24",
       "Sng 5:2",
-      "Sng 6:9"
+      "Sng 6:9",
+      "Jer 6:29"
     ]
   },
   {
@@ -122819,6 +123006,10 @@
       {
         "english": "shut",
         "condition": "When the intensive form takes eyes as its object (Isa 29:10)."
+      },
+      {
+        "english": "be numerous",
+        "condition": "When the verb describes the number of turnings away (Jer 5:6)."
       }
     ],
     "reason": "",
@@ -122826,7 +123017,8 @@
       "Gen 26:16",
       "Psa 40:5",
       "Psa 40:12",
-      "Psa 139:17"
+      "Psa 139:17",
+      "Jer 5:6"
     ]
   },
   {
@@ -123890,10 +124082,18 @@
       "H0403"
     ],
     "default_english": "truly",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "surely",
+        "condition": "When the particle opens a statement that contrasts with what came before (Jer 3:20, 3:23). When the particle introduces a complaint in the prophet's address to the Lord GOD (Jer 4:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 28:16"
+      "Gen 28:16",
+      "Jer 3:20",
+      "Jer 3:23",
+      "Jer 4:10"
     ]
   },
   {
@@ -124202,6 +124402,10 @@
       {
         "english": "shooters",
         "condition": "When the participle in construct with קשת describes men who shoot the bow (Psa 78:9)."
+      },
+      {
+        "english": "shoot",
+        "condition": "When the singular participle in construct with קֶשֶׁת names one who shoots the bow (Jer 4:29)."
       }
     ],
     "reason": "",
@@ -124210,7 +124414,8 @@
       "Exo 15:1",
       "Exo 15:21",
       "1Ch 12:17",
-      "Psa 78:9"
+      "Psa 78:9",
+      "Jer 4:29"
     ]
   },
   {
@@ -125757,10 +125962,16 @@
       "H3018"
     ],
     "default_english": "toil",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "labor",
+        "condition": "When the noun names what the fathers produced by work, which is then consumed (Jer 3:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 31:42"
+      "Gen 31:42",
+      "Jer 3:24"
     ]
   },
   {
@@ -127338,13 +127549,18 @@
       {
         "english": "impaled",
         "condition": "When the passive participle identifies men executed and exposed by the Gibeonites (2Sa 21:13)."
+      },
+      {
+        "english": "turn away",
+        "condition": "When the verb has נַפְשִׁי as subject and describes the LORD withdrawing from Jerusalem (Jer 6:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 32:25",
       "Num 25:4",
-      "2Sa 21:13"
+      "2Sa 21:13",
+      "Jer 6:8"
     ]
   },
   {
@@ -129005,11 +129221,17 @@
       "H7167"
     ],
     "default_english": "tear",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "enlarge",
+        "condition": "When the verb takes eyes as its object and eye-paint is the means (Jer 4:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 37:29",
-      "Gen 37:34"
+      "Gen 37:34",
+      "Jer 4:30"
     ]
   },
   {
@@ -129932,6 +130154,10 @@
       {
         "english": "calamus",
         "condition": "When the noun names a fragrant plant listed with spices (Sng 4:14)."
+      },
+      {
+        "english": "cane",
+        "condition": "When the noun names the good cane brought from a distant land (Jer 6:20)."
       }
     ],
     "reason": "",
@@ -129943,7 +130169,8 @@
       "Exo 25:35",
       "Exo 25:36",
       "Job 31:22",
-      "Sng 4:14"
+      "Sng 4:14",
+      "Jer 6:20"
     ]
   },
   {
@@ -130110,13 +130337,18 @@
       {
         "english": "sadness",
         "condition": "When רֹעַ לֵב describes the inner sorrow evident in a person's face (Neh 2:2)."
+      },
+      {
+        "english": "evil",
+        "condition": "When the construct noun describes the moral wrong of deeds (Jer 4:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 41:19",
       "Deu 28:20",
-      "Neh 2:2"
+      "Neh 2:2",
+      "Jer 4:4"
     ]
   },
   {
@@ -132998,6 +133230,10 @@
       {
         "english": "be made weak",
         "condition": "When the Pual form describes a ruler made weak like the dead (Isa 14:10)."
+      },
+      {
+        "english": "in labor",
+        "condition": "When the feminine participle with כְּ compares a sound to that of a woman giving birth (Jer 4:31)."
       }
     ],
     "reason": "",
@@ -133018,7 +133254,8 @@
       "Pro 13:12",
       "Ecc 5:13",
       "Ecc 5:16",
-      "Isa 14:10"
+      "Isa 14:10",
+      "Jer 4:31"
     ]
   },
   {
@@ -133819,6 +134056,10 @@
       {
         "english": "far parts",
         "condition": "When the plural construct names the farthest parts of the north or of the pit (Isa 14:13, 14:15)."
+      },
+      {
+        "english": "farthest parts",
+        "condition": "When the plural construct before אֶרֶץ names the far edges of the earth (Jer 6:22)."
       }
     ],
     "reason": "",
@@ -133831,7 +134072,8 @@
       "Jdg 19:18",
       "1Sa 24:3",
       "Isa 14:13",
-      "Isa 14:15"
+      "Isa 14:15",
+      "Jer 6:22"
     ]
   },
   {
@@ -134250,6 +134492,10 @@
       {
         "english": "constant",
         "condition": "When the adjective describes persistent suffering in a person's bones (Job 33:19)."
+      },
+      {
+        "english": "enduring",
+        "condition": "When the adjective describes a nation that lasts (Jer 5:15)."
       }
     ],
     "reason": "",
@@ -134258,7 +134504,8 @@
       "Exo 14:27",
       "Deu 21:4",
       "Job 12:19",
-      "Job 33:19"
+      "Job 33:19",
+      "Jer 5:15"
     ]
   },
   {
@@ -135035,11 +135282,16 @@
       {
         "english": "coffin",
         "condition": "When the container holds an embalmed body (Gen 50:26)."
+      },
+      {
+        "english": "ark",
+        "condition": "When the construct noun stands before בְּרִית־יְהוָה and names the ark of the covenant (Jer 3:16)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 50:26"
+      "Gen 50:26",
+      "Jer 3:16"
     ]
   },
   {
@@ -136908,11 +137160,17 @@
       {
         "english": "bring to shelter",
         "condition": "When the causative form directs someone to protect livestock and other possessions from hail (Exo 9:19)."
+      },
+      {
+        "english": "take refuge",
+        "condition": "When the causative imperative commands people to seek safety from an enemy (Jer 4:6). When the causative imperative calls people to flee to a safe place (Jer 6:1)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 9:19"
+      "Exo 9:19",
+      "Jer 4:6",
+      "Jer 6:1"
     ]
   },
   {
@@ -137648,6 +137906,10 @@
       {
         "english": "come limping",
         "condition": "When defeated foreigners emerge from their defenses (2Sa 22:46)."
+      },
+      {
+        "english": "put on",
+        "condition": "When the imperative takes sackcloth as its object (Jer 4:8)."
       }
     ],
     "reason": "",
@@ -137658,7 +137920,8 @@
       "Jdg 18:17",
       "1Sa 25:13",
       "2Sa 6:14",
-      "2Sa 22:46"
+      "2Sa 22:46",
+      "Jer 4:8"
     ]
   },
   {
@@ -138764,10 +139027,16 @@
       "H2427"
     ],
     "default_english": "anguish",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pain",
+        "condition": "When the noun is compared to a woman giving birth (Jer 6:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 15:14"
+      "Exo 15:14",
+      "Jer 6:24"
     ]
   },
   {
@@ -139886,6 +140155,10 @@
       {
         "english": "cloud",
         "condition": "When the noun names the cloud on which the LORD rides (Isa 19:1)."
+      },
+      {
+        "english": "thickets",
+        "condition": "When the plural noun names the places where people hide from an enemy (Jer 4:29)."
       }
     ],
     "reason": "",
@@ -139893,7 +140166,8 @@
       "Exo 19:9",
       "2Sa 23:4",
       "Psa 104:3",
-      "Isa 19:1"
+      "Isa 19:1",
+      "Jer 4:29"
     ]
   },
   {
@@ -140296,11 +140570,17 @@
       {
         "english": "treacherous",
         "condition": "When the participle is used as a noun for those who deal treacherously (Pro 2:22)."
+      },
+      {
+        "english": "be treacherous",
+        "condition": "When the verb states the unfaithful conduct of a woman toward her companion and of the house of Israel toward the LORD (Jer 3:20). When the finite verb with its infinitive absolute and בִּי describes treachery against the LORD (Jer 5:11)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 21:8"
+      "Exo 21:8",
+      "Jer 3:20",
+      "Jer 5:11"
     ]
   },
   {
@@ -144741,6 +145021,10 @@
       {
         "english": "preserved",
         "condition": "When the passive participle in construct names those of Israel who were kept alive (Isa 49:6)."
+      },
+      {
+        "english": "watchers",
+        "condition": "When the plural participle names enemy people who come from a distant land against a city (Jer 4:16)."
       }
     ],
     "reason": "",
@@ -144751,7 +145035,8 @@
       "Pro 7:10",
       "Isa 1:8",
       "Isa 48:6",
-      "Isa 49:6"
+      "Isa 49:6",
+      "Jer 4:16"
     ]
   },
   {
@@ -146100,6 +146385,10 @@
       {
         "english": "be extinguished",
         "condition": "When fire is the subject of the negated verb and the fire does not go out (Isa 66:24)."
+      },
+      {
+        "english": "extinguish",
+        "condition": "When the intensive participle follows אֵין and describes no one who puts out a fire (Jer 4:4)."
       }
     ],
     "reason": "",
@@ -146108,7 +146397,8 @@
       "Lev 6:13",
       "2Sa 14:7",
       "Isa 43:17",
-      "Isa 66:24"
+      "Isa 66:24",
+      "Jer 4:4"
     ]
   },
   {
@@ -148849,6 +149139,10 @@
       {
         "english": "tear apart",
         "condition": "When a binding breaks or someone breaks it by force (Jdg 16:9)."
+      },
+      {
+        "english": "be separated",
+        "condition": "When the Niphal describes evil [people] not being separated out in refining (Jer 6:29)."
       }
     ],
     "reason": "",
@@ -148857,7 +149151,8 @@
       "Jos 4:18",
       "Jos 8:6",
       "Jos 8:16",
-      "Jdg 16:9"
+      "Jdg 16:9",
+      "Jer 6:29"
     ]
   },
   {
@@ -148894,6 +149189,10 @@
       {
         "english": "battle cry",
         "condition": "When the noun accompanies the voices of military commanders in battle (Job 39:25)."
+      },
+      {
+        "english": "alarm",
+        "condition": "When the construct noun stands before מִלְחָמָה and names the call that signals war (Jer 4:19)."
       }
     ],
     "reason": "",
@@ -148901,7 +149200,8 @@
       "Lev 23:24",
       "Num 23:21",
       "Job 8:21",
-      "Job 39:25"
+      "Job 39:25",
+      "Jer 4:19"
     ]
   },
   {
@@ -149593,12 +149893,17 @@
       {
         "english": "beaten",
         "condition": "When the plural noun follows wheat and describes its processing by blows (2Ch 2:10)."
+      },
+      {
+        "english": "wound",
+        "condition": "When the noun follows חֳלִי in a pair that names what is before the LORD (Jer 6:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 26:21",
-      "2Ch 2:10"
+      "2Ch 2:10",
+      "Jer 6:7"
     ]
   },
   {
@@ -149955,12 +150260,17 @@
       {
         "english": "treat as firstborn",
         "condition": "When the intensive form describes assigning a son the legal status of firstborn (Deu 21:16)."
+      },
+      {
+        "english": "give birth to a first child",
+        "condition": "When the feminine Hiphil participle with כְּ describes a woman bearing her first child (Jer 4:31)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 27:26",
-      "Deu 21:16"
+      "Deu 21:16",
+      "Jer 4:31"
     ]
   },
   {
@@ -150720,10 +151030,16 @@
       "H7751"
     ],
     "default_english": "go about",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "roam",
+        "condition": "When the plural imperative commands people to search through the streets of a city (Jer 5:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 11:8"
+      "Num 11:8",
+      "Jer 5:1"
     ]
   },
   {
@@ -150907,10 +151223,16 @@
       "H2973"
     ],
     "default_english": "act foolishly",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be foolish",
+        "condition": "When the Niphal describes people who do not know the way of the LORD (Jer 5:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 12:11"
+      "Num 12:11",
+      "Jer 5:4"
     ]
   },
   {
@@ -151719,6 +152041,10 @@
       {
         "english": "desert",
         "condition": "When the noun names dry barren land in a list of harsh places (Jer 2:6)."
+      },
+      {
+        "english": "desert plains",
+        "condition": "When the plural construct after זְאֵב names the open land where the wolf lives (Jer 5:6)."
       }
     ],
     "reason": "",
@@ -151726,7 +152052,8 @@
       "Num 22:1",
       "Num 26:3",
       "Deu 11:30",
-      "Jer 2:6"
+      "Jer 2:6",
+      "Jer 5:6"
     ]
   },
   {
@@ -151980,13 +152307,18 @@
       {
         "english": "sing",
         "condition": "When the verb introduces a public declaration of deliverance before other people (Job 33:27)."
+      },
+      {
+        "english": "watch",
+        "condition": "When the verb describes wicked people who watch like fowlers (Jer 5:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 23:9",
       "Num 24:17",
-      "Job 33:27"
+      "Job 33:27",
+      "Jer 5:26"
     ]
   },
   {
@@ -152371,11 +152703,16 @@
       {
         "english": "breaking down",
         "condition": "When the participle is followed by the noun \"wall\" as its object (Isa 22:5)."
+      },
+      {
+        "english": "keep fresh",
+        "condition": "When the Hiphil describes a well that keeps its water fresh and the city that keeps its evil fresh (Jer 6:7)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Num 24:17"
+      "Num 24:17",
+      "Jer 6:7"
     ]
   },
   {
@@ -153032,6 +153369,10 @@
       {
         "english": "compare",
         "condition": "When the intensive form with 'to whom' asks with what God can be compared (Isa 40:18, 40:25)."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the first-person perfect has the daughter of Zion as object (Jer 6:2)."
       }
     ],
     "reason": "",
@@ -153042,7 +153383,8 @@
       "Psa 48:9",
       "Sng 1:9",
       "Isa 40:18",
-      "Isa 40:25"
+      "Isa 40:25",
+      "Jer 6:2"
     ]
   },
   {
@@ -153198,10 +153540,18 @@
       "H2610"
     ],
     "default_english": "pollute",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "defile",
+        "condition": "When the verb has the land as its object or subject and states that prostitution makes it morally unclean (Jer 3:1, 3:2, 3:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 35:33"
+      "Num 35:33",
+      "Jer 3:1",
+      "Jer 3:2",
+      "Jer 3:9"
     ]
   },
   {
@@ -154282,10 +154632,16 @@
       "H3138"
     ],
     "default_english": "autumn rain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "early rain",
+        "condition": "When the noun is paired with מַלְקוֹשׁ and names the rain given in its time (Jer 5:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 11:14"
+      "Deu 11:14",
+      "Jer 5:24"
     ]
   },
   {
@@ -154296,10 +154652,17 @@
       "H4456"
     ],
     "default_english": "spring rain",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "latter rain",
+        "condition": "When the noun is paired with רְבִיבִים and is the subject of a negated verb (Jer 3:3). When the noun follows יוֹרֶה and names the rain given in its time (Jer 5:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 11:14"
+      "Deu 11:14",
+      "Jer 3:3",
+      "Jer 5:24"
     ]
   },
   {
@@ -154378,6 +154741,10 @@
       {
         "english": "splendor",
         "condition": "When the noun names the glory or beauty of a people, of honored people, or of the righteous (Isa 23:9, 24:16)."
+      },
+      {
+        "english": "most beautiful",
+        "condition": "When the noun stands before a plural of the same root in a chain that expresses the highest degree (Jer 3:19)."
       }
     ],
     "reason": "",
@@ -154387,7 +154754,8 @@
       "Deu 14:5",
       "Isa 4:2",
       "Isa 23:9",
-      "Isa 24:16"
+      "Isa 24:16",
+      "Jer 3:19"
     ]
   },
   {
@@ -154595,12 +154963,17 @@
       {
         "english": "band together",
         "condition": "When the verb with עַל describes gathering in a group against someone (Psa 94:21)."
+      },
+      {
+        "english": "gather in troops",
+        "condition": "When the Hithpolel describes people assembling at the house of a prostitute (Jer 5:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 14:1",
-      "Psa 94:21"
+      "Psa 94:21",
+      "Jer 5:7"
     ]
   },
   {
@@ -155187,13 +155560,18 @@
       {
         "english": "rebellious",
         "condition": "When the participle describes a people who turn from the LORD (Isa 65:2)."
+      },
+      {
+        "english": "rebels",
+        "condition": "When the plural participle is used as a noun after a construct form (Jer 6:28)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 21:18",
       "Deu 21:20",
-      "Isa 65:2"
+      "Isa 65:2",
+      "Jer 6:28"
     ]
   },
   {
@@ -156054,10 +156432,21 @@
       "H8047"
     ],
     "default_english": "horror",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "waste",
+        "condition": "When the noun with לְ names what the land is made into (Jer 4:7)."
+      },
+      {
+        "english": "appalling",
+        "condition": "When the noun is paired with שַׁעֲרוּרָה and describes a terrible event in the land (Jer 5:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 28:37"
+      "Deu 28:37",
+      "Jer 4:7",
+      "Jer 5:30"
     ]
   },
   {
@@ -156228,11 +156617,16 @@
       {
         "english": "delicacy",
         "condition": "When the reflexive infinitive describes a woman's accustomed comfort alongside tenderness (Deu 28:56)."
+      },
+      {
+        "english": "delicate",
+        "condition": "When the passive participle describes the daughter of Zion as dainty (Jer 6:2)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Deu 28:56"
+      "Deu 28:56",
+      "Jer 6:2"
     ]
   },
   {
@@ -156633,10 +157027,16 @@
       "H7241"
     ],
     "default_english": "heavy shower",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "showers",
+        "condition": "When the plural is the subject of the Niphal of מָנַע (Jer 3:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 32:2"
+      "Deu 32:2",
+      "Jer 3:3"
     ]
   },
   {
@@ -159089,10 +159489,16 @@
       "H5888"
     ],
     "default_english": "be exhausted",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "faint",
+        "condition": "When the soul is the subject and the verb describes weakness before killers (Jer 4:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jdg 4:21"
+      "Jdg 4:21",
+      "Jer 4:31"
     ]
   },
   {
@@ -159635,13 +160041,26 @@
       {
         "english": "be laid waste",
         "condition": "When the passive form stands with נִדְמָה in a lament over a city (Isa 15:1)."
+      },
+      {
+        "english": "devastate",
+        "condition": "When the passive form describes a people, a land, or tents destroyed by an attacker (Jer 4:13, 4:20). When the verb or the passive participle describes the ruin that an enemy brings on a people or a city (Jer 4:30, 5:6)."
+      },
+      {
+        "english": "devastator",
+        "condition": "When the definite active participle names the one who devastates a people (Jer 6:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:27",
       "Job 15:21",
-      "Isa 15:1"
+      "Isa 15:1",
+      "Jer 4:13",
+      "Jer 4:20",
+      "Jer 4:30",
+      "Jer 5:6",
+      "Jer 6:26"
     ]
   },
   {
@@ -162167,6 +162586,10 @@
       {
         "english": "forever",
         "condition": "When לנצח asks whether an action will continue indefinitely (2Sa 2:26). When a negated statement says that an action of God will not continue without end (Psa 103:9)."
+      },
+      {
+        "english": "to the end",
+        "condition": "When לָנֶצַח parallels לְעוֹלָם in a question about how long the LORD keeps anger (Jer 3:5)."
       }
     ],
     "reason": "",
@@ -162176,7 +162599,8 @@
       "1Ch 29:11",
       "Job 34:36",
       "Psa 10:11",
-      "Psa 74:3"
+      "Psa 74:3",
+      "Jer 3:5"
     ]
   },
   {
@@ -163065,6 +163489,10 @@
       {
         "english": "twist",
         "condition": "When the intensive form takes the face or surface of the earth as its object (Isa 24:1)."
+      },
+      {
+        "english": "make crooked",
+        "condition": "When the Hiphil takes דֶּרֶךְ as its object (Jer 3:21)."
       }
     ],
     "reason": "",
@@ -163073,7 +163501,8 @@
       "2Sa 7:14",
       "Psa 38:6",
       "Psa 106:6",
-      "Isa 24:1"
+      "Isa 24:1",
+      "Jer 3:21"
     ]
   },
   {
@@ -165000,10 +165429,16 @@
       "H5550"
     ],
     "default_english": "siege mound",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "siege ramp",
+        "condition": "When the noun is the object of the verb that describes a siege against a city (Jer 6:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Sa 20:15"
+      "2Sa 20:15",
+      "Jer 6:6"
     ]
   },
   {
@@ -165153,12 +165588,17 @@
       {
         "english": "be shaken",
         "condition": "When the verb describes a people thrown into turmoil before dying (Job 34:20)."
+      },
+      {
+        "english": "toss",
+        "condition": "When the Hithpael has the waves of the sea as its subject (Jer 5:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Sa 22:8",
-      "Job 34:20"
+      "Job 34:20",
+      "Jer 5:22"
     ]
   },
   {
@@ -165348,6 +165788,10 @@
       {
         "english": "polished",
         "condition": "When the passive participle describes an arrow made smooth and bright (Isa 49:2)."
+      },
+      {
+        "english": "cleanse",
+        "condition": "When the infinitive with לְ follows 'winnow' and describes a wind that does not clean grain (Jer 4:11)."
       }
     ],
     "reason": "",
@@ -165357,7 +165801,8 @@
       "Neh 5:18",
       "Job 33:3",
       "Ecc 3:18",
-      "Isa 49:2"
+      "Isa 49:2",
+      "Jer 4:11"
     ]
   },
   {
@@ -168925,10 +169370,16 @@
       "H4889"
     ],
     "default_english": "destruction",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "destroyer",
+        "condition": "When the noun is the object of the verb that describes setting it as a device against people (Jer 5:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 23:13"
+      "2Ki 23:13",
+      "Jer 5:26"
     ]
   },
   {
@@ -169903,10 +170354,16 @@
       "H8469"
     ],
     "default_english": "plea for mercy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "plea for favor",
+        "condition": "When the plural construct follows בְּכִי and names the cries of the sons of Israel (Jer 3:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ch 6:21"
+      "2Ch 6:21",
+      "Jer 3:21"
     ]
   },
   {
@@ -175689,13 +176146,18 @@
       {
         "english": "cry aloud",
         "condition": "When the imperative with קוֹל calls out loudly in a warning (Isa 10:30)."
+      },
+      {
+        "english": "neigh",
+        "condition": "When the horse image is applied to men who desire the wives of their neighbors (Jer 5:8)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Est 8:15",
       "Psa 104:15",
-      "Isa 10:30"
+      "Isa 10:30",
+      "Jer 5:8"
     ]
   },
   {
@@ -176280,13 +176742,18 @@
       {
         "english": "foolish [people]",
         "condition": "When the plural noun names people who do not wander on the road (Isa 35:8)."
+      },
+      {
+        "english": "foolish",
+        "condition": "When the singular adjective is the predicate that describes the people (Jer 4:22)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 5:2",
       "Job 5:3",
-      "Isa 35:8"
+      "Isa 35:8",
+      "Jer 4:22"
     ]
   },
   {
@@ -179550,13 +180017,18 @@
       {
         "english": "remove",
         "condition": "When the causative participle takes a garment as its object (Pro 25:20)."
+      },
+      {
+        "english": "adorn",
+        "condition": "When the verb takes ornaments of gold as its object (Jer 4:30)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 28:8",
       "Job 40:10",
-      "Pro 25:20"
+      "Pro 25:20",
+      "Jer 4:30"
     ]
   },
   {
@@ -183430,10 +183902,16 @@
       "H3302"
     ],
     "default_english": "be beautiful",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make oneself beautiful",
+        "condition": "When the Hithpael describes a woman adorning herself (Jer 4:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 45:2"
+      "Psa 45:2",
+      "Jer 4:30"
     ]
   },
   {
@@ -184440,12 +184918,17 @@
       {
         "english": "kindle",
         "condition": "When the infinitive with ל takes רִיב as its object and describes stirring up a quarrel (Pro 26:21)."
+      },
+      {
+        "english": "blow fiercely",
+        "condition": "When the bellows are the subject and the verb describes the blast on the fire (Jer 6:29)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 69:3",
-      "Pro 26:21"
+      "Pro 26:21",
+      "Jer 6:29"
     ]
   },
   {
@@ -188801,11 +189284,16 @@
       {
         "english": "which",
         "condition": "When אֵי־זֶה introduces an indirect question about which option is good (Ecc 2:3)."
+      },
+      {
+        "english": "why",
+        "condition": "When אֵי with לָזֹאת asks for the reason of an act (Jer 5:7)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Pro 31:4"
+      "Pro 31:4",
+      "Jer 5:7"
     ]
   },
   {
@@ -188996,10 +189484,17 @@
       "H5530"
     ],
     "default_english": "fool",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "senseless",
+        "condition": "When the plural adjective describes sons who do not know the LORD (Jer 4:22). When the adjective describes a people who lack understanding (Jer 5:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ecc 2:19"
+      "Ecc 2:19",
+      "Jer 4:22",
+      "Jer 5:21"
     ]
   },
   {
@@ -190042,12 +190537,17 @@
       {
         "english": "clearly",
         "condition": "When the plural noun is the object of 'speak' and describes clear speech (Isa 32:4)."
+      },
+      {
+        "english": "scorching",
+        "condition": "When the adjective describes a hot wind from the bare heights (Jer 4:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Sng 5:10",
-      "Isa 32:4"
+      "Isa 32:4",
+      "Jer 4:11"
     ]
   },
   {
@@ -192060,10 +192560,16 @@
       "H5189"
     ],
     "default_english": "tendril",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "branch",
+        "condition": "When the plural with a suffix names the branches of a vine (Jer 5:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 18:5"
+      "Isa 18:5",
+      "Jer 5:10"
     ]
   },
   {
@@ -195104,6 +195610,292 @@
     "reason": "",
     "source_examples": [
       "Jer 2:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵיפֹה",
+    "transliteration": "eyfoh",
+    "strong_numbers": [
+      "H0375"
+    ],
+    "default_english": "where",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 3:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סְבֹךְ",
+    "transliteration": "sōḇeḵ",
+    "strong_numbers": [
+      "H5441"
+    ],
+    "default_english": "thicket",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 4:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נִיר",
+    "transliteration": "nir",
+    "strong_numbers": [
+      "H5214"
+    ],
+    "default_english": "break up",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 4:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יָפַח",
+    "transliteration": "yafach",
+    "strong_numbers": [
+      "H3306"
+    ],
+    "default_english": "gasp for breath",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 4:31"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָגַב",
+    "transliteration": "agav",
+    "strong_numbers": [
+      "H5689"
+    ],
+    "default_english": "lust after",
+    "alternatives": [
+      {
+        "english": "lovers",
+        "condition": "When the plural participle names those who desire a woman (Jer 4:30)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jer 4:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זוּן",
+    "transliteration": "zun",
+    "strong_numbers": [
+      "H2109"
+    ],
+    "default_english": "feed",
+    "alternatives": [
+      {
+        "english": "well-fed",
+        "condition": "When the passive participle describes horses that have been fed well (Jer 5:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁכָה",
+    "transliteration": "shakham",
+    "strong_numbers": [
+      "H7904"
+    ],
+    "default_english": "rise early",
+    "alternatives": [
+      {
+        "english": "roam",
+        "condition": "When the participle describes horses in the image of men who desire the wives of their neighbors (Jer 5:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׁרָה",
+    "transliteration": "shurah",
+    "strong_numbers": [
+      "H8284"
+    ],
+    "default_english": "row",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָשַׁשׁ",
+    "transliteration": "rashash",
+    "strong_numbers": [
+      "H7567"
+    ],
+    "default_english": "demolish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּלוּב",
+    "transliteration": "keluv",
+    "strong_numbers": [
+      "H3619"
+    ],
+    "default_english": "cage",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשַׁת",
+    "transliteration": "ashet",
+    "strong_numbers": [
+      "H6245"
+    ],
+    "default_english": "become sleek",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁעֲרוּרָה",
+    "transliteration": "sha'arurah",
+    "strong_numbers": [
+      "H8186"
+    ],
+    "default_english": "horrible [thing]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 5:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֵצָה",
+    "transliteration": "ets",
+    "strong_numbers": [
+      "H6097"
+    ],
+    "default_english": "tree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַלְסִלָּה",
+    "transliteration": "salsillah",
+    "strong_numbers": [
+      "H5552"
+    ],
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְגּוֹעַ",
+    "transliteration": "margoa'",
+    "strong_numbers": [
+      "H4771"
+    ],
+    "default_english": "rest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּלַשׁ",
+    "transliteration": "palash",
+    "strong_numbers": [
+      "H6428"
+    ],
+    "default_english": "roll",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּמְרוּר",
+    "transliteration": "tamrur",
+    "strong_numbers": [
+      "H8563"
+    ],
+    "default_english": "bitterness",
+    "alternatives": [
+      {
+        "english": "most bitter",
+        "condition": "When the plural follows מִסְפֵּד and describes the lamentation as most bitter (Jer 6:26)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּחוֹן",
+    "transliteration": "bachon",
+    "strong_numbers": [
+      "H0969"
+    ],
+    "default_english": "tester",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַפֻּחַ",
+    "transliteration": "mappuach",
+    "strong_numbers": [
+      "H4647"
+    ],
+    "default_english": "bellows",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 6:29"
     ]
   }
 ]
