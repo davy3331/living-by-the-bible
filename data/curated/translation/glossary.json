@@ -1535,13 +1535,18 @@
       {
         "english": "wicked [people]",
         "condition": "When the plural noun names people (Pro 2:22)."
+      },
+      {
+        "english": "wicked [person]",
+        "condition": "When the singular noun names a person who is warned of death and English supplies [person] in brackets (Ezk 3:18)."
       }
     ],
     "reason": "State the kind of wrongdoing as the context allows.",
     "source_examples": [
       "Psa 82:4",
       "Exo 9:27",
-      "Pro 2:22"
+      "Pro 2:22",
+      "Ezk 3:18"
     ]
   },
   {
@@ -22774,6 +22779,14 @@
       {
         "english": "beasts",
         "condition": "When the construct feminine noun names the animals of the field who are called to eat (Isa 56:9)."
+      },
+      {
+        "english": "living creatures",
+        "condition": "When the plural feminine noun names the beings of the vision of the throne (Ezk 1:5, 1:13, 1:14, 1:15, 1:19)."
+      },
+      {
+        "english": "living creature",
+        "condition": "When the definite singular names the beings of the vision as one group (Ezk 1:20). When the singular feminine noun חַיָּה names the living creature of the vision (Ezk 1:21, 1:22). When the feminine plural noun with the article names the creatures of the vision (Ezk 3:13)."
       }
     ],
     "reason": "The path of life is contrasted with Sheol below.",
@@ -23488,12 +23501,17 @@
       {
         "english": "stumbling blocks",
         "condition": "When the plural names things that the LORD places before a people so that they stumble (Jer 6:21)."
+      },
+      {
+        "english": "stumbling block",
+        "condition": "When the singular noun names what the LORD puts before a righteous person who turns away from righteousness (Ezk 3:20)."
       }
     ],
     "reason": "The object is placed in front of the blind.",
     "source_examples": [
       "Lev 19:14",
-      "Jer 6:21"
+      "Jer 6:21",
+      "Ezk 3:20"
     ]
   },
   {
@@ -103671,12 +103689,17 @@
       {
         "english": "armed with",
         "condition": "When the participle with קשת describes men equipped with bows (1Ch 12:2)."
+      },
+      {
+        "english": "touch",
+        "condition": "When the causative participle describes wings touching one another (Ezk 3:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 1:9",
-      "1Ch 12:2"
+      "1Ch 12:2",
+      "Ezk 3:13"
     ]
   },
   {
@@ -104519,10 +104542,16 @@
       "H6504"
     ],
     "default_english": "separate",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "spread out",
+        "condition": "When the participle describes wings that are extended (Ezk 1:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:17"
+      "Rut 1:17",
+      "Ezk 1:11"
     ]
   },
   {
@@ -105066,6 +105095,10 @@
       {
         "english": "appearance",
         "condition": "When the noun compares the visible characteristics of manna and bdellium (Num 11:7)."
+      },
+      {
+        "english": "gleam",
+        "condition": "When כְּעֵין introduces a comparison with the shining look of a substance (Ezk 1:4, 1:7, 1:16). When כְּעֵין introduces a comparison with the brightness of a substance (Ezk 1:22, 1:27)."
       }
     ],
     "reason": "",
@@ -105074,7 +105107,12 @@
       "Rut 2:9",
       "Gen 16:7",
       "Lev 13:55",
-      "Num 11:7"
+      "Num 11:7",
+      "Ezk 1:4",
+      "Ezk 1:7",
+      "Ezk 1:16",
+      "Ezk 1:22",
+      "Ezk 1:27"
     ]
   },
   {
@@ -112040,6 +112078,10 @@
       {
         "english": "hand over",
         "condition": "When the causative form describes delivering an escaped slave to a master (Deu 23:15). When the causative form describes giving people or their life over to the sword or the pestilence (Psa 78:50, 78:62)."
+      },
+      {
+        "english": "shut",
+        "condition": "When the Niphal imperative tells a person to confine himself inside a house (Ezk 3:24)."
       }
     ],
     "reason": "",
@@ -112059,7 +112101,8 @@
       "1Ki 6:21",
       "1Ki 7:49",
       "1Ki 7:50",
-      "Psa 35:3"
+      "Psa 35:3",
+      "Ezk 3:24"
     ]
   },
   {
@@ -113709,11 +113752,17 @@
       "H0269"
     ],
     "default_english": "sister",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "other",
+        "condition": "When אִשָּׁה אֶל־אֲחוֹתָהּ names the corresponding wing (Ezk 1:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 4:22",
-      "Gen 12:13"
+      "Gen 12:13",
+      "Ezk 1:9"
     ],
     "status": "draft"
   },
@@ -119106,6 +119155,10 @@
       {
         "english": "din",
         "condition": "When the noun names the noise of wheels (Jer 47:3)."
+      },
+      {
+        "english": "turmoil",
+        "condition": "When the noun has a second-person plural suffix and is compared with the nations by מִן (Ezk 5:7)."
       }
     ],
     "reason": "",
@@ -121361,10 +121414,16 @@
       "H3374"
     ],
     "default_english": "fear",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fearsomeness",
+        "condition": "When the noun names what causes fear in the rims of the wheels (Ezk 1:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 20:11"
+      "Gen 20:11",
+      "Ezk 1:18"
     ]
   },
   {
@@ -122809,10 +122868,16 @@
       "H4948"
     ],
     "default_english": "weight",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "weighing",
+        "condition": "When the noun stands in construct after מֹאזְנֵי and names the purpose of the balances (Ezk 5:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 24:22"
+      "Gen 24:22",
+      "Ezk 5:1"
     ]
   },
   {
@@ -126678,6 +126743,10 @@
       {
         "english": "pasture",
         "condition": "When the singular noun with נִרְחָב describes grazing land (Isa 30:23)."
+      },
+      {
+        "english": "battering ram",
+        "condition": "When the plural names siege equipment that is placed around a city (Ezk 4:2)."
       }
     ],
     "reason": "",
@@ -127627,6 +127696,10 @@
       {
         "english": "832",
         "condition": "When the plural specifies the hundreds in 832 persons (Jer 52:29)."
+      },
+      {
+        "english": "390",
+        "condition": "When the plural שְׁלֹשׁ מֵאוֹת combines with תִּשְׁעִים to express 390 days (Ezk 4:5, 4:9)."
       }
     ],
     "reason": "",
@@ -128220,6 +128293,10 @@
       {
         "english": "832",
         "condition": "When the numeral specifies the tens in 832 persons (Jer 52:29)."
+      },
+      {
+        "english": "30th",
+        "condition": "When the numeral gives a year count (Ezk 1:1)."
       }
     ],
     "reason": "",
@@ -128257,7 +128334,8 @@
       "1Ch 23:3",
       "2Ch 15:19",
       "2Ch 16:1",
-      "Neh 5:14"
+      "Neh 5:14",
+      "Ezk 1:1"
     ]
   },
   {
@@ -129953,12 +130031,17 @@
       {
         "english": "is silent",
         "condition": "When the Niphal describes a ewe before its shearers (Isa 53:7)."
+      },
+      {
+        "english": "mute",
+        "condition": "When the Niphal describes a person who loses the ability to speak (Ezk 3:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 37:7",
-      "Isa 53:7"
+      "Isa 53:7",
+      "Ezk 3:26"
     ]
   },
   {
@@ -137360,6 +137443,10 @@
       {
         "english": "weaken",
         "condition": "When the intensive participle takes hands as its object and describes taking away the courage of people (Jer 38:4)."
+      },
+      {
+        "english": "lower",
+        "condition": "When the Piel imperfect takes wings as its object and describes letting them down (Ezk 1:24, 1:25)."
       }
     ],
     "reason": "",
@@ -137378,7 +137465,9 @@
       "Psa 46:10",
       "Pro 18:9",
       "Isa 5:24",
-      "Jer 38:4"
+      "Jer 38:4",
+      "Ezk 1:24",
+      "Ezk 1:25"
     ]
   },
   {
@@ -143889,6 +143978,10 @@
       {
         "english": "down",
         "condition": "When למטה indicates the downward course of diverted water (2Ch 32:30)."
+      },
+      {
+        "english": "downward",
+        "condition": "When וּלְמַטָּה follows a reference point and gives the direction below it (Ezk 1:27)."
       }
     ],
     "reason": "",
@@ -143896,7 +143989,8 @@
       "Exo 26:24",
       "Exo 27:5",
       "Exo 28:27",
-      "2Ch 32:30"
+      "2Ch 32:30",
+      "Ezk 1:27"
     ]
   },
   {
@@ -145483,10 +145577,17 @@
       "H7253"
     ],
     "default_english": "fourth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "side",
+        "condition": "When the plural with a suffix names a side of the living creatures or of the wheels (Ezk 1:8, 1:17)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 29:40"
+      "Exo 29:40",
+      "Ezk 1:8",
+      "Ezk 1:17"
     ]
   },
   {
@@ -145976,6 +146077,10 @@
       {
         "english": "besieged",
         "condition": "When a narrative verb states that an army surrounded a city and laid siege to it (Jer 39:1)."
+      },
+      {
+        "english": "bind",
+        "condition": "When the verb takes items as its object and בְּ names the garment in which they are tied (Ezk 5:3)."
       }
     ],
     "reason": "",
@@ -145990,7 +146095,8 @@
       "2Ki 6:25",
       "Est 8:11",
       "Psa 139:5",
-      "Jer 39:1"
+      "Jer 39:1",
+      "Ezk 5:3"
     ]
   },
   {
@@ -146816,12 +146922,17 @@
       {
         "english": "spread out",
         "condition": "When the participle describes God spreading out the earth (Isa 42:5)."
+      },
+      {
+        "english": "stamp",
+        "condition": "When the imperative takes the foot as the means of the action in the command to stamp with the foot (Ezk 6:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 39:3",
-      "Isa 42:5"
+      "Isa 42:5",
+      "Ezk 6:11"
     ]
   },
   {
@@ -147915,10 +148026,16 @@
       "H6292"
     ],
     "default_english": "foul [meat]",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "foul",
+        "condition": "When the noun stands after בָּשָׂר and the English word 'meat' renders בָּשָׂר (Ezk 4:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 7:18"
+      "Lev 7:18",
+      "Ezk 4:14"
     ]
   },
   {
@@ -149360,13 +149477,18 @@
       {
         "english": "boss",
         "condition": "When the construct plural identifies the raised central parts of shields (Job 15:26)."
+      },
+      {
+        "english": "rims",
+        "condition": "When the plural names the outer edges of the wheels (Ezk 1:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 14:9",
       "Job 13:12",
-      "Job 15:26"
+      "Job 15:26",
+      "Ezk 1:18"
     ]
   },
   {
@@ -150067,10 +150189,17 @@
       "H4884"
     ],
     "default_english": "volume",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "measure",
+        "condition": "When the noun follows בְּ and states the measured amount of water in a ration (Ezk 4:11, 4:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 19:35"
+      "Lev 19:35",
+      "Ezk 4:11",
+      "Ezk 4:16"
     ]
   },
   {
@@ -153080,10 +153209,16 @@
       "H4805"
     ],
     "default_english": "rebellion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rebellious",
+        "condition": "When the noun is the predicate of a prohibition and describes a person's conduct (Ezk 2:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 17:10"
+      "Num 17:10",
+      "Ezk 2:8"
     ]
   },
   {
@@ -163721,6 +163856,10 @@
       {
         "english": "96",
         "condition": "When the numeral combines with וששה to count 96 rams (Ezr 8:35)."
+      },
+      {
+        "english": "390",
+        "condition": "When the numeral combines with שְׁלֹשׁ מֵאוֹת to express 390 days (Ezk 4:5, 4:9)."
       }
     ],
     "reason": "",
@@ -167368,6 +167507,10 @@
       {
         "english": "row",
         "condition": "When the plural construct describes the arrangement of protective shields (Job 41:15)."
+      },
+      {
+        "english": "ravines",
+        "condition": "When the plural with the article names watercourses in a list of landforms that a speech addresses (Ezk 6:3)."
       }
     ],
     "reason": "",
@@ -167375,7 +167518,8 @@
       "2Sa 22:16",
       "Job 12:21",
       "Job 40:18",
-      "Job 41:15"
+      "Job 41:15",
+      "Ezk 6:3"
     ]
   },
   {
@@ -183118,10 +183262,16 @@
       "H1899"
     ],
     "default_english": "rumbling",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "moaning",
+        "condition": "When the noun names one of the contents written on a scroll, after laments (Ezk 2:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 37:2"
+      "Job 37:2",
+      "Ezk 2:10"
     ]
   },
   {
@@ -185542,12 +185692,17 @@
       {
         "english": "forsaken",
         "condition": "When the construct adjective with אִישִׁים describes a person left alone by people (Isa 53:3)."
+      },
+      {
+        "english": "refrain",
+        "condition": "When the definite form names a person who refrains from listening (Ezk 3:27)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 39:4",
-      "Isa 53:3"
+      "Isa 53:3",
+      "Ezk 3:27"
     ]
   },
   {
@@ -194382,10 +194537,21 @@
       "H4923"
     ],
     "default_english": "desolate place",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "horror",
+        "condition": "When the noun names what a city becomes before the nations, in a list with reproach and discipline (Ezk 5:15)."
+      },
+      {
+        "english": "a horror",
+        "condition": "When the noun follows שְׁמָמָה in the pair 'a wasteland and a horror' (Ezk 6:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 15:6"
+      "Isa 15:6",
+      "Ezk 5:15",
+      "Ezk 6:14"
     ]
   },
   {
@@ -199726,6 +199892,203 @@
     "reason": "",
     "source_examples": [
       "Lam 5:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַשְׁמַל",
+    "transliteration": "chashmal",
+    "strong_numbers": [
+      "H2830"
+    ],
+    "default_english": "amber",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 1:4",
+      "Ezk 1:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָצַץ",
+    "transliteration": "natsats",
+    "strong_numbers": [
+      "H5340"
+    ],
+    "default_english": "sparkle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 1:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָלָל",
+    "transliteration": "qalal",
+    "strong_numbers": [
+      "H7044"
+    ],
+    "default_english": "polished",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 1:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּזָק",
+    "transliteration": "bazaq",
+    "strong_numbers": [
+      "H0965"
+    ],
+    "default_english": "flash of lightning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 1:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָצָא",
+    "transliteration": "ruts",
+    "strong_numbers": [
+      "H7519"
+    ],
+    "default_english": "run",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 1:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָרָב",
+    "transliteration": "sarab",
+    "strong_numbers": [
+      "H5621"
+    ],
+    "default_english": "thistle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 2:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סַלּוֹן",
+    "transliteration": "sallon",
+    "strong_numbers": [
+      "H5544"
+    ],
+    "default_english": "thorn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 2:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הִי",
+    "transliteration": "hi",
+    "strong_numbers": [
+      "H1958"
+    ],
+    "default_english": "woe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 2:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֹּחַן",
+    "transliteration": "dochan",
+    "strong_numbers": [
+      "H1764"
+    ],
+    "default_english": "millet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 4:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עוּג",
+    "transliteration": "ug",
+    "strong_numbers": [
+      "H5746"
+    ],
+    "default_english": "bake",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צָפִיעַ",
+    "transliteration": "tsafia'",
+    "strong_numbers": [
+      "H6832"
+    ],
+    "default_english": "dung",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 4:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׁמָּמוֹן",
+    "transliteration": "shimmamon",
+    "strong_numbers": [
+      "H8078"
+    ],
+    "default_english": "horror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 4:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גַּלָּב",
+    "transliteration": "gallav",
+    "strong_numbers": [
+      "H1532"
+    ],
+    "default_english": "barber",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 5:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּדוּפָה",
+    "transliteration": "gedufah",
+    "strong_numbers": [
+      "H1422"
+    ],
+    "default_english": "reviling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 5:15"
     ]
   }
 ]
