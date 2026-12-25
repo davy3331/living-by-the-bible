@@ -48,7 +48,12 @@
       "H3069"
     ],
     "default_english": "the Lord GOD",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "O Lord GOD",
+        "condition": "When the divine title is used in direct address (Jer 32:17, 32:25)."
+      }
+    ],
     "reason": "Use this English order for the two titles even when the Hebrew puts H3069 before Adonai.",
     "source_examples": [
       "Ezk 2:4",
@@ -6796,6 +6801,10 @@
       {
         "english": "be removed",
         "condition": "When the passive form has a dwelling as its subject and describes its removal (Isa 38:12)."
+      },
+      {
+        "english": "open",
+        "condition": "When the passive participle names the copy of a document that is not sealed (Jer 32:11). When the passive participle describes a document that is not sealed (Jer 32:14)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6820,7 +6829,9 @@
       "Est 3:14",
       "Job 20:28",
       "Pro 27:25",
-      "Isa 38:12"
+      "Isa 38:12",
+      "Jer 32:11",
+      "Jer 32:14"
     ]
   },
   {
@@ -104821,13 +104832,19 @@
       {
         "english": "kinds",
         "condition": "When the plural names kinds of punishment that the LORD appoints (Jer 15:3)."
+      },
+      {
+        "english": "families",
+        "condition": "When the plural names the family groups of the people of Israel (Jer 31:1). When שְׁתֵּי הַמִּשְׁפָּחוֹת names the two descendant groups that the LORD chose (Jer 33:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:1",
       "Rut 2:3",
-      "Jer 15:3"
+      "Jer 15:3",
+      "Jer 31:1",
+      "Jer 33:24"
     ]
   },
   {
@@ -108542,7 +108559,7 @@
       },
       {
         "english": "buy",
-        "condition": "When the participle identifies a prospective buyer of slaves (Deu 28:68)."
+        "condition": "When the participle identifies a prospective buyer of slaves (Deu 28:68). When the plural verb has no stated subject and describes the purchase of fields in a land transaction (Jer 32:44)."
       },
       {
         "english": "bought",
@@ -108577,7 +108594,8 @@
       "Deu 28:68",
       "1Ki 16:24",
       "Neh 5:8",
-      "Isa 24:2"
+      "Isa 24:2",
+      "Jer 32:44"
     ]
   },
   {
@@ -113191,6 +113209,10 @@
       {
         "english": "lament",
         "condition": "When the verb follows a prohibition of weeping for the dead and names the expression of grief (Jer 22:10)."
+      },
+      {
+        "english": "grieving",
+        "condition": "When the Hithpael participle describes Ephraim grieving over his state (Jer 31:18)."
       }
     ],
     "reason": "",
@@ -113201,7 +113223,8 @@
       "Job 2:11",
       "Jer 4:1",
       "Jer 18:16",
-      "Jer 22:10"
+      "Jer 22:10",
+      "Jer 31:18"
     ]
   },
   {
@@ -113569,7 +113592,7 @@
       },
       {
         "english": "document",
-        "condition": "When the noun identifies a written accusation in a legal dispute (Job 31:35)."
+        "condition": "When the noun identifies a written accusation in a legal dispute (Job 31:35). When the noun names a written deed of purchase or a legal record of a land transaction (Jer 32:44)."
       },
       {
         "english": "writing",
@@ -113590,7 +113613,8 @@
       "Job 31:35",
       "Isa 29:11",
       "Isa 29:12",
-      "Isa 34:4"
+      "Isa 34:4",
+      "Jer 32:44"
     ]
   },
   {
@@ -114779,10 +114803,17 @@
       "H3607"
     ],
     "default_english": "hold back",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "confine",
+        "condition": "When the verb describes holding a person in a place under guard (Jer 32:2, 32:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 8:2"
+      "Gen 8:2",
+      "Jer 32:2",
+      "Jer 32:3"
     ]
   },
   {
@@ -116295,6 +116326,10 @@
       {
         "english": "grape gatherer",
         "condition": "When the participle names the person who gathers grapes (Jer 6:9)."
+      },
+      {
+        "english": "inaccessible",
+        "condition": "When the feminine plural passive participle names things that cannot be reached, as fortified places cannot (Jer 33:3)."
       }
     ],
     "reason": "",
@@ -116304,7 +116339,8 @@
       "Lev 25:11",
       "Num 13:28",
       "Isa 22:10",
-      "Jer 6:9"
+      "Jer 6:9",
+      "Jer 33:3"
     ]
   },
   {
@@ -122065,6 +122101,10 @@
       {
         "english": "circuits",
         "condition": "When the plural with a suffix names the circular paths of the wind (Ecc 1:6)."
+      },
+      {
+        "english": "surroundings",
+        "condition": "When the plural construct with a preposition names the area around a city (Jer 32:44, 33:13)."
       }
     ],
     "reason": "",
@@ -122075,7 +122115,9 @@
       "Exo 30:3",
       "2Ch 23:7",
       "2Ch 32:22",
-      "Ecc 1:6"
+      "Ecc 1:6",
+      "Jer 32:44",
+      "Jer 33:13"
     ]
   },
   {
@@ -122833,6 +122875,10 @@
       {
         "english": "within",
         "condition": "When בְּעוֹד stands before a span of time and names the limit of time (Jer 28:3, 28:11)."
+      },
+      {
+        "english": "farther",
+        "condition": "When עוֹד follows the verb יָצָא and describes the measuring line extending beyond the point already reached (Jer 31:39)."
       }
     ],
     "reason": "",
@@ -122859,7 +122905,8 @@
       "1Ch 29:3",
       "2Ch 17:6",
       "Jer 28:3",
-      "Jer 28:11"
+      "Jer 28:11",
+      "Jer 31:39"
     ]
   },
   {
@@ -131867,6 +131914,14 @@
       {
         "english": "support",
         "condition": "When the verb describes the LORD helping the fatherless child, the widow, or humble people (Psa 146:9, 147:6)."
+      },
+      {
+        "english": "call witnesses",
+        "condition": "When the causative form takes עֵדִים as its object and describes summoning people to witness a transaction (Jer 32:10). When the causative imperative takes עֵדִים as its object and describes having people serve as witnesses to a purchase (Jer 32:25)."
+      },
+      {
+        "english": "call",
+        "condition": "When the causative infinitive absolute takes witnesses as its object and describes summoning them for a legal act (Jer 32:44)."
       }
     ],
     "reason": "",
@@ -131879,7 +131934,10 @@
       "Psa 20:8",
       "Psa 119:61",
       "Psa 146:9",
-      "Psa 147:6"
+      "Psa 147:6",
+      "Jer 32:10",
+      "Jer 32:25",
+      "Jer 32:44"
     ]
   },
   {
@@ -135418,6 +135476,10 @@
       {
         "english": "though",
         "condition": "When עַל with לֹא introduces what a person had not done (Isa 53:9)."
+      },
+      {
+        "english": "from before",
+        "condition": "When מֵעַל stands before פָּנָי and names removal from the presence of the speaker (Jer 32:31)."
       }
     ],
     "reason": "",
@@ -135519,7 +135581,8 @@
       "Psa 116:12",
       "Psa 119:164",
       "Psa 119:162",
-      "Isa 53:9"
+      "Isa 53:9",
+      "Jer 32:31"
     ]
   },
   {
@@ -138981,11 +139044,18 @@
       "H3119"
     ],
     "default_english": "by day",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "day",
+        "condition": "When the pair יוֹמָם־וָלַיְלָה names the fixed order of day and night (Jer 33:20, 33:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 13:21",
-      "Exo 13:22"
+      "Exo 13:22",
+      "Jer 33:20",
+      "Jer 33:25"
     ]
   },
   {
@@ -139580,13 +139650,18 @@
       {
         "english": "pasture",
         "condition": "When the noun identifies the place where a shepherd follows a flock (2Sa 7:8)."
+      },
+      {
+        "english": "dwelling place",
+        "condition": "When the construct noun names a place where people live and is the addressee of a blessing (Jer 31:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:13",
       "2Sa 7:8",
-      "Job 8:6"
+      "Job 8:6",
+      "Jer 31:23"
     ]
   },
   {
@@ -146367,6 +146442,10 @@
       {
         "english": "fatty ashes",
         "condition": "When the noun identifies the residue of offerings burned on the altar (Lev 1:16, 4:12)."
+      },
+      {
+        "english": "ashes",
+        "condition": "When the noun follows הַפְּגָרִים in the description of the valley and names burned remains (Jer 31:40)."
       }
     ],
     "reason": "",
@@ -146374,7 +146453,8 @@
       "Lev 1:16",
       "Lev 4:12",
       "Lev 6:10",
-      "Lev 6:11"
+      "Lev 6:11",
+      "Jer 31:40"
     ]
   },
   {
@@ -151010,6 +151090,10 @@
       {
         "english": "in front of",
         "condition": "When the noun with a suffix locates the gaze in front of the person (Pro 4:25). When the noun with a suffix locates what a person understands in front of their own faces (Isa 5:21)."
+      },
+      {
+        "english": "straight ahead",
+        "condition": "When נֶגְדּוֹ with a suffix gives the direction in which the measuring line goes out (Jer 31:39)."
       }
     ],
     "reason": "",
@@ -151025,7 +151109,8 @@
       "Job 10:17",
       "Psa 10:5",
       "Psa 22:25",
-      "Pro 4:25"
+      "Pro 4:25",
+      "Jer 31:39"
     ]
   },
   {
@@ -157415,6 +157500,10 @@
       {
         "english": "moment",
         "condition": "When the first-person form follows עַד and describes a very short time (Pro 12:19)."
+      },
+      {
+        "english": "find rest",
+        "condition": "When the Hiphil infinitive with a suffix follows הָלוֹךְ and states the purpose of going (Jer 31:2)."
       }
     ],
     "reason": "",
@@ -157422,7 +157511,8 @@
       "Deu 28:65",
       "Job 7:5",
       "Job 26:12",
-      "Pro 12:19"
+      "Pro 12:19",
+      "Jer 31:2"
     ]
   },
   {
@@ -164802,6 +164892,10 @@
       {
         "english": "wake up",
         "condition": "When the Hiphil imperative addresses the dwellers of the dust (Isa 26:19)."
+      },
+      {
+        "english": "awoke",
+        "condition": "When the Hiphil perfect has no object and tells that the speaker woke in the past (Jer 31:26)."
       }
     ],
     "reason": "",
@@ -170181,10 +170275,16 @@
       "H6725"
     ],
     "default_english": "monument",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "road markers",
+        "condition": "When the plural names markers that people set up along a road (Jer 31:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 23:17"
+      "2Ki 23:17",
+      "Jer 31:21"
     ]
   },
   {
@@ -171855,12 +171955,17 @@
       {
         "english": "calmness",
         "condition": "When the noun is the subject of giving rest to great sins in advice about a ruler's anger (Ecc 10:4)."
+      },
+      {
+        "english": "cure",
+        "condition": "When the noun follows אֲרֻכָה 'healing' and the two words are kept different in English (Jer 33:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ch 21:18",
-      "Ecc 10:4"
+      "Ecc 10:4",
+      "Jer 33:6"
     ]
   },
   {
@@ -184420,6 +184525,10 @@
       {
         "english": "drink its fill",
         "condition": "When the sword or the land is the subject and the verb describes being satisfied with blood (Isa 34:5, 34:7)."
+      },
+      {
+        "english": "drench",
+        "condition": "When the intensive form with a first-person subject promises that the LORD will fill a person with rich food (Jer 31:14). When the causative form takes a weary soul as its object and describes giving plentiful drink (Jer 31:25)."
       }
     ],
     "reason": "",
@@ -184428,7 +184537,9 @@
       "Pro 11:25",
       "Isa 16:9",
       "Isa 34:5",
-      "Isa 34:7"
+      "Isa 34:7",
+      "Jer 31:14",
+      "Jer 31:25"
     ]
   },
   {
@@ -186543,10 +186654,16 @@
       "H1669"
     ],
     "default_english": "be faint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "languish",
+        "condition": "When the verb follows a negated form of יָסַף and states that the people will not suffer sorrow any more (Jer 31:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 88:9"
+      "Psa 88:9",
+      "Jer 31:12"
     ]
   },
   {
@@ -188612,6 +188729,10 @@
       {
         "english": "is",
         "condition": "When the word states that something, such as the word of the LORD, is present with someone (Jer 27:18)."
+      },
+      {
+        "english": "there will be",
+        "condition": "When the word introduces a future day in a statement of existence (Jer 31:6)."
       }
     ],
     "reason": "",
@@ -188621,7 +188742,8 @@
       "Pro 12:18",
       "Ecc 4:9",
       "Ecc 6:11",
-      "Jer 27:18"
+      "Jer 27:18",
+      "Jer 31:6"
     ]
   },
   {
@@ -189262,6 +189384,10 @@
       {
         "english": "there is no",
         "condition": "When the particle with מִן stands before a noun and states that the noun does not exist (Jer 19:11)."
+      },
+      {
+        "english": "are no more",
+        "condition": "When the form with a third-person suffix states that the sons no longer exist (Jer 31:15)."
       }
     ],
     "reason": "",
@@ -189273,7 +189399,8 @@
       "Jer 7:16",
       "Jer 10:6",
       "Jer 10:7",
-      "Jer 19:11"
+      "Jer 19:11",
+      "Jer 31:15"
     ]
   },
   {
@@ -190642,10 +190769,16 @@
       "H6949"
     ],
     "default_english": "be dull",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be blunted",
+        "condition": "When the verb has teeth as its subject (Jer 31:29, 31:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ecc 10:10"
+      "Ecc 10:10",
+      "Jer 31:30"
     ]
   },
   {
@@ -191445,10 +191578,16 @@
       "H2559"
     ],
     "default_english": "turn away",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "turn this way and that",
+        "condition": "When the Hithpael describes turning first one way and then another (Jer 31:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Sng 5:6"
+      "Sng 5:6",
+      "Jer 31:22"
     ]
   },
   {
@@ -196826,11 +196965,16 @@
       {
         "english": "most bitter",
         "condition": "When the plural follows מִסְפֵּד and describes the lamentation as most bitter (Jer 6:26)."
+      },
+      {
+        "english": "bitter",
+        "condition": "When the plural follows בְּכִי in construct and describes the weeping as bitter (Jer 31:15)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Jer 6:26"
+      "Jer 6:26",
+      "Jer 31:15"
     ]
   },
   {
@@ -197643,6 +197787,76 @@
     "reason": "",
     "source_examples": [
       "Jer 30:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יַקִּיר",
+    "transliteration": "yaqqir",
+    "strong_numbers": [
+      "H3357"
+    ],
+    "default_english": "dear",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 31:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּמְרוּר",
+    "transliteration": "tamrur",
+    "strong_numbers": [
+      "H8564"
+    ],
+    "default_english": "signpost",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 31:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוֹבֵב",
+    "transliteration": "shovav",
+    "strong_numbers": [
+      "H7728"
+    ],
+    "default_english": "turning away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 31:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲלִילִיָּה",
+    "transliteration": "'alilíyyah",
+    "strong_numbers": [
+      "H5950"
+    ],
+    "default_english": "deed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 32:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲתֶרֶת",
+    "transliteration": "'atheret",
+    "strong_numbers": [
+      "H6283"
+    ],
+    "default_english": "abundance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 33:6"
     ]
   }
 ]
