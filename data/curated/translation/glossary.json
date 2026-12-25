@@ -7013,13 +7013,18 @@
       {
         "english": "songs of thanksgiving",
         "condition": "When the plural noun with עַל identifies the songs placed under the Levites' charge (Neh 12:8)."
+      },
+      {
+        "english": "shoot",
+        "condition": "When the imperative is addressed to those who bend the bow and describes shooting at a city (Jer 50:14)."
       }
     ],
     "reason": "Distinguish confession from thanksgiving.",
     "source_examples": [
       "Num 5:7",
       "Gen 49:8",
-      "Neh 12:46"
+      "Neh 12:46",
+      "Jer 50:14"
     ]
   },
   {
@@ -23721,6 +23726,10 @@
       {
         "english": "cry out",
         "condition": "When animals are the subject and the verb describes their calling (Isa 13:22)."
+      },
+      {
+        "english": "raise",
+        "condition": "When the verb takes הֵידָד as its object and describes raising a shout (Jer 51:14)."
       }
     ],
     "reason": "The context concerns a false witness against a neighbor.",
@@ -23733,7 +23742,8 @@
       "1Sa 18:7",
       "Job 11:2",
       "Psa 147:7",
-      "Pro 29:19"
+      "Pro 29:19",
+      "Jer 51:14"
     ]
   },
   {
@@ -24464,6 +24474,10 @@
       {
         "english": "act with understanding",
         "condition": "When the causative perfect with a negative describes shepherds who do not act with understanding (Jer 10:21)."
+      },
+      {
+        "english": "skilled",
+        "condition": "When the causative participle describes a warrior who acts with skill (Jer 50:9)."
       }
     ],
     "reason": "The participle describes the person for whom the path of life goes upward.",
@@ -24487,7 +24501,8 @@
       "Isa 52:13",
       "Jer 3:15",
       "Jer 9:24",
-      "Jer 10:21"
+      "Jer 10:21",
+      "Jer 50:9"
     ]
   },
   {
@@ -26506,6 +26521,10 @@
       {
         "english": "grow up",
         "condition": "When the verb with כְּ describes a plant growing (Isa 53:2)."
+      },
+      {
+        "english": "rise up",
+        "condition": "When the Hithpael describes the archer lifting himself up in his armor (Jer 51:3)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -26530,7 +26549,8 @@
       "Neh 3:19",
       "Psa 135:7",
       "Psa 137:6",
-      "Isa 53:2"
+      "Isa 53:2",
+      "Jer 51:3"
     ]
   },
   {
@@ -104830,12 +104850,17 @@
       {
         "english": "warrior",
         "condition": "When the noun follows כְּ and compares the LORD to a fighting man (Isa 42:13)."
+      },
+      {
+        "english": "warriors",
+        "condition": "When the plural noun with a suffix names the fighting men of a city (Jer 50:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 2:1",
-      "Isa 42:13"
+      "Isa 42:13",
+      "Jer 50:36"
     ]
   },
   {
@@ -106286,6 +106311,10 @@
       {
         "english": "denounce",
         "condition": "When the causative imperative and cohortative describe reporting against a person (Jer 20:10)."
+      },
+      {
+        "english": "messenger",
+        "condition": "When the singular participle with a conjunction names a person who carries news (Jer 51:31)."
       }
     ],
     "reason": "",
@@ -106295,7 +106324,8 @@
       "Rut 4:4",
       "2Sa 15:13",
       "Pro 12:17",
-      "Jer 20:10"
+      "Jer 20:10",
+      "Jer 51:31"
     ]
   },
   {
@@ -107071,6 +107101,10 @@
       {
         "english": "make oneself a prey",
         "condition": "When the reflexive participle follows the one who turns away from evil (Isa 59:15)."
+      },
+      {
+        "english": "plunder",
+        "condition": "When the participle with a suffix names those who plunder a land (Jer 50:10)."
       }
     ],
     "reason": "",
@@ -107078,7 +107112,8 @@
       "Rut 2:16",
       "Psa 76:5",
       "Isa 10:6",
-      "Isa 59:15"
+      "Isa 59:15",
+      "Jer 50:10"
     ]
   },
   {
@@ -113346,6 +113381,10 @@
       {
         "english": "grieving",
         "condition": "When the Hithpael participle describes Ephraim grieving over his state (Jer 31:18)."
+      },
+      {
+        "english": "flee",
+        "condition": "When the verb describes people or animals leaving a place in flight (Jer 50:3, 50:8)."
       }
     ],
     "reason": "",
@@ -113357,7 +113396,9 @@
       "Jer 4:1",
       "Jer 18:16",
       "Jer 22:10",
-      "Jer 31:18"
+      "Jer 31:18",
+      "Jer 50:3",
+      "Jer 50:8"
     ]
   },
   {
@@ -113836,11 +113877,17 @@
       "H0977"
     ],
     "default_english": "choose",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "chosen [one]",
+        "condition": "When the passive participle names the person who is selected (Jer 50:44)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 6:2",
-      "Gen 13:11"
+      "Gen 13:11",
+      "Jer 50:44"
     ],
     "status": "draft"
   },
@@ -115288,6 +115335,14 @@
       {
         "english": "lie waste",
         "condition": "When the verb states that a city becomes desolate (Jer 26:9)."
+      },
+      {
+        "english": "kill",
+        "condition": "When the imperative follows a command to attack and is paired with the command to devote to destruction (Jer 50:21)."
+      },
+      {
+        "english": "put to the sword",
+        "condition": "When the imperative חִרְבוּ takes bulls as its object and calls for killing them by the sword (Jer 50:27)."
       }
     ],
     "reason": "",
@@ -115745,6 +115800,10 @@
       {
         "english": "shattered",
         "condition": "When the passive participle describes chalk stones broken into pieces (Isa 27:9)."
+      },
+      {
+        "english": "shatter",
+        "condition": "When the LORD is the subject and the verb takes nations, horse, people, or rulers as its objects in war (Jer 51:20, 51:21, 51:22, 51:23)."
       }
     ],
     "reason": "",
@@ -115752,7 +115811,11 @@
       "Gen 9:19",
       "Jdg 7:19",
       "1Ki 5:9",
-      "Isa 27:9"
+      "Isa 27:9",
+      "Jer 51:20",
+      "Jer 51:21",
+      "Jer 51:22",
+      "Jer 51:23"
     ]
   },
   {
@@ -116364,12 +116427,17 @@
       {
         "english": "burned with fire",
         "condition": "When the construct before אֵשׁ follows הָיָה לְ and describes a house destroyed by fire (Isa 64:11)."
+      },
+      {
+        "english": "burned",
+        "condition": "When the noun in construct after הַר describes a mountain reduced by fire (Jer 51:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 11:3",
-      "Isa 64:11"
+      "Isa 64:11",
+      "Jer 51:25"
     ]
   },
   {
@@ -117740,6 +117808,10 @@
       {
         "english": "escaped [people]",
         "condition": "When the plural noun follows כִּי אִם and names the people who escape (Jer 44:14)."
+      },
+      {
+        "english": "escape",
+        "condition": "When the plural noun follows a plural participle of flight and names the people who escape from a land (Jer 50:28)."
       }
     ],
     "reason": "",
@@ -117971,6 +118043,10 @@
       {
         "english": "distress",
         "condition": "When בצר לך describes the condition of a person suffering adversity (Deu 4:30). When בצר להם describes the condition of people suffering adversity (Psa 107:6, 107:13, 107:19, 107:28). When the noun names a time of darkness and trouble (Isa 5:30)."
+      },
+      {
+        "english": "opponent",
+        "condition": "When the plural noun with a suffix names people who oppose a people and speak against it (Jer 50:7)."
       }
     ],
     "reason": "",
@@ -117986,7 +118062,8 @@
       "Psa 107:19",
       "Psa 107:28",
       "Psa 119:143",
-      "Isa 5:28"
+      "Isa 5:28",
+      "Jer 50:7"
     ]
   },
   {
@@ -119250,6 +119327,10 @@
       {
         "english": "make run away",
         "condition": "When the causative form has a suffix object and מֵעַל names the place from which someone is driven (Jer 49:19)."
+      },
+      {
+        "english": "runner",
+        "condition": "When the singular participle names a person who carries news (Jer 51:31)."
       }
     ],
     "reason": "",
@@ -119261,7 +119342,8 @@
       "1Sa 22:17",
       "Est 8:10",
       "Est 8:14",
-      "Jer 49:19"
+      "Jer 49:19",
+      "Jer 51:31"
     ]
   },
   {
@@ -119573,6 +119655,10 @@
       {
         "english": "luxuries",
         "condition": "When the plural describes costly possessions accompanying scarlet clothing (2Sa 1:24)."
+      },
+      {
+        "english": "delicacies",
+        "condition": "When the plural noun with מִן and a possessive suffix names food that a king has taken (Jer 51:34)."
       }
     ],
     "reason": "",
@@ -123701,6 +123787,10 @@
       {
         "english": "be numerous",
         "condition": "When the verb describes the number of turnings away (Jer 5:6)."
+      },
+      {
+        "english": "gnaw the bones of",
+        "condition": "When the intensive form with a suffix describes an animal gnawing the bones of its prey (Jer 50:17)."
       }
     ],
     "reason": "",
@@ -123709,7 +123799,8 @@
       "Psa 40:5",
       "Psa 40:12",
       "Psa 139:17",
-      "Jer 5:6"
+      "Jer 5:6",
+      "Jer 50:17"
     ]
   },
   {
@@ -125227,13 +125318,18 @@
       {
         "english": "borrow",
         "condition": "When the simple form describes receiving a loan in contrast to lending (Deu 28:12)."
+      },
+      {
+        "english": "join themselves",
+        "condition": "When the Niphal form describes people attaching themselves to the LORD in a covenant (Jer 50:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 29:34",
       "Exo 22:25",
-      "Deu 28:12"
+      "Deu 28:12",
+      "Jer 50:5"
     ]
   },
   {
@@ -125869,12 +125965,17 @@
       {
         "english": "be kept",
         "condition": "When the passive causative form describes livestock being detained while people leave (Exo 10:24)."
+      },
+      {
+        "english": "set [down as]",
+        "condition": "When the causative form takes a person as object followed by a vessel as complement (Jer 51:34)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 30:38",
-      "Exo 10:24"
+      "Exo 10:24",
+      "Jer 51:34"
     ]
   },
   {
@@ -125945,6 +126046,10 @@
       {
         "english": "form",
         "condition": "When the verb takes the related noun קשר as its object in the expression 'form a conspiracy' (2Ch 25:27)."
+      },
+      {
+        "english": "tie",
+        "condition": "When the verb with עַל describes fastening a stone to a book (Jer 51:63)."
       }
     ],
     "reason": "",
@@ -125954,7 +126059,8 @@
       "1Sa 22:8",
       "1Sa 22:13",
       "2Ki 15:15",
-      "2Ch 25:27"
+      "2Ch 25:27",
+      "Jer 51:63"
     ]
   },
   {
@@ -129648,6 +129754,10 @@
       {
         "english": "make queen",
         "condition": "When the causative form describes installing a woman as queen (Est 2:17)."
+      },
+      {
+        "english": "kingship",
+        "condition": "When the infinitive with ל and a suffix names the period of a king's rule and English uses a noun (Jer 51:59)."
       }
     ],
     "reason": "",
@@ -129668,7 +129778,8 @@
       "2Ki 13:10",
       "2Ki 13:24",
       "Neh 5:7",
-      "Est 2:17"
+      "Est 2:17",
+      "Jer 51:59"
     ]
   },
   {
@@ -129929,6 +130040,10 @@
       {
         "english": "unjust gain",
         "condition": "When the noun names the gain that each leader pursues for himself (Isa 56:11). When the noun with a suffix names the gain because of which the LORD was angry (Isa 57:17)."
+      },
+      {
+        "english": "cutting off",
+        "condition": "When the noun follows אַמָּה and pictures the measure of what is cut off (Jer 51:13)."
       }
     ],
     "reason": "",
@@ -129936,7 +130051,8 @@
       "Gen 37:26",
       "Exo 18:21",
       "Isa 56:11",
-      "Isa 57:17"
+      "Isa 57:17",
+      "Jer 51:13"
     ]
   },
   {
@@ -134192,13 +134308,18 @@
       {
         "english": "future",
         "condition": "When the noun is the object of the infinitive 'to give' and names the time that comes after the present (Jer 29:11)."
+      },
+      {
+        "english": "last",
+        "condition": "When the construct noun before גּוֹיִם names the nation that ranks lowest among the nations (Jer 50:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 49:1",
       "Jer 23:20",
-      "Jer 29:11"
+      "Jer 29:11",
+      "Jer 50:12"
     ]
   },
   {
@@ -137572,6 +137693,10 @@
       {
         "english": "pools",
         "condition": "When the plural names bodies of standing water that the LORD dries up (Isa 42:15)."
+      },
+      {
+        "english": "reed marshes",
+        "condition": "When the plural noun with the article is the object of burning and names the marshes of a land (Jer 51:32)."
       }
     ],
     "reason": "",
@@ -137579,7 +137704,8 @@
       "Exo 7:19",
       "Exo 8:5",
       "Isa 41:18",
-      "Isa 42:15"
+      "Isa 42:15",
+      "Jer 51:32"
     ]
   },
   {
@@ -137961,12 +138087,17 @@
       {
         "english": "build up",
         "condition": "When the repeated imperative calls for building up a road for the return of the people (Isa 57:14)."
+      },
+      {
+        "english": "pile up",
+        "condition": "When the imperative takes a city as its object and compares it to heaps of grain (Jer 50:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 9:17",
-      "Isa 57:14"
+      "Isa 57:14",
+      "Jer 50:26"
     ]
   },
   {
@@ -139209,6 +139340,10 @@
       {
         "english": "weft",
         "condition": "When the noun identifies the threads woven across the warp of linen or wool (Lev 13:48, 13:49). When paired with שתי to identify the threads crossing the warp in woven material (Lev 13:51-53, 13:56-59)."
+      },
+      {
+        "english": "mixed people",
+        "condition": "When the definite noun with a relative clause names the foreign people who live in a city (Jer 50:37)."
       }
     ],
     "reason": "",
@@ -139222,7 +139357,8 @@
       "Lev 13:56",
       "Lev 13:57",
       "Lev 13:58",
-      "Lev 13:59"
+      "Lev 13:59",
+      "Jer 50:37"
     ]
   },
   {
@@ -139488,13 +139624,18 @@
       {
         "english": "drive",
         "condition": "When the verb describes setting the wheel of a cart in motion (Isa 28:28)."
+      },
+      {
+        "english": "confuse",
+        "condition": "When the verb has a king as subject and a people as object and describes bringing it into disorder (Jer 51:34)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 14:24",
       "Deu 2:15",
-      "Isa 28:28"
+      "Isa 28:28",
+      "Jer 51:34"
     ]
   },
   {
@@ -140107,12 +140248,17 @@
       {
         "english": "holy [portion]",
         "condition": "When the noun with a possessive suffix identifies the part of a gift set apart for the LORD (Num 18:29)."
+      },
+      {
+        "english": "holy places",
+        "condition": "When the plural construct names the sacred places of the house of the LORD (Jer 51:51)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:17",
-      "Num 18:29"
+      "Num 18:29",
+      "Jer 51:51"
     ]
   },
   {
@@ -146322,6 +146468,10 @@
       {
         "english": "from ... to",
         "condition": "When מִדֵּי with a noun and the same noun with בְּ and a suffix describe each recurring period (Isa 66:23)."
+      },
+      {
+        "english": "for",
+        "condition": "When בְּדֵי with a noun states what the labor of the peoples is for, and English uses one preposition (Jer 51:58)."
       }
     ],
     "reason": "",
@@ -146334,7 +146484,8 @@
       "1Sa 7:16",
       "Neh 5:8",
       "Job 39:25",
-      "Isa 66:23"
+      "Isa 66:23",
+      "Jer 51:58"
     ]
   },
   {
@@ -150837,12 +150988,17 @@
       {
         "english": "in vain",
         "condition": "When the noun with ל describes work that produces no benefit (Lev 26:16, 26:20)."
+      },
+      {
+        "english": "empty",
+        "condition": "When the noun follows כְּלִי and describes a vessel with nothing in it (Jer 51:34)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 26:16",
-      "Lev 26:20"
+      "Lev 26:20",
+      "Jer 51:34"
     ]
   },
   {
@@ -152278,12 +152434,17 @@
       {
         "english": "be foolish",
         "condition": "When the Niphal describes people who do not know the way of the LORD (Jer 5:4)."
+      },
+      {
+        "english": "become foolish",
+        "condition": "When the Niphal with a plural subject describes people who turn into fools under the sword (Jer 50:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 12:11",
-      "Jer 5:4"
+      "Jer 5:4",
+      "Jer 50:36"
     ]
   },
   {
@@ -152494,13 +152655,18 @@
       {
         "english": "then",
         "condition": "When עד הנה identifies a past point in the narrative up to which a condition continued (1Ch 12:29)."
+      },
+      {
+        "english": "thus far",
+        "condition": "When עַד־הֵנָּה marks the end of the words of a book (Jer 51:64)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 14:19",
       "Jos 8:20",
-      "1Ch 12:29"
+      "1Ch 12:29",
+      "Jer 51:64"
     ]
   },
   {
@@ -154833,6 +154999,10 @@
       {
         "english": "contend",
         "condition": "When the reflexive form with ב describes strife against people (Pro 28:4)."
+      },
+      {
+        "english": "engage in strife",
+        "condition": "When the reflexive form with בְּ names the LORD as the one against whom the strife is directed (Jer 50:24)."
       }
     ],
     "reason": "",
@@ -154842,7 +155012,8 @@
       "Deu 2:19",
       "Deu 2:24",
       "Pro 15:18",
-      "Pro 28:4"
+      "Pro 28:4",
+      "Jer 50:24"
     ]
   },
   {
@@ -155446,12 +155617,17 @@
       {
         "english": "lay",
         "condition": "When the verb takes a trap as its antecedent object and describes setting it (Psa 141:9)."
+      },
+      {
+        "english": "set a snare",
+        "condition": "When the first-person verb with לְ and a suffix describes the LORD setting a snare for a nation (Jer 50:24)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 7:25",
-      "Psa 141:9"
+      "Psa 141:9",
+      "Jer 50:24"
     ]
   },
   {
@@ -156300,12 +156476,18 @@
       {
         "english": "presumptuously",
         "condition": "When the noun with ב describes how someone acts or speaks without authority (Deu 17:12, 18:22)."
+      },
+      {
+        "english": "arrogant [one]",
+        "condition": "When the noun names the one addressed or the one who falls, as a name for Babylon (Jer 50:31, 50:32)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 17:12",
-      "Deu 18:22"
+      "Deu 18:22",
+      "Jer 50:31",
+      "Jer 50:32"
     ]
   },
   {
@@ -156523,6 +156705,10 @@
       {
         "english": "soften",
         "condition": "When the passive form describes treating a wound with oil (Isa 1:6)."
+      },
+      {
+        "english": "become soft",
+        "condition": "When the verb has the heart as subject and states loss of courage (Jer 51:46)."
       }
     ],
     "reason": "",
@@ -156530,7 +156716,8 @@
       "Deu 20:3",
       "2Ki 22:19",
       "Psa 55:21",
-      "Isa 1:6"
+      "Isa 1:6",
+      "Jer 51:46"
     ]
   },
   {
@@ -157328,13 +157515,18 @@
       {
         "english": "treasures",
         "condition": "When the plural construct names wealth gained by wicked conduct (Pro 10:2)."
+      },
+      {
+        "english": "armory",
+        "condition": "When the noun with a suffix names the place where the LORD keeps his weapons of judgment (Jer 50:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Deu 28:12",
       "1Ki 14:26",
-      "Pro 10:2"
+      "Pro 10:2",
+      "Jer 50:25"
     ]
   },
   {
@@ -157870,6 +158062,10 @@
       {
         "english": "find rest",
         "condition": "When the Hiphil infinitive with a suffix follows הָלוֹךְ and states the purpose of going (Jer 31:2)."
+      },
+      {
+        "english": "in a moment",
+        "condition": "When the first-person Hiphil form follows כִּי and states how quickly the LORD acts (Jer 50:44)."
       }
     ],
     "reason": "",
@@ -157878,7 +158074,8 @@
       "Job 7:5",
       "Job 26:12",
       "Pro 12:19",
-      "Jer 31:2"
+      "Jer 31:2",
+      "Jer 50:44"
     ]
   },
   {
@@ -161128,12 +161325,17 @@
       {
         "english": "strong",
         "condition": "When the construct plural stands before לֵב and describes stubborn people (Isa 46:12)."
+      },
+      {
+        "english": "stallions",
+        "condition": "When the plural noun names horses in a comparison (Jer 50:11)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:22",
-      "Isa 46:12"
+      "Isa 46:12",
+      "Jer 50:11"
     ]
   },
   {
@@ -161244,6 +161446,10 @@
       {
         "english": "devastator",
         "condition": "When the definite active participle names the one who devastates a people (Jer 6:26)."
+      },
+      {
+        "english": "devastators",
+        "condition": "When the plural participle, with or without the article, names those who come to devastate a land (Jer 51:48, 51:53)."
       }
     ],
     "reason": "",
@@ -161255,7 +161461,9 @@
       "Jer 4:20",
       "Jer 4:30",
       "Jer 5:6",
-      "Jer 6:26"
+      "Jer 6:26",
+      "Jer 51:48",
+      "Jer 51:53"
     ]
   },
   {
@@ -162420,13 +162628,18 @@
       {
         "english": "yoke",
         "condition": "When the noun identifies a measure of land associated with plowing by a pair of animals (1Sa 14:14)."
+      },
+      {
+        "english": "team",
+        "condition": "When the noun with a suffix names the pair of animals that belongs to a farmer (Jer 51:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 19:3",
       "Jdg 19:10",
-      "1Sa 14:14"
+      "1Sa 14:14",
+      "Jer 51:23"
     ]
   },
   {
@@ -165262,12 +165475,18 @@
       {
         "english": "awoke",
         "condition": "When the Hiphil perfect has no object and tells that the speaker woke in the past (Jer 31:26)."
+      },
+      {
+        "english": "wake",
+        "condition": "When the verb is negated and states that sleepers do not rise from sleep (Jer 51:39, 51:57)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 26:12",
-      "Isa 26:19"
+      "Isa 26:19",
+      "Jer 51:39",
+      "Jer 51:57"
     ]
   },
   {
@@ -166638,12 +166857,17 @@
       {
         "english": "deeds",
         "condition": "When the plural names what people have done and what is repaid to them (Isa 59:18)."
+      },
+      {
+        "english": "recompense",
+        "condition": "When the plural noun follows אֵל and names repayment by the LORD (Jer 51:56)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Sa 19:36",
-      "Isa 59:18"
+      "Isa 59:18",
+      "Jer 51:56"
     ]
   },
   {
@@ -167067,6 +167291,10 @@
       {
         "english": "cleanse",
         "condition": "When the infinitive with לְ follows 'winnow' and describes a wind that does not clean grain (Jer 4:11)."
+      },
+      {
+        "english": "sharpen",
+        "condition": "When the imperative takes arrows as its object (Jer 51:11)."
       }
     ],
     "reason": "",
@@ -167077,7 +167305,8 @@
       "Job 33:3",
       "Ecc 3:18",
       "Isa 49:2",
-      "Jer 4:11"
+      "Jer 4:11",
+      "Jer 51:11"
     ]
   },
   {
@@ -170692,12 +170921,17 @@
       {
         "english": "destroyer",
         "condition": "When the noun is the object of the verb that describes setting it as a device against people (Jer 5:26)."
+      },
+      {
+        "english": "destroying",
+        "condition": "When the noun after רוּחַ or הַר describes the wind or the mountain as destroying (Jer 51:1, 51:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 23:13",
-      "Jer 5:26"
+      "Jer 5:26",
+      "Jer 51:25"
     ]
   },
   {
@@ -171965,10 +172199,16 @@
       "H1740"
     ],
     "default_english": "rinse",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wash away",
+        "condition": "When the causative form takes a person as object and describes removing a people (Jer 51:34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ch 4:6"
+      "2Ch 4:6",
+      "Jer 51:34"
     ]
   },
   {
@@ -176316,6 +176556,10 @@
       {
         "english": "ruler",
         "condition": "When the plural names those over whom the one stirred up will come (Isa 41:25)."
+      },
+      {
+        "english": "officials",
+        "condition": "When the plural names officials paired with governors (Jer 51:23, 51:28). When the plural noun follows פַּחוֹת and names officials under a king (Jer 51:57)."
       }
     ],
     "reason": "",
@@ -176324,7 +176568,10 @@
       "Neh 2:16",
       "Neh 4:14",
       "Neh 4:19",
-      "Isa 41:25"
+      "Isa 41:25",
+      "Jer 51:23",
+      "Jer 51:28",
+      "Jer 51:57"
     ]
   },
   {
@@ -179362,13 +179609,18 @@
       {
         "english": "empty talkers",
         "condition": "When the plural construct names people whose empty boasts produce signs (Isa 44:25)."
+      },
+      {
+        "english": "empty boasters",
+        "condition": "When the definite plural names people who make empty boasts (Jer 50:36)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 11:3",
       "Job 41:12",
-      "Isa 44:25"
+      "Isa 44:25",
+      "Jer 50:36"
     ]
   },
   {
@@ -185563,10 +185815,16 @@
       "H1105"
     ],
     "default_english": "swallowing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "what he has swallowed",
+        "condition": "When the noun with a possessive suffix is the object of bringing out and names what a god has swallowed (Jer 51:44)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 52:4"
+      "Psa 52:4",
+      "Jer 51:44"
     ]
   },
   {
@@ -185637,6 +185895,10 @@
       {
         "english": "everything",
         "condition": "When the noun stands alone as the object of a verb of lacking and means everything (Jer 44:18)."
+      },
+      {
+        "english": "no",
+        "condition": "When the noun stands before a singular noun after a negated verb and means not one member of the class (Jer 51:43)."
       }
     ],
     "reason": "",
@@ -189858,6 +190120,10 @@
       {
         "english": "is no more",
         "condition": "When the form with a third-person singular suffix states that a person no longer exists (Jer 49:10)."
+      },
+      {
+        "english": "there will be no one",
+        "condition": "When the particle with לוֹ stands before a participle and states that no one will perform the action (Jer 50:32)."
       }
     ],
     "reason": "",
@@ -189872,7 +190138,8 @@
       "Jer 19:11",
       "Jer 31:15",
       "Jer 44:16",
-      "Jer 49:10"
+      "Jer 49:10",
+      "Jer 50:32"
     ]
   },
   {
@@ -193936,10 +194203,16 @@
       "H1959"
     ],
     "default_english": "cheer",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shout",
+        "condition": "When the noun is the object of עָנָה and names the shout over a conquered city (Jer 51:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 16:9"
+      "Isa 16:9",
+      "Jer 51:14"
     ]
   },
   {
@@ -195764,12 +196037,19 @@
       "H3286"
     ],
     "default_english": "become faint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "grow weary",
+        "condition": "When the verb states that the peoples grow weary after their labor (Jer 51:58, 51:64)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Isa 40:28",
       "Isa 40:30",
-      "Isa 40:31"
+      "Isa 40:31",
+      "Jer 51:58",
+      "Jer 51:64"
     ]
   },
   {
@@ -198542,10 +198822,16 @@
       "H5630"
     ],
     "default_english": "coat of mail",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "armor",
+        "condition": "When the noun names the armor that the archer wears (Jer 51:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jer 46:4"
+      "Jer 46:4",
+      "Jer 51:3"
     ]
   },
   {
@@ -198630,6 +198916,174 @@
     "reason": "",
     "source_examples": [
       "Jer 49:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פּוּשׁ",
+    "transliteration": "push",
+    "strong_numbers": [
+      "H6335"
+    ],
+    "default_english": "skip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 50:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָשְׁיָה",
+    "transliteration": "ashyah",
+    "strong_numbers": [
+      "H0803"
+    ],
+    "default_english": "tower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 50:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַגָּל",
+    "transliteration": "maggal",
+    "strong_numbers": [
+      "H4038"
+    ],
+    "default_english": "sickle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 50:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַאֲבוּס",
+    "transliteration": "ma'abus",
+    "strong_numbers": [
+      "H3965"
+    ],
+    "default_english": "granary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 50:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַלְמָן",
+    "transliteration": "alman",
+    "strong_numbers": [
+      "H0488"
+    ],
+    "default_english": "widowed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַפֵּץ",
+    "transliteration": "mappets",
+    "strong_numbers": [
+      "H4661"
+    ],
+    "default_english": "war club",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טִפְסָר",
+    "transliteration": "tifsar",
+    "strong_numbers": [
+      "H2951"
+    ],
+    "default_english": "marshal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָמָר",
+    "transliteration": "samar",
+    "strong_numbers": [
+      "H5569"
+    ],
+    "default_english": "bristling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּרֵשׂ",
+    "transliteration": "kereś",
+    "strong_numbers": [
+      "H3770"
+    ],
+    "default_english": "belly",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָנַק",
+    "transliteration": "'anaq",
+    "strong_numbers": [
+      "H0602"
+    ],
+    "default_english": "groan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:52"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גּוֹר",
+    "transliteration": "gor",
+    "strong_numbers": [
+      "H1484"
+    ],
+    "default_english": "cub",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:38"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָעַר",
+    "transliteration": "na'ar",
+    "strong_numbers": [
+      "H5286"
+    ],
+    "default_english": "growl",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Jer 51:38"
     ]
   }
 ]
