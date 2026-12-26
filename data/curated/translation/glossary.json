@@ -6826,6 +6826,10 @@
       {
         "english": "open",
         "condition": "When the passive participle names the copy of a document that is not sealed (Jer 32:11). When the passive participle describes a document that is not sealed (Jer 32:14)."
+      },
+      {
+        "english": "be uncovered",
+        "condition": "When the Niphal describes a foundation that becomes exposed (Ezk 13:14)."
       }
     ],
     "reason": "Keep the action of disclosing a confidence explicit.",
@@ -6852,7 +6856,8 @@
       "Pro 27:25",
       "Isa 38:12",
       "Jer 32:11",
-      "Jer 32:14"
+      "Jer 32:14",
+      "Ezk 13:14"
     ]
   },
   {
@@ -107699,6 +107704,10 @@
       {
         "english": "spread out",
         "condition": "When the passive participle has a net as its subject (Pro 1:17)."
+      },
+      {
+        "english": "disperse",
+        "condition": "When the verb has people as its object and פּוּץ is 'scatter' in the same or the next verse (Ezk 12:14, 12:15)."
       }
     ],
     "reason": "",
@@ -107706,7 +107715,9 @@
       "Rut 3:2",
       "Exo 32:20",
       "Psa 106:27",
-      "Pro 1:17"
+      "Pro 1:17",
+      "Ezk 12:14",
+      "Ezk 12:15"
     ]
   },
   {
@@ -111050,12 +111061,19 @@
       "H0402"
     ],
     "default_english": "food",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "fuel",
+        "condition": "When the noun with ל names what a fire consumes as fuel (Ezk 15:4, 15:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 1:29",
       "Gen 6:21",
-      "Gen 9:3"
+      "Gen 9:3",
+      "Ezk 15:4",
+      "Ezk 15:6"
     ]
   },
   {
@@ -111875,13 +111893,19 @@
       {
         "english": "block",
         "condition": "When the construct noun identifies an individual piece of cut stone (1Ki 5:17)."
+      },
+      {
+        "english": "hailstones",
+        "condition": "When the construct plural stands before אֶלְגָּבִישׁ and names stones of hail (Ezk 13:11). When the construct plural stands before אֶלְגָּבִישׁ and the two words name hailstones (Ezk 13:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 2:12",
       "Gen 11:3",
-      "1Ki 5:17"
+      "1Ki 5:17",
+      "Ezk 13:11",
+      "Ezk 13:13"
     ],
     "status": "draft"
   },
@@ -114310,7 +114334,12 @@
       "H6662"
     ],
     "default_english": "righteous",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "righteous [person]",
+        "condition": "When the singular noun names a person (Ezk 13:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 6:9",
@@ -114319,7 +114348,8 @@
       "Gen 18:24",
       "Gen 18:25",
       "Gen 18:26",
-      "Gen 18:28"
+      "Gen 18:28",
+      "Ezk 13:22"
     ],
     "status": "draft"
   },
@@ -122870,6 +122900,10 @@
       {
         "english": "rush across",
         "condition": "When the verb describes people moving rapidly across a river named directly after it (2Sa 19:17)."
+      },
+      {
+        "english": "be useful",
+        "condition": "When the verb asks whether wood is useful for work (Ezk 15:4)."
       }
     ],
     "reason": "",
@@ -122880,7 +122914,8 @@
       "Gen 24:56",
       "Gen 39:2",
       "Gen 39:3",
-      "Gen 39:23"
+      "Gen 39:23",
+      "Ezk 15:4"
     ]
   },
   {
@@ -130359,6 +130394,10 @@
       {
         "english": "tall",
         "condition": "When the passive participle describes a nation or a people (Isa 18:2, 18:7)."
+      },
+      {
+        "english": "be delayed",
+        "condition": "When the passive verb has a word or words as its subject and means to be put off (Ezk 12:25, 12:28)."
       }
     ],
     "reason": "",
@@ -130371,7 +130410,9 @@
       "Job 21:33",
       "Job 24:22",
       "Isa 18:2",
-      "Isa 18:7"
+      "Isa 18:7",
+      "Ezk 12:25",
+      "Ezk 12:28"
     ]
   },
   {
@@ -148097,6 +148138,10 @@
       {
         "english": "rush",
         "condition": "When the participle describes a horse that charges into battle (Jer 8:6)."
+      },
+      {
+        "english": "flooding",
+        "condition": "When the participle describes rain as overflowing (Ezk 13:11). When the participle describes rain that overflows (Ezk 13:13)."
       }
     ],
     "reason": "",
@@ -148106,7 +148151,9 @@
       "Job 14:19",
       "Psa 69:2",
       "Psa 69:15",
-      "Jer 8:6"
+      "Jer 8:6",
+      "Ezk 13:11",
+      "Ezk 13:13"
     ]
   },
   {
@@ -153589,13 +153636,18 @@
       {
         "english": "match",
         "condition": "When the verb with a first-person suffix stands with דָּמָה and שָׁוָה in a question about comparing God with others (Isa 46:5)."
+      },
+      {
+        "english": "speak as a proverb",
+        "condition": "When the verb has a direct object and means to use a saying as a proverb (Ezk 12:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 21:27",
       "Job 30:19",
-      "Isa 46:5"
+      "Isa 46:5",
+      "Ezk 12:23"
     ]
   },
   {
@@ -154770,6 +154822,10 @@
       {
         "english": "new shoots",
         "condition": "When the construct noun followed by דשא identifies vegetation emerging from the ground (Job 38:27)."
+      },
+      {
+        "english": "those who go out",
+        "condition": "When the plural construct before גּוֹלָה names the people who leave in exile (Ezk 12:4)."
       }
     ],
     "reason": "",
@@ -154783,7 +154839,8 @@
       "2Ch 32:30",
       "Job 28:1",
       "Job 38:27",
-      "Psa 19:6"
+      "Psa 19:6",
+      "Ezk 12:4"
     ]
   },
   {
@@ -160741,13 +160798,20 @@
       {
         "english": "straight ahead",
         "condition": "When לְנֹכַח with a verb of looking describes the direction of the eyes (Pro 4:25)."
+      },
+      {
+        "english": "in front of",
+        "condition": "When נֹכַח with פָּנִים and a possessive suffix names the position of the stumbling block before the face of the people (Ezk 14:3, 14:4, 14:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jos 15:7",
       "Jdg 18:6",
-      "Pro 4:25"
+      "Pro 4:25",
+      "Ezk 14:3",
+      "Ezk 14:4",
+      "Ezk 14:7"
     ]
   },
   {
@@ -165652,13 +165716,23 @@
       {
         "english": "net",
         "condition": "When the noun names a trap into which people are brought (Psa 66:11)."
+      },
+      {
+        "english": "snare",
+        "condition": "When the noun names a hunting trap in an image of capture and רֶשֶׁת is 'net' in the same verse (Ezk 12:13)."
+      },
+      {
+        "english": "prey",
+        "condition": "When the noun with לְ names what is hunted (Ezk 13:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 22:4",
       "1Sa 22:5",
-      "Psa 66:11"
+      "Psa 66:11",
+      "Ezk 12:13",
+      "Ezk 13:21"
     ]
   },
   {
@@ -170877,13 +170951,18 @@
       {
         "english": "Repairer",
         "condition": "When the participle in construct with breach forms a name (Isa 58:12)."
+      },
+      {
+        "english": "build a wall",
+        "condition": "When the verb takes a noun from the same root as its object (Ezk 13:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 12:12",
       "Job 19:8",
-      "Isa 58:12"
+      "Isa 58:12",
+      "Ezk 13:5"
     ]
   },
   {
@@ -179193,10 +179272,19 @@
       "H8602"
     ],
     "default_english": "tasteless",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "whitewash",
+        "condition": "When the word names the material that is plastered on a wall (Ezk 13:10, 13:11). When the noun names the coating applied to a wall (Ezk 13:14, 13:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 6:6"
+      "Job 6:6",
+      "Ezk 13:10",
+      "Ezk 13:11",
+      "Ezk 13:14",
+      "Ezk 13:15"
     ]
   },
   {
@@ -187214,13 +187302,19 @@
       {
         "english": "blow fiercely",
         "condition": "When the bellows are the subject and the verb describes the blast on the fire (Jer 6:29)."
+      },
+      {
+        "english": "be scorched",
+        "condition": "When the Niphal describes wood that a fire has charred (Ezk 15:4, 15:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 69:3",
       "Pro 26:21",
-      "Jer 6:29"
+      "Jer 6:29",
+      "Ezk 15:4",
+      "Ezk 15:5"
     ]
   },
   {
@@ -190995,12 +191089,17 @@
       {
         "english": "hardly",
         "condition": "When אף בל introduces a negated clause that states how little has happened before the next event (Isa 40:24)."
+      },
+      {
+        "english": "how much less",
+        "condition": "When אַף precedes כִּי after a negative clause and introduces a case that is weaker than the one just stated (Ezk 15:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Pro 23:28",
-      "Isa 40:24"
+      "Isa 40:24",
+      "Ezk 15:5"
     ]
   },
   {
@@ -199381,10 +199480,16 @@
       "H0679"
     ],
     "default_english": "armpit",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "wrist",
+        "condition": "When the plural construct is followed by יָדַי and names the place where bands are sewn (Ezk 13:18)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jer 38:12"
+      "Jer 38:12",
+      "Ezk 13:18"
     ]
   },
   {
@@ -200450,6 +200555,112 @@
     "reason": "",
     "source_examples": [
       "Ezk 9:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲגַף",
+    "transliteration": "agaf",
+    "strong_numbers": [
+      "H0102"
+    ],
+    "default_english": "troops",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 12:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רׇגְזָה",
+    "transliteration": "ragzah",
+    "strong_numbers": [
+      "H7269"
+    ],
+    "default_english": "trembling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 12:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַיִץ",
+    "transliteration": "chayits",
+    "strong_numbers": [
+      "H2434"
+    ],
+    "default_english": "flimsy wall",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 13:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶלְגָּבִישׁ",
+    "transliteration": "elgavish",
+    "strong_numbers": [
+      "H0417"
+    ],
+    "default_english": "hail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 13:11",
+      "Ezk 13:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טָעָה",
+    "transliteration": "ta'ah",
+    "strong_numbers": [
+      "H2937"
+    ],
+    "default_english": "wander",
+    "alternatives": [
+      {
+        "english": "lead astray",
+        "condition": "When the causative form takes people as its object (Ezk 13:10)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ezk 13:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֶּסֶת",
+    "transliteration": "keset",
+    "strong_numbers": [
+      "H3704"
+    ],
+    "default_english": "band",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 13:18",
+      "Ezk 13:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִסְפָּחָה",
+    "transliteration": "mispachah",
+    "strong_numbers": [
+      "H4555"
+    ],
+    "default_english": "veil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 13:18",
+      "Ezk 13:21"
     ]
   }
 ]
