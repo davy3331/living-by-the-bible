@@ -942,6 +942,10 @@
       {
         "english": "put",
         "condition": "When the causative form describes the LORD placing people into a furnace for melting (Ezk 22:20)."
+      },
+      {
+        "english": "set",
+        "condition": "When the causative form takes people as its object and describes placing them on their land (Ezk 37:14)."
       }
     ],
     "reason": "Distinguish rest from physical placement.",
@@ -957,7 +961,8 @@
       "2Ch 1:14",
       "Est 9:22",
       "Ezk 21:17",
-      "Ezk 22:20"
+      "Ezk 22:20",
+      "Ezk 37:14"
     ]
   },
   {
@@ -6182,6 +6187,10 @@
       {
         "english": "men",
         "condition": "When the definite noun follows a collective construct noun and names the dead as people (Jer 9:22)."
+      },
+      {
+        "english": "people",
+        "condition": "When the word names the population as a collective and is the object of multiplying, eating, or bereaving (Ezk 36:10, 36:11, 36:12, 36:13, 36:14)."
       }
     ],
     "reason": "Keep the literal form in generic uses under the pilot wording rule.",
@@ -6189,7 +6198,12 @@
       "Num 5:6",
       "Num 19:11",
       "Isa 29:19",
-      "Jer 9:22"
+      "Jer 9:22",
+      "Ezk 36:10",
+      "Ezk 36:11",
+      "Ezk 36:12",
+      "Ezk 36:13",
+      "Ezk 36:14"
     ]
   },
   {
@@ -25587,10 +25601,16 @@
       "H8057"
     ],
     "default_english": "joy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "as you rejoiced",
+        "condition": "When the noun with כְּ and a possessive suffix introduces a clause that compares an earlier rejoicing (Ezk 35:15)."
+      }
+    ],
     "reason": "The noun describes the delight someone takes in folly.",
     "source_examples": [
-      "Pro 15:21"
+      "Pro 15:21",
+      "Ezk 35:15"
     ]
   },
   {
@@ -102425,6 +102445,10 @@
       {
         "english": "go",
         "condition": "When the verb with לְ and a direction word describes movement in that direction (Jer 7:24)."
+      },
+      {
+        "english": "be mine",
+        "condition": "When the verb with לְ and a first-person suffix says that nations or lands will belong to the speaker (Ezk 35:10)."
       }
     ],
     "reason": "",
@@ -102458,7 +102482,8 @@
       "2Sa 14:17",
       "2Sa 15:13",
       "2Ch 28:23",
-      "Jer 7:24"
+      "Jer 7:24",
+      "Ezk 35:10"
     ]
   },
   {
@@ -102590,6 +102615,10 @@
       {
         "english": "to the ground",
         "condition": "When the directional ending identifies the destination of a fall (1Sa 3:19, 5:3, 5:4). When the directional ending marks the direction of a strike (2Ki 13:18). When ל marks the surface onto which a life is trampled (Psa 7:5)."
+      },
+      {
+        "english": "lands",
+        "condition": "When the plural noun names the lands among which a people is dispersed or from which it is gathered (Ezk 36:19, 36:24)."
       }
     ],
     "reason": "",
@@ -102626,7 +102655,9 @@
       "1Sa 5:3",
       "1Sa 5:4",
       "1Sa 14:32",
-      "Psa 63:9"
+      "Psa 63:9",
+      "Ezk 36:19",
+      "Ezk 36:24"
     ]
   },
   {
@@ -104237,6 +104268,10 @@
       {
         "english": "make itself great",
         "condition": "When the reflexive form with עַל describes a tool exalting itself over the one who uses it (Isa 10:15)."
+      },
+      {
+        "english": "magnify yourselves",
+        "condition": "When the causative form with עַל and בְּ describes boasting against someone (Ezk 35:13)."
       }
     ],
     "reason": "",
@@ -104252,7 +104287,8 @@
       "1Sa 26:24",
       "2Ki 10:6",
       "Isa 1:2",
-      "Isa 10:15"
+      "Isa 10:15",
+      "Ezk 35:13"
     ]
   },
   {
@@ -106721,6 +106757,10 @@
       {
         "english": "make know",
         "condition": "When the causative form takes a personal object and describes the LORD making people know his power (Jer 16:21)."
+      },
+      {
+        "english": "be known",
+        "condition": "When the Niphal in a wish states that something must become known to the people addressed (Ezk 36:32)."
       }
     ],
     "reason": "",
@@ -106745,7 +106785,8 @@
       "Isa 40:13",
       "Isa 40:14",
       "Isa 53:3",
-      "Jer 16:21"
+      "Jer 16:21",
+      "Ezk 36:32"
     ]
   },
   {
@@ -110100,6 +110141,10 @@
       {
         "english": "wooden pole",
         "condition": "When the noun identifies a tall wooden object made for hanging someone (Est 5:14). When the noun identifies the wooden structure prepared for hanging someone (Est 6:4, 7:9, 7:10, 8:7, 9:13, 9:25)."
+      },
+      {
+        "english": "stick",
+        "condition": "When the noun names a piece of wood on which the prophet writes as a sign (Ezk 37:16-20)."
       }
     ],
     "reason": "",
@@ -110117,7 +110162,11 @@
       "Est 7:10",
       "Est 8:7",
       "Est 9:13",
-      "Est 9:25"
+      "Est 9:25",
+      "Ezk 37:16",
+      "Ezk 37:17",
+      "Ezk 37:19",
+      "Ezk 37:20"
     ],
     "status": "draft"
   },
@@ -112848,10 +112897,16 @@
       "H0342"
     ],
     "default_english": "hostility",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "enmity",
+        "condition": "When the construct noun before עוֹלָם names the lasting hostility of a people against Israel (Ezk 35:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 3:15"
+      "Gen 3:15",
+      "Ezk 35:5"
     ]
   },
   {
@@ -137525,6 +137580,10 @@
       {
         "english": "spare",
         "condition": "When the verb with על describes preserving something pleasant to taste (Job 20:13)."
+      },
+      {
+        "english": "have pity",
+        "condition": "When the verb with עַל has the name of the LORD as its object and the LORD shows concern for it (Ezk 36:21)."
       }
     ],
     "reason": "",
@@ -137532,7 +137591,8 @@
       "Exo 2:6",
       "2Sa 12:4",
       "Job 20:13",
-      "Ezk 16:5"
+      "Ezk 16:5",
+      "Ezk 36:21"
     ]
   },
   {
@@ -143475,10 +143535,16 @@
       "H8077"
     ],
     "default_english": "wasteland",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "desolation",
+        "condition": "When the noun is the second of the two nouns שִׁמְמָה and שְׁמָמָה in one phrase (Ezk 35:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 23:29"
+      "Exo 23:29",
+      "Ezk 35:7"
     ]
   },
   {
@@ -149709,6 +149775,10 @@
       {
         "english": "impure [thing]",
         "condition": "When לְ with the noun states what Jerusalem has become (Lam 1:17)."
+      },
+      {
+        "english": "menstruation",
+        "condition": "When the definite noun follows טֻמְאַת in a comparison for unclean conduct (Ezk 36:17)."
       }
     ],
     "reason": "",
@@ -149717,7 +149787,8 @@
       "Lev 15:19",
       "Lev 15:26",
       "Lev 20:21",
-      "Lam 1:17"
+      "Lam 1:17",
+      "Ezk 36:17"
     ]
   },
   {
@@ -167857,12 +167928,13 @@
     "alternatives": [
       {
         "english": "desolate",
-        "condition": "When the feminine participle describes the condition of a woman living in her brother's house (2Sa 13:20)."
+        "condition": "When the feminine participle describes the condition of a woman living in her brother's house (2Sa 13:20). When the feminine plural participle with the article describes waste places that lie empty (Ezk 36:4)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "2Sa 13:20"
+      "2Sa 13:20",
+      "Ezk 36:4"
     ]
   },
   {
@@ -167897,11 +167969,16 @@
       {
         "english": "spill",
         "condition": "When the passive participle describes water poured onto the ground (2Sa 14:14)."
+      },
+      {
+        "english": "deliver",
+        "condition": "When the causative form with אֶת and עַל describes handing people over to the power of the sword (Ezk 35:5)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "2Sa 14:14"
+      "2Sa 14:14",
+      "Ezk 35:5"
     ]
   },
   {
@@ -179971,13 +180048,18 @@
       {
         "english": "pant",
         "condition": "When the verb has no object and follows verbs of groaning and gasping (Isa 42:14)."
+      },
+      {
+        "english": "trample",
+        "condition": "When the infinitive absolute takes the mountains as its object and describes treading them down in contempt (Ezk 36:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 5:5",
       "Job 7:2",
-      "Isa 42:14"
+      "Isa 42:14",
+      "Ezk 36:3"
     ]
   },
   {
@@ -192625,10 +192707,16 @@
       "H6280"
     ],
     "default_english": "abundant",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "multiply",
+        "condition": "When the causative form takes words as its object and describes speaking much against someone (Ezk 35:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Pro 27:6"
+      "Pro 27:6",
+      "Ezk 35:13"
     ]
   },
   {
@@ -203119,6 +203207,49 @@
     "reason": "",
     "source_examples": [
       "Ezk 34:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַדְמָה",
+    "transliteration": "qadmah",
+    "strong_numbers": [
+      "H6927"
+    ],
+    "default_english": "former time",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 36:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִאשָׁה",
+    "transliteration": "re'shit",
+    "strong_numbers": [
+      "H7221"
+    ],
+    "default_english": "beginning",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 36:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָרַם",
+    "transliteration": "qaram",
+    "strong_numbers": [
+      "H7159"
+    ],
+    "default_english": "cover",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 37:6",
+      "Ezk 37:8"
     ]
   }
 ]
