@@ -23475,6 +23475,10 @@
       {
         "english": "sell oneself",
         "condition": "When the reflexive form with an infinitive describes giving oneself completely to doing evil (1Ki 21:20, 21:25)."
+      },
+      {
+        "english": "seller",
+        "condition": "When the participle names the person who sells, in a pair with the buyer (Ezk 7:12, 7:13)."
       }
     ],
     "reason": "The passive form introduces the case of a Hebrew man or woman sold to another.",
@@ -23486,7 +23490,9 @@
       "Lev 25:50",
       "Deu 28:68",
       "1Ki 21:20",
-      "1Ki 21:25"
+      "1Ki 21:25",
+      "Ezk 7:12",
+      "Ezk 7:13"
     ]
   },
   {
@@ -26776,6 +26782,10 @@
       {
         "english": "evils",
         "condition": "When the feminine plural noun names moral wrongs that people did in the past (Jer 44:9)."
+      },
+      {
+        "english": "worst",
+        "condition": "When the construct plural adjective names the most wicked among the nations (Ezk 7:24)."
       }
     ],
     "reason": "The first expression describes the harm that comes from guaranteeing the debt.",
@@ -26807,7 +26817,8 @@
       "Psa 97:10",
       "Pro 28:5",
       "Pro 28:10",
-      "Jer 6:29"
+      "Jer 6:29",
+      "Ezk 7:24"
     ]
   },
   {
@@ -102529,6 +102540,10 @@
       {
         "english": "go after",
         "condition": "When the verb with אַחֲרֵי describes following other gods in worship (Jer 7:6, 7:9). When the verb with אַחֲרֵי describes following the host of heaven in worship (Jer 8:2)."
+      },
+      {
+        "english": "run",
+        "condition": "When the verb has knees as its subject and water as its complement and describes weakness from fear (Ezk 7:17)."
       }
     ],
     "reason": "",
@@ -102567,7 +102582,8 @@
       "Pro 28:26",
       "Jer 7:6",
       "Jer 7:9",
-      "Jer 8:2"
+      "Jer 8:2",
+      "Ezk 7:17"
     ]
   },
   {
@@ -103434,6 +103450,10 @@
       {
         "english": "toward",
         "condition": "When the construct noun stands before a city or land and states the direction in which people pray (1Ki 8:44, 8:48)."
+      },
+      {
+        "english": "direction",
+        "condition": "When the construct noun stands before a gate and names the direction from which people come (Ezk 9:2)."
       }
     ],
     "reason": "",
@@ -103448,7 +103468,8 @@
       "Gen 30:36",
       "Gen 31:23",
       "1Ki 8:44",
-      "1Ki 8:48"
+      "1Ki 8:48",
+      "Ezk 9:2"
     ]
   },
   {
@@ -104791,11 +104812,17 @@
       "H7706"
     ],
     "default_english": "the Almighty",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Almighty",
+        "condition": "When the title follows אֵל in the name 'God Almighty' (Ezk 10:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Rut 1:20",
-      "Rut 1:21"
+      "Rut 1:21",
+      "Ezk 10:5"
     ]
   },
   {
@@ -105375,6 +105402,10 @@
       {
         "english": "destroy",
         "condition": "When the verb describes including another people in the destruction of an enemy (1Sa 15:6)."
+      },
+      {
+        "english": "assemble",
+        "condition": "When the verb is paired with קָבַץ in the same verse and takes people from the lands as its object (Ezk 11:17)."
       }
     ],
     "reason": "",
@@ -105390,7 +105421,8 @@
       "Jdg 19:15",
       "Jdg 19:18",
       "1Sa 14:19",
-      "1Sa 15:6"
+      "1Sa 15:6",
+      "Ezk 11:17"
     ]
   },
   {
@@ -107301,6 +107333,10 @@
       {
         "english": "nearby",
         "condition": "When the prefixed form names the place of a God in a question (Jer 23:23)."
+      },
+      {
+        "english": "soon",
+        "condition": "When מִקָּרוֹב with an imperfect verb states that the LORD will act in a short time (Ezk 7:8)."
       }
     ],
     "reason": "",
@@ -107311,7 +107347,8 @@
       "Job 20:5",
       "Isa 56:1",
       "Isa 57:19",
-      "Jer 23:23"
+      "Jer 23:23",
+      "Ezk 7:8"
     ]
   },
   {
@@ -109522,6 +109559,10 @@
       {
         "english": "at once",
         "condition": "When ב with the feminine numeral describes one single moment of falling (Pro 28:18)."
+      },
+      {
+        "english": "unique",
+        "condition": "When the feminine numeral stands between two occurrences of רָעָה and describes a disaster like no other (Ezk 7:5)."
       }
     ],
     "reason": "",
@@ -109548,7 +109589,8 @@
       "2Ch 16:13",
       "2Ch 36:11",
       "Neh 7:66",
-      "Pro 28:18"
+      "Pro 28:18",
+      "Ezk 7:5"
     ],
     "status": "draft"
   },
@@ -111440,6 +111482,10 @@
       {
         "english": "sight",
         "condition": "When the word identifies the faculty to which the trees are desirable (Gen 2:9). When the noun with eyes names the act of seeing (Ecc 6:9)."
+      },
+      {
+        "english": "vision",
+        "condition": "When the noun names what the prophet saw in a vision report (Ezk 11:24)."
       }
     ],
     "reason": "",
@@ -111447,7 +111493,8 @@
       "Gen 2:9",
       "Gen 12:11",
       "Lev 13:12",
-      "Num 12:8"
+      "Num 12:8",
+      "Ezk 11:24"
     ],
     "status": "draft"
   },
@@ -112722,13 +112769,19 @@
       {
         "english": "be clothed",
         "condition": "When pastures are the subject and flocks are what covers them (Psa 65:13)."
+      },
+      {
+        "english": "clothed",
+        "condition": "When the passive participle, with or without the article, states that a person is dressed in linen (Ezk 9:2, 9:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 3:21",
       "Gen 38:19",
-      "Psa 65:13"
+      "Psa 65:13",
+      "Ezk 9:2",
+      "Ezk 9:3"
     ]
   },
   {
@@ -121773,7 +121826,7 @@
       },
       {
         "english": "go far",
-        "condition": "When the causative form describes the distance travelers have covered after leaving a city (Gen 44:4)."
+        "condition": "When the causative form describes the distance travelers have covered after leaving a city (Gen 44:4). When the infinitive with ל and מֵעַל describes going far from the sanctuary (Ezk 8:6)."
       },
       {
         "english": "go very far away",
@@ -121802,6 +121855,10 @@
       {
         "english": "remove far",
         "condition": "When the causative infinitive with a personal object and מֵעַל describes taking people far from their land (Jer 27:10)."
+      },
+      {
+        "english": "remove far away",
+        "condition": "When the causative form with a personal suffix describes sending people far away among the nations (Ezk 11:16)."
       }
     ],
     "reason": "",
@@ -121814,7 +121871,9 @@
       "Job 13:21",
       "Psa 55:7",
       "Pro 5:8",
-      "Jer 27:10"
+      "Jer 27:10",
+      "Ezk 8:6",
+      "Ezk 11:16"
     ]
   },
   {
@@ -123865,6 +123924,10 @@
       {
         "english": "in his zeal",
         "condition": "When the infinitive with ב and a personal suffix describes the motive for defending a people's interests (2Sa 21:2)."
+      },
+      {
+        "english": "provoke to jealousy",
+        "condition": "When the causative participle describes an object that provokes jealousy (Ezk 8:3)."
       }
     ],
     "reason": "",
@@ -123877,7 +123940,8 @@
       "Num 25:11",
       "Deu 32:16",
       "Deu 32:21",
-      "2Sa 21:2"
+      "2Sa 21:2",
+      "Ezk 8:3"
     ]
   },
   {
@@ -131313,10 +131377,16 @@
       "H6921"
     ],
     "default_english": "east wind",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "east",
+        "condition": "When the form with the directional ending קָדִימָה means toward the east (Ezk 11:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 41:6"
+      "Gen 41:6",
+      "Ezk 11:1"
     ]
   },
   {
@@ -131592,6 +131662,10 @@
       {
         "english": "prepare",
         "condition": "When the causative form describes making food or a gift ready (Gen 43:16, 43:25). When the verb describes making a weapon ready against faces (Psa 21:12). When the verb describes enemies setting a net as a trap (Psa 57:6). When the participle describes the LORD making rain ready for the earth (Psa 147:8)."
+      },
+      {
+        "english": "make ready",
+        "condition": "When the causative infinitive absolute follows a verb of blowing the trumpet and states that everything is made ready (Ezk 7:14)."
       }
     ],
     "reason": "",
@@ -131615,7 +131689,8 @@
       "Job 31:15",
       "Psa 21:12",
       "Psa 59:4",
-      "Psa 147:8"
+      "Psa 147:8",
+      "Ezk 7:14"
     ]
   },
   {
@@ -134853,12 +134928,17 @@
       {
         "english": "outburst",
         "condition": "When the plural construct describes manifestations of anger (Job 40:11)."
+      },
+      {
+        "english": "fury",
+        "condition": "When the noun stands in construct before the name of the LORD after יוֹם and must stay different from חֵמָה 'wrath' (Ezk 7:19)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 49:7",
-      "Job 40:11"
+      "Job 40:11",
+      "Ezk 7:19"
     ]
   },
   {
@@ -135132,10 +135212,16 @@
       "H3830"
     ],
     "default_english": "clothing",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "clothed",
+        "condition": "When the noun stands before הַבַּדִּים and describes a man dressed in linen garments (Ezk 9:11, 10:2, 10:6, 10:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 49:11"
+      "Gen 49:11",
+      "Ezk 9:11"
     ]
   },
   {
@@ -135437,6 +135523,10 @@
       {
         "english": "afterward",
         "condition": "When לְ and the noun refer to later time (Isa 41:23). When לְ with the noun refers to the time after the present (Isa 42:23)."
+      },
+      {
+        "english": "backs",
+        "condition": "When the plural noun with a possessive suffix names the backs of people (Ezk 8:16)."
       }
     ],
     "reason": "",
@@ -135446,7 +135536,8 @@
       "2Sa 10:9",
       "1Ki 7:25",
       "Isa 41:23",
-      "Isa 42:23"
+      "Isa 42:23",
+      "Ezk 8:16"
     ]
   },
   {
@@ -136449,6 +136540,10 @@
       {
         "english": "across",
         "condition": "When בְּעֵבֶר names the far side of the sea (Jer 25:22)."
+      },
+      {
+        "english": "straight ahead",
+        "condition": "When אֶל־עֵבֶר פָּנָיו follows אִישׁ and describes each one going in the direction that it faces (Ezk 10:22)."
       }
     ],
     "reason": "",
@@ -136461,7 +136556,8 @@
       "1Ki 7:20",
       "1Ki 7:30",
       "1Ki 14:15",
-      "Jer 25:22"
+      "Jer 25:22",
+      "Ezk 10:22"
     ]
   },
   {
@@ -136692,6 +136788,10 @@
       {
         "english": "lie hidden",
         "condition": "When the subject is the eyes of an attacker secretly watching for a victim (Psa 10:8)."
+      },
+      {
+        "english": "treasured",
+        "condition": "When the passive participle with a suffix names a place that the speaker treasures (Ezk 7:22)."
       }
     ],
     "reason": "",
@@ -136701,7 +136801,8 @@
       "Job 15:20",
       "Job 21:19",
       "Job 23:12",
-      "Psa 10:8"
+      "Psa 10:8",
+      "Ezk 7:22"
     ]
   },
   {
@@ -136927,10 +137028,16 @@
       "H0584"
     ],
     "default_english": "groan",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sigh",
+        "condition": "When the participle stands in the same verse as אָנַק and the two verbs are rendered with different English words (Ezk 9:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 2:23"
+      "Exo 2:23",
+      "Ezk 9:4"
     ]
   },
   {
@@ -137447,6 +137554,10 @@
       {
         "english": "lower",
         "condition": "When the Piel imperfect takes wings as its object and describes letting them down (Ezk 1:24, 1:25)."
+      },
+      {
+        "english": "hang limp",
+        "condition": "When the verb has hands as its subject and describes the loss of strength from fear (Ezk 7:17)."
       }
     ],
     "reason": "",
@@ -137467,7 +137578,8 @@
       "Isa 5:24",
       "Jer 38:4",
       "Ezk 1:24",
-      "Ezk 1:25"
+      "Ezk 1:25",
+      "Ezk 7:17"
     ]
   },
   {
@@ -138193,13 +138305,19 @@
       {
         "english": "two hands",
         "condition": "When the dual form follows מִמְּלֹא and names the hands whose fullness is compared (Ecc 4:6)."
+      },
+      {
+        "english": "hollows of the hands",
+        "condition": "When the plural form names the cupped hands that receive coals of fire (Ezk 10:2, 10:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 9:8",
       "Pro 30:4",
-      "Ecc 4:6"
+      "Ecc 4:6",
+      "Ezk 10:2",
+      "Ezk 10:7"
     ]
   },
   {
@@ -139187,6 +139305,10 @@
       {
         "english": "put on",
         "condition": "When the imperative takes sackcloth as its object (Jer 4:8)."
+      },
+      {
+        "english": "gird",
+        "condition": "When the perfect verb takes sackcloth and describes putting on mourning clothing (Ezk 7:18)."
       }
     ],
     "reason": "",
@@ -139198,7 +139320,8 @@
       "1Sa 25:13",
       "2Sa 6:14",
       "2Sa 22:46",
-      "Jer 4:8"
+      "Jer 4:8",
+      "Ezk 7:18"
     ]
   },
   {
@@ -141802,13 +141925,18 @@
       {
         "english": "ascent",
         "condition": "When the noun describes the journey up from Babylon to Jerusalem (Ezr 7:9)."
+      },
+      {
+        "english": "the things that come up",
+        "condition": "When the plural noun before רוּחַ names what arises in the mind (Ezk 11:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 20:26",
       "1Ch 17:17",
-      "Ezr 7:9"
+      "Ezr 7:9",
+      "Ezk 11:5"
     ]
   },
   {
@@ -143077,11 +143205,17 @@
       "H8403"
     ],
     "default_english": "pattern",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "form",
+        "condition": "When the construct noun names the shape of a hand that appears under the wings (Ezk 10:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 25:9",
-      "Exo 25:40"
+      "Exo 25:40",
+      "Ezk 10:8"
     ]
   },
   {
@@ -150881,6 +151015,10 @@
       {
         "english": "merchandise",
         "condition": "When כל ממכר identifies goods offered for sale (Neh 13:20)."
+      },
+      {
+        "english": "what was sold",
+        "condition": "When the definite noun after אֶל names the thing that the seller sold (Ezk 7:13)."
       }
     ],
     "reason": "",
@@ -150892,7 +151030,8 @@
       "Lev 25:29",
       "Lev 25:33",
       "Lev 25:50",
-      "Neh 13:20"
+      "Neh 13:20",
+      "Ezk 7:13"
     ]
   },
   {
@@ -151954,6 +152093,10 @@
       {
         "english": "punishment",
         "condition": "When the plural noun with the article follows בֵּית and names a place of confinement (Jer 52:11)."
+      },
+      {
+        "english": "[you who have] oversight",
+        "condition": "When the plural construct stands before a city and names the people who have charge of it (Ezk 9:1)."
       }
     ],
     "reason": "",
@@ -151971,7 +152114,8 @@
       "Isa 15:7",
       "Jer 8:12",
       "Jer 10:15",
-      "Jer 52:11"
+      "Jer 52:11",
+      "Ezk 9:1"
     ]
   },
   {
@@ -155923,10 +156067,16 @@
       "H4103"
     ],
     "default_english": "confusion",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "tumult",
+        "condition": "When the noun names the uproar on the mountains on the day of judgment (Ezk 7:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 7:23"
+      "Deu 7:23",
+      "Ezk 7:7"
     ]
   },
   {
@@ -156350,6 +156500,10 @@
       {
         "english": "most beautiful",
         "condition": "When the noun stands before a plural of the same root in a chain that expresses the highest degree (Jer 3:19)."
+      },
+      {
+        "english": "beauty",
+        "condition": "When the noun in construct before עֶדְיוֹ names the beauty of an ornament in which people took pride (Ezk 7:20)."
       }
     ],
     "reason": "",
@@ -156360,7 +156514,8 @@
       "Isa 4:2",
       "Isa 23:9",
       "Isa 24:16",
-      "Jer 3:19"
+      "Jer 3:19",
+      "Ezk 7:20"
     ]
   },
   {
@@ -156808,6 +156963,10 @@
       {
         "english": "arrogant [one]",
         "condition": "When the noun names the one addressed or the one who falls, as a name for Babylon (Jer 50:31, 50:32)."
+      },
+      {
+        "english": "arrogance",
+        "condition": "When the definite noun is the subject of פָּרַח and names arrogance that has grown like a plant (Ezk 7:10)."
       }
     ],
     "reason": "",
@@ -156815,7 +156974,8 @@
       "Deu 17:12",
       "Deu 18:22",
       "Jer 50:31",
-      "Jer 50:32"
+      "Jer 50:32",
+      "Ezk 7:10"
     ]
   },
   {
@@ -165637,12 +165797,18 @@
       {
         "english": "earlier",
         "condition": "When the plural contrasts people of earlier generations with those of later generations (Job 18:20)."
+      },
+      {
+        "english": "east",
+        "condition": "When the adjective with the article describes the gate of the house of the LORD on the east side (Ezk 10:19, 11:1)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 24:13",
-      "Job 18:20"
+      "Job 18:20",
+      "Ezk 10:19",
+      "Ezk 11:1"
     ]
   },
   {
@@ -181791,10 +181957,16 @@
       "H2864"
     ],
     "default_english": "dig into",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "dig through",
+        "condition": "When the verb with ב describes making an opening through a wall (Ezk 8:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 24:16"
+      "Job 24:16",
+      "Ezk 8:8"
     ]
   },
   {
@@ -185755,6 +185927,10 @@
       {
         "english": "roar",
         "condition": "When the verb has the waves of the sea as its subject (Isa 51:15)."
+      },
+      {
+        "english": "moan",
+        "condition": "When the feminine plural participle compares mourning people to doves that moan (Ezk 7:16)."
       }
     ],
     "reason": "",
@@ -185766,7 +185942,8 @@
       "Pro 20:1",
       "Sng 5:4",
       "Isa 16:11",
-      "Isa 51:15"
+      "Isa 51:15",
+      "Ezk 7:16"
     ]
   },
   {
@@ -187429,13 +187606,24 @@
       {
         "english": "wheels",
         "condition": "When the plural noun with a possessive suffix names the wheels of the army (Isa 5:28)."
+      },
+      {
+        "english": "whirling wheels",
+        "condition": "When the singular collective noun with the article names the wheelwork between the cherubim and English uses the plural (Ezk 10:2, 10:6)."
+      },
+      {
+        "english": "whirling wheel",
+        "condition": "When the singular noun with the article is the name that the wheels are called in the hearing of the prophet (Ezk 10:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 77:18",
       "Ecc 12:6",
-      "Isa 5:28"
+      "Isa 5:28",
+      "Ezk 10:2",
+      "Ezk 10:6",
+      "Ezk 10:13"
     ]
   },
   {
@@ -190523,6 +190711,14 @@
       {
         "english": "there will be no one",
         "condition": "When the particle with לוֹ stands before a participle and states that no one will perform the action (Jer 50:32)."
+      },
+      {
+        "english": "there [will be] none",
+        "condition": "When the particle with וְ ends a clause and states that nothing will be found (Ezk 7:25)."
+      },
+      {
+        "english": "does not",
+        "condition": "When the particle stands before a participle with a subject noun and negates a present action (Ezk 8:12)."
       }
     ],
     "reason": "",
@@ -190538,7 +190734,9 @@
       "Jer 31:15",
       "Jer 44:16",
       "Jer 49:10",
-      "Jer 50:32"
+      "Jer 50:32",
+      "Ezk 7:25",
+      "Ezk 8:12"
     ]
   },
   {
@@ -195398,10 +195596,17 @@
       "H6843"
     ],
     "default_english": "diadem",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "doom",
+        "condition": "When the noun names the judgment that comes on the land and its inhabitant (Ezk 7:7, 7:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 28:5"
+      "Isa 28:5",
+      "Ezk 7:7",
+      "Ezk 7:10"
     ]
   },
   {
@@ -200089,6 +200294,162 @@
     "reason": "",
     "source_examples": [
       "Ezk 5:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֵד",
+    "transliteration": "hed",
+    "strong_numbers": [
+      "H1906"
+    ],
+    "default_english": "shout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 7:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֵם",
+    "transliteration": "mehemehem",
+    "strong_numbers": [
+      "H1991"
+    ],
+    "default_english": "wealth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 7:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹהַּ",
+    "transliteration": "noah",
+    "strong_numbers": [
+      "H5089"
+    ],
+    "default_english": "eminence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 7:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּקוֹעַ",
+    "transliteration": "teqa'",
+    "strong_numbers": [
+      "H8619"
+    ],
+    "default_english": "trumpet",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 7:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְפָדָה",
+    "transliteration": "qefadah",
+    "strong_numbers": [
+      "H7089"
+    ],
+    "default_english": "anguish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 7:25"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זֹהַר",
+    "transliteration": "zohar",
+    "strong_numbers": [
+      "H2096"
+    ],
+    "default_english": "brilliance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 8:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּאָה",
+    "transliteration": "bi'ah",
+    "strong_numbers": [
+      "H0872"
+    ],
+    "default_english": "entrance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 8:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָתָר",
+    "transliteration": "'atar",
+    "strong_numbers": [
+      "H6282"
+    ],
+    "default_english": "scent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 8:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַפָּץ",
+    "transliteration": "mappats",
+    "strong_numbers": [
+      "H4660"
+    ],
+    "default_english": "shattering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 9:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֶסֶת",
+    "transliteration": "qeset",
+    "strong_numbers": [
+      "H7083"
+    ],
+    "default_english": "writing case",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 9:2",
+      "Ezk 9:3",
+      "Ezk 9:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֻטֶּה",
+    "transliteration": "mutteh",
+    "strong_numbers": [
+      "H4297"
+    ],
+    "default_english": "perversion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 9:9"
     ]
   }
 ]
