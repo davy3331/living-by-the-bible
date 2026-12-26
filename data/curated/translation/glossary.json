@@ -175204,7 +175204,9 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Ezr 4:9"
+      "Ezr 4:9",
+      "Dan 6:12",
+      "Dan 6:13"
     ]
   },
   {
@@ -175447,10 +175449,17 @@
       "H0606"
     ],
     "default_english": "man",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "men",
+        "condition": "When the emphatic form אֲנָשָׁא names human beings as a class (Dan 4:32, 4:33)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 4:11"
+      "Ezr 4:11",
+      "Dan 4:32",
+      "Dan 4:33"
     ]
   },
   {
@@ -175499,6 +175508,10 @@
       {
         "english": "become",
         "condition": "When the verb with ל describes a change into something (Dan 2:35)."
+      },
+      {
+        "english": "suffer",
+        "condition": "When the verb with the participle of נְזַק states that the king would be injured (Dan 6:2)."
       }
     ],
     "reason": "",
@@ -175507,7 +175520,8 @@
       "Ezr 4:20",
       "Ezr 4:24",
       "Ezr 7:23",
-      "Dan 2:35"
+      "Dan 2:35",
+      "Dan 6:2"
     ]
   },
   {
@@ -175518,10 +175532,16 @@
       "H5559"
     ],
     "default_english": "come up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bring up",
+        "condition": "When the causative form has Daniel as its object or subject (Dan 6:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 4:12"
+      "Ezr 4:12",
+      "Dan 6:23"
     ]
   },
   {
@@ -176112,12 +176132,22 @@
       {
         "english": "call out",
         "condition": "When the participle describes a herald announcing a command aloud (Dan 3:4)."
+      },
+      {
+        "english": "proclaim",
+        "condition": "When the participle describes a watcher who cries out a decree (Dan 4:14)."
+      },
+      {
+        "english": "be called",
+        "condition": "When the Ithpaal form describes summoning a person (Dan 5:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 4:18",
-      "Dan 3:4"
+      "Dan 3:4",
+      "Dan 4:14",
+      "Dan 5:12"
     ]
   },
   {
@@ -176140,6 +176170,14 @@
       {
         "english": "make",
         "condition": "When the passive verb has a complement that states what the object becomes (Dan 2:5)."
+      },
+      {
+        "english": "name",
+        "condition": "When the verb has a name as its object (Dan 5:12)."
+      },
+      {
+        "english": "give",
+        "condition": "When the verb with טְעֵם in a negative clause means giving attention to the king (Dan 6:13)."
       }
     ],
     "reason": "",
@@ -176147,7 +176185,9 @@
       "Ezr 4:19",
       "Ezr 5:8",
       "Ezr 5:14",
-      "Ezr 7:13"
+      "Ezr 7:13",
+      "Dan 5:12",
+      "Dan 6:13"
     ]
   },
   {
@@ -176205,13 +176245,18 @@
       {
         "english": "strong",
         "condition": "When the adjective describes a kingdom as strong, alone or in contrast with fragile (Dan 2:40, 2:42)."
+      },
+      {
+        "english": "mighty",
+        "condition": "When the adjective describes wonders (Dan 4:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 4:20",
       "Dan 2:40",
-      "Dan 2:42"
+      "Dan 2:42",
+      "Dan 4:3"
     ]
   },
   {
@@ -176234,6 +176279,14 @@
       {
         "english": "officer",
         "condition": "When the noun names the king's officer Arioch (Dan 2:15)."
+      },
+      {
+        "english": "ruler",
+        "condition": "When the adjective describes God as ruler over the kingdom of men (Dan 4:17). When the noun names the Most High as ruler over the kingdom of men (Dan 4:25). When the word describes the Most High as ruler over the kingdom of men (Dan 4:32). When the noun describes God as ruler over the kingdom of men (Dan 5:21)."
+      },
+      {
+        "english": "rule",
+        "condition": "When the participle has the heavens as subject (Dan 4:26). When the word with the verb 'be' describes ruling in the kingdom (Dan 5:29)."
       }
     ],
     "reason": "",
@@ -176241,7 +176294,13 @@
       "Ezr 4:20",
       "Ezr 7:24",
       "Dan 2:10",
-      "Dan 2:15"
+      "Dan 2:15",
+      "Dan 4:17",
+      "Dan 4:25",
+      "Dan 4:26",
+      "Dan 4:32",
+      "Dan 5:21",
+      "Dan 5:29"
     ]
   },
   {
@@ -176346,10 +176405,17 @@
       "H7680"
     ],
     "default_english": "increase",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be great",
+        "condition": "When the verb with שְׁלָם wishes well-being in a greeting (Dan 4:1). When the verb in a greeting wishes that peace be great (Dan 6:25)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 4:22"
+      "Ezr 4:22",
+      "Dan 4:1",
+      "Dan 6:25"
     ]
   },
   {
@@ -176360,10 +176426,16 @@
       "H2257"
     ],
     "default_english": "damage",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "injury",
+        "condition": "When the noun names an injury found on the body of a person (Dan 6:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 4:22"
+      "Ezr 4:22",
+      "Dan 6:23"
     ]
   },
   {
@@ -176420,12 +176492,17 @@
       {
         "english": "army",
         "condition": "When the noun with a pronominal suffix names the army of a king (Dan 3:20)."
+      },
+      {
+        "english": "power",
+        "condition": "When the noun with בְּ describes a loud voice (Dan 4:14)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 4:23",
-      "Dan 3:20"
+      "Dan 3:20",
+      "Dan 4:14"
     ]
   },
   {
@@ -176534,6 +176611,10 @@
       {
         "english": "12",
         "condition": "When the numeral combines with עשר to count male goats (Ezr 6:17)."
+      },
+      {
+        "english": "62",
+        "condition": "When the numeral follows שִׁתִּין and states a number above nine (Dan 5:31)."
       }
     ],
     "reason": "",
@@ -176554,12 +176635,17 @@
       {
         "english": "reign",
         "condition": "When the noun identifies a king's period of rule in a date (Ezr 4:24, 6:15)."
+      },
+      {
+        "english": "royal",
+        "condition": "When the noun follows בֵּית 'house' and describes a royal residence (Dan 4:30)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 4:24",
-      "Ezr 7:13"
+      "Ezr 7:13",
+      "Dan 4:30"
     ]
   },
   {
@@ -176602,12 +176688,21 @@
       {
         "english": "young",
         "condition": "When בני תורין identifies young bulls for burnt offerings (Ezr 6:9)."
+      },
+      {
+        "english": "children",
+        "condition": "When the plural with a suffix names the offspring of both sexes (Dan 6:24)."
+      },
+      {
+        "english": "years old",
+        "condition": "When בַּר with שְׁנִין and numerals states the age of a person (Dan 5:31)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 6:9",
-      "Ezr 7:23"
+      "Ezr 7:23",
+      "Dan 6:24"
     ]
   },
   {
@@ -176644,6 +176739,10 @@
       {
         "english": "stand",
         "condition": "When the verb describes an image standing before a person, or a kingdom that endures (Dan 2:31, 2:44). When the participle describes people standing before the image (Dan 3:3)."
+      },
+      {
+        "english": "establish",
+        "condition": "When the causative or intensive form takes a statute, prohibition or decree as its object (Dan 6:7, 6:8, 6:15)."
       }
     ],
     "reason": "",
@@ -176679,13 +176778,24 @@
       {
         "english": "loose",
         "condition": "When the participle describes men who are not bound (Dan 3:25)."
+      },
+      {
+        "english": "loosen",
+        "condition": "When the participle describes the joints of the hips (Dan 5:6)."
+      },
+      {
+        "english": "untie",
+        "condition": "When the participle or infinitive has knots as its object (Dan 5:12, 5:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 5:2",
       "Dan 2:22",
-      "Dan 3:25"
+      "Dan 3:25",
+      "Dan 5:6",
+      "Dan 5:12",
+      "Dan 5:16"
     ]
   },
   {
@@ -176748,6 +176858,14 @@
       {
         "english": "tell",
         "condition": "When the verb asks someone to report a dream to the king (Dan 2:4, 2:7, 2:9)."
+      },
+      {
+        "english": "give an order",
+        "condition": "When the verb states a royal command that others carry out (Dan 6:16, 6:24)."
+      },
+      {
+        "english": "order",
+        "condition": "When the verb with ל states a royal command that a person be brought up (Dan 6:23)."
       }
     ],
     "reason": "",
@@ -176755,7 +176873,10 @@
       "Ezr 5:3",
       "Dan 2:4",
       "Dan 2:7",
-      "Dan 2:9"
+      "Dan 2:9",
+      "Dan 6:16",
+      "Dan 6:23",
+      "Dan 6:24"
     ]
   },
   {
@@ -176911,12 +177032,18 @@
       {
         "english": "beam",
         "condition": "When a single piece of structural timber is removed from a house (Ezr 6:11)."
+      },
+      {
+        "english": "wood",
+        "condition": "When the noun is one of the materials of the gods in a list (Dan 5:4). When the noun names a material of idols (Dan 5:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 5:8",
-      "Ezr 6:11"
+      "Ezr 6:11",
+      "Dan 5:4",
+      "Dan 5:23"
     ]
   },
   {
@@ -177047,6 +177174,10 @@
       {
         "english": "lower",
         "condition": "When the form with מִן describes a kingdom lower than another (Dan 2:39)."
+      },
+      {
+        "english": "bottom",
+        "condition": "When the form אַרְעִית names the lowest part of the den (Dan 6:24)."
       }
     ],
     "reason": "",
@@ -177067,11 +177198,16 @@
       {
         "english": "ago",
         "condition": "When מקדמת דנה with a duration describes how long ago a house was built (Ezr 5:11)."
+      },
+      {
+        "english": "before this",
+        "condition": "When מִן־קַדְמַת דְּנָה states that an act was done earlier (Dan 6:10)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Ezr 5:11"
+      "Ezr 5:11",
+      "Dan 6:10"
     ]
   },
   {
@@ -177090,6 +177226,14 @@
       {
         "english": "very",
         "condition": "When the word intensifies a verb of anger (Dan 2:12)."
+      },
+      {
+        "english": "abundant",
+        "condition": "When the adjective describes fruit (Dan 4:12)."
+      },
+      {
+        "english": "greatly",
+        "condition": "When the adverb modifies a verb of alarm (Dan 5:9)."
       }
     ],
     "reason": "",
@@ -177097,7 +177241,9 @@
       "Ezr 5:11",
       "Dan 2:6",
       "Dan 2:12",
-      "Dan 2:31"
+      "Dan 2:31",
+      "Dan 4:12",
+      "Dan 5:9"
     ]
   },
   {
@@ -177250,12 +177396,21 @@
       {
         "english": "deposit",
         "condition": "When the causative form describes placing vessels or treasures in storage (Ezr 5:15, 6:1, 6:5)."
+      },
+      {
+        "english": "be brought down",
+        "condition": "When the passive causative form describes a king removed from his throne (Dan 5:20)."
+      },
+      {
+        "english": "come down",
+        "condition": "When the participle describes a heavenly messenger descending from heaven (Dan 4:13, 4:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 5:15",
-      "Ezr 6:1"
+      "Ezr 6:1",
+      "Dan 5:20"
     ]
   },
   {
@@ -177290,12 +177445,17 @@
       {
         "english": "deliver",
         "condition": "When the causative imperative requires handing over vessels entrusted to someone (Ezr 7:19)."
+      },
+      {
+        "english": "bring to an end",
+        "condition": "When the causative form states that God ended a kingdom (Dan 5:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 5:16",
-      "Ezr 7:19"
+      "Ezr 7:19",
+      "Dan 5:26"
     ]
   },
   {
@@ -177602,11 +177762,24 @@
       "H8450"
     ],
     "default_english": "bull",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "ox",
+        "condition": "When the plural noun with כְּ describes animals that eat vegetation (Dan 4:25)."
+      },
+      {
+        "english": "oxen",
+        "condition": "When the plural follows כְּ in a comparison of eating (Dan 4:32, 4:33). When the plural names animals that eat vegetation (Dan 5:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ezr 6:9",
-      "Ezr 7:17"
+      "Ezr 7:17",
+      "Dan 4:25",
+      "Dan 4:32",
+      "Dan 4:33",
+      "Dan 5:21"
     ]
   },
   {
@@ -177787,12 +177960,23 @@
       {
         "english": "the living [people]",
         "condition": "When the plural with כָּל refers to all living people (Dan 2:30)."
+      },
+      {
+        "english": "him who lives",
+        "condition": "When the singular with לְ names God as the one who lives forever (Dan 4:34)."
+      },
+      {
+        "english": "living",
+        "condition": "When the adjective qualifies God (Dan 6:20, 6:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 6:10",
-      "Dan 2:30"
+      "Dan 2:30",
+      "Dan 4:34",
+      "Dan 6:20",
+      "Dan 6:26"
     ]
   },
   {
@@ -177807,6 +177991,10 @@
       {
         "english": "change",
         "condition": "When the verb is intransitive and the subject is time (Dan 2:9). When the Ithpael describes the appearance of a face changing (Dan 3:19). When the verb describes garments or the word of a king being altered (Dan 3:27, 3:28)."
+      },
+      {
+        "english": "be changed",
+        "condition": "When the verb describes a heart that is changed from that of a man (Dan 4:16)."
       }
     ],
     "reason": "",
@@ -177815,7 +178003,8 @@
       "Dan 2:9",
       "Dan 3:19",
       "Dan 3:27",
-      "Dan 3:28"
+      "Dan 3:28",
+      "Dan 4:16"
     ]
   },
   {
@@ -177920,10 +178109,16 @@
       "H2255"
     ],
     "default_english": "destroy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "harm",
+        "condition": "When the verb states that lions injured a person (Dan 6:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 6:12"
+      "Ezr 6:12",
+      "Dan 6:22"
     ]
   },
   {
@@ -178060,6 +178255,10 @@
       {
         "english": "400",
         "condition": "When the numeral combines with ארבע to count lambs (Ezr 6:17)."
+      },
+      {
+        "english": "120",
+        "condition": "When the numeral combines with עֶשְׂרִין to count satraps (Dan 6:1)."
       }
     ],
     "reason": "",
@@ -178216,12 +178415,19 @@
       {
         "english": "written",
         "condition": "When the noun describes the absence of a written limit on a quantity (Ezr 7:22)."
+      },
+      {
+        "english": "document",
+        "condition": "When the noun names the royal document that the king signs (Dan 6:8, 6:9, 6:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Ezr 6:18",
-      "Ezr 7:22"
+      "Ezr 7:22",
+      "Dan 6:8",
+      "Dan 6:9",
+      "Dan 6:10"
     ]
   },
   {
@@ -178381,6 +178587,10 @@
       {
         "english": "adviser",
         "condition": "When the participle identifies a member of the king's council (Ezr 7:14, 7:15)."
+      },
+      {
+        "english": "take counsel together",
+        "condition": "When the Ithpael describes officials who consult one another (Dan 6:7)."
       }
     ],
     "reason": "",
@@ -178711,10 +178921,16 @@
       "H4483"
     ],
     "default_english": "appoint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "count",
+        "condition": "When God is the subject and the object is a kingdom (Dan 5:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 7:25"
+      "Ezr 7:25",
+      "Dan 5:26"
     ]
   },
   {
@@ -178795,10 +179011,17 @@
       "H0613"
     ],
     "default_english": "imprisonment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "band",
+        "condition": "When the noun describes a band of iron and bronze on a stump (Dan 4:15). When the noun names a band of iron and bronze around a tree stump (Dan 4:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezr 7:26"
+      "Ezr 7:26",
+      "Dan 4:15",
+      "Dan 4:23"
     ]
   },
   {
@@ -180678,7 +180901,12 @@
       "H6211"
     ],
     "default_english": "moth",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "vegetation",
+        "condition": "When the noun עִשְׂבָּא names the plant food of oxen (Dan 4:32, 4:33)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Job 4:19"
@@ -200613,10 +200841,20 @@
       "H5648"
     ],
     "default_english": "make",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "do",
+        "condition": "When the objects are signs and wonders that God has done (Dan 4:2). When the verb states what someone does or has done (Dan 4:35). When the participle with הֲוָא describes a habitual act (Dan 6:10). When the verb has harm, or signs and wonders, as its object (Dan 6:22, 6:27)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jer 10:11"
+      "Jer 10:11",
+      "Dan 4:2",
+      "Dan 4:35",
+      "Dan 6:10",
+      "Dan 6:22",
+      "Dan 6:27"
     ]
   },
   {
@@ -204475,11 +204713,17 @@
       "H2418"
     ],
     "default_english": "live",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "keep alive",
+        "condition": "When the participle is contrasted with killing (Dan 5:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:4",
-      "Dan 3:9"
+      "Dan 3:9",
+      "Dan 5:19"
     ]
   },
   {
@@ -204659,11 +204903,17 @@
       "H6925"
     ],
     "default_english": "before",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "to",
+        "condition": "When קֳדָם with a suffix follows שְׁפַר and names the one who is pleased (Dan 4:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:6",
-      "Dan 2:10"
+      "Dan 2:10",
+      "Dan 4:2"
     ]
   },
   {
@@ -204961,6 +205211,10 @@
       {
         "english": "ask",
         "condition": "When the verb describes asking a person for something (Dan 2:16, 2:23). When the subject requests something from the king (Dan 2:49)."
+      },
+      {
+        "english": "make a petition",
+        "condition": "When the verb, alone or with the noun בָּעוּ, describes a request made to a god or to a man (Dan 6:7, 6:11, 6:12, 6:13)."
       }
     ],
     "reason": "",
@@ -204969,7 +205223,11 @@
       "Dan 2:16",
       "Dan 2:18",
       "Dan 2:23",
-      "Dan 2:49"
+      "Dan 2:49",
+      "Dan 6:7",
+      "Dan 6:11",
+      "Dan 6:12",
+      "Dan 6:13"
     ]
   },
   {
@@ -205052,13 +205310,22 @@
       {
         "english": "bring in",
         "condition": "When the causative form describes bringing a person into the presence of the king (Dan 2:24, 2:25)."
+      },
+      {
+        "english": "bring",
+        "condition": "When the passive causative form describes something brought before the king (Dan 6:18)."
+      },
+      {
+        "english": "come in",
+        "condition": "When the simple form describes wise men entering the presence of the king (Dan 4:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Dan 2:16",
       "Dan 2:24",
-      "Dan 2:25"
+      "Dan 2:25",
+      "Dan 6:18"
     ]
   },
   {
@@ -205127,12 +205394,18 @@
       "H1289"
     ],
     "default_english": "bless",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "kneel",
+        "condition": "When the participle describes kneeling on the knees (Dan 6:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:19",
       "Dan 2:20",
-      "Dan 3:28"
+      "Dan 3:28",
+      "Dan 6:10"
     ]
   },
   {
@@ -205161,12 +205434,19 @@
       {
         "english": "pass",
         "condition": "When the verb with בְּ states that a smell comes on a person (Dan 3:27)."
+      },
+      {
+        "english": "pass away",
+        "condition": "When the verb states that a kingdom is taken from a king (Dan 4:31). When the verb with לָא describes a law that is not removed (Dan 6:8, 6:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Dan 2:21",
-      "Dan 3:27"
+      "Dan 3:27",
+      "Dan 4:31",
+      "Dan 6:8",
+      "Dan 6:12"
     ]
   },
   {
@@ -205177,10 +205457,17 @@
       "H4486"
     ],
     "default_english": "knowledge",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "understanding",
+        "condition": "When the noun with a suffix is the subject of תּוּב 'return' (Dan 4:34, 4:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:21"
+      "Dan 2:21",
+      "Dan 4:34",
+      "Dan 4:36"
     ]
   },
   {
@@ -205275,11 +205562,21 @@
       "H0927"
     ],
     "default_english": "haste",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "alarm",
+        "condition": "When the verb describes visions that disturbed the king (Dan 4:5). When the verb states that thoughts disturb a person (Dan 4:19). When the Pael describes thoughts that alarm a person (Dan 5:6). When the verb describes fear or distress in a person (Dan 5:9, 5:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:25",
-      "Dan 3:24"
+      "Dan 3:24",
+      "Dan 4:5",
+      "Dan 4:19",
+      "Dan 5:6",
+      "Dan 5:9",
+      "Dan 5:10"
     ]
   },
   {
@@ -205382,10 +205679,16 @@
       "H1701"
     ],
     "default_english": "reason",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "so that",
+        "condition": "When עַד־דִּבְרַת דִּי introduces a purpose clause (Dan 4:17)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:30"
+      "Dan 2:30",
+      "Dan 4:17"
     ]
   },
   {
@@ -205434,10 +205737,16 @@
       "H2122"
     ],
     "default_english": "brightness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "splendor",
+        "condition": "When the noun is paired with הַדְרִי 'my majesty' as part of a king's glory (Dan 4:36)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:31"
+      "Dan 2:31",
+      "Dan 4:36"
     ]
   },
   {
@@ -205448,10 +205757,18 @@
       "H3493"
     ],
     "default_english": "extraordinary",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "excellent",
+        "condition": "When the adjective describes a spirit or wisdom found in a person (Dan 5:12, 5:14). When the adjective describes the spirit of a person (Dan 6:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:31"
+      "Dan 2:31",
+      "Dan 5:12",
+      "Dan 5:14",
+      "Dan 6:3"
     ]
   },
   {
@@ -205477,10 +205794,22 @@
       "H1763"
     ],
     "default_english": "frightening",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "make afraid",
+        "condition": "When the form with a suffix describes a dream that terrified the king (Dan 4:5)."
+      },
+      {
+        "english": "fearing",
+        "condition": "When the participle describes peoples trembling before a king (Dan 5:19). When the participle states reverent fear before God (Dan 6:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:31"
+      "Dan 2:31",
+      "Dan 4:5",
+      "Dan 5:19",
+      "Dan 6:26"
     ]
   },
   {
@@ -205745,10 +206074,16 @@
       "H2632"
     ],
     "default_english": "might",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "power",
+        "condition": "When the noun follows תְּקֹף 'might' (Dan 4:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:37"
+      "Dan 2:37",
+      "Dan 4:30"
     ]
   },
   {
@@ -205759,7 +206094,12 @@
       "H8632"
     ],
     "default_english": "strength",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "might",
+        "condition": "When the noun stands before חֵסֶן 'power' (Dan 4:30)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:37"
@@ -205773,10 +206113,24 @@
       "H1753"
     ],
     "default_english": "dwell",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "live",
+        "condition": "When the verb describes people or birds that live in a place (Dan 4:1, 4:12). When the verb states where animals lived and שְׁכַן also occurs in the verse (Dan 4:21). When the participle names where people reside (Dan 6:25)."
+      },
+      {
+        "english": "inhabitant",
+        "condition": "When the participle names those who live on the earth (Dan 4:35)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:38"
+      "Dan 2:38",
+      "Dan 4:1",
+      "Dan 4:12",
+      "Dan 4:21",
+      "Dan 4:35",
+      "Dan 6:25"
     ]
   },
   {
@@ -205833,6 +206187,10 @@
       {
         "english": "make ruler",
         "condition": "When the causative form has a person as object and describes appointing him ruler over others (Dan 2:38). When the causative form appoints a person as ruler over a province (Dan 2:48)."
+      },
+      {
+        "english": "overpower",
+        "condition": "When the verb with בְּ states that lions gained control over men (Dan 6:24)."
       }
     ],
     "reason": "",
@@ -205840,7 +206198,8 @@
       "Dan 2:38",
       "Dan 2:39",
       "Dan 2:48",
-      "Dan 3:27"
+      "Dan 3:27",
+      "Dan 6:24"
     ]
   },
   {
@@ -205922,11 +206281,17 @@
       "H0677"
     ],
     "default_english": "toe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "finger",
+        "condition": "When the plural names the fingers of a hand (Dan 5:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 2:41",
-      "Dan 2:42"
+      "Dan 2:42",
+      "Dan 5:5"
     ]
   },
   {
@@ -206009,10 +206374,17 @@
       "H7118"
     ],
     "default_english": "part",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "end",
+        "condition": "When the noun with לְ and a plural of months states the end of a period (Dan 4:29). When the construct noun stands before יוֹמַיָּא 'the days' (Dan 4:34)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:42"
+      "Dan 2:42",
+      "Dan 4:29",
+      "Dan 4:34"
     ]
   },
   {
@@ -206065,10 +206437,16 @@
       "H5487"
     ],
     "default_english": "put an end to",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be fulfilled",
+        "condition": "When the verb has מִלְּתָא 'the word' as subject (Dan 4:33)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Dan 2:44"
+      "Dan 2:44",
+      "Dan 4:33"
     ]
   },
   {
@@ -206083,11 +206461,16 @@
       {
         "english": "trustworthy",
         "condition": "When the causative participle describes an interpretation as reliable (Dan 2:45)."
+      },
+      {
+        "english": "trust",
+        "condition": "When the causative form with בְּ states reliance on God (Dan 6:23)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Dan 2:45"
+      "Dan 2:45",
+      "Dan 6:23"
     ]
   },
   {
@@ -206183,11 +206566,16 @@
       {
         "english": "make great",
         "condition": "When the intensive form describes promoting a person to high rank (Dan 2:48)."
+      },
+      {
+        "english": "grow large",
+        "condition": "When the verb describes a tree that grows tall (Dan 4:11)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Dan 2:48"
+      "Dan 2:48",
+      "Dan 4:11"
     ]
   },
   {
@@ -206407,12 +206795,19 @@
       "H7032"
     ],
     "default_english": "sound",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "voice",
+        "condition": "When the noun names a voice that speaks from the heavens (Dan 4:31). When the noun names the sound of a person who cries out (Dan 6:20)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 3:5",
       "Dan 3:7",
-      "Dan 3:10"
+      "Dan 3:10",
+      "Dan 4:31",
+      "Dan 6:20"
     ]
   },
   {
@@ -206551,11 +206946,17 @@
       "H8160"
     ],
     "default_english": "hour",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "while",
+        "condition": "When כְּ with חַד states a short time of unstated length (Dan 4:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Dan 3:6",
-      "Dan 3:15"
+      "Dan 3:15",
+      "Dan 4:19"
     ]
   },
   {
@@ -207069,6 +207470,2213 @@
     "reason": "",
     "source_examples": [
       "Dan 3:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָת",
+    "transliteration": "'at",
+    "strong_numbers": [
+      "H0852"
+    ],
+    "default_english": "sign",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:2",
+      "Dan 6:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּמַהּ",
+    "transliteration": "temah",
+    "strong_numbers": [
+      "H8540"
+    ],
+    "default_english": "wonder",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:2",
+      "Dan 6:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁפַר",
+    "transliteration": "shephar",
+    "strong_numbers": [
+      "H8232"
+    ],
+    "default_english": "seem good",
+    "alternatives": [
+      {
+        "english": "be acceptable",
+        "condition": "When the verb with עַל states that advice is acceptable to the king (Dan 4:27)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:2",
+      "Dan 4:27",
+      "Dan 6:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁלֵה",
+    "transliteration": "shaleh",
+    "strong_numbers": [
+      "H7954"
+    ],
+    "default_english": "at ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַעֲנַן",
+    "transliteration": "ra'nan",
+    "strong_numbers": [
+      "H7487"
+    ],
+    "default_english": "thriving",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הַרְהֹר",
+    "transliteration": "harhor",
+    "strong_numbers": [
+      "H2031"
+    ],
+    "default_english": "imagining",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אׇחֳרֵין",
+    "transliteration": "achorein",
+    "strong_numbers": [
+      "H0318"
+    ],
+    "default_english": "at last",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַדִּישׁ",
+    "transliteration": "qaddish",
+    "strong_numbers": [
+      "H6922"
+    ],
+    "default_english": "holy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:8",
+      "Dan 4:23",
+      "Dan 5:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲנַס",
+    "transliteration": "'anas",
+    "strong_numbers": [
+      "H0598"
+    ],
+    "default_english": "be too difficult",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אִילָן",
+    "transliteration": "'ilan",
+    "strong_numbers": [
+      "H0363"
+    ],
+    "default_english": "tree",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:10",
+      "Dan 4:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּקֵף",
+    "transliteration": "teqeph",
+    "strong_numbers": [
+      "H8631"
+    ],
+    "default_english": "become strong",
+    "alternatives": [
+      {
+        "english": "make firm",
+        "condition": "When the intensive infinitive takes אֱסָר as its object (Dan 6:7)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:11",
+      "Dan 4:20",
+      "Dan 5:20",
+      "Dan 6:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְטָא",
+    "transliteration": "metah",
+    "strong_numbers": [
+      "H4291"
+    ],
+    "default_english": "reach",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:11",
+      "Dan 4:20",
+      "Dan 6:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲזוֹת",
+    "transliteration": "chazot",
+    "strong_numbers": [
+      "H2379"
+    ],
+    "default_english": "sight",
+    "alternatives": [
+      {
+        "english": "visible",
+        "condition": "When the noun with לְ states how far something can be seen (Dan 4:20)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:11",
+      "Dan 4:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סוֹף",
+    "transliteration": "sof",
+    "strong_numbers": [
+      "H5491"
+    ],
+    "default_english": "end",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:11",
+      "Dan 4:22",
+      "Dan 6:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֳפִי",
+    "transliteration": "ofi",
+    "strong_numbers": [
+      "H6074"
+    ],
+    "default_english": "foliage",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁפִּיר",
+    "transliteration": "shappir",
+    "strong_numbers": [
+      "H8209"
+    ],
+    "default_english": "beautiful",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֵב",
+    "transliteration": "eb",
+    "strong_numbers": [
+      "H0004"
+    ],
+    "default_english": "fruit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מָזוֹן",
+    "transliteration": "mazon",
+    "strong_numbers": [
+      "H4203"
+    ],
+    "default_english": "food",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְלַל",
+    "transliteration": "telal",
+    "strong_numbers": [
+      "H2927"
+    ],
+    "default_english": "find shade",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְפַר",
+    "transliteration": "tsippar",
+    "strong_numbers": [
+      "H6853"
+    ],
+    "default_english": "bird",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21",
+      "Dan 4:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲנַף",
+    "transliteration": "'anaph",
+    "strong_numbers": [
+      "H6056"
+    ],
+    "default_english": "branch",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12",
+      "Dan 4:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זוּן",
+    "transliteration": "zun",
+    "strong_numbers": [
+      "H2110"
+    ],
+    "default_english": "feed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִיר",
+    "transliteration": "'ir",
+    "strong_numbers": [
+      "H5894"
+    ],
+    "default_english": "watcher",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:13",
+      "Dan 4:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּדַד",
+    "transliteration": "gedad",
+    "strong_numbers": [
+      "H1414"
+    ],
+    "default_english": "cut down",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:14",
+      "Dan 4:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְצַץ",
+    "transliteration": "qetsats",
+    "strong_numbers": [
+      "H7113"
+    ],
+    "default_english": "cut off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְתַר",
+    "transliteration": "netar",
+    "strong_numbers": [
+      "H5426"
+    ],
+    "default_english": "strip off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּדַר",
+    "transliteration": "bedar",
+    "strong_numbers": [
+      "H0921"
+    ],
+    "default_english": "scatter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְדַד",
+    "transliteration": "nedad",
+    "strong_numbers": [
+      "H5075"
+    ],
+    "default_english": "flee",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִקַּר",
+    "transliteration": "'iqqar",
+    "strong_numbers": [
+      "H6136"
+    ],
+    "default_english": "stump",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:15",
+      "Dan 4:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֹׁרֶשׁ",
+    "transliteration": "shoresh",
+    "strong_numbers": [
+      "H8330"
+    ],
+    "default_english": "root",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:15",
+      "Dan 4:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֶּתֶא",
+    "transliteration": "dothe'",
+    "strong_numbers": [
+      "H1883"
+    ],
+    "default_english": "grass",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:15",
+      "Dan 4:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טַל",
+    "transliteration": "tal",
+    "strong_numbers": [
+      "H2920"
+    ],
+    "default_english": "dew",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:15",
+      "Dan 4:23",
+      "Dan 4:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְבַע",
+    "transliteration": "tseba'",
+    "strong_numbers": [
+      "H6647"
+    ],
+    "default_english": "be drenched",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:15",
+      "Dan 4:23",
+      "Dan 4:33",
+      "Dan 5:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲלַף",
+    "transliteration": "chalaph",
+    "strong_numbers": [
+      "H2499"
+    ],
+    "default_english": "pass",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:16",
+      "Dan 4:23",
+      "Dan 4:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּזֵרָה",
+    "transliteration": "gezerah",
+    "strong_numbers": [
+      "H1510"
+    ],
+    "default_english": "decision",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:17",
+      "Dan 4:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאֵלָא",
+    "transliteration": "she'elah",
+    "strong_numbers": [
+      "H7595"
+    ],
+    "default_english": "request",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צְבָא",
+    "transliteration": "tseba'",
+    "strong_numbers": [
+      "H6634"
+    ],
+    "default_english": "wish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:17",
+      "Dan 4:32",
+      "Dan 4:35",
+      "Dan 5:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְבוּ",
+    "transliteration": "revu",
+    "strong_numbers": [
+      "H7238"
+    ],
+    "default_english": "greatness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:22",
+      "Dan 4:36",
+      "Dan 5:18",
+      "Dan 5:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׇׁלְטָן",
+    "transliteration": "sholtan",
+    "strong_numbers": [
+      "H7985"
+    ],
+    "default_english": "dominion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:22",
+      "Dan 4:34",
+      "Dan 6:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְרַד",
+    "transliteration": "terad",
+    "strong_numbers": [
+      "H2957"
+    ],
+    "default_english": "drive away",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:25",
+      "Dan 4:32",
+      "Dan 4:33",
+      "Dan 5:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְעֵם",
+    "transliteration": "teem",
+    "strong_numbers": [
+      "H2939"
+    ],
+    "default_english": "feed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:25",
+      "Dan 4:32",
+      "Dan 5:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַיָּם",
+    "transliteration": "qayyam",
+    "strong_numbers": [
+      "H7011"
+    ],
+    "default_english": "enduring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָהֵן",
+    "transliteration": "lahen",
+    "strong_numbers": [
+      "H2006"
+    ],
+    "default_english": "therefore",
+    "alternatives": [
+      {
+        "english": "perhaps",
+        "condition": "When the particle begins a clause that states a possibility after a command (Dan 4:27)."
+      },
+      {
+        "english": "if",
+        "condition": "When the particle הֵן begins a conditional clause (Dan 5:16)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּרַק",
+    "transliteration": "perak",
+    "strong_numbers": [
+      "H6562"
+    ],
+    "default_english": "break off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲטָי",
+    "transliteration": "chatai",
+    "strong_numbers": [
+      "H2408"
+    ],
+    "default_english": "sin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲוָיָה",
+    "transliteration": "avaya",
+    "strong_numbers": [
+      "H5758"
+    ],
+    "default_english": "iniquity",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צִדְקָה",
+    "transliteration": "tsidqa",
+    "strong_numbers": [
+      "H6665"
+    ],
+    "default_english": "righteousness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲנַן",
+    "transliteration": "chanan",
+    "strong_numbers": [
+      "H2604"
+    ],
+    "default_english": "show mercy",
+    "alternatives": [
+      {
+        "english": "implore favor",
+        "condition": "When the reflexive participle describes a person asking God for favor (Dan 6:11)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27",
+      "Dan 6:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲנָי",
+    "transliteration": "ani",
+    "strong_numbers": [
+      "H6033"
+    ],
+    "default_english": "afflicted",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְכָֿא",
+    "transliteration": "arka",
+    "strong_numbers": [
+      "H0754"
+    ],
+    "default_english": "lengthening",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁלֵוָה",
+    "transliteration": "shelewa",
+    "strong_numbers": [
+      "H7963"
+    ],
+    "default_english": "ease",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמַם",
+    "transliteration": "shemam",
+    "strong_numbers": [
+      "H8075"
+    ],
+    "default_english": "be appalled",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׂנָא",
+    "transliteration": "sane",
+    "strong_numbers": [
+      "H8131"
+    ],
+    "default_english": "hate",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָר",
+    "transliteration": "ar",
+    "strong_numbers": [
+      "H6146"
+    ],
+    "default_english": "adversary",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֲדַר",
+    "transliteration": "hadar",
+    "strong_numbers": [
+      "H1923"
+    ],
+    "default_english": "majesty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:30",
+      "Dan 4:36",
+      "Dan 5:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פֻּם",
+    "transliteration": "pum",
+    "strong_numbers": [
+      "H6433"
+    ],
+    "default_english": "mouth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:31",
+      "Dan 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְשַׁר",
+    "transliteration": "neshar",
+    "strong_numbers": [
+      "H5403"
+    ],
+    "default_english": "eagle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְפַר",
+    "transliteration": "tefar",
+    "strong_numbers": [
+      "H2953"
+    ],
+    "default_english": "nail",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְטַל",
+    "transliteration": "netal",
+    "strong_numbers": [
+      "H5191"
+    ],
+    "default_english": "lift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֲדַר",
+    "transliteration": "hadar",
+    "strong_numbers": [
+      "H1922"
+    ],
+    "default_english": "honor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:34",
+      "Dan 4:37",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דָּר",
+    "transliteration": "dar",
+    "strong_numbers": [
+      "H1859"
+    ],
+    "default_english": "generation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲשַׁב",
+    "transliteration": "chashav",
+    "strong_numbers": [
+      "H2804"
+    ],
+    "default_english": "count",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לָא",
+    "transliteration": "la",
+    "strong_numbers": [
+      "H3809"
+    ],
+    "default_english": "not",
+    "alternatives": [
+      {
+        "english": "no",
+        "condition": "When the particle negates a clause whose subject or object is a noun that English negates with \"no\" (Dan 4:9, 6:2, 6:4, 6:15, 6:18, 6:22, 6:23)."
+      },
+      {
+        "english": "nothing",
+        "condition": "When the particle follows כְּ and states that the inhabitants of the earth are counted as of no importance (Dan 4:35)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:35"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּקַן",
+    "transliteration": "teqan",
+    "strong_numbers": [
+      "H8627"
+    ],
+    "default_english": "establish",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְסַף",
+    "transliteration": "yesaf",
+    "strong_numbers": [
+      "H3255"
+    ],
+    "default_english": "add",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:36"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רַבְרְבָן",
+    "transliteration": "ravrevan",
+    "strong_numbers": [
+      "H7261"
+    ],
+    "default_english": "noble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:36",
+      "Dan 5:1",
+      "Dan 5:9",
+      "Dan 5:10",
+      "Dan 5:23",
+      "Dan 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רוּם",
+    "transliteration": "rum",
+    "strong_numbers": [
+      "H7313"
+    ],
+    "default_english": "exalt",
+    "alternatives": [
+      {
+        "english": "raise up",
+        "condition": "When the causative participle describes the king exalting a person (Dan 5:19)."
+      },
+      {
+        "english": "be lifted up",
+        "condition": "When the simple form with לִבְבֵהּ describes a heart that became proud (Dan 5:20)."
+      },
+      {
+        "english": "lift oneself up",
+        "condition": "When the reflexive form describes acting with pride against God (Dan 5:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:37",
+      "Dan 5:19",
+      "Dan 5:20",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲבַד",
+    "transliteration": "ma'avad",
+    "strong_numbers": [
+      "H4567"
+    ],
+    "default_english": "work",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:37"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֹרַח",
+    "transliteration": "orach",
+    "strong_numbers": [
+      "H0735"
+    ],
+    "default_english": "way",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:37",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דִּין",
+    "transliteration": "din",
+    "strong_numbers": [
+      "H1780"
+    ],
+    "default_english": "justice",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:37"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֵּוָה",
+    "transliteration": "gevah",
+    "strong_numbers": [
+      "H1467"
+    ],
+    "default_english": "pride",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 4:37"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לְחֵם",
+    "transliteration": "lechem",
+    "strong_numbers": [
+      "H3900"
+    ],
+    "default_english": "bread",
+    "alternatives": [
+      {
+        "english": "feast",
+        "condition": "When the noun is the object of עֲבַד and names a banquet (Dan 5:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲלַף",
+    "transliteration": "'alaf",
+    "strong_numbers": [
+      "H0506"
+    ],
+    "default_english": "thousand",
+    "alternatives": [
+      {
+        "english": "1,000",
+        "condition": "When the numeral states a number above nine in English digits (Dan 5:1)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁתָה",
+    "transliteration": "sheta",
+    "strong_numbers": [
+      "H8355"
+    ],
+    "default_english": "drink",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:1",
+      "Dan 5:2",
+      "Dan 5:3",
+      "Dan 5:4",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שֵׁגָל",
+    "transliteration": "shegal",
+    "strong_numbers": [
+      "H7695"
+    ],
+    "default_english": "wife",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:2",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לְחֵנָה",
+    "transliteration": "lechena",
+    "strong_numbers": [
+      "H3904"
+    ],
+    "default_english": "concubine",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:2",
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֳבֵל",
+    "transliteration": "qovel",
+    "strong_numbers": [
+      "H6903"
+    ],
+    "default_english": "before",
+    "alternatives": [
+      {
+        "english": "opposite",
+        "condition": "When לָקֳבֵל names the position of the writing in relation to the lampstand (Dan 5:5)."
+      },
+      {
+        "english": "therefore",
+        "condition": "When כָּל־קֳבֵל דְּנָה begins a clause that states a result (Dan 6:9)."
+      },
+      {
+        "english": "because",
+        "condition": "When כָּל־קֳבֵל דִּי begins a clause that states a reason (Dan 4:18, 6:3, 6:4, 6:22)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:1",
+      "Dan 5:5",
+      "Dan 6:3",
+      "Dan 6:4",
+      "Dan 6:9",
+      "Dan 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶבְרַשְׁתָּא",
+    "transliteration": "nevrashta",
+    "strong_numbers": [
+      "H5043"
+    ],
+    "default_english": "lampstand",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גִּיר",
+    "transliteration": "gir",
+    "strong_numbers": [
+      "H1528"
+    ],
+    "default_english": "plaster",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּס",
+    "transliteration": "pas",
+    "strong_numbers": [
+      "H6447"
+    ],
+    "default_english": "palm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:5",
+      "Dan 5:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲרַץ",
+    "transliteration": "charats",
+    "strong_numbers": [
+      "H2783"
+    ],
+    "default_english": "hip",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְכֻבָּה",
+    "transliteration": "arkubbah",
+    "strong_numbers": [
+      "H0755"
+    ],
+    "default_english": "knee",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְקַשׁ",
+    "transliteration": "neqash",
+    "strong_numbers": [
+      "H5368"
+    ],
+    "default_english": "knock",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לְבֵשׁ",
+    "transliteration": "levash",
+    "strong_numbers": [
+      "H3848"
+    ],
+    "default_english": "clothe",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:7",
+      "Dan 5:16",
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְגְּוָן",
+    "transliteration": "argevan",
+    "strong_numbers": [
+      "H0711"
+    ],
+    "default_english": "purple",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:7",
+      "Dan 5:16",
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הַמְנִיכָא",
+    "transliteration": "hamnikha",
+    "strong_numbers": [
+      "H2002"
+    ],
+    "default_english": "chain",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:7",
+      "Dan 5:16",
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַוַּאר",
+    "transliteration": "tsavvar",
+    "strong_numbers": [
+      "H6676"
+    ],
+    "default_english": "neck",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:7",
+      "Dan 5:16",
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁבַשׁ",
+    "transliteration": "shevash",
+    "strong_numbers": [
+      "H7672"
+    ],
+    "default_english": "be dumbfounded",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַלְכָּה",
+    "transliteration": "malka",
+    "strong_numbers": [
+      "H4433"
+    ],
+    "default_english": "queen",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁתֶּה",
+    "transliteration": "mishteh",
+    "strong_numbers": [
+      "H4961"
+    ],
+    "default_english": "feast",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׇׂכְלְתָנוּ",
+    "transliteration": "sachletanu",
+    "strong_numbers": [
+      "H7924"
+    ],
+    "default_english": "insight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:11",
+      "Dan 5:12",
+      "Dan 5:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֲחִידָה",
+    "transliteration": "achidah",
+    "strong_numbers": [
+      "H0280"
+    ],
+    "default_english": "riddle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּשַׁר",
+    "transliteration": "peshar",
+    "strong_numbers": [
+      "H6590"
+    ],
+    "default_english": "interpret",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:12",
+      "Dan 5:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּרַם",
+    "transliteration": "baram",
+    "strong_numbers": [
+      "H1297"
+    ],
+    "default_english": "nevertheless",
+    "alternatives": [
+      {
+        "english": "but",
+        "condition": "When the particle introduces a command that contrasts with the preceding command (Dan 4:15, 4:23)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זוּעַ",
+    "transliteration": "zua",
+    "strong_numbers": [
+      "H2112"
+    ],
+    "default_english": "tremble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:19",
+      "Dan 6:26"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זוּד",
+    "transliteration": "zud",
+    "strong_numbers": [
+      "H2103"
+    ],
+    "default_english": "act with pride",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כׇּרְסֵא",
+    "transliteration": "korse",
+    "strong_numbers": [
+      "H3764"
+    ],
+    "default_english": "throne",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲרָד",
+    "transliteration": "arad",
+    "strong_numbers": [
+      "H6167"
+    ],
+    "default_english": "wild donkey",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נִשְׁמָא",
+    "transliteration": "nishmah",
+    "strong_numbers": [
+      "H5396"
+    ],
+    "default_english": "breath",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְשַׁם",
+    "transliteration": "resham",
+    "strong_numbers": [
+      "H7560"
+    ],
+    "default_english": "sign",
+    "alternatives": [
+      {
+        "english": "inscribe",
+        "condition": "When the passive participle describes writing that is inscribed (Dan 5:24, 5:25)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:25",
+      "Dan 6:8",
+      "Dan 6:9",
+      "Dan 6:10",
+      "Dan 6:12",
+      "Dan 6:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֹאזֵנְיָא",
+    "transliteration": "mozenaya",
+    "strong_numbers": [
+      "H3977"
+    ],
+    "default_english": "scales",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּקַל",
+    "transliteration": "teqal",
+    "strong_numbers": [
+      "H8625"
+    ],
+    "default_english": "weigh",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חַסִּר",
+    "transliteration": "chassir",
+    "strong_numbers": [
+      "H2627"
+    ],
+    "default_english": "lacking",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּרַס",
+    "transliteration": "peras",
+    "strong_numbers": [
+      "H6537"
+    ],
+    "default_english": "divide",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כְּרַז",
+    "transliteration": "keraz",
+    "strong_numbers": [
+      "H3745"
+    ],
+    "default_english": "make a proclamation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּלַת",
+    "transliteration": "telat",
+    "strong_numbers": [
+      "H8531"
+    ],
+    "default_english": "third",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 5:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָרֵךְ",
+    "transliteration": "sarekh",
+    "strong_numbers": [
+      "H5632"
+    ],
+    "default_english": "high official",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:2",
+      "Dan 6:3",
+      "Dan 6:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְצַח",
+    "transliteration": "netsach",
+    "strong_numbers": [
+      "H5330"
+    ],
+    "default_english": "distinguish oneself",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲשִׁת",
+    "transliteration": "ashat",
+    "strong_numbers": [
+      "H6246"
+    ],
+    "default_english": "plan",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִלָּה",
+    "transliteration": "illah",
+    "strong_numbers": [
+      "H5931"
+    ],
+    "default_english": "ground for accusation",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:4",
+      "Dan 6:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַד",
+    "transliteration": "tsad",
+    "strong_numbers": [
+      "H6655"
+    ],
+    "default_english": "side",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְגַשׁ",
+    "transliteration": "regash",
+    "strong_numbers": [
+      "H7284"
+    ],
+    "default_english": "come as a group",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:6",
+      "Dan 6:11",
+      "Dan 6:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כֵּן",
+    "transliteration": "ken",
+    "strong_numbers": [
+      "H3652"
+    ],
+    "default_english": "thus",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְיָם",
+    "transliteration": "qeyam",
+    "strong_numbers": [
+      "H7010"
+    ],
+    "default_english": "statute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:7",
+      "Dan 6:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֱסָר",
+    "transliteration": "esar",
+    "strong_numbers": [
+      "H0633"
+    ],
+    "default_english": "prohibition",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:7",
+      "Dan 6:8",
+      "Dan 6:9",
+      "Dan 6:12",
+      "Dan 6:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּעוּ",
+    "transliteration": "ba'u",
+    "strong_numbers": [
+      "H1159"
+    ],
+    "default_english": "petition",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:7",
+      "Dan 6:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֹּב",
+    "transliteration": "gov",
+    "strong_numbers": [
+      "H1358"
+    ],
+    "default_english": "den",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:7",
+      "Dan 6:12",
+      "Dan 6:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְיֵה",
+    "transliteration": "aryeh",
+    "strong_numbers": [
+      "H0744"
+    ],
+    "default_english": "lion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:7",
+      "Dan 6:12",
+      "Dan 6:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲלִי",
+    "transliteration": "illi",
+    "strong_numbers": [
+      "H5952"
+    ],
+    "default_english": "upper room",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כַּוָּה",
+    "transliteration": "kavvah",
+    "strong_numbers": [
+      "H3551"
+    ],
+    "default_english": "window",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פְּתַח",
+    "transliteration": "petach",
+    "strong_numbers": [
+      "H6606"
+    ],
+    "default_english": "open",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּרַךְ",
+    "transliteration": "berakh",
+    "strong_numbers": [
+      "H1291"
+    ],
+    "default_english": "knee",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּאֵשׁ",
+    "transliteration": "be'esh",
+    "strong_numbers": [
+      "H0888"
+    ],
+    "default_english": "be displeasing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּל",
+    "transliteration": "bal",
+    "strong_numbers": [
+      "H1079"
+    ],
+    "default_english": "heart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁמַשׁ",
+    "transliteration": "shemesh",
+    "strong_numbers": [
+      "H8122"
+    ],
+    "default_english": "sun",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁדַר",
+    "transliteration": "shedar",
+    "strong_numbers": [
+      "H7712"
+    ],
+    "default_english": "strive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּדִירָא",
+    "transliteration": "tedira",
+    "strong_numbers": [
+      "H8411"
+    ],
+    "default_english": "continually",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:16"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲתַם",
+    "transliteration": "chatam",
+    "strong_numbers": [
+      "H2857"
+    ],
+    "default_english": "seal",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִזְקָה",
+    "transliteration": "izqah",
+    "strong_numbers": [
+      "H5824"
+    ],
+    "default_english": "signet ring",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בִּית",
+    "transliteration": "bit",
+    "strong_numbers": [
+      "H0956"
+    ],
+    "default_english": "spend the night",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְוָת",
+    "transliteration": "tevat",
+    "strong_numbers": [
+      "H2908"
+    ],
+    "default_english": "fasting",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּחֲוָה",
+    "transliteration": "dachavah",
+    "strong_numbers": [
+      "H1761"
+    ],
+    "default_english": "entertainment",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁנָה",
+    "transliteration": "shinah",
+    "strong_numbers": [
+      "H8139"
+    ],
+    "default_english": "sleep",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:18"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁפַרְפָּר",
+    "transliteration": "shefarpara",
+    "strong_numbers": [
+      "H8238"
+    ],
+    "default_english": "dawn",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹגַהּ",
+    "transliteration": "nogah",
+    "strong_numbers": [
+      "H5053"
+    ],
+    "default_english": "daylight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֲצַב",
+    "transliteration": "atsav",
+    "strong_numbers": [
+      "H6088"
+    ],
+    "default_english": "pained",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זְעִק",
+    "transliteration": "zeaq",
+    "strong_numbers": [
+      "H2200"
+    ],
+    "default_english": "cry out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְלַל",
+    "transliteration": "melal",
+    "strong_numbers": [
+      "H4449"
+    ],
+    "default_english": "speak",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סְגַר",
+    "transliteration": "segar",
+    "strong_numbers": [
+      "H5463"
+    ],
+    "default_english": "close",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "זָכוּ",
+    "transliteration": "zakhu",
+    "strong_numbers": [
+      "H2136"
+    ],
+    "default_english": "innocence",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֲבוּלָא",
+    "transliteration": "chavulah",
+    "strong_numbers": [
+      "H2248"
+    ],
+    "default_english": "harm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "טְאֵב",
+    "transliteration": "te'ev",
+    "strong_numbers": [
+      "H2868"
+    ],
+    "default_english": "be glad",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נְשִׁין",
+    "transliteration": "neshin",
+    "strong_numbers": [
+      "H5389"
+    ],
+    "default_english": "wife",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּרַם",
+    "transliteration": "geram",
+    "strong_numbers": [
+      "H1635"
+    ],
+    "default_english": "bone",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Dan 6:24"
     ]
   }
 ]
