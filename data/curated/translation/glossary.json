@@ -1091,10 +1091,18 @@
       "H0157"
     ],
     "default_english": "love",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "lover",
+        "condition": "When the intensive participle names the men who are the lovers of Jerusalem (Ezk 16:33, 16:36, 16:37)."
+      }
+    ],
     "reason": "Use a direct verb for the command.",
     "source_examples": [
-      "Lev 19:18"
+      "Lev 19:18",
+      "Ezk 16:33",
+      "Ezk 16:36",
+      "Ezk 16:37"
     ]
   },
   {
@@ -6737,6 +6745,10 @@
       {
         "english": "greater",
         "condition": "When the adjective contrasts the greater of two lights with the smaller one (Gen 1:16). When גָּדוֹל with מִן compares one person with a group (Job 1:3)."
+      },
+      {
+        "english": "older",
+        "condition": "When the adjective identifies the older of two sisters (Ezk 16:46)."
       }
     ],
     "reason": "Keep greatness as the default. Leviticus 19:15 uses this form for social standing, but its TAHOT tag gives a different headword. Joshua 1:4 attests the matching TAHOT headword.",
@@ -7674,6 +7686,10 @@
       {
         "english": "be carried",
         "condition": "When the Niphal with the infinitive absolute states that figures must be carried (Jer 10:5)."
+      },
+      {
+        "english": "lift itself up",
+        "condition": "When the Hithpael infinitive with לְבִלְתִּי describes a kingdom that does not exalt itself (Ezk 17:14)."
       }
     ],
     "reason": "Preserve the sense of each construction and explain the original image when needed.",
@@ -7714,7 +7730,8 @@
       "Isa 57:15",
       "Jer 4:6",
       "Jer 6:1",
-      "Jer 10:5"
+      "Jer 10:5",
+      "Ezk 17:14"
     ]
   },
   {
@@ -8129,6 +8146,10 @@
       {
         "english": "show [to be] righteous",
         "condition": "When the intensive form takes נֶפֶשׁ as its object and states who is more righteous than another (Jer 3:11)."
+      },
+      {
+        "english": "make appear righteous",
+        "condition": "When the intensive form takes sisters as its object and states that conduct makes them appear righteous (Ezk 16:51, 16:52)."
       }
     ],
     "reason": "Distinguish the just decision from personal righteousness.",
@@ -8138,7 +8159,9 @@
       "Exo 23:7",
       "Job 13:18",
       "Job 32:2",
-      "Jer 3:11"
+      "Jer 3:11",
+      "Ezk 16:51",
+      "Ezk 16:52"
     ]
   },
   {
@@ -8529,7 +8552,8 @@
       "1Ch 16:7",
       "Ezr 7:5",
       "Job 22:12",
-      "Jer 22:6"
+      "Jer 22:6",
+      "Ezk 17:22"
     ]
   },
   {
@@ -106981,6 +107005,10 @@
       {
         "english": "give to eat",
         "condition": "When the causative imperative takes bread as its object and a hungry person is the recipient (Pro 25:21)."
+      },
+      {
+        "english": "be eaten",
+        "condition": "When the infinitive describes children sacrificed to idols as food (Ezk 16:20)."
       }
     ],
     "reason": "",
@@ -106995,7 +107023,8 @@
       "Num 12:12",
       "Deu 7:16",
       "2Ch 18:26",
-      "Pro 25:21"
+      "Pro 25:21",
+      "Ezk 16:20"
     ]
   },
   {
@@ -108169,13 +108198,18 @@
       {
         "english": "break",
         "condition": "When the participle describes sharing bread with children, with the bread understood as the object (Lam 4:4)."
+      },
+      {
+        "english": "be spread out",
+        "condition": "When the Niphal describes survivors being scattered in every direction (Ezk 17:21)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Rut 3:9",
       "2Ch 3:13",
-      "Lam 4:4"
+      "Lam 4:4",
+      "Ezk 17:21"
     ]
   },
   {
@@ -121027,12 +121061,17 @@
       {
         "english": "branch",
         "condition": "When the construct with the divine name names the branch of the LORD (Isa 4:2)."
+      },
+      {
+        "english": "plant",
+        "condition": "When the construct noun before הַשָּׂדֶה names a plant of the field (Ezk 16:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 19:25",
-      "Isa 4:2"
+      "Isa 4:2",
+      "Ezk 16:7"
     ]
   },
   {
@@ -121465,6 +121504,10 @@
       {
         "english": "mediate",
         "condition": "When the intensive form describes God's intervention in a dispute between people (1Sa 2:25). When the intensive form describes a person who intervenes to stop a plague (Psa 106:30)."
+      },
+      {
+        "english": "give judgment for",
+        "condition": "When the intensive form with ל describes giving a judgment in favor of someone (Ezk 16:52)."
       }
     ],
     "reason": "",
@@ -121472,7 +121515,8 @@
       "Gen 20:7",
       "Gen 20:17",
       "Gen 48:11",
-      "1Sa 2:25"
+      "1Sa 2:25",
+      "Ezk 16:52"
     ]
   },
   {
@@ -122168,12 +122212,17 @@
       {
         "english": "govern",
         "condition": "When the verb describes exercising authority over others in a question about justice (Job 34:17)."
+      },
+      {
+        "english": "wrap",
+        "condition": "When the verb describes wrapping a person with fine linen as clothing (Ezk 16:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 22:3",
-      "Job 34:17"
+      "Job 34:17",
+      "Ezk 16:10"
     ]
   },
   {
@@ -122629,6 +122678,10 @@
       {
         "english": "surroundings",
         "condition": "When the plural construct with a preposition names the area around a city (Jer 32:44, 33:13)."
+      },
+      {
+        "english": "from all around",
+        "condition": "When מִסָּבִיב names the places from which people come or are gathered (Ezk 16:33, 16:37)."
       }
     ],
     "reason": "",
@@ -122641,7 +122694,9 @@
       "2Ch 32:22",
       "Ecc 1:6",
       "Jer 32:44",
-      "Jer 33:13"
+      "Jer 33:13",
+      "Ezk 16:33",
+      "Ezk 16:37"
     ]
   },
   {
@@ -122904,6 +122959,14 @@
       {
         "english": "be useful",
         "condition": "When the verb asks whether wood is useful for work (Ezk 15:4)."
+      },
+      {
+        "english": "be fit",
+        "condition": "When the verb with לְ and a noun states the position for which a woman is suited (Ezk 16:13)."
+      },
+      {
+        "english": "prosper",
+        "condition": "When the verb in a question asks whether a king who rebelled will have success (Ezk 17:15)."
       }
     ],
     "reason": "",
@@ -122915,7 +122978,9 @@
       "Gen 39:2",
       "Gen 39:3",
       "Gen 39:23",
-      "Ezk 15:4"
+      "Ezk 15:4",
+      "Ezk 16:13",
+      "Ezk 17:15"
     ]
   },
   {
@@ -123419,6 +123484,10 @@
       {
         "english": "farther",
         "condition": "When עוֹד follows the verb יָצָא and describes the measuring line extending beyond the point already reached (Jer 31:39)."
+      },
+      {
+        "english": "anymore",
+        "condition": "When a negated verb with עוֹד states that an action will not occur again (Ezk 16:41, 16:42)."
       }
     ],
     "reason": "",
@@ -123446,7 +123515,9 @@
       "2Ch 17:6",
       "Jer 28:3",
       "Jer 28:11",
-      "Jer 31:39"
+      "Jer 31:39",
+      "Ezk 16:41",
+      "Ezk 16:42"
     ]
   },
   {
@@ -131111,6 +131182,10 @@
       {
         "english": "sprout",
         "condition": "When the verb describes bones sprouting like grass (Isa 66:14)."
+      },
+      {
+        "english": "make flourish",
+        "condition": "When the causative form takes a tree as its object (Ezk 17:24)."
       }
     ],
     "reason": "",
@@ -131119,7 +131194,8 @@
       "Exo 9:9",
       "Exo 9:10",
       "Isa 17:11",
-      "Isa 66:14"
+      "Isa 66:14",
+      "Ezk 17:24"
     ]
   },
   {
@@ -134408,6 +134484,10 @@
       {
         "english": "portion",
         "condition": "When the noun with a possessive suffix names a fixed provision of bread (Pro 30:8)."
+      },
+      {
+        "english": "allotted portion",
+        "condition": "When the noun with a possessive suffix names what a person receives as a fixed share (Ezk 16:27)."
       }
     ],
     "reason": "",
@@ -134420,7 +134500,8 @@
       "Job 14:13",
       "Job 23:14",
       "Psa 2:7",
-      "Pro 30:8"
+      "Pro 30:8",
+      "Ezk 16:27"
     ]
   },
   {
@@ -136996,7 +137077,8 @@
     "source_examples": [
       "Exo 2:6",
       "2Sa 12:4",
-      "Job 20:13"
+      "Job 20:13",
+      "Ezk 16:5"
     ]
   },
   {
@@ -140440,6 +140522,10 @@
       {
         "english": "majestic [ones]",
         "condition": "When the plural construct before 'the flock' names the leaders of the flock (Jer 25:34, 25:35, 25:36)."
+      },
+      {
+        "english": "majestic",
+        "condition": "When the adjective qualifies a cedar (Ezk 17:23)."
       }
     ],
     "reason": "",
@@ -140448,7 +140534,8 @@
       "Jer 14:3",
       "Jer 25:34",
       "Jer 25:35",
-      "Jer 25:36"
+      "Jer 25:36",
+      "Ezk 17:23"
     ]
   },
   {
@@ -144601,7 +144688,8 @@
       "Isa 63:12",
       "Isa 63:14",
       "Isa 63:15",
-      "Isa 64:11"
+      "Isa 64:11",
+      "Ezk 16:39"
     ]
   },
   {
@@ -145097,6 +145185,10 @@
       {
         "english": "perfection",
         "condition": "When the construct noun stands before יֹפִי and describes the complete beauty of a city (Lam 2:15)."
+      },
+      {
+        "english": "perfect",
+        "condition": "When the adjective with הוּא describes beauty as complete (Ezk 16:14)."
       }
     ],
     "reason": "",
@@ -145104,7 +145196,8 @@
       "Exo 28:31",
       "Lev 6:23",
       "Jdg 20:40",
-      "Lam 2:15"
+      "Lam 2:15",
+      "Ezk 16:14"
     ]
   },
   {
@@ -146113,12 +146206,17 @@
       {
         "english": "vanish",
         "condition": "When the Niphal describes the heavens disappearing like smoke (Isa 51:6)."
+      },
+      {
+        "english": "rub with salt",
+        "condition": "When the Hophal or the infinitive absolute describes rubbing a newborn child with salt, and the doubled verb is rendered 'at all' (Ezk 16:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 30:35",
-      "Isa 51:6"
+      "Isa 51:6",
+      "Ezk 16:4"
     ]
   },
   {
@@ -149662,6 +149760,10 @@
       {
         "english": "rims",
         "condition": "When the plural names the outer edges of the wheels (Ezk 1:18)."
+      },
+      {
+        "english": "mound",
+        "condition": "When the noun names a raised structure that the people build for idolatrous worship (Ezk 16:24, 16:31). When the noun names a raised structure for worship, parallel to רָמָה (Ezk 16:39)."
       }
     ],
     "reason": "",
@@ -149669,7 +149771,10 @@
       "Lev 14:9",
       "Job 13:12",
       "Job 15:26",
-      "Ezk 1:18"
+      "Ezk 1:18",
+      "Ezk 16:24",
+      "Ezk 16:31",
+      "Ezk 16:39"
     ]
   },
   {
@@ -150929,10 +151034,16 @@
       "H6057"
     ],
     "default_english": "branch",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bough",
+        "condition": "When the word stands in the same verse as דָּלִיּוֹת 'branches' and the two plant words must stay different (Ezk 17:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 23:40"
+      "Lev 23:40",
+      "Ezk 17:23"
     ]
   },
   {
@@ -153692,10 +153803,16 @@
       "H7622"
     ],
     "default_english": "captivity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "captives",
+        "condition": "When the noun with a possessive suffix names the people taken captive (Ezk 16:53)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 21:29"
+      "Num 21:29",
+      "Ezk 16:53"
     ]
   },
   {
@@ -156189,6 +156306,10 @@
       {
         "english": "loathed",
         "condition": "When the Niphal participle describes a rejected branch (Isa 14:19)."
+      },
+      {
+        "english": "make an abomination",
+        "condition": "When the causative form takes beauty as its object (Ezk 16:25)."
       }
     ],
     "reason": "",
@@ -156197,7 +156318,8 @@
       "1Ki 21:26",
       "1Ch 21:6",
       "Job 15:16",
-      "Isa 14:19"
+      "Isa 14:19",
+      "Ezk 16:25"
     ]
   },
   {
@@ -162092,12 +162214,19 @@
       {
         "english": "varied colors",
         "condition": "When the noun describes the appearance of decorative stones (1Ch 29:2)."
+      },
+      {
+        "english": "embroidered cloth",
+        "condition": "When the noun names a cloth with embroidered patterns that is worn as clothing (Ezk 16:10, 16:13, 16:18)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:30",
-      "1Ch 29:2"
+      "1Ch 29:2",
+      "Ezk 16:10",
+      "Ezk 16:13",
+      "Ezk 16:18"
     ]
   },
   {
@@ -164397,6 +164526,10 @@
       {
         "english": "royal",
         "condition": "When the noun qualifies a city associated with the kingship (2Sa 12:26)."
+      },
+      {
+        "english": "royal rule",
+        "condition": "When the noun after לְ names the rank for which a woman is fit (Ezk 16:13)."
       }
     ],
     "reason": "",
@@ -164405,7 +164538,8 @@
       "1Sa 10:16",
       "1Sa 10:25",
       "1Sa 11:14",
-      "2Sa 12:26"
+      "2Sa 12:26",
+      "Ezk 16:13"
     ],
     "status": "draft"
   },
@@ -165743,10 +165877,19 @@
       "H7413"
     ],
     "default_english": "height",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "high shrine",
+        "condition": "When the noun names an elevated place of worship that the people build (Ezk 16:24, 16:25, 16:31). When the noun names an elevated place of worship (Ezk 16:39)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Sa 22:6"
+      "1Sa 22:6",
+      "Ezk 16:24",
+      "Ezk 16:25",
+      "Ezk 16:31",
+      "Ezk 16:39"
     ]
   },
   {
@@ -170380,10 +170523,16 @@
       "H7046"
     ],
     "default_english": "mock",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "scorn",
+        "condition": "When the intensive infinitive takes payment as its object and means to refuse it with contempt (Ezk 16:31)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 2:23"
+      "2Ki 2:23",
+      "Ezk 16:31"
     ]
   },
   {
@@ -172977,10 +173126,16 @@
       "H1432"
     ],
     "default_english": "grow great",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "great",
+        "condition": "When the construct plural with בָּשָׂר describes the men of Egypt (Ezk 16:26)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ch 17:12"
+      "2Ch 17:12",
+      "Ezk 16:26"
     ]
   },
   {
@@ -179837,10 +179992,16 @@
       "H3127"
     ],
     "default_english": "shoot",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "young shoots",
+        "condition": "When the plural with a possessive suffix names the shoots at the top of a tree (Ezk 17:22)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 8:16"
+      "Job 8:16",
+      "Ezk 17:22"
     ]
   },
   {
@@ -183924,10 +184085,16 @@
       "H1627"
     ],
     "default_english": "throat",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "neck",
+        "condition": "When the noun names the part of the body that wears a chain (Ezk 16:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 5:9"
+      "Psa 5:9",
+      "Ezk 16:11"
     ]
   },
   {
@@ -185641,7 +185808,12 @@
       "H6331"
     ],
     "default_english": "make ineffective",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "break",
+        "condition": "When the object is a covenant (Ezk 17:19)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Psa 33:10"
@@ -186903,11 +187075,17 @@
       {
         "english": "trample",
         "condition": "When the word describes a carcass or body treated with contempt (Isaiah 14:19). When the perfect describes shepherds who ruin the portion of the LORD (Jer 12:10)."
+      },
+      {
+        "english": "kick about",
+        "condition": "When the reflexive participle describes a newborn child moving about helplessly in blood (Ezk 16:6, 16:22)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Psa 60:12"
+      "Psa 60:12",
+      "Ezk 16:6",
+      "Ezk 16:22"
     ]
   },
   {
@@ -189745,10 +189923,16 @@
       "H8270"
     ],
     "default_english": "navel",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "navel cord",
+        "condition": "When the noun with a possessive suffix names the cord that is cut at birth (Ezk 16:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Pro 3:8"
+      "Pro 3:8",
+      "Ezk 16:4"
     ]
   },
   {
@@ -197631,11 +197815,17 @@
       "H7654"
     ],
     "default_english": "satiety",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "without being satisfied",
+        "condition": "When מִבִּלְתִּי stands before the noun with a possessive suffix and states that satisfaction is lacking (Ezk 16:28)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Isa 55:2",
-      "Isa 56:11"
+      "Isa 56:11",
+      "Ezk 16:28"
     ]
   },
   {
@@ -200661,6 +200851,341 @@
     "source_examples": [
       "Ezk 13:18",
       "Ezk 13:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חָתַל",
+    "transliteration": "chatal",
+    "strong_numbers": [
+      "H2853"
+    ],
+    "default_english": "wrap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עֶרְיָה",
+    "transliteration": "'eryah",
+    "strong_numbers": [
+      "H6181"
+    ],
+    "default_english": "bare",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:7",
+      "Ezk 16:22",
+      "Ezk 16:39"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מֶשִׁי",
+    "transliteration": "meshi",
+    "strong_numbers": [
+      "H4897"
+    ],
+    "default_english": "silk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּזְנוּת",
+    "transliteration": "taznut",
+    "strong_numbers": [
+      "H8457"
+    ],
+    "default_english": "prostitution",
+    "alternatives": [
+      {
+        "english": "acts of prostitution",
+        "condition": "When the plural with a possessive suffix names repeated acts of prostitution (Ezk 16:15). When the plural noun names repeated acts of prostitution (Ezk 16:20, 16:22, 16:25, 16:33)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:15",
+      "Ezk 16:20",
+      "Ezk 16:22",
+      "Ezk 16:25",
+      "Ezk 16:26",
+      "Ezk 16:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גֹּעַל",
+    "transliteration": "go'al",
+    "strong_numbers": [
+      "H1604"
+    ],
+    "default_english": "loathing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְכֹרָה",
+    "transliteration": "mekurah",
+    "strong_numbers": [
+      "H4351"
+    ],
+    "default_english": "origin",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁעִי",
+    "transliteration": "mish'i",
+    "strong_numbers": [
+      "H4935"
+    ],
+    "default_english": "cleansing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הֶפֶךְ",
+    "transliteration": "hefekh",
+    "strong_numbers": [
+      "H2016"
+    ],
+    "default_english": "opposite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שַׁלֶּטֶת",
+    "transliteration": "shalleṭet",
+    "strong_numbers": [
+      "H7986"
+    ],
+    "default_english": "domineering",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֶדֶה",
+    "transliteration": "nedeh",
+    "strong_numbers": [
+      "H5078"
+    ],
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָדָן",
+    "transliteration": "nadan",
+    "strong_numbers": [
+      "H5083"
+    ],
+    "default_english": "gift",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לִבָּה",
+    "transliteration": "libbah",
+    "strong_numbers": [
+      "H3826"
+    ],
+    "default_english": "heart",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:30"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּתַק",
+    "transliteration": "batak",
+    "strong_numbers": [
+      "H1333"
+    ],
+    "default_english": "cut in pieces",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:40"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שִׂבְעָה",
+    "transliteration": "sivah",
+    "strong_numbers": [
+      "H7653"
+    ],
+    "default_english": "fullness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:49"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שׁוּט",
+    "transliteration": "sha'at",
+    "strong_numbers": [
+      "H7590"
+    ],
+    "default_english": "despise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:57"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פִּתְחוֹן",
+    "transliteration": "pithon",
+    "strong_numbers": [
+      "H6610"
+    ],
+    "default_english": "opening",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 16:63"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַפְצָפָה",
+    "transliteration": "tsaftsafah",
+    "strong_numbers": [
+      "H6851"
+    ],
+    "default_english": "willow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַמֶּרֶת",
+    "transliteration": "tsammeret",
+    "strong_numbers": [
+      "H6788"
+    ],
+    "default_english": "top",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:3",
+      "Ezk 17:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "יְנִיקָה",
+    "transliteration": "yeniqah",
+    "strong_numbers": [
+      "H3242"
+    ],
+    "default_english": "young shoot",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּפַן",
+    "transliteration": "kafan",
+    "strong_numbers": [
+      "H3719"
+    ],
+    "default_english": "bend",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָסַס",
+    "transliteration": "qasas",
+    "strong_numbers": [
+      "H7082"
+    ],
+    "default_english": "strip off",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִבְרָח",
+    "transliteration": "mivrach",
+    "strong_numbers": [
+      "H4015"
+    ],
+    "default_english": "fugitive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:21"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּלוּל",
+    "transliteration": "talul",
+    "strong_numbers": [
+      "H8524"
+    ],
+    "default_english": "lofty",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 17:22"
     ]
   }
 ]
