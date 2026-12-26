@@ -7367,6 +7367,10 @@
       {
         "english": "deeds",
         "condition": "When the singular construct collectively identifies the practices of a people (2Ch 17:4)."
+      },
+      {
+        "english": "products",
+        "condition": "When the noun with a possessive suffix names what a city makes and sells (Ezk 27:16, 27:18)."
       }
     ],
     "reason": "Keep labor and conduct distinct where needed.",
@@ -7378,7 +7382,9 @@
       "1Ki 7:29",
       "2Ch 4:6",
       "2Ch 16:14",
-      "2Ch 17:4"
+      "2Ch 17:4",
+      "Ezk 27:16",
+      "Ezk 27:18"
     ]
   },
   {
@@ -23371,6 +23377,10 @@
       {
         "english": "make honored",
         "condition": "When the causative form has a people as its object and states that the LORD makes them honored (Jer 30:19)."
+      },
+      {
+        "english": "become heavy",
+        "condition": "When the verb describes a ship that is filled with cargo and becomes heavy (Ezk 27:25)."
       }
     ],
     "reason": "The intensive imperative commands honor for father and mother.",
@@ -23381,7 +23391,8 @@
       "Pro 8:24",
       "Isa 9:1",
       "Isa 66:5",
-      "Jer 30:19"
+      "Jer 30:19",
+      "Ezk 27:25"
     ]
   },
   {
@@ -23911,6 +23922,10 @@
       {
         "english": "be a guarantee for",
         "condition": "When the imperative with a first-person suffix asks God to take responsibility for the speaker (Isa 38:14)."
+      },
+      {
+        "english": "trade",
+        "condition": "When the infinitive with the goods as its object describes exchanging merchandise (Ezk 27:9). When the participle in construct with goods names those who exchange goods (Ezk 27:27)."
       }
     ],
     "reason": "The proverb warns about taking responsibility for a stranger's debt.",
@@ -23921,7 +23936,9 @@
       "2Ki 18:23",
       "Ezr 9:2",
       "Neh 5:3",
-      "Isa 38:14"
+      "Isa 38:14",
+      "Ezk 27:9",
+      "Ezk 27:27"
     ]
   },
   {
@@ -26682,6 +26699,10 @@
       {
         "english": "rise up",
         "condition": "When the Hithpael describes the archer lifting himself up in his armor (Jer 51:3)."
+      },
+      {
+        "english": "make come up",
+        "condition": "When the causative infinitive takes חֵמָה as its object and describes stirring up anger (Ezk 24:8)."
       }
     ],
     "reason": "The clause pictures a garment coming upon the wearer.",
@@ -26707,7 +26728,8 @@
       "Psa 135:7",
       "Psa 137:6",
       "Isa 53:2",
-      "Jer 51:3"
+      "Jer 51:3",
+      "Ezk 24:8"
     ]
   },
   {
@@ -103082,6 +103104,10 @@
       {
         "english": "stand",
         "condition": "When the verb has a fortress as its subject and states that it stays in its place (Jer 30:18)."
+      },
+      {
+        "english": "set",
+        "condition": "When the verb has encampments as its object and describes setting them up (Ezk 25:4)."
       }
     ],
     "reason": "",
@@ -103119,7 +103145,8 @@
       "Isa 13:20",
       "Isa 54:3",
       "Jer 8:14",
-      "Jer 30:18"
+      "Jer 30:18",
+      "Ezk 25:4"
     ]
   },
   {
@@ -107324,6 +107351,10 @@
       {
         "english": "plunder",
         "condition": "When the participle with a suffix names those who plunder a land (Jer 50:10)."
+      },
+      {
+        "english": "take as spoil",
+        "condition": "When the verb takes חַיִל as its object and describes seizing wealth as spoil (Ezk 26:12)."
       }
     ],
     "reason": "",
@@ -107332,7 +107363,8 @@
       "Psa 76:5",
       "Isa 10:6",
       "Isa 59:15",
-      "Jer 50:10"
+      "Jer 50:10",
+      "Ezk 26:12"
     ]
   },
   {
@@ -110797,6 +110829,10 @@
       {
         "english": "raise",
         "condition": "When the intensive form describes rearing young animals (Ezk 19:2)."
+      },
+      {
+        "english": "make much",
+        "condition": "When the causative imperative has wood as its object and describes adding fuel (Ezk 24:10)."
       }
     ],
     "reason": "",
@@ -110846,7 +110882,8 @@
       "Jer 40:12",
       "Jer 46:16",
       "Lam 2:22",
-      "Ezk 19:2"
+      "Ezk 19:2",
+      "Ezk 24:10"
     ],
     "status": "draft"
   },
@@ -113529,13 +113566,18 @@
       {
         "english": "slayer",
         "condition": "When the participle names the person who kills (Ezk 21:11)."
+      },
+      {
+        "english": "be done",
+        "condition": "When the Niphal infinitive with הֶרֶג describes slaughter being carried out in a city (Ezk 26:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 4:8",
       "Gen 12:12",
-      "Ezk 21:11"
+      "Ezk 21:11",
+      "Ezk 26:15"
     ],
     "status": "draft"
   },
@@ -113906,10 +113948,16 @@
       "H3658"
     ],
     "default_english": "lyre",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "harp",
+        "condition": "When the noun names the instrument whose sound will no longer be heard in the city (Ezk 26:13)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 4:21"
+      "Gen 4:21",
+      "Ezk 26:13"
     ]
   },
   {
@@ -115022,6 +115070,10 @@
       {
         "english": "hatch",
         "condition": "When the intensive form has eggs as its object (Isa 59:5)."
+      },
+      {
+        "english": "broken open",
+        "condition": "When the passive participle describes a city that has been breached (Ezk 26:10)."
       }
     ],
     "reason": "",
@@ -115033,7 +115085,8 @@
       "2Ch 21:17",
       "Isa 35:6",
       "Isa 58:8",
-      "Isa 59:5"
+      "Isa 59:5",
+      "Ezk 26:10"
     ]
   },
   {
@@ -115694,6 +115747,14 @@
       {
         "english": "put to the sword",
         "condition": "When the imperative חִרְבוּ takes bulls as its object and calls for killing them by the sword (Jer 50:27)."
+      },
+      {
+        "english": "be laid waste",
+        "condition": "When the passive perfect states that a city has been laid waste (Ezk 26:2)."
+      },
+      {
+        "english": "laid waste",
+        "condition": "When the Niphal participle describes a city made desolate (Ezk 26:19)."
       }
     ],
     "reason": "",
@@ -115703,7 +115764,9 @@
       "Jdg 16:8",
       "Jdg 16:24",
       "Isa 44:27",
-      "Jer 26:9"
+      "Jer 26:9",
+      "Ezk 26:2",
+      "Ezk 26:19"
     ]
   },
   {
@@ -120803,13 +120866,18 @@
       {
         "english": "weary",
         "condition": "When the causative infinitive and finite verb take people and God as objects (Isa 7:13)."
+      },
+      {
+        "english": "wearied",
+        "condition": "When the causative form describes toil that has exhausted the speaker (Ezk 24:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 19:11",
       "Job 16:7",
-      "Isa 7:13"
+      "Isa 7:13",
+      "Ezk 24:12"
     ]
   },
   {
@@ -124946,6 +125014,10 @@
       {
         "english": "support",
         "condition": "When the participle or the perfect verb describes help that the LORD seeks or receives in his judgment (Isa 63:5)."
+      },
+      {
+        "english": "lay [siege]",
+        "condition": "When the verb with אֶל describes a king pressing his army against a city (Ezk 24:2)."
       }
     ],
     "reason": "",
@@ -124957,7 +125029,8 @@
       "Jdg 16:29",
       "2Ch 32:8",
       "Isa 26:3",
-      "Isa 63:5"
+      "Isa 63:5",
+      "Ezk 24:2"
     ]
   },
   {
@@ -127136,11 +127209,16 @@
       {
         "english": "pursue fiercely",
         "condition": "When the verb with אחרי describes the pursuit of a fleeing person (Gen 31:36)."
+      },
+      {
+        "english": "kindle",
+        "condition": "When the imperative has fire as its object and describes lighting the fuel (Ezk 24:10)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 31:36"
+      "Gen 31:36",
+      "Ezk 24:10"
     ]
   },
   {
@@ -133555,6 +133633,10 @@
       {
         "english": "be hasty",
         "condition": "When the intensive form with עַל־פִּיךָ in a prohibition warns against speaking too quickly (Ecc 5:2)."
+      },
+      {
+        "english": "be dismayed",
+        "condition": "When the Niphal verb has the coastlands as subject and names their reaction to the end of a city (Ezk 26:18)."
       }
     ],
     "reason": "",
@@ -133565,7 +133647,8 @@
       "2Ch 35:21",
       "Pro 20:21",
       "Pro 28:22",
-      "Ecc 5:2"
+      "Ecc 5:2",
+      "Ezk 26:18"
     ]
   },
   {
@@ -133692,10 +133775,16 @@
       "H2347"
     ],
     "default_english": "pity",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "spare",
+        "condition": "When the negated first-person verb describes the LORD not sparing in judgment (Ezk 24:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 45:20"
+      "Gen 45:20",
+      "Ezk 24:14"
     ]
   },
   {
@@ -134492,6 +134581,10 @@
       {
         "english": "make an end of",
         "condition": "When the infinitive with a pronoun suffix and a personal object describes finishing off a nation (Jer 27:8)."
+      },
+      {
+        "english": "be consumed",
+        "condition": "When the verb has rust as its subject and describes its being used up by fire (Ezk 24:11)."
       }
     ],
     "reason": "",
@@ -134508,7 +134601,8 @@
       "Job 22:3",
       "Psa 19:13",
       "Psa 64:6",
-      "Jer 27:8"
+      "Jer 27:8",
+      "Ezk 24:11"
     ]
   },
   {
@@ -135583,11 +135677,16 @@
       {
         "english": "harbor",
         "condition": "When the noun identifies a coastal place for ships (Gen 49:13)."
+      },
+      {
+        "english": "seacoast",
+        "condition": "When the noun stands in construct before הַיָּם (Ezk 25:16)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 49:13"
+      "Gen 49:13",
+      "Ezk 25:16"
     ]
   },
   {
@@ -136488,6 +136587,10 @@
       {
         "english": "from upon",
         "condition": "When מֵעַל names the ground from which the people of Judah are removed (Jer 52:27)."
+      },
+      {
+        "english": "together with",
+        "condition": "When the preposition before בְּנֵי עַמּוֹן names the people given along with the land to the sons of the east (Ezk 25:10)."
       }
     ],
     "reason": "",
@@ -136591,7 +136694,8 @@
       "Psa 119:162",
       "Isa 53:9",
       "Jer 32:31",
-      "Jer 52:27"
+      "Jer 52:27",
+      "Ezk 25:10"
     ]
   },
   {
@@ -137971,6 +138075,10 @@
       {
         "english": "unrestrained",
         "condition": "When the Niphal describes a people without a vision (Pro 29:18)."
+      },
+      {
+        "english": "hold back",
+        "condition": "When the negated first-person verb describes the LORD refraining from judgment (Ezk 24:14)."
       }
     ],
     "reason": "",
@@ -137979,7 +138087,8 @@
       "Exo 32:25",
       "Jdg 5:2",
       "Pro 4:15",
-      "Pro 29:18"
+      "Pro 29:18",
+      "Ezk 24:14"
     ]
   },
   {
@@ -138719,12 +138828,17 @@
       {
         "english": "slaughter",
         "condition": "When the noun describes extensive loss of life in battle (1Sa 4:17)."
+      },
+      {
+        "english": "blow",
+        "condition": "When the noun describes a sudden death sent by the LORD (Ezk 24:16)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 9:14",
-      "1Sa 4:17"
+      "1Sa 4:17",
+      "Ezk 24:16"
     ]
   },
   {
@@ -140884,6 +140998,10 @@
       {
         "english": "be silenced",
         "condition": "When the verb has the men of war as its subject and describes them being silenced in the day of judgment (Jer 49:26)."
+      },
+      {
+        "english": "in silence",
+        "condition": "When the form דֹּם follows the Niphal imperative of אָנַק and describes groaning without sound (Ezk 24:17)."
       }
     ],
     "reason": "",
@@ -140894,7 +141012,8 @@
       "Psa 30:12",
       "Psa 31:17",
       "Jer 8:14",
-      "Jer 49:26"
+      "Jer 49:26",
+      "Ezk 24:17"
     ]
   },
   {
@@ -141278,6 +141397,10 @@
       {
         "english": "warm",
         "condition": "When the infinitive with ל and a suffix states what a coal is for (Isa 47:14)."
+      },
+      {
+        "english": "become hot",
+        "condition": "When the verb has a pot on coals as its subject and describes its heating (Ezk 24:11)."
       }
     ],
     "reason": "",
@@ -141287,7 +141410,8 @@
       "1Ki 1:2",
       "Job 39:14",
       "Ecc 4:11",
-      "Isa 47:14"
+      "Isa 47:14",
+      "Ezk 24:11"
     ]
   },
   {
@@ -142976,6 +143100,10 @@
       {
         "english": "oracle",
         "condition": "When the noun identifies a prophetic pronouncement against a king (2Ch 24:27). When the noun is the heading of a prophetic pronouncement against a nation or city (Isa 14:28, 15:1, 17:1)."
+      },
+      {
+        "english": "burden",
+        "condition": "When the construct noun with נֶפֶשׁ names what the soul lifts itself to (Ezk 24:25)."
       }
     ],
     "reason": "",
@@ -142986,7 +143114,8 @@
       "Num 4:47",
       "1Ch 15:22",
       "1Ch 15:27",
-      "2Ch 24:27"
+      "2Ch 24:27",
+      "Ezk 24:25"
     ]
   },
   {
@@ -143293,13 +143422,18 @@
       {
         "english": "plate",
         "condition": "When the noun identifies a flat metal surface bearing engravings on a stand (1Ki 7:36)."
+      },
+      {
+        "english": "plank",
+        "condition": "When the plural names the wooden parts of a ship (Ezk 27:5)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 24:12",
       "Exo 27:8",
-      "1Ki 7:36"
+      "1Ki 7:36",
+      "Ezk 27:5"
     ]
   },
   {
@@ -144364,10 +144498,16 @@
       "H7175"
     ],
     "default_english": "frame",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "deck",
+        "condition": "When the noun with a possessive suffix names a part of a ship made of ivory (Ezk 27:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 26:15"
+      "Exo 26:15",
+      "Ezk 27:6"
     ]
   },
   {
@@ -146316,12 +146456,17 @@
       {
         "english": "perfumer",
         "condition": "When the active participle identifies the person who prepares aromatic mixtures (Exo 30:25, 30:35)."
+      },
+      {
+        "english": "mix",
+        "condition": "When the imperative has the related noun מֶרְקָחָה as its object and describes mixing spices (Ezk 24:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 30:33",
-      "Exo 30:35"
+      "Exo 30:35",
+      "Ezk 24:10"
     ]
   },
   {
@@ -147481,11 +147626,17 @@
       {
         "english": "ornamental",
         "condition": "When the plural construct qualifies the headdresses made for the priests (Exo 39:28)."
+      },
+      {
+        "english": "turban",
+        "condition": "When the noun is the object of חָבַשׁ and names what is bound on the head (Ezk 24:17). When the plural with a possessive suffix names what is worn on the head in the sign of mourning (Ezk 24:23)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Exo 39:28"
+      "Exo 39:28",
+      "Ezk 24:17",
+      "Ezk 24:23"
     ]
   },
   {
@@ -148559,11 +148710,16 @@
       {
         "english": "covering [fat]",
         "condition": "When the substantival participle identifies the fat that covers the inner parts of a sacrificial animal (Lev 9:19)."
+      },
+      {
+        "english": "covering",
+        "condition": "When the noun with a possessive suffix names the covering of a ship (Ezk 27:7)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Lev 9:19"
+      "Lev 9:19",
+      "Ezk 27:7"
     ]
   },
   {
@@ -153092,12 +153248,18 @@
       {
         "english": "roam",
         "condition": "When the plural imperative commands people to search through the streets of a city (Jer 5:1)."
+      },
+      {
+        "english": "rower",
+        "condition": "When the plural participle names the men who row a ship (Ezk 27:8). When the plural participle with the article names the people who row a ship (Ezk 27:26)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 11:8",
-      "Jer 5:1"
+      "Jer 5:1",
+      "Ezk 27:8",
+      "Ezk 27:26"
     ]
   },
   {
@@ -161854,12 +162016,18 @@
       {
         "english": "make leap",
         "condition": "When the causative form describes a horse moving like a locust (Job 39:20)."
+      },
+      {
+        "english": "quake",
+        "condition": "When the coastlands are the subject and the verb describes their trembling at the sound of a fall (Ezk 26:15). When the verb names the trembling of the land at a loud cry (Ezk 27:28)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 5:4",
-      "Job 39:20"
+      "Job 39:20",
+      "Ezk 26:15",
+      "Ezk 27:28"
     ]
   },
   {
@@ -163114,12 +163282,19 @@
       {
         "english": "downfall",
         "condition": "When the noun with a possessive suffix names the fall of wicked people (Pro 29:16)."
+      },
+      {
+        "english": "fall",
+        "condition": "When the noun with a possessive suffix names the fall of a city (Ezk 26:15, 26:18). When the noun with a possessive suffix names the day on which a city falls (Ezk 27:27)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 14:8",
-      "Pro 29:16"
+      "Pro 29:16",
+      "Ezk 26:15",
+      "Ezk 26:18",
+      "Ezk 27:27"
     ]
   },
   {
@@ -163842,13 +164017,18 @@
       {
         "english": "upset",
         "condition": "When the causative infinitive describes the distress that a rival intends to cause (1Sa 1:6)."
+      },
+      {
+        "english": "troubled",
+        "condition": "When the verb has faces as its subject and describes fear or distress (Ezk 27:35)."
       }
     ],
     "reason": "",
     "source_examples": [
       "1Sa 1:6",
       "1Sa 2:10",
-      "1Sa 7:10"
+      "1Sa 7:10",
+      "Ezk 27:35"
     ]
   },
   {
@@ -169891,10 +170071,23 @@
       "H7402"
     ],
     "default_english": "dealer",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "trader",
+        "condition": "When the feminine participle names the city that trades with the peoples (Ezk 27:3). When the participle names a person or people engaged in trade, as a noun with a possessive suffix or in construct with a place name (Ezk 27:13, 27:15, 27:17, 27:20, 27:22, 27:23, 27:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "1Ki 10:15"
+      "1Ki 10:15",
+      "Ezk 27:3",
+      "Ezk 27:13",
+      "Ezk 27:15",
+      "Ezk 27:17",
+      "Ezk 27:20",
+      "Ezk 27:22",
+      "Ezk 27:23",
+      "Ezk 27:24"
     ]
   },
   {
@@ -170516,6 +170709,10 @@
       {
         "english": "precious [things]",
         "condition": "When the plural noun with a possessive suffix names valued articles (Lam 1:7, 1:10, 1:11)."
+      },
+      {
+        "english": "desire",
+        "condition": "When the construct noun stands before עֵינַיִם and names the person whom someone loves (Ezk 24:16). When the construct noun with עֵינַיִם names what the eyes delight in (Ezk 24:21, 24:25)."
       }
     ],
     "reason": "",
@@ -170523,7 +170720,10 @@
       "1Ki 20:6",
       "2Ch 36:19",
       "Lam 1:10",
-      "Lam 1:11"
+      "Lam 1:11",
+      "Ezk 24:16",
+      "Ezk 24:21",
+      "Ezk 24:25"
     ]
   },
   {
@@ -170917,13 +171117,18 @@
       {
         "english": "establish",
         "condition": "When the verb takes peace as its object (Isa 26:12)."
+      },
+      {
+        "english": "set on",
+        "condition": "When the imperative has a pot as its object and describes placing it on the fire (Ezk 24:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 4:38",
       "Psa 22:15",
-      "Isa 26:12"
+      "Isa 26:12",
+      "Ezk 24:3"
     ]
   },
   {
@@ -171190,12 +171395,17 @@
       {
         "english": "flood",
         "condition": "When the construct noun describes an overwhelming quantity of water covering someone (Job 22:11)."
+      },
+      {
+        "english": "great number",
+        "condition": "When the construct noun states the number of horses (Ezk 26:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 9:17",
-      "Job 22:11"
+      "Job 22:11",
+      "Ezk 26:10"
     ]
   },
   {
@@ -171940,13 +172150,18 @@
       {
         "english": "destroying",
         "condition": "When the noun after רוּחַ or הַר describes the wind or the mountain as destroying (Jer 51:1, 51:25)."
+      },
+      {
+        "english": "to destroy",
+        "condition": "When the noun with לְ states the purpose of an action (Ezk 25:15)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 23:13",
       "Jer 5:26",
-      "Jer 51:25"
+      "Jer 51:25",
+      "Ezk 25:15"
     ]
   },
   {
@@ -178559,11 +178774,17 @@
       "H1595"
     ],
     "default_english": "treasury",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "chests",
+        "condition": "When the plural noun names containers for cloth that is traded (Ezk 27:24)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Est 3:9",
-      "Est 4:7"
+      "Est 4:7",
+      "Ezk 27:24"
     ]
   },
   {
@@ -181729,12 +181950,17 @@
       {
         "english": "storm",
         "condition": "When the construct noun stands before קֶטֶב and describes a destructive storm (Isa 28:2)."
+      },
+      {
+        "english": "horror",
+        "condition": "When the noun is the cognate object of the verb שָׂעַר in the phrase about kings shuddering (Ezk 27:35)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Job 18:20",
-      "Isa 28:2"
+      "Isa 28:2",
+      "Ezk 27:35"
     ]
   },
   {
@@ -183912,10 +184138,16 @@
       "H4666"
     ],
     "default_english": "spreading",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sail",
+        "condition": "When the noun names the sail of a ship (Ezk 27:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 36:29"
+      "Job 36:29",
+      "Ezk 27:7"
     ]
   },
   {
@@ -185312,10 +185544,16 @@
       "H4841"
     ],
     "default_english": "pot of ointment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "spices",
+        "condition": "When the noun is the object of רָקַח and names what is mixed into the pot (Ezk 24:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 41:31"
+      "Job 41:31",
+      "Ezk 24:10"
     ]
   },
   {
@@ -187772,6 +188010,14 @@
       {
         "english": "be scorched",
         "condition": "When the Niphal describes wood that a fire has charred (Ezk 15:4, 15:5)."
+      },
+      {
+        "english": "be burned",
+        "condition": "When the Niphal describes bones heated in a fire under a pot (Ezk 24:10)."
+      },
+      {
+        "english": "burn",
+        "condition": "When the verb has bronze as its subject and describes it glowing hot on coals (Ezk 24:11)."
       }
     ],
     "reason": "",
@@ -187780,7 +188026,9 @@
       "Pro 26:21",
       "Jer 6:29",
       "Ezk 15:4",
-      "Ezk 15:5"
+      "Ezk 15:5",
+      "Ezk 24:10",
+      "Ezk 24:11"
     ]
   },
   {
@@ -187895,10 +188143,16 @@
       "H0814"
     ],
     "default_english": "gift",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "payment",
+        "condition": "When the noun names what trading partners pay for goods (Ezk 27:15)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 72:10"
+      "Psa 72:10",
+      "Ezk 27:15"
     ]
   },
   {
@@ -188403,10 +188657,16 @@
       "H1752"
     ],
     "default_english": "dwell",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pile",
+        "condition": "When the imperative has bones as its object and describes piling them under a pot (Ezk 24:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Psa 84:10"
+      "Psa 84:10",
+      "Ezk 24:5"
     ]
   },
   {
@@ -191297,6 +191557,10 @@
       {
         "english": "does not",
         "condition": "When the particle stands before a participle with a subject noun and negates a present action (Ezk 8:12)."
+      },
+      {
+        "english": "no more",
+        "condition": "When the form with a second-person feminine suffix states that the city will no longer exist (Ezk 26:21)."
       }
     ],
     "reason": "",
@@ -191314,7 +191578,8 @@
       "Jer 49:10",
       "Jer 50:32",
       "Ezk 7:25",
-      "Ezk 8:12"
+      "Ezk 8:12",
+      "Ezk 26:21"
     ]
   },
   {
@@ -193397,12 +193662,17 @@
       {
         "english": "journey",
         "condition": "When the verb describes travel to a king with oil (Isa 57:9)."
+      },
+      {
+        "english": "travelers",
+        "condition": "When the participle describes ships that travel for trade (Ezk 27:25)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Sng 4:8",
-      "Isa 57:9"
+      "Isa 57:9",
+      "Ezk 27:25"
     ]
   },
   {
@@ -196696,10 +196966,16 @@
       "H4071"
     ],
     "default_english": "pyre",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "pile of wood",
+        "condition": "When the noun is the object of the causative of גָּדַל and names the fuel under a pot (Ezk 24:9)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 30:33"
+      "Isa 30:33",
+      "Ezk 24:9"
     ]
   },
   {
@@ -201807,6 +202083,436 @@
     "reason": "",
     "source_examples": [
       "Ezk 23:43"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶלְאָה",
+    "transliteration": "chel'ah",
+    "strong_numbers": [
+      "H2457"
+    ],
+    "default_english": "rust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 24:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּאֻנִים",
+    "transliteration": "te'unim",
+    "strong_numbers": [
+      "H8383"
+    ],
+    "default_english": "toil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 24:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְבֵּץ",
+    "transliteration": "mirbats",
+    "strong_numbers": [
+      "H4769"
+    ],
+    "default_english": "resting place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 25:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שְׁאָט",
+    "transliteration": "shaat",
+    "strong_numbers": [
+      "H7589"
+    ],
+    "default_english": "contempt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 25:6",
+      "Ezk 25:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סָחָה",
+    "transliteration": "sachah",
+    "strong_numbers": [
+      "H5500"
+    ],
+    "default_english": "scrape",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשְׁטָח",
+    "transliteration": "mishtach",
+    "strong_numbers": [
+      "H4894"
+    ],
+    "default_english": "place for spreading",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:5",
+      "Ezk 26:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְחִי",
+    "transliteration": "mechi",
+    "strong_numbers": [
+      "H4239"
+    ],
+    "default_english": "blow",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קְבֹל",
+    "transliteration": "qovel",
+    "strong_numbers": [
+      "H6904"
+    ],
+    "default_english": "battering [weapon]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְכֻלָּה",
+    "transliteration": "rekullah",
+    "strong_numbers": [
+      "H7404"
+    ],
+    "default_english": "merchandise",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חִתִּית",
+    "transliteration": "chittit",
+    "strong_numbers": [
+      "H2851"
+    ],
+    "default_english": "terror",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 26:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְבוֹאָה",
+    "transliteration": "mavo",
+    "strong_numbers": [
+      "H3997"
+    ],
+    "default_english": "entrance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּלַל",
+    "transliteration": "kalal",
+    "strong_numbers": [
+      "H3634"
+    ],
+    "default_english": "perfect",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:4",
+      "Ezk 27:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִשּׁוֹט",
+    "transliteration": "mishshot",
+    "strong_numbers": [
+      "H4880"
+    ],
+    "default_english": "oar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹבֵל",
+    "transliteration": "chovel",
+    "strong_numbers": [
+      "H2259"
+    ],
+    "default_english": "sailor",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:8",
+      "Ezk 27:27"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַלָּח",
+    "transliteration": "mallach",
+    "strong_numbers": [
+      "H4419"
+    ],
+    "default_english": "mariner",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:9",
+      "Ezk 27:27",
+      "Ezk 27:29"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַעֲרָב",
+    "transliteration": "maarav",
+    "strong_numbers": [
+      "H4627"
+    ],
+    "default_english": "goods for exchange",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:9",
+      "Ezk 27:13",
+      "Ezk 27:33",
+      "Ezk 27:34"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עִזָּבוֹן",
+    "transliteration": "izbon",
+    "strong_numbers": [
+      "H5801"
+    ],
+    "default_english": "wares",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:12",
+      "Ezk 27:33"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "סְחֹרָה",
+    "transliteration": "sechorah",
+    "strong_numbers": [
+      "H5506"
+    ],
+    "default_english": "trade",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "הָבְנִי",
+    "transliteration": "hovnim",
+    "strong_numbers": [
+      "H1894"
+    ],
+    "default_english": "ebony",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:15"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פַּנַּג",
+    "transliteration": "pannag",
+    "strong_numbers": [
+      "H6436"
+    ],
+    "default_english": "pannag",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "עָשׁוֹת",
+    "transliteration": "ashot",
+    "strong_numbers": [
+      "H6219"
+    ],
+    "default_english": "wrought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:19"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֹפֶשׁ",
+    "transliteration": "chofesh",
+    "strong_numbers": [
+      "H2667"
+    ],
+    "default_english": "freedom",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רִכְבָּה",
+    "transliteration": "rikvah",
+    "strong_numbers": [
+      "H7396"
+    ],
+    "default_english": "riding",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַכְלֻל",
+    "transliteration": "makhlul",
+    "strong_numbers": [
+      "H4360"
+    ],
+    "default_english": "perfect [clothing]",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְּלוֹם",
+    "transliteration": "gelom",
+    "strong_numbers": [
+      "H1545"
+    ],
+    "default_english": "cloak",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בְּרֹמִים",
+    "transliteration": "berom",
+    "strong_numbers": [
+      "H1264"
+    ],
+    "default_english": "colored fabric",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָרוּז",
+    "transliteration": "aruz",
+    "strong_numbers": [
+      "H0729"
+    ],
+    "default_english": "made firm",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַרְכֹּלֶת",
+    "transliteration": "markolet",
+    "strong_numbers": [
+      "H4819"
+    ],
+    "default_english": "place of trade",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:24"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נִי",
+    "transliteration": "nehi",
+    "strong_numbers": [
+      "H5204"
+    ],
+    "default_english": "wailing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:32"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דֻּמָּה",
+    "transliteration": "dummah",
+    "strong_numbers": [
+      "H1822"
+    ],
+    "default_english": "silent",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 27:32"
     ]
   }
 ]
