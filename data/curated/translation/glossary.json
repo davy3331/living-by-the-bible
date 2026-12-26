@@ -6638,6 +6638,10 @@
       {
         "english": "sons",
         "condition": "When the singular construct introduces a list of two or more sons in a genealogy (1Ch 3:19, 3:21, 3:23, 4:17)."
+      },
+      {
+        "english": "from the herd",
+        "condition": "When בֶּן־בָּקָר follows פַּר to name a bull of the herd (Ezk 45:18, 46:6)."
       }
     ],
     "reason": "Keep the literal kinship expression when it carries a group image.",
@@ -23703,10 +23707,17 @@
       "H4643"
     ],
     "default_english": "tithe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "one tenth",
+        "condition": "When the construct noun stands before a unit of measure and names the tenth part of it (Ezk 45:11, 45:14)."
+      }
+    ],
     "reason": "The command refers to the whole tithe from the year's produce.",
     "source_examples": [
-      "Deu 14:28"
+      "Deu 14:28",
+      "Ezk 45:11",
+      "Ezk 45:14"
     ]
   },
   {
@@ -24174,6 +24185,10 @@
       {
         "english": "most holy [things]",
         "condition": "When קדשי הקדשים identifies offerings of the highest degree of holiness (2Ch 31:14). When the singular construct קדש הקדשים identifies sacred food of the highest degree of holiness (Ezr 2:63)."
+      },
+      {
+        "english": "holy place",
+        "condition": "When the noun with the article names the area of the land set apart for the sanctuary (Ezk 45:2)."
       }
     ],
     "reason": "The plural names things offered to the priest.",
@@ -24210,7 +24225,8 @@
       "Psa 87:1",
       "Psa 98:1",
       "Psa 99:9",
-      "Psa 105:42"
+      "Psa 105:42",
+      "Ezk 45:2"
     ]
   },
   {
@@ -24413,6 +24429,10 @@
       {
         "english": "make high",
         "condition": "When the intensive form has a tree as its object and describes making it tall (Ezk 31:4)."
+      },
+      {
+        "english": "set apart",
+        "condition": "When the causative form takes תְּרוּמָה as its object and describes setting part of the land aside as a contribution (Ezk 45:1, 45:13). When the causative form takes תְּרוּמָה as its object and describes setting apart a contribution of land (Ezk 48:8, 48:9)."
       }
     ],
     "reason": "A city's being lifted up is contrasted with being torn down.",
@@ -24444,7 +24464,11 @@
       "Isa 2:13",
       "Isa 2:14",
       "Ezk 21:26",
-      "Ezk 31:4"
+      "Ezk 31:4",
+      "Ezk 45:1",
+      "Ezk 45:13",
+      "Ezk 48:8",
+      "Ezk 48:9"
     ]
   },
   {
@@ -26237,6 +26261,10 @@
       {
         "english": "3,023",
         "condition": "When the plural combines with עשרים and שלשה to express 3,023 Judeans (Jer 52:28)."
+      },
+      {
+        "english": "4,500",
+        "condition": "When אַרְבַּעַת אֲלָפִים combines with חֲמֵשׁ מֵאוֹת to express 4,500 (Ezk 48:16, 48:30, 48:32, 48:33, 48:34)."
       }
     ],
     "reason": "The verse has a plural numeral without a counted noun.",
@@ -116911,6 +116939,10 @@
       {
         "english": "edge",
         "condition": "When the noun with a suffix names the rim of the altar base (Ezk 43:13)."
+      },
+      {
+        "english": "bank",
+        "condition": "When the noun names the side of a stream, alone or with a suffix (Ezk 47:6, 47:7, 47:12)."
       }
     ],
     "reason": "",
@@ -116918,7 +116950,10 @@
       "Gen 11:1",
       "Jdg 7:22",
       "Isa 19:18",
-      "Ezk 43:13"
+      "Ezk 43:13",
+      "Ezk 47:6",
+      "Ezk 47:7",
+      "Ezk 47:12"
     ]
   },
   {
@@ -124184,12 +124219,17 @@
       {
         "english": "battlement",
         "condition": "When the construct noun names the structure of silver built on a wall (Sng 8:9)."
+      },
+      {
+        "english": "rows",
+        "condition": "When the plural with the article names the rows of stones under which cooking places are made (Ezk 46:23)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 25:16",
-      "Sng 8:9"
+      "Sng 8:9",
+      "Ezk 46:23"
     ]
   },
   {
@@ -126176,11 +126216,17 @@
       "H7620"
     ],
     "default_english": "week",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "seven days",
+        "condition": "When the plural construct stands before יָמִים and names the length of a festival; literally 'weeks of days' (Ezk 45:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Gen 29:27",
-      "Gen 29:28"
+      "Gen 29:28",
+      "Ezk 45:21"
     ]
   },
   {
@@ -131874,11 +131920,16 @@
       {
         "english": "produce ripe",
         "condition": "When the causative form describes clusters bringing grapes to maturity (Gen 40:10)."
+      },
+      {
+        "english": "boil",
+        "condition": "When the verb describes preparing sacrificial meat in the kitchens of the house (Ezk 46:24)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Gen 40:10"
+      "Gen 40:10",
+      "Ezk 46:24"
     ]
   },
   {
@@ -132881,6 +132932,10 @@
       {
         "english": "10,000",
         "condition": "When the construct numeral combines with אלפים to express 10,000 men (Jdg 1:4). When the construct numeral combines with אלפים or אלפי to express 10,000 men (Jdg 3:29, 4:6, 4:10, 4:14)."
+      },
+      {
+        "english": "15",
+        "condition": "When עֲשָׂרָה combines with חֲמִשָּׁה to express 15 (Ezk 45:12)."
       }
     ],
     "reason": "",
@@ -135190,6 +135245,10 @@
       {
         "english": "allotted portion",
         "condition": "When the noun with a possessive suffix names what a person receives as a fixed share (Ezk 16:27)."
+      },
+      {
+        "english": "fixed portion",
+        "condition": "When the construct noun names the prescribed amount of oil for the offering (Ezk 45:14)."
       }
     ],
     "reason": "",
@@ -135203,7 +135262,8 @@
       "Job 23:14",
       "Psa 2:7",
       "Pro 30:8",
-      "Ezk 16:27"
+      "Ezk 16:27",
+      "Ezk 45:14"
     ]
   },
   {
@@ -136177,6 +136237,10 @@
       {
         "english": "farthest parts",
         "condition": "When the plural construct before אֶרֶץ names the far edges of the earth (Jer 6:22)."
+      },
+      {
+        "english": "far end",
+        "condition": "When the dual form with בְּ names the far end of an area in a building (Ezk 46:19)."
       }
     ],
     "reason": "",
@@ -136190,7 +136254,8 @@
       "1Sa 24:3",
       "Isa 14:13",
       "Isa 14:15",
-      "Jer 6:22"
+      "Jer 6:22",
+      "Ezk 46:19"
     ]
   },
   {
@@ -137046,6 +137111,10 @@
       {
         "english": "up to",
         "condition": "When עַל stands before מֵעַל and gives the upper limit of what is described (Ezk 41:17)."
+      },
+      {
+        "english": "next to",
+        "condition": "When עַל before גְּבוּל places one tribe or the contribution beside the border of another tribe (Ezk 48:2, 48:3, 48:4, 48:5, 48:6, 48:7, 48:8)."
       }
     ],
     "reason": "",
@@ -137151,7 +137220,14 @@
       "Jer 32:31",
       "Jer 52:27",
       "Ezk 25:10",
-      "Ezk 41:17"
+      "Ezk 41:17",
+      "Ezk 48:2",
+      "Ezk 48:3",
+      "Ezk 48:4",
+      "Ezk 48:5",
+      "Ezk 48:6",
+      "Ezk 48:7",
+      "Ezk 48:8"
     ]
   },
   {
@@ -141548,13 +141624,18 @@
       {
         "english": "holy places",
         "condition": "When the plural construct names the sacred places of the house of the LORD (Jer 51:51)."
+      },
+      {
+        "english": "holy place",
+        "condition": "When the noun with לְ names the place set apart as a holy area for the sanctuary (Ezk 45:4)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:17",
       "Num 18:29",
-      "Jer 51:51"
+      "Jer 51:51",
+      "Ezk 45:4"
     ]
   },
   {
@@ -152201,10 +152282,16 @@
       "H4054"
     ],
     "default_english": "pasture",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "open land",
+        "condition": "When the noun names land around the holy place that is kept open (Ezk 45:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lev 25:34"
+      "Lev 25:34",
+      "Ezk 45:2"
     ]
   },
   {
@@ -153019,13 +153106,18 @@
       {
         "english": "give birth to a first child",
         "condition": "When the feminine Hiphil participle with כְּ describes a woman bearing her first child (Jer 4:31)."
+      },
+      {
+        "english": "bear new fruit",
+        "condition": "When the intensive form has a tree as its subject and לָחֳדָשָׁיו names the time (Ezk 47:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 27:26",
       "Deu 21:16",
-      "Jer 4:31"
+      "Jer 4:31",
+      "Ezk 47:12"
     ]
   },
   {
@@ -156296,6 +156388,10 @@
       {
         "english": "outflows",
         "condition": "When the plural noun names what flows out from the heart (Pro 4:23)."
+      },
+      {
+        "english": "exits",
+        "condition": "When the plural construct names the exits of a city (Ezk 48:30)."
       }
     ],
     "reason": "",
@@ -156305,7 +156401,8 @@
       "Num 34:8",
       "Num 34:9",
       "Num 34:12",
-      "Pro 4:23"
+      "Pro 4:23",
+      "Ezk 48:30"
     ]
   },
   {
@@ -160851,6 +160948,10 @@
       {
         "english": "not",
         "condition": "When the noun negates the clause that follows an infinitive absolute and a finite verb (Isa 54:15)."
+      },
+      {
+        "english": "ankles",
+        "condition": "When the dual form follows מֵי and names the depth of the water at the ankles (Ezk 47:3)."
       }
     ],
     "reason": "",
@@ -161817,11 +161918,17 @@
       "H4256"
     ],
     "default_english": "division",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "shares",
+        "condition": "When the plural noun names the portions of land assigned to the tribes (Ezk 48:29)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Jos 11:23",
-      "Jos 12:7"
+      "Jos 12:7",
+      "Ezk 48:29"
     ]
   },
   {
@@ -167091,6 +167198,10 @@
       {
         "english": "former",
         "condition": "When the plural describes the days in which the LORD spoke through the prophets (Ezk 38:17)."
+      },
+      {
+        "english": "eastern",
+        "condition": "When the adjective with the article describes the sea at the east (Ezk 47:18)."
       }
     ],
     "reason": "",
@@ -167099,7 +167210,8 @@
       "Job 18:20",
       "Ezk 10:19",
       "Ezk 11:1",
-      "Ezk 38:17"
+      "Ezk 38:17",
+      "Ezk 47:18"
     ]
   },
   {
@@ -203783,6 +203895,172 @@
     "reason": "",
     "source_examples": [
       "Ezk 44:20"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "גְרוּשָׁה",
+    "transliteration": "gerushah",
+    "strong_numbers": [
+      "H1646"
+    ],
+    "default_english": "eviction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 45:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קָטַר",
+    "transliteration": "qatar",
+    "strong_numbers": [
+      "H7000"
+    ],
+    "default_english": "enclosed",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 46:22"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְבַשְּׁלוֹת",
+    "transliteration": "mevashelot",
+    "strong_numbers": [
+      "H4018"
+    ],
+    "default_english": "cooking place",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 46:23"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רָסַס",
+    "transliteration": "rasas",
+    "strong_numbers": [
+      "H7450"
+    ],
+    "default_english": "moisten",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 46:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂחוּ",
+    "transliteration": "sachu",
+    "strong_numbers": [
+      "H7813"
+    ],
+    "default_english": "swimming",
+    "alternatives": [
+      {
+        "english": "[deep enough] to swim",
+        "condition": "When מֵי stands before it and describes water in which one can swim (Ezk 47:5)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "דַּוָּג",
+    "transliteration": "dawwag",
+    "strong_numbers": [
+      "H1728"
+    ],
+    "default_english": "fisherman",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קַדְמוֹן",
+    "transliteration": "qadmon",
+    "strong_numbers": [
+      "H6930"
+    ],
+    "default_english": "eastern",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּכָה",
+    "transliteration": "pakah",
+    "strong_numbers": [
+      "H6379"
+    ],
+    "default_english": "trickle",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּרוּפָה",
+    "transliteration": "terufah",
+    "strong_numbers": [
+      "H8644"
+    ],
+    "default_english": "healing",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תָּמָר",
+    "transliteration": "tamar",
+    "strong_numbers": [
+      "H8559"
+    ],
+    "default_english": "Tamar",
+    "alternatives": [
+      {
+        "english": "measure",
+        "condition": "When the source tags the verb form תָּמֹדּוּ with this headword; the written form is a form of מָדַד (Ezk 47:18)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Ezk 47:18",
+      "Ezk 47:19",
+      "Ezk 48:28"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תְּרוּמִיָּה",
+    "transliteration": "terumiyyah",
+    "strong_numbers": [
+      "H8642"
+    ],
+    "default_english": "special contribution",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Ezk 48:12"
     ]
   }
 ]
