@@ -1127,6 +1127,10 @@
       {
         "english": "lover",
         "condition": "When the intensive participle names the men who are the lovers of Jerusalem (Ezk 16:33, 16:36, 16:37)."
+      },
+      {
+        "english": "lovers",
+        "condition": "When the intensive participle names the lovers of a woman who is called unfaithful (Hos 2:5, 2:7, 2:10, 2:12, 2:13)."
       }
     ],
     "reason": "Use a direct verb for the command.",
@@ -1134,7 +1138,12 @@
       "Lev 19:18",
       "Ezk 16:33",
       "Ezk 16:36",
-      "Ezk 16:37"
+      "Ezk 16:37",
+      "Hos 2:5",
+      "Hos 2:7",
+      "Hos 2:10",
+      "Hos 2:12",
+      "Hos 2:13"
     ]
   },
   {
@@ -7204,6 +7213,10 @@
       {
         "english": "refute",
         "condition": "When the causative participle describes proving a speaker wrong in a dispute and parallels answering his words (Job 32:12)."
+      },
+      {
+        "english": "reprove",
+        "condition": "When the jussive with אַל follows a jussive of contending and states that no one is to reprove (Hos 4:4)."
       }
     ],
     "reason": "Keep this instruction distinct from taking revenge.",
@@ -7219,7 +7232,8 @@
       "Job 13:15",
       "Job 15:3",
       "Job 16:21",
-      "Job 32:12"
+      "Job 32:12",
+      "Hos 4:4"
     ]
   },
   {
@@ -112972,6 +112986,10 @@
       {
         "english": "be put to shame",
         "condition": "When the simple verb is negated and describes those who wait for the LORD (Isa 49:23)."
+      },
+      {
+        "english": "acted shamefully",
+        "condition": "When the causative perfect describes a mother whose conduct is shameful (Hos 2:5)."
       }
     ],
     "reason": "",
@@ -112980,7 +112998,8 @@
       "Exo 32:1",
       "2Sa 19:5",
       "Pro 10:5",
-      "Isa 49:23"
+      "Isa 49:23",
+      "Hos 2:5"
     ]
   },
   {
@@ -118604,12 +118623,17 @@
       {
         "english": "cast",
         "condition": "When the verb takes חבר meaning a spell as its object (Deu 18:11)."
+      },
+      {
+        "english": "joined",
+        "condition": "When the passive participle in the construct state describes Ephraim as attached to idols (Hos 4:17)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 14:3",
-      "Deu 18:11"
+      "Deu 18:11",
+      "Hos 4:17"
     ]
   },
   {
@@ -120806,6 +120830,10 @@
       {
         "english": "become lean",
         "condition": "When the verb describes flesh growing thin (Psa 109:24)."
+      },
+      {
+        "english": "lying",
+        "condition": "When the infinitive stands in a list of five wrongdoings and names the act of lying (Hos 4:2)."
       }
     ],
     "reason": "",
@@ -120813,7 +120841,8 @@
       "Gen 18:15",
       "Deu 33:29",
       "1Ki 13:18",
-      "Psa 109:24"
+      "Psa 109:24",
+      "Hos 4:2"
     ]
   },
   {
@@ -127646,6 +127675,10 @@
       {
         "english": "household idol",
         "condition": "When the plural form identifies a single figure with a head referred to by a singular possessive suffix (1Sa 19:13, 19:16)."
+      },
+      {
+        "english": "household gods",
+        "condition": "When the plural stands with ephod in a list of objects that Israel will lack (Hos 3:4)."
       }
     ],
     "reason": "",
@@ -127654,7 +127687,8 @@
       "Gen 31:34",
       "Gen 31:35",
       "1Sa 19:13",
-      "1Sa 19:16"
+      "1Sa 19:16",
+      "Hos 3:4"
     ]
   },
   {
@@ -132220,10 +132254,16 @@
       "H6025"
     ],
     "default_english": "grape",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "raisins",
+        "condition": "When the plural follows אֲשִׁישֵׁי and names the dried fruit in the phrase 'cakes of raisins' (Hos 3:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Gen 40:10"
+      "Gen 40:10",
+      "Hos 3:1"
     ]
   },
   {
@@ -140141,12 +140181,18 @@
       "H2282"
     ],
     "default_english": "festival",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "feast",
+        "condition": "When the noun with a suffix stands in a list of the festivals of a people (Hos 2:11)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 10:9",
       "Exo 12:14",
-      "Exo 13:6"
+      "Exo 13:6",
+      "Hos 2:11"
     ]
   },
   {
@@ -155800,6 +155846,10 @@
       {
         "english": "well",
         "condition": "When טוֹב states that things went well for a person after just conduct (Jer 22:15, 22:16)."
+      },
+      {
+        "english": "better",
+        "condition": "When the verb with לִי and מִן compares an earlier time with the present (Hos 2:7)."
       }
     ],
     "reason": "",
@@ -155807,7 +155857,8 @@
       "Num 24:5",
       "Jdg 11:25",
       "Jer 22:15",
-      "Jer 22:16"
+      "Jer 22:16",
+      "Hos 2:7"
     ]
   },
   {
@@ -164795,12 +164846,17 @@
       {
         "english": "swear an oath",
         "condition": "When the finite verb describes the accused person speaking the oath before the altar (2Ch 6:22)."
+      },
+      {
+        "english": "cursing",
+        "condition": "When the noun stands first in a list of five wrongdoings and names the act of cursing (Hos 4:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Jdg 17:2",
-      "1Sa 14:24"
+      "1Sa 14:24",
+      "Hos 4:2"
     ]
   },
   {
@@ -180920,10 +180976,16 @@
       "H7753"
     ],
     "default_english": "put a hedge around",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "hedge up",
+        "condition": "When the participle after הִנְנִי states what the LORD is about to do to the way of a woman (Hos 2:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 1:10"
+      "Job 1:10",
+      "Hos 2:6"
     ]
   },
   {
@@ -182610,10 +182672,16 @@
       "H7036"
     ],
     "default_english": "shame",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "disgrace",
+        "condition": "When the noun names what the LORD will give in exchange for glory (Hos 4:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 10:15"
+      "Job 10:15",
+      "Hos 4:7"
     ]
   },
   {
@@ -188908,6 +188976,10 @@
       {
         "english": "be silenced",
         "condition": "When the Niphal describes a city that has become silent (Jer 47:5)."
+      },
+      {
+        "english": "destroy",
+        "condition": "When the first-person verb has the LORD as subject and takes the mother as its object (Hos 4:5)."
       }
     ],
     "reason": "",
@@ -188915,7 +188987,8 @@
       "Psa 49:12",
       "Psa 49:20",
       "Jer 14:17",
-      "Jer 47:5"
+      "Jer 47:5",
+      "Hos 4:5"
     ]
   },
   {
@@ -192330,10 +192403,16 @@
       "H8250"
     ],
     "default_english": "refreshment",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "drinks",
+        "condition": "When the plural noun with a suffix stands in a list of what lovers give, with bread, water, wool, flax and oil (Hos 2:5)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Pro 3:8"
+      "Pro 3:8",
+      "Hos 2:5"
     ]
   },
   {
@@ -211072,6 +211151,76 @@
     "reason": "",
     "source_examples": [
       "Dan 11:45"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַבְלוּת",
+    "transliteration": "navlut",
+    "strong_numbers": [
+      "H5040"
+    ],
+    "default_english": "shamefulness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 2:10"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נַאֲפוּף",
+    "transliteration": "na'afuf",
+    "strong_numbers": [
+      "H5005"
+    ],
+    "default_english": "adulteries",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 2:2"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אֶתְנָה",
+    "transliteration": "etnah",
+    "strong_numbers": [
+      "H0866"
+    ],
+    "default_english": "wages",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 2:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "חֶלְיָה",
+    "transliteration": "chelyah",
+    "strong_numbers": [
+      "H2484"
+    ],
+    "default_english": "jewelry",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 2:13"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "לֶתֶךְ",
+    "transliteration": "letek",
+    "strong_numbers": [
+      "H3963"
+    ],
+    "default_english": "lethech",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 3:2"
     ]
   }
 ]
