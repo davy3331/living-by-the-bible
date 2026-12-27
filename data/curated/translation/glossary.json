@@ -24161,6 +24161,10 @@
       {
         "english": "ransomed",
         "condition": "When the passive participle in construct with יְהוָה names the people whom the LORD has freed (Isa 51:11)."
+      },
+      {
+        "english": "ransom",
+        "condition": "When the verb stands in the same verse as גָּאַל and the two verbs must stay different (Hos 13:14)."
       }
     ],
     "reason": "The verb describes a way in which the woman could have been freed.",
@@ -24168,7 +24172,8 @@
       "Lev 19:20",
       "Exo 21:8",
       "Num 18:16",
-      "Isa 51:11"
+      "Isa 51:11",
+      "Hos 13:14"
     ]
   },
   {
@@ -105004,6 +105009,10 @@
       {
         "english": "no longer",
         "condition": "When negated and followed by an infinitive describing an action that will cease (Gen 4:12, Isa 1:13)."
+      },
+      {
+        "english": "continue",
+        "condition": "When the imperfect with לְ and an infinitive of sinning describes sin that goes on (Hos 13:2)."
       }
     ],
     "reason": "",
@@ -105021,7 +105030,8 @@
       "Num 22:26",
       "2Ch 9:6",
       "2Ch 28:22",
-      "Jer 7:21"
+      "Jer 7:21",
+      "Hos 13:2"
     ]
   },
   {
@@ -107506,6 +107516,10 @@
       {
         "english": "take away",
         "condition": "When the verb has galleries as its subject and describes taking space from rooms (Ezk 42:5)."
+      },
+      {
+        "english": "give food",
+        "condition": "When the causative form describes giving food to a person (Hos 11:4)."
       }
     ],
     "reason": "",
@@ -107522,7 +107536,8 @@
       "2Ch 18:26",
       "Pro 25:21",
       "Ezk 16:20",
-      "Ezk 42:5"
+      "Ezk 42:5",
+      "Hos 11:4"
     ]
   },
   {
@@ -115072,6 +115087,10 @@
       {
         "english": "righteous [person]",
         "condition": "When the singular noun names a person (Ezk 13:22)."
+      },
+      {
+        "english": "righteous [people]",
+        "condition": "When the plural noun names people (Hos 14:9)."
       }
     ],
     "reason": "",
@@ -115083,7 +115102,8 @@
       "Gen 18:25",
       "Gen 18:26",
       "Gen 18:28",
-      "Ezk 13:22"
+      "Ezk 13:22",
+      "Hos 14:9"
     ],
     "status": "draft"
   },
@@ -117791,6 +117811,10 @@
       {
         "english": "grow long",
         "condition": "When the Niphal describes the shadows of evening that lengthen (Jer 6:4)."
+      },
+      {
+        "english": "gently",
+        "condition": "When וְאַט is read as the adverb before a verb of feeding (Hos 11:4)."
       }
     ],
     "reason": "",
@@ -117812,7 +117836,8 @@
       "Psa 62:3",
       "Psa 141:4",
       "Jer 5:25",
-      "Jer 6:4"
+      "Jer 6:4",
+      "Hos 11:4"
     ]
   },
   {
@@ -131546,6 +131571,10 @@
       {
         "english": "cut out",
         "condition": "When the verb takes windows as its object and describes making openings in a house (Jer 22:14)."
+      },
+      {
+        "english": "tear open",
+        "condition": "When the verb takes the enclosure of the heart as its object (Hos 13:8)."
       }
     ],
     "reason": "",
@@ -131553,7 +131582,8 @@
       "Gen 37:29",
       "Gen 37:34",
       "Jer 4:30",
-      "Jer 22:14"
+      "Jer 22:14",
+      "Hos 13:8"
     ]
   },
   {
@@ -160488,10 +160518,16 @@
       "H8511"
     ],
     "default_english": "hang",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "bent on",
+        "condition": "When the passive participle with לְ describes a people held fast to a course (Hos 11:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Deu 28:66"
+      "Deu 28:66",
+      "Hos 11:7"
     ]
   },
   {
@@ -172698,12 +172734,17 @@
       {
         "english": "storm-tossed",
         "condition": "When the feminine participle describes the afflicted city (Isa 54:11)."
+      },
+      {
+        "english": "be blown by a storm",
+        "condition": "When the imperfect describes chaff driven by a storm from a threshing floor (Hos 13:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "2Ki 6:11",
-      "Isa 54:11"
+      "Isa 54:11",
+      "Hos 13:3"
     ]
   },
   {
@@ -182924,6 +182965,10 @@
       {
         "english": "empty boasters",
         "condition": "When the definite plural names people who make empty boasts (Jer 50:36)."
+      },
+      {
+        "english": "bars",
+        "condition": "When the plural with a suffix names the bars of a city (Hos 11:6)."
       }
     ],
     "reason": "",
@@ -182931,7 +182976,8 @@
       "Job 11:3",
       "Job 41:12",
       "Isa 44:25",
-      "Jer 50:36"
+      "Jer 50:36",
+      "Hos 11:6"
     ]
   },
   {
@@ -185026,10 +185072,16 @@
       "H5458"
     ],
     "default_english": "fine gold",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "enclosure",
+        "condition": "When the construct noun stands before לֵב and names the covering of the heart (Hos 13:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 28:15"
+      "Job 28:15",
+      "Hos 13:8"
     ]
   },
   {
@@ -200664,10 +200716,16 @@
       "H5150"
     ],
     "default_english": "comfort",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "compassions",
+        "condition": "When the plural with a suffix names the compassion of the LORD (Hos 11:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 57:18"
+      "Isa 57:18",
+      "Hos 11:8"
     ]
   },
   {
@@ -211526,6 +211584,90 @@
     "reason": "",
     "source_examples": [
       "Hos 10:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תִּרְגַּל",
+    "transliteration": "tirgal",
+    "strong_numbers": [
+      "H8637"
+    ],
+    "default_english": "teach to walk",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 11:3"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "רְתֵת",
+    "transliteration": "retet",
+    "strong_numbers": [
+      "H7578"
+    ],
+    "default_english": "trembling",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 13:1"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "תַּלְאֻבָה",
+    "transliteration": "tal'uvah",
+    "strong_numbers": [
+      "H8514"
+    ],
+    "default_english": "drought",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 13:5"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נֹחַם",
+    "transliteration": "nocham",
+    "strong_numbers": [
+      "H5164"
+    ],
+    "default_english": "compassion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 13:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "קֹטֶב",
+    "transliteration": "qotev",
+    "strong_numbers": [
+      "H6987"
+    ],
+    "default_english": "destruction",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 13:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "פָּרָא",
+    "transliteration": "para'",
+    "strong_numbers": [
+      "H6500"
+    ],
+    "default_english": "bear fruit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hos 13:15"
     ]
   }
 ]
