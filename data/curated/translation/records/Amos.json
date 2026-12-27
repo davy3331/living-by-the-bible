@@ -3797,5 +3797,2629 @@
     "label": "AI INFERENCE",
     "kind": "project translation",
     "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "dc82334110ef3dadc07ea7e7dbced02e47602cc60066e94da8490eb93eb7da4f",
+    "english": "Woe [to] those who are at ease in Zion, and [to] those who trust in the mountain of Samaria, the distinguished [men] of the first of the nations, and the house of Israel comes to them.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "שַׁאֲנָן \"at ease\", default \"arrogance\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "רֵאשִׁית \"first\", default \"beginning\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נָקַב \"distinguished\", default \"name\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"the first of the nations\" means the leading nation."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "בָּטַח with בְּ can mean \"feel secure on\" the mountain, because the mountain gives protection."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f29c0f3d521c3471d0ee206fcfa0e80b57f1cb94cfc0c786c20b4c4e78a71ec3",
+    "english": "Cross over [to] Calneh and see, and go from there [to] Hamath the great, and go down [to] Gath of the Philistines. [Are they] better than these kingdoms, or [is] their territory greater than your territory?",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עָבַר \"cross over\", default \"pass\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "רַב \"greater\", default \"great\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "חֲמַת רַבָּה \"Hamath the great\" is the name of a city and can also be read as the name Hamath Rabbah."
+      },
+      {
+        "kind": "hard reading",
+        "text": "הֲטוֹבִים has no stated subject; the masculine plural form follows the three place names, and the next clause speaks of \"their territory\" (גְּבוּלָם), which supports the places as the subject.",
+        "reference_edition": "eng-web-c"
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "3c6b40b5ffab7f6b88e40639816eeb40e4776455cead0685a8c3662191f43463",
+    "english": "[You] who push away an evil day, and you bring near a seat of violence.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "נָדָה \"push away\", default \"drive away\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "רַע \"evil\", default \"harm\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נָגַשׁ \"bring near\", default \"approach\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "שֶׁבֶת \"seat\", default \"sit\"."
+      },
+      {
+        "kind": "hard reading",
+        "text": "שֶׁבֶת, from the root of יָשַׁב \"sit\", can name a seat or the act of sitting as a rule; a seat fits the verb \"bring near\", which takes a thing as its object.",
+        "reference_edition": "eng-web-c"
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "581fc689c4ff2dfdc05208526e1a28d1af3e1f4da0493b8330f909cd441f7132",
+    "english": "[Those] who lie on beds of ivory and sprawl on their couches, and who eat lambs from the flock and calves from the midst of the stall.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "שֵׁן \"ivory\", default \"tooth\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "סָרַח \"sprawl\", default \"hang over\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "עֵגֶל \"calves\", default \"calf\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "7369b3dfc8be9cee2495a2dc465a75a2e2311233889d48be826348c2132e3c33",
+    "english": "[Those] who improvise to the sound of the harp; like David they have devised for themselves instruments of song.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "חָשַׁב \"devise\", default \"count\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "כְּלִי \"instrument\", default \"vessel\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עַל \"to\", default \"above\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נֵבֶל \"harp\", default \"skin\"."
+      },
+      {
+        "kind": "original image",
+        "text": "the Hebrew has \"the mouth of the harp\", which means the sound of the harp."
+      },
+      {
+        "kind": "hard reading",
+        "text": "פָּרַט occurs only here as a verb; the verb חָשְׁבוּ \"they have devised\" in the next clause, with the object \"instruments of song\", supports the sense of making up music.",
+        "reference_edition": "bsb"
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "פֶּה \"sound\", default \"mouth\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f249235a8d155f02ea759134f1a2f0875581d07f0014f2674391ee5d0d4dc71a",
+    "english": "[Those] who drink from bowls of wine, and anoint [themselves] with the first of oils, but are not sick over the brokenness of Joseph.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "רֵאשִׁית \"first\", default \"beginning\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עַל \"over\", default \"above\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"the brokenness of Joseph\" means the ruin of the people of Israel, who are named by their ancestor Joseph."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "שֶׁבֶר \"brokenness\", default \"fracture\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "86414d2f06c7665258e2fc32ca97e591c74d1aca5f1bc9675c3a45f7f05defdb",
+    "english": "Therefore now they will go into exile at the head of exiles, and the feast of sprawled [people] will turn away.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "כֵּן \"therefore\", default \"so\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "גָּלָה \"go into exile\", default \"reveal\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "סָרַח \"sprawl\", default \"hang over\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"at the head of exiles\" means in the first place among the exiles."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "a4da13217408ce00d473c91d948cae7a88de6fbcf7755d23e3ee48748dd68efc",
+    "english": "The Lord GOD has sworn by himself, declares the LORD God of hosts. I abhor the pride of Jacob, and his fortresses I hate; and I will deliver up a city and all that fills it.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "נֶפֶשׁ \"himself\", default \"life\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"by his soul\" means that the LORD swears by himself."
+      },
+      {
+        "kind": "term exception",
+        "text": "גָּאוֹן \"pride\", default \"majesty\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "סָגַר \"deliver up\", default \"close\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "מְלֹא \"all that fills\", default \"fullness\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "יַעֲקֹב here stands for the descendants of Jacob, the people of Israel."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "da943798116c8aa189ea1d3ddc5e0b4b90e557b0c5740fb92d7fc2dd00e4b360",
+    "english": "And it will happen, if 10 men are left over in one house, [then] they will die.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "973669c58a97d5aac8b126fdb056357f077b2bb12d8af454271a3f9d73439069",
+    "english": "And his uncle, and the [one] who burns him, will lift him up to bring out bones from the house, and he will say to the [one] who [is] in the innermost parts of the house, \"[Is there] still [anyone] with you?\" And he will say, \"No [one].\" And he will say, \"Silence! For [it is] not [right] to mention the name of the LORD.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "יַרְכָה \"innermost parts\", default \"flank\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "אֶפֶס \"No [one]\", default \"end\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "זָכַר \"mention\", default \"remember\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "מְסָרְפוֹ occurs only here and can mean the one who burns his body or the one who burns spices for him."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "דּוֹד can also mean a relative in a wider sense, not only a father's brother."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "the subject of the third וְאָמַר is not stated; it can be the one who carries the bones or the one who is in the innermost parts of the house."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "b48f78f487cd1270f11f2073f19278e8ffcb199de7321277b1ec5574c2f6386a",
+    "english": "For see, the LORD is commanding, and he will strike the great house [into] fragments, and the small house [into] breaches.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "רָסִיס \"fragments\", default \"drop\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "5c3a07d7a11d0c38a43b8a4e419174c3caa5018f342b4b4e81bf31e8dfcfa1a4",
+    "english": "Do horses run on the rock? Or does [one] plow with the oxen? For you have turned justice to poison, and the fruit of righteousness to wormwood.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "בָּקָר \"oxen\", default \"cattle\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "the second question has no stated object; it can mean \"plow [the rock] with the oxen\"."
+      },
+      {
+        "kind": "original image",
+        "text": "turning justice to poison means making what is good and right into what harms."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "3ae264a4769957d376b36cf8a0590b5edfcb63517c5c9a93f5e4da13d464440b",
+    "english": "[You] who rejoice over Lo Debar, who say, \"Have we not taken Karnaim for ourselves by our strength?\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "שָׂמֵחַ \"rejoice\", default \"joyful\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "קַרְנָיִם \"Karnaim\", default \"horn\"; here it is a place name."
+      },
+      {
+        "kind": "unit or name",
+        "text": "לֹא דָבָר \"Lo Debar\" is the name of a place and can also mean \"no thing\" or \"nothing\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "קַרְנָיִם \"Karnaim\" is the name of a place and means \"two horns\"."
+      },
+      {
+        "kind": "original image",
+        "text": "a horn is an image of power."
+      },
+      {
+        "kind": "hard reading",
+        "text": "לֹא דָבָר and קַרְנָיִם can be place names or the words \"no thing\" and \"two horns\"; the two words stand in parallel clauses that speak of what the speakers boast of, which supports place names.",
+        "reference_edition": "bsb"
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "6",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "11775f0000aa63f1efd74c9627410914cae54821049b6bbf19dba74aa4a2cc29",
+    "english": "For see, I am about to raise up against you, house of Israel, declares the LORD, the God of hosts, a nation; and they will oppress you from Lebo Hamath to the wadi of the Arabah.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "קוּם \"raise up\", default \"rise\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נַחַל \"wadi\", default \"valley\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "079810d55dc32cce2ce3a876ae64aa10a1cc10c58280f2d35d5e7bc7cc458ff2",
+    "english": "Thus the Lord GOD showed me, and see, [he was] forming locusts at the beginning of the coming up of the late growth; and see, [it was] the late growth after the mowings of the king.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "אַחַר \"after\", default \"afterward\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "גֹּבַי can also mean \"a locust swarm\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "לֶקֶשׁ occurs only here and can mean the late growth of the fields after the first cutting."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "bd089f4d80d3a8e50e0d1b629e48590d4d683fe19ad72771a54a8e5535771678",
+    "english": "And it happened [that] when it finished eating the vegetation of the land, I said, \"O Lord GOD, please forgive! How will Jacob stand? For he [is] small.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "קוּם \"stand\", default \"rise\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "מִי can also mean \"who\", and the clause can mean \"Who [is] Jacob, that he will stand?\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "אִם can also mean \"if\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "Jacob here is the people of Israel."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "e829c2353e508b54a0ba216ac2662f3b6202c3fb83ccb20152f1e899736f4999",
+    "english": "The LORD relented concerning this. \"It will not be,\" said the LORD.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"concerning\", default \"above\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "447e8755e6d1e73b92cb2533364af2de9f13912fc687eb1efb8311ac43794331",
+    "english": "Thus the Lord GOD showed me, and see, the Lord GOD [was] calling to contend by fire, and it consumed the great deep, and it was consuming the portion.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "אָכַל \"consume\", default \"eat\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "רִיב \"contend\", default \"dispute\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "חֵלֶק \"portion\", default \"share\"."
+      },
+      {
+        "kind": "original image",
+        "text": "fire stands for judgment."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "הַחֵלֶק can mean the portion of land that belongs to the people."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "8dab49fcde5560af430d82f09ffb27f9624c804d743d75a3db6419e10df556c1",
+    "english": "And I said, \"O Lord GOD, please stop! How will Jacob stand? For he [is] small.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "חָדַל \"stop\", default \"cease\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "קוּם \"stand\", default \"rise\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "מִי can also mean \"who\", and the clause can mean \"Who [is] Jacob, that he will stand?\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "Jacob here is the people of Israel."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "7eba8f951318137f378a010e9ecf41a9c33298e63bd633ff204b51b5d52c178a",
+    "english": "The LORD relented concerning this. \"This also will not be,\" said the Lord GOD.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"concerning\", default \"above\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "ae57be63e30d70555ec5b3cb9a90db1c310007327792ee5c58aba3df3203ce05",
+    "english": "Thus he showed me, and see, the Lord [was] standing by a wall of plumb line, and in his hand [was] a plumb line.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"by\", default \"above\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "אֲנָךְ can also mean \"tin\" or \"lead\"."
+      },
+      {
+        "kind": "original image",
+        "text": "a plumb line is a tool that tests whether a wall is straight."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "c3ebcc5f21efc58661226fb50041414dd34fdc834b1b68b8c8231ed4eaf6241b",
+    "english": "And the LORD said to me, \"What do you see, Amos?\" And I said, \"A plumb line.\" And the Lord said, \"See, I am about to put a plumb line in the midst of my people Israel. I will not again pass by him any more.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "אֲנָךְ can also mean \"tin\" or \"lead\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עָבַר \"pass by\", default \"pass\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עוֹד \"any more\", default \"still\"."
+      },
+      {
+        "kind": "original image",
+        "text": "the plumb line in the midst of the people is a picture of a standard by which the people are measured."
+      },
+      {
+        "kind": "original image",
+        "text": "\"pass by him\" means to spare him; the LORD will no longer leave him without punishment."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "2795b53f820e7d573d191f0fe646b5bd5bd72a1b8d96af19a1df01897065e406",
+    "english": "And the high places of Isaac will be desolate, and the sanctuaries of Israel will lie waste, and I will rise against the house of Jeroboam with the sword.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "חָרֵב \"lie waste\", default \"dry up\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "יִשְׂחָק is a form of the name Isaac; here it stands for the people of Israel."
+      },
+      {
+        "kind": "original image",
+        "text": "\"rise against the house of Jeroboam with the sword\" means to attack it in war."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "837c6796e97e78b0248d19dd5aa0ec3ad04c08a6a7d633e7911572499c03b5de",
+    "english": "And Amaziah the priest of Bethel sent [word] to Jeroboam king of Israel, saying, \"Amos has conspired against you in the midst of the house of Israel. The land is not able to endure all his words.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "יָכֹל \"is able\", default \"can\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "כּוּל \"endure\", default \"sustain\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "95474051748b31b12deeb0693382bb81f8744005d0a88d1c7e70152989185b01",
+    "english": "For thus Amos has said, 'By the sword Jeroboam will die, and Israel will certainly go into exile from its ground.'\"",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "af4b880323df7618ac5d9c2693f274955511fe911be9d89c4a6ec4c02a88a306",
+    "english": "And Amaziah said to Amos, \"Seer, go, flee for yourself to the land of Judah, and eat bread there, and there you may prophesy.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"eat bread\" means to earn a living."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "b195c423d94e883c70870225eef8df52560a24cc4ee277adc81a3483c555263b",
+    "english": "But [at] Bethel you must not again prophesy any more, for it [is] a king's sanctuary, and it [is] a house of a kingdom.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עוֹד \"any more\", default \"still\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "בֵּית מַמְלָכָה can also mean \"a royal house\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "3e3564d7d297dc4c4386167119d9c921c9f1f757214c3bce4e2881fafa3741c7",
+    "english": "And Amos answered and said to Amaziah, \"I [was] not a prophet, and I [was] not a son of a prophet, but I [was] a herdsman and a tender of sycamores.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "the clauses have no verb, and \"[was]\" can also be \"[am]\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "בֶּן־נָבִיא \"son of a prophet\" means a member of a group of prophets."
+      },
+      {
+        "kind": "unit or name",
+        "text": "שִׁקְמִים are sycamore trees, which bear figs."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "בּוֹלֵס occurs only here and can mean one who gathers the figs of the sycamores."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f532d3d4732a06669a753897a3e64f4e6eafac9e244b290b630c0c06965d1dc3",
+    "english": "And the LORD took me from behind the flock, and the LORD said to me, 'Go, prophesy to my people Israel.'",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The phrase \"from behind the flock\" means that the LORD called him away from the work of a shepherd."
+      },
+      {
+        "kind": "term exception",
+        "text": "מֵאַחֲרֵי \"behind\", default \"afterward\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "2ccefb903a917b15f7bd5489221c7bc7fe4d3476f10455e4c48c6783b4e71471",
+    "english": "And now, hear the word of the LORD. You are saying, 'Do not prophesy against Israel, and do not drip [words] against the house of Isaac.'",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"against\", default \"above\"."
+      },
+      {
+        "kind": "original image",
+        "text": "To \"drip\" words means to speak or preach."
+      },
+      {
+        "kind": "unit or name",
+        "text": "The house of Isaac (בֵּית יִשְׂחָק) is a name for the northern kingdom of Israel."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "7",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f8d7d514fa7f81bb5f415553b6dda279914352f95d6d115ebb4fd4894456b645",
+    "english": "Therefore thus says the LORD, Your wife will engage in prostitution in the city, and your sons and your daughters will fall by the sword, and your ground will be divided with a measuring line, and you yourself will die on unclean ground, and Israel will certainly go into exile from its ground.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "לָכֵן (lemma כֵּן) \"therefore\", default \"so\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "בַּחֶבֶל \"measuring line\", default \"region\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "גָּלֹה יִגְלֶה \"go into exile\", default \"reveal\"."
+      },
+      {
+        "kind": "original image",
+        "text": "Dividing the ground with a measuring line means that the land is measured and given to other owners."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "ab2339c6f2cfeea944ab919598cb1c482ae98dc0520f0611f041886c3b15f830",
+    "english": "Thus the Lord GOD showed me, and see, a basket of summer fruit.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "קָיִץ \"summer fruit\", default \"summer\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "ce42596fa15dd890cdf5f990a2a7dbb37702488427fabf5974ae26e160ac9f42",
+    "english": "And he said, \"What do you see, Amos?\" And I said, \"A basket of summer fruit.\" And the LORD said to me, \"The end has come to my people Israel. I will not again pass by him any more.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "קָיִץ \"summer fruit\", default \"summer\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עוֹד \"any more\", default \"still\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "עֲבוֹר \"pass by\", default \"pass\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The words קָיִץ \"summer fruit\" and הַקֵּץ \"end\" sound similar in Hebrew."
+      },
+      {
+        "kind": "original image",
+        "text": "\"Not pass by\" means not spare."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "8b8d9a59fb122a7d4860c56bc6a729bc29494647644ef12c98e9bb3e24979fb2",
+    "english": "And the songs of the temple will wail in that day, declares the Lord GOD. Many [are] the corpses. In every place he has thrown [them]. Silence!",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "הַפֶּגֶר \"corpses\", default \"carcass\"; the singular Hebrew noun is collective and is plural in English."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "הֵיכָל can also mean \"palace\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "The verb הִשְׁלִיךְ has no stated subject or object; the subject can also be indefinite, \"one has thrown\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "56aeff938669a0b50441da5cdf4c05d89f2ee0e76d6a4cf3d8f3e130e77f1ccb",
+    "english": "Hear this, [you] who pant for the needy [person], and [who want] to put an end to the afflicted [people] of the land.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "וְלַשְׁבִּית \"put an end to\", default \"cease\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "הַשֹּׁאֲפִים can also mean \"trample\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural and the masculine singular refer to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "8d2953a1ba9214c31db5a12682bf28e50aa2c7771487047dd41632bb80f1f4c5",
+    "english": "saying, \"When will the new moon pass, [so] that we may sell grain, and the Sabbath [pass], [so] that we may open grain, to make an ephah small and to make a shekel great, and to distort scales of deceit,",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "הַחֹדֶשׁ \"new moon\", default \"month\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נַשְׁבִּירָה \"sell\", default \"buy grain\"; the object שֶׁבֶר \"grain\" is a separate word."
+      },
+      {
+        "kind": "term exception",
+        "text": "וּלְהַגְדִּיל \"make great\", default \"grow\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "An ephah (אֵיפָה) is a dry measure of about 22 liters; this size is an estimate and is uncertain. A shekel (שֶׁקֶל) is a weight of about 11 grams; this size is an estimate and is uncertain."
+      },
+      {
+        "kind": "original image",
+        "text": "A smaller measure, a heavier weight, and false scales cheat the buyer."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "e4da385894339af611c543a9652b6164d0f61b9fb5c952fd0ee5507a1bf91b2d",
+    "english": "to buy the poor [people] for silver, and the needy [person] for a pair of sandals, and [that] we may sell the refuse of grain?\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "לִקְנוֹת \"buy\", default \"acquire\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נַשְׁבִּיר \"sell\", default \"buy grain\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural and the masculine singular refer to people of any sex."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "65edb5a2cf2b55b04320f32cdf0b8beee1f07e5659923fecb6ea3a3bbb6cc73e",
+    "english": "The LORD has sworn by the pride of Jacob, I will never forget any of their works.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "גָּאוֹן \"pride\", default \"majesty\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "לָנֶצַח \"never\", default \"perpetuity\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The Hebrew has the oath form \"if I forget\", which means \"I will certainly not forget\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "\"The pride of Jacob\" can also mean the LORD himself or that in which Jacob takes pride."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f48f35528ff02102bb5ad01c735b5c90a08c58feb1a9c0a1410710ed67dfd5ac",
+    "english": "Will the land not tremble because of this, and [will] every inhabitant in it mourn? And all of it will rise like the Nile, and it will be driven and will sink like the river of Egypt.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"because of\", default \"above\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "וְעָלְתָה \"rise\", default \"go up\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine singular refers to people of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "The rising and sinking of the land is compared to the rising and falling of the river of Egypt."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "the written form כָאֹר means \"like the light\"; it is read here as \"like the Nile\", as in 9:5."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "1a8ebd6c4b5f4ac14c65e05010f9494518d7a1b6c4720cb2e6b02edd17ac35fd",
+    "english": "And it will happen in that day, declares the Lord GOD, [that] I will make the sun go in at noon, and I will darken the land on a day of light.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The sun going in at noon means darkness in the middle of the day."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "1fb6d8178ed4b6fe5deadc3a3dc0d0fdb7292ba2c0a3fb19c19a1a375cfe662a",
+    "english": "And I will turn your festivals into mourning, and all your songs into lament, and I will put sackcloth on all waists, and baldness on every head. And I will make it like the mourning for an only [son], and [I will make] its end like a bitter day.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "Sackcloth and baldness are signs of mourning. The loss of an only son is an image of the deepest grief."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "777309ce8bed9aed82d45b21c13b69ce67087267ac3e7cb17e6db52378b64b9d",
+    "english": "See, days are coming, declares the Lord GOD, and I will send a famine on the land, not a famine for bread and not a thirst for water, but [a famine] for hearing the words of the LORD.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "שָׁלַח \"send\", default \"send away\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "17720ca3ec2ff8a921129967453c2a76b2af685303a161bf528831044cc1f264",
+    "english": "And they will wander from sea to sea, and from north to east; they will roam about to seek the word of the LORD, but they will not find [it].",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "aeb88d3fcf885d2a5faf119767de62bf0c957ea684d3c31c831125bf617f2fec",
+    "english": "In that day the beautiful virgins and the young men will faint from thirst.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "8",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "cf1b920ad399aa71f509f41a7ac6acd3ffedfe486675130f37e5fd902684701e",
+    "english": "Those who swear by the guilt of Samaria, and say, \"As your god lives, Dan,\" and, \"As the way of Beersheba lives,\" and they will fall and will not rise again.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "the oath formula \"As X lives\" swears by the life of the named god or of the way."
+      },
+      {
+        "kind": "term exception",
+        "text": "אֱלֹהִים \"god\", default \"God\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "חַיִּים \"lives\", default \"life\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "דֶּרֶךְ \"way\", default \"road\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "דֶּרֶךְ can also mean the road of pilgrimage to Beersheba."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "21b1eda9e1bb9b8cb8a9f6e83a2e9b0714bd2bc8dfd100f32f248523a319c274",
+    "english": "I saw the Lord standing beside the altar, and he said, \"Strike the capital, and the thresholds will shake; and cut them off on the head of all of them, and the last of them I will kill with the sword. No runaway of theirs will flee, and no fugitive of theirs will escape.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עַל \"beside\", default \"above\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "סַף \"thresholds\", default \"basin\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"on the head of all of them\" means on all of them."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f51886a14fadd7404424e6e9978be2ac2dd2eede13b89d655331bddf7ea62887",
+    "english": "If they dig into Sheol, from there my hand will take them; and if they go up [to] the heavens, from there I will bring them down.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "Sheol is the Hebrew name for the place of the dead."
+      },
+      {
+        "kind": "original image",
+        "text": "\"my hand\" means the power of the LORD."
+      },
+      {
+        "kind": "term exception",
+        "text": "יָרַד \"bring down\", default \"go down\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f5edf99b2d80777715378cf2a69f7711cb6ba2754f6f64c0b38cb2df466f86a0",
+    "english": "And if they hide themselves on the top of Carmel, from there I will search [for them] and take them; and if they conceal themselves from before my eyes on the floor of the sea, from there I will command the snake, and it will bite them.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "סָתַר \"conceal\", default \"hide\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "נֶגֶד \"before\", default \"opposite\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"from before my eyes\" means out of the sight of the LORD."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "06fc781763204e3d28e4d9626a7db4f997fa1b6a682b18fe8b040fb188f0646d",
+    "english": "And if they go into captivity before their enemies, from there I will command the sword, and it will kill them; and I will set my eye on them for evil and not for good.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "פָּנֶה \"before\", default \"face\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "שׂוּם \"set\", default \"put\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "רַע \"evil\", default \"harm\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"set my eye on them\" means to watch them with purpose."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "c49f5e282d5784bac7eb12208193bf9091df1f1b6d317f9a2a67446580c5f39b",
+    "english": "And the Lord GOD of hosts, [he] who touches the land and it melts away, and all who dwell in it mourn; and all of it rises like the Nile, and sinks like the river of Egypt.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "יָשַׁב \"dwell\", default \"sit\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "עָלָה \"rises\", default \"go up\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "b3e3758c71fdaddd0bd0db72c704366c32c679a4f3bfdc9e0090d5fbbe87b575",
+    "english": "[He] who builds his steps in the heavens, and has founded his vault on [the] earth; the [one] who calls to the waters of the sea and pours them out on the face of the earth, the LORD [is] his name.",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "מַעֲלָה can also mean upper rooms."
+      },
+      {
+        "kind": "original image",
+        "text": "the heavens are pictured as a house with steps and a vault."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "86c0b009c182de81f6d6afb3b661b80cf1641687cc18cd45b04779f7c3a59ca6",
+    "english": "[Are] you not like the sons of the Cushites to me, sons of Israel? declares the LORD. Did I not bring up Israel from the land of Egypt, and the Philistines from Caphtor, and Aram from Kir?",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "עָלָה \"bring up\", default \"go up\"."
+      },
+      {
+        "kind": "unit or name",
+        "text": "Caphtor and Kir are place names; their locations are not certain."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "018d15feda72aa0cb03eae1b7e1d57722da240515f1eb952575df3924f8b5daf",
+    "english": "See, the eyes of the Lord GOD [are] on the sinful kingdom. And I will destroy it from the face of the ground. But I will not completely destroy the house of Jacob, declares the LORD.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "the eyes of the Lord GOD [are] on the kingdom means that he watches it closely."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "296a4666ceb7c2fe5d96a8531e5b20388f1448dbad9f9847e5ff7b3a59dbfc3e",
+    "english": "For see, I [am] commanding, and I will shake the house of Israel among all the nations, as [grain] is shaken in a sieve, and a pebble will not fall [to the] earth.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "נוּעַ \"shake\", default \"wander\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "צְרוֹר \"pebble\", default \"bundle\"."
+      },
+      {
+        "kind": "original image",
+        "text": "shaking in a sieve pictures sifting a mixture so that part is kept and part falls through."
+      },
+      {
+        "kind": "term exception",
+        "text": "אֶרֶץ \"earth\", default \"land\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "e8a53eaf4810aea542dcbb4a185b0f352e7a214c637facad09864155cfed5b1a",
+    "english": "By the sword all the sinful [people] of my people will die, [those] who say, \"The disaster will not approach or meet us.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "the masculine plural refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "רַע \"disaster\", default \"harm\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "בַּעֲדֵנוּ can also mean \"around us\" or \"on our behalf\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "the causative forms תַּגִּישׁ and תַּקְדִּים have no object in the text; they can also mean \"bring near\" and \"bring before\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "413fba981f52c465d008a92e9127793ff7966df4be27de2aa571198a1d854879",
+    "english": "In that day I will raise up the shelter of David that is falling, and I will wall up their breaches, and I will raise up his ruins, and I will build it as in the days of old.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "the shelter of David pictures the house or the kingdom of David."
+      },
+      {
+        "kind": "term exception",
+        "text": "קוּם \"raise up\", default \"rise\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "גָּדַר \"wall up\", default \"mason\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "הַנֹּפֶלֶת can also mean \"that has fallen\"."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "the suffixes in פִּרְצֵיהֶן, הֲרִסֹתָיו, and וּבְנִיתִיהָ differ in number and gender; each can refer to the shelter, or to David and his kingdom."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "f1d8167396677bda67d1d60ba0b860ab1eb1d595d33390983428bf879ee0b832",
+    "english": "so that they may take possession of the remnant of Edom and all the nations over whom my name is called, declares the LORD, [the one] who does this.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"my name is called over them\" means that they belong to the LORD."
+      },
+      {
+        "kind": "term exception",
+        "text": "עַל \"over\", default \"above\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "cc7ce72b9acb62e5256a03256b593735f48b1017fb0af806db4546d17d5fd4e2",
+    "english": "See, days are coming, declares the LORD, and the [one] who plows will approach the harvester, and the [one] who treads grapes [will approach] the [one] who scatters the seed. And the mountains will drip sweet wine, and all the hills will melt away.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "עָסִיס \"sweet wine\", default \"juice\"."
+      },
+      {
+        "kind": "original image",
+        "text": "the Hebrew has \"draws the seed\", which means sows. The plowing approaching the harvest pictures a crop so abundant that the work seasons overlap. Mountains that drip wine and hills that melt away picture great abundance."
+      },
+      {
+        "kind": "term exception",
+        "text": "מָשַׁךְ \"scatters\", default \"draw\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "2fea882352aa63ee184487090f33eb587868e6fd8492a9eee9ba0615f726f5b1",
+    "english": "And I will reverse the captivity of my people Israel, and they will build desolate cities and live [in them], and they will plant vineyards and drink their wine, and they will make gardens and eat their fruit.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "שׁוּב \"reverse\", default \"return\"."
+      },
+      {
+        "kind": "original image",
+        "text": "the expression \"reverse the captivity\" can also mean \"restore the fortunes\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "tahot",
+    "source_path": "Translators Amalgamated OT+NT/TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+    "source_book": "Amo",
+    "source_chapter": "9",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "content_hash": "9a1a83763ffd59088805bd3672cd2006442e79b1b0a3fa625e73d42637e63e87",
+    "english": "And I will plant them on their ground, and they will not be uprooted anymore from their ground that I have given to them, says the LORD your God.",
+    "notes": [],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "bsb",
+        "sha256": "be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-179; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-27"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
   }
 ]
