@@ -605,6 +605,10 @@
       {
         "english": "lives",
         "condition": "When the noun with a first-person plural suffix follows בְּ and states the risk to the lives of the speakers (Lam 5:9)."
+      },
+      {
+        "english": "dead body",
+        "condition": "When נֶפֶשׁ stands in construct with טָמֵא and names a corpse as a source of uncleanness (Hag 2:13)."
       }
     ],
     "reason": "Preserve the sense required by the context.",
@@ -647,7 +651,8 @@
       "Job 41:21",
       "Psa 69:1",
       "Psa 69:10",
-      "Lam 5:9"
+      "Lam 5:9",
+      "Hag 2:13"
     ]
   },
   {
@@ -1517,6 +1522,10 @@
       {
         "english": "poor [people]",
         "condition": "When the plural adjective is used as a noun for people who lack wealth (Job 20:10, 20:19)."
+      },
+      {
+        "english": "poor",
+        "condition": "When the singular adjective follows עָנִי and describes a people (Zep 3:12)."
       }
     ],
     "reason": "Distinguish lack of resources from lack of power when stated.",
@@ -1524,7 +1533,8 @@
       "Lev 19:15",
       "Psa 82:3",
       "Jdg 6:15",
-      "2Sa 3:1"
+      "2Sa 3:1",
+      "Zep 3:12"
     ]
   },
   {
@@ -7192,6 +7202,10 @@
       {
         "english": "throw",
         "condition": "When the verb takes a stone as its object and describes throwing it at a person (Lam 3:53)."
+      },
+      {
+        "english": "throw down",
+        "condition": "When the Piel infinitive with לְ takes horns as its object (Zec 1:21)."
       }
     ],
     "reason": "Distinguish confession from thanksgiving.",
@@ -7200,7 +7214,8 @@
       "Gen 49:8",
       "Neh 12:46",
       "Jer 50:14",
-      "Lam 3:53"
+      "Lam 3:53",
+      "Zec 1:21"
     ]
   },
   {
@@ -7688,6 +7703,10 @@
       {
         "english": "be delivered",
         "condition": "When the Niphal infinitive with מִן describes escaping from the power of harm (Hab 2:9)."
+      },
+      {
+        "english": "snatch",
+        "condition": "When the Hophal participle describes a stick pulled out of the fire (Zec 3:2)."
       }
     ],
     "reason": "Preserve the action of removing someone from danger.",
@@ -7707,7 +7726,8 @@
       "Pro 11:4",
       "Pro 11:6",
       "Pro 12:6",
-      "Hab 2:9"
+      "Hab 2:9",
+      "Zec 3:2"
     ]
   },
   {
@@ -23958,6 +23978,10 @@
       {
         "english": "go unpunished",
         "condition": "When the Niphal, with the infinitive absolute or negated, describes escaping punishment (Jer 25:29)."
+      },
+      {
+        "english": "cleared away",
+        "condition": "When the Niphal perfect follows כֹּל and a participle and describes a thief or a swearer being removed (Zec 5:3)."
       }
     ],
     "reason": "The negated verb describes how the LORD will respond to misuse of his name.",
@@ -23969,7 +23993,8 @@
       "Psa 19:13",
       "Isa 3:26",
       "Jer 2:35",
-      "Jer 25:29"
+      "Jer 25:29",
+      "Zec 5:3"
     ]
   },
   {
@@ -24008,10 +24033,16 @@
       "H5707"
     ],
     "default_english": "witness",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "prey",
+        "condition": "When לְעַד follows the day of the LORD's rising and names what he rises for (Zep 3:8)."
+      }
+    ],
     "reason": "The noun describes the role of the one who testifies.",
     "source_examples": [
-      "Exo 20:16"
+      "Exo 20:16",
+      "Zep 3:8"
     ]
   },
   {
@@ -26800,6 +26831,10 @@
       {
         "english": "brought out",
         "condition": "When the passive causative (Hophal) form says that people were brought out from the nations (Ezk 38:8)."
+      },
+      {
+        "english": "bring forth",
+        "condition": "When the causative form has the ground as subject and names what it yields (Hag 1:11)."
       }
     ],
     "reason": "The verb describes the children coming out after the strike.",
@@ -26819,7 +26854,8 @@
       "Neh 3:27",
       "Psa 25:15",
       "Jer 11:11",
-      "Ezk 38:8"
+      "Ezk 38:8",
+      "Hag 1:11"
     ]
   },
   {
@@ -27171,6 +27207,10 @@
       {
         "english": "when",
         "condition": "When לְפִי stands before an infinitive and introduces a time clause (Jer 29:10)."
+      },
+      {
+        "english": "so that",
+        "condition": "When כְּפִי before אִישׁ and a negated verb introduces a result clause (Zec 1:21)."
       }
     ],
     "reason": "Keep the body part that pictures the speaker's words.",
@@ -27182,7 +27222,8 @@
       "Deu 21:17",
       "1Sa 13:21",
       "Job 33:6",
-      "Jer 29:10"
+      "Jer 29:10",
+      "Zec 1:21"
     ]
   },
   {
@@ -103600,10 +103641,16 @@
       "H8141"
     ],
     "default_english": "year",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "years",
+        "condition": "When the singular noun follows שִׁבְעִים and states the number of years (Zec 1:12)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Rut 1:4"
+      "Rut 1:4",
+      "Zec 1:12"
     ]
   },
   {
@@ -105107,6 +105154,10 @@
       {
         "english": "stay the night",
         "condition": "When the verb has thoughts as its subject and describes their remaining within a person (Jer 4:14)."
+      },
+      {
+        "english": "lodge",
+        "condition": "When the verb describes the curse staying in a house (Zec 5:4)."
       }
     ],
     "reason": "",
@@ -105116,7 +105167,8 @@
       "Exo 15:24",
       "Exo 23:18",
       "Num 14:36",
-      "Jer 4:14"
+      "Jer 4:14",
+      "Zec 5:4"
     ]
   },
   {
@@ -105646,6 +105698,10 @@
       {
         "english": "resources",
         "condition": "When the noun with a possessive suffix names the means of people who trust in them or leave them to others (Psa 49:6, 49:10)."
+      },
+      {
+        "english": "might",
+        "condition": "When the noun is paired with כֹּחַ in the phrase 'not by might and not by strength' (Zec 4:6)."
       }
     ],
     "reason": "",
@@ -105669,7 +105725,8 @@
       "Psa 49:6",
       "Psa 49:10",
       "Psa 62:10",
-      "Psa 84:7"
+      "Psa 84:7",
+      "Zec 4:6"
     ]
   },
   {
@@ -105755,6 +105812,10 @@
       {
         "english": "stream",
         "condition": "When the construct noun with the River names the flowing course of the river (Isa 27:12)."
+      },
+      {
+        "english": "branches",
+        "condition": "When the plural construct names the parts of the olive trees beside the spouts (Zec 4:12)."
       }
     ],
     "reason": "",
@@ -105763,7 +105824,8 @@
       "Jdg 12:6",
       "Psa 69:2",
       "Psa 69:15",
-      "Isa 27:12"
+      "Isa 27:12",
+      "Zec 4:12"
     ]
   },
   {
@@ -106079,6 +106141,10 @@
       {
         "english": "assemble",
         "condition": "When the verb is paired with קָבַץ in the same verse and takes people from the lands as its object (Ezk 11:17)."
+      },
+      {
+        "english": "gather up",
+        "condition": "When the verb has the LORD as subject and describes removing people, animals, and everything from the earth (Zep 1:2, 1:3)."
       }
     ],
     "reason": "",
@@ -106095,7 +106161,8 @@
       "Jdg 19:18",
       "1Sa 14:19",
       "1Sa 15:6",
-      "Ezk 11:17"
+      "Ezk 11:17",
+      "Zep 1:2"
     ]
   },
   {
@@ -109505,7 +109572,7 @@
       },
       {
         "english": "quiet",
-        "condition": "When the causative form takes a quarrel as its object (Pro 15:18)."
+        "condition": "When the causative form takes a quarrel as its object (Pro 15:18). When the feminine participle follows יֹשֶׁבֶת and describes the whole earth as undisturbed (Zec 1:11)."
       },
       {
         "english": "quietness",
@@ -109520,7 +109587,8 @@
       "Job 34:29",
       "Psa 94:13",
       "Pro 15:18",
-      "Isa 32:17"
+      "Isa 32:17",
+      "Zec 1:11"
     ]
   },
   {
@@ -112045,6 +112113,10 @@
       {
         "english": "make sprout",
         "condition": "When the causative form describes bringing about salvation and delight (2Sa 23:5)."
+      },
+      {
+        "english": "branch out",
+        "condition": "When the verb has the man named Branch as its subject and describes growing from his place (Zec 6:12)."
       }
     ],
     "reason": "",
@@ -112052,7 +112124,8 @@
       "Gen 2:5",
       "Gen 2:9",
       "2Sa 10:5",
-      "2Sa 23:5"
+      "2Sa 23:5",
+      "Zec 6:12"
     ]
   },
   {
@@ -114595,13 +114668,18 @@
       {
         "english": "conceal",
         "condition": "When the passive form parallels עלם in describing wisdom hidden from living creatures (Job 28:21)."
+      },
+      {
+        "english": "be hidden",
+        "condition": "When the Niphal form describes people sheltered on a day of anger (Zep 2:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 4:14",
       "Num 5:13",
-      "Job 28:21"
+      "Job 28:21",
+      "Zep 2:3"
     ]
   },
   {
@@ -117337,6 +117415,10 @@
       {
         "english": "drive",
         "condition": "When terrors force a single person to flee (Job 18:11)."
+      },
+      {
+        "english": "overflow",
+        "condition": "When the feminine plural imperfect has cities as its subject and מִטּוֹב states what fills them (Zec 1:17)."
       }
     ],
     "reason": "",
@@ -117344,7 +117426,8 @@
       "Gen 11:4",
       "Gen 11:8",
       "Gen 10:18",
-      "Job 18:11"
+      "Job 18:11",
+      "Zec 1:17"
     ]
   },
   {
@@ -118774,13 +118857,18 @@
       {
         "english": "talent",
         "condition": "When the noun specifies a unit of weight for gold or silver (Exo 25:39, 1Ki 16:24)."
+      },
+      {
+        "english": "round [cover]",
+        "condition": "When the noun stands before עֹפֶרֶת and names a lead lid on the ephah (Zec 5:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 13:10",
       "Exo 25:39",
-      "Exo 29:23"
+      "Exo 29:23",
+      "Zec 5:7"
     ]
   },
   {
@@ -121343,6 +121431,10 @@
       {
         "english": "turn back",
         "condition": "When the causative form describes people who retreat in flight and do not turn around (Jer 46:5, 46:21). When the causative form with אֶל describes parents turning back to their children (Jer 47:3)."
+      },
+      {
+        "english": "turn away",
+        "condition": "When the intensive form has the LORD as subject and describes sending an enemy away (Zep 3:15)."
       }
     ],
     "reason": "",
@@ -121355,7 +121447,8 @@
       "Isa 40:3",
       "Jer 46:5",
       "Jer 46:21",
-      "Jer 47:3"
+      "Jer 47:3",
+      "Zep 3:15"
     ]
   },
   {
@@ -125865,6 +125958,10 @@
       {
         "english": "greatly loved",
         "condition": "When the plural noun with אַתָּה says that a person is greatly loved (Dan 9:23)."
+      },
+      {
+        "english": "desired [things]",
+        "condition": "When the singular construct noun stands before כָּל־הַגּוֹיִם with a plural verb and names what the nations bring (Hag 2:7)."
       }
     ],
     "reason": "",
@@ -127192,12 +127289,17 @@
       {
         "english": "hire oneself out",
         "condition": "When the passive form describes people working in exchange for bread (1Sa 2:5)."
+      },
+      {
+        "english": "earn wages",
+        "condition": "When the Hithpael participle describes a person who works for wages (Hag 1:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 30:16",
-      "1Sa 2:5"
+      "1Sa 2:5",
+      "Hag 1:6"
     ]
   },
   {
@@ -128415,6 +128517,10 @@
       {
         "english": "waste",
         "condition": "When the noun with לְ stands in a list and names what a city becomes (Jer 49:13)."
+      },
+      {
+        "english": "ruin",
+        "condition": "When the noun names what will lie on a threshold (Zep 2:14)."
       }
     ],
     "reason": "",
@@ -128424,7 +128530,8 @@
       "Jdg 6:39",
       "Jdg 6:40",
       "Isa 61:4",
-      "Jer 49:13"
+      "Jer 49:13",
+      "Zep 2:14"
     ]
   },
   {
@@ -133552,6 +133659,10 @@
       {
         "english": "double [portion]",
         "condition": "When the noun names twice the share of a possession in a promise (Isa 61:7)."
+      },
+      {
+        "english": "Second [Quarter]",
+        "condition": "When the definite noun follows מִן and names a district of Jerusalem beside a gate (Zep 1:10)."
       }
     ],
     "reason": "",
@@ -133559,7 +133670,8 @@
       "Gen 41:43",
       "Gen 43:12",
       "Deu 17:18",
-      "Isa 61:7"
+      "Isa 61:7",
+      "Zep 1:10"
     ]
   },
   {
@@ -134156,13 +134268,18 @@
       {
         "english": "pebble",
         "condition": "When the noun identifies a small stone that would remain after a city's destruction (2Sa 17:13)."
+      },
+      {
+        "english": "bag",
+        "condition": "When the noun names a container for wages (Hag 1:6)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Gen 42:35",
       "1Sa 9:1",
-      "2Sa 17:13"
+      "2Sa 17:13",
+      "Hag 1:6"
     ]
   },
   {
@@ -134547,6 +134664,10 @@
       {
         "english": "gift",
         "condition": "When the noun names a present given to a person who is released (Jer 40:5)."
+      },
+      {
+        "english": "burden",
+        "condition": "When the noun is the subject of a verbless clause with reproach (Zep 3:18)."
       }
     ],
     "reason": "",
@@ -134558,7 +134679,8 @@
       "2Ch 24:9",
       "Est 2:18",
       "Psa 141:2",
-      "Jer 40:5"
+      "Jer 40:5",
+      "Zep 3:18"
     ]
   },
   {
@@ -134936,6 +135058,10 @@
       {
         "english": "alarm",
         "condition": "When the intensive form takes a king as its object and describes reports that disturb him (Dan 11:44)."
+      },
+      {
+        "english": "terrifying",
+        "condition": "When the feminine Niphal participle describes the complete end that the LORD will make (Zep 1:18)."
       }
     ],
     "reason": "",
@@ -134948,7 +135074,8 @@
       "Pro 28:22",
       "Ecc 5:2",
       "Ezk 26:18",
-      "Dan 11:44"
+      "Dan 11:44",
+      "Zep 1:18"
     ]
   },
   {
@@ -137973,6 +138100,10 @@
       {
         "english": "next to",
         "condition": "When עַל before גְּבוּל places one tribe or the contribution beside the border of another tribe (Ezk 48:2, 48:3, 48:4, 48:5, 48:6, 48:7, 48:8)."
+      },
+      {
+        "english": "from on",
+        "condition": "When מֵעַל stands before פְּנֵי הָאֲדָמָה and names the surface of the ground from which people and animals are removed (Zep 1:2, 1:3)."
       }
     ],
     "reason": "",
@@ -138085,7 +138216,9 @@
       "Ezk 48:5",
       "Ezk 48:6",
       "Ezk 48:7",
-      "Ezk 48:8"
+      "Ezk 48:8",
+      "Zep 1:2",
+      "Zep 1:3"
     ]
   },
   {
@@ -139276,14 +139409,20 @@
       "H4159"
     ],
     "default_english": "wonder",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "sign",
+        "condition": "When the construct phrase אַנְשֵׁי מוֹפֵת names men who serve as a sign (Zec 3:8)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Exo 4:21",
       "Exo 7:3",
       "Exo 7:9",
       "Exo 11:9",
-      "Exo 11:10"
+      "Exo 11:10",
+      "Zec 3:8"
     ],
     "status": "draft"
   },
@@ -142207,12 +142346,17 @@
       {
         "english": "make congeal",
         "condition": "When the causative form compares the formation of a body to making cheese (Job 10:10)."
+      },
+      {
+        "english": "thicken",
+        "condition": "When the participle with the article and עַל names people who rest unmoved on their dregs (Zep 1:12)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Exo 15:8",
-      "Job 10:10"
+      "Job 10:10",
+      "Zep 1:12"
     ]
   },
   {
@@ -144057,10 +144201,16 @@
       "H6658"
     ],
     "default_english": "lie in wait",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "be laid waste",
+        "condition": "When the Niphal verb has cities as its subject and no inhabitant remains (Zep 3:6)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 21:13"
+      "Exo 21:13",
+      "Zep 3:6"
     ]
   },
   {
@@ -148369,10 +148519,16 @@
       "H4118"
     ],
     "default_english": "quickly",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "quick",
+        "condition": "When the word follows קָרוֹב and says that the day of the LORD comes swiftly (Zep 1:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Exo 32:8"
+      "Exo 32:8",
+      "Zep 1:14"
     ]
   },
   {
@@ -150201,13 +150357,19 @@
       {
         "english": "desolate",
         "condition": "When the adjective describes a ruined city whose gates have burned (Neh 2:3, 2:17)."
+      },
+      {
+        "english": "lying waste",
+        "condition": "When the adjective describes a house that is ruined (Hag 1:4, 1:9)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Lev 7:10",
       "Neh 2:3",
-      "Neh 2:17"
+      "Neh 2:17",
+      "Hag 1:4",
+      "Hag 1:9"
     ]
   },
   {
@@ -156659,12 +156821,17 @@
       {
         "english": "gnaw",
         "condition": "When the verb takes the pieces of a cup as its object and describes gnawing them (Ezk 23:34)."
+      },
+      {
+        "english": "leave",
+        "condition": "When the negated verb describes wolves that leave no bone for the morning (Zep 3:3)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Num 24:8",
-      "Ezk 23:34"
+      "Ezk 23:34",
+      "Zep 3:3"
     ]
   },
   {
@@ -157246,10 +157413,16 @@
       "H0913"
     ],
     "default_english": "tin",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "plumb",
+        "condition": "When הַבְּדִיל follows הָאֶבֶן and names the stone in the hand of Zerubbabel (Zec 4:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Num 31:22"
+      "Num 31:22",
+      "Zec 4:10"
     ]
   },
   {
@@ -167734,6 +167907,10 @@
       {
         "english": "become high",
         "condition": "When the imperfect with לֹא has trees as its subject and the verb describes growing tall in height (Ezk 31:14)."
+      },
+      {
+        "english": "be haughty",
+        "condition": "When the infinitive with לְ describes the haughty conduct of a city (Zep 3:11)."
       }
     ],
     "reason": "",
@@ -167744,7 +167921,8 @@
       "Job 5:7",
       "Job 39:27",
       "Isa 52:13",
-      "Ezk 31:14"
+      "Ezk 31:14",
+      "Zep 3:11"
     ]
   },
   {
@@ -170532,6 +170710,10 @@
       {
         "english": "purify themselves",
         "condition": "When the reflexive form has many people as its subject (Dan 12:10)."
+      },
+      {
+        "english": "pure",
+        "condition": "When the passive participle describes a lip (Zep 3:9)."
       }
     ],
     "reason": "",
@@ -170544,7 +170726,8 @@
       "Isa 49:2",
       "Jer 4:11",
       "Jer 51:11",
-      "Dan 12:10"
+      "Dan 12:10",
+      "Zep 3:9"
     ]
   },
   {
@@ -174232,10 +174415,16 @@
       "H3649"
     ],
     "default_english": "pagan priest",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "idol priests",
+        "condition": "When the plural noun with the article follows שֵׁם and names priests who serve idols, in contrast to the priests (Zep 1:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Ki 23:5"
+      "2Ki 23:5",
+      "Zep 1:4"
     ]
   },
   {
@@ -175575,11 +175764,16 @@
       {
         "english": "when it was cast",
         "condition": "When the noun with a prefixed ב and a possessive suffix describes the simultaneous casting of the sea and its figures (2Ch 4:3)."
+      },
+      {
+        "english": "pipes",
+        "condition": "When the plural names the tubes that bring oil to the lamps of the lampstand (Zec 4:2)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "2Ch 4:3"
+      "2Ch 4:3",
+      "Zec 4:2"
     ]
   },
   {
@@ -180594,12 +180788,17 @@
       {
         "english": "walkway",
         "condition": "When the noun names a passage in front of rooms (Ezk 42:4)."
+      },
+      {
+        "english": "access to walk",
+        "condition": "When the plural names the right to walk among those who stand before the angel (Zec 3:7)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Neh 2:6",
-      "Ezk 42:4"
+      "Ezk 42:4",
+      "Zec 3:7"
     ]
   },
   {
@@ -181796,10 +181995,16 @@
       "H6519"
     ],
     "default_english": "open country",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "villages without walls",
+        "condition": "When the plural names the unwalled settlements in which Jerusalem will live (Zec 2:4)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Est 9:19"
+      "Est 9:19",
+      "Zec 2:4"
     ]
   },
   {
@@ -185092,11 +185297,16 @@
       {
         "english": "while he eats",
         "condition": "When the prefixed noun with a possessive suffix describes the occasion of punishment as a man fills his belly (Job 20:23)."
+      },
+      {
+        "english": "flesh",
+        "condition": "When the noun with ל and a possessive suffix stands beside blood that is poured out (Zep 1:17)."
       }
     ],
     "reason": "",
     "source_examples": [
-      "Job 20:23"
+      "Job 20:23",
+      "Zep 1:17"
     ]
   },
   {
@@ -187850,10 +188060,16 @@
       "H4754"
     ],
     "default_english": "flap",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rebellious",
+        "condition": "When the feminine participle describes a city (Zep 3:1)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Job 39:18"
+      "Job 39:18",
+      "Zep 3:1"
     ]
   },
   {
@@ -192631,12 +192847,17 @@
       {
         "english": "anything",
         "condition": "When מָה follows a negated verb of knowing and means anything (Pro 9:13)."
+      },
+      {
+        "english": "how much",
+        "condition": "When כַּמָּה asks for a measure of size, such as width or length (Zec 2:2)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Psa 119:84",
-      "Pro 9:13"
+      "Pro 9:13",
+      "Zec 2:2"
     ]
   },
   {
@@ -194499,6 +194720,10 @@
       {
         "english": "[there will be] no one",
         "condition": "When וְאֵין stands before a participle in a promise of future safety and states that no one will perform the action (Ezk 34:28)."
+      },
+      {
+        "english": "like nothing",
+        "condition": "When כְּ precedes the particle and states that something is compared to nothing (Hag 2:3)."
       }
     ],
     "reason": "",
@@ -194519,7 +194744,8 @@
       "Ezk 8:12",
       "Ezk 26:21",
       "Ezk 33:28",
-      "Ezk 34:28"
+      "Ezk 34:28",
+      "Hag 2:3"
     ]
   },
   {
@@ -197305,10 +197531,16 @@
       "H4384"
     ],
     "default_english": "heap of ruins",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "stumbling blocks",
+        "condition": "When the plural noun with the article stands before אֶת־הָרְשָׁעִים and names the objects that cause people to fall (Zep 1:3)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 3:6"
+      "Isa 3:6",
+      "Zep 1:3"
     ]
   },
   {
@@ -197820,10 +198052,16 @@
       "H0181"
     ],
     "default_english": "firebrand",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "burning stick",
+        "condition": "When the noun names a stick pulled out of the fire as a picture (Zec 3:2)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 7:4"
+      "Isa 7:4",
+      "Zec 3:2"
     ]
   },
   {
@@ -200794,10 +201032,16 @@
       "H6873"
     ],
     "default_english": "raise a battle cry",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "cry out",
+        "condition": "When the participle describes a mighty man who cries out in the day of the LORD (Zep 1:14)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Isa 42:13"
+      "Isa 42:13",
+      "Zep 1:14"
     ]
   },
   {
@@ -201544,12 +201788,17 @@
       {
         "english": "compassions",
         "condition": "When the plural with a suffix names the compassion of the LORD (Hos 11:8)."
+      },
+      {
+        "english": "comforting",
+        "condition": "When the plural noun after דְּבָרִים describes words as comforting (Zec 1:13)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Isa 57:18",
-      "Hos 11:8"
+      "Hos 11:8",
+      "Zec 1:13"
     ]
   },
   {
@@ -204431,10 +204680,16 @@
       "H6282"
     ],
     "default_english": "scent",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "worshipers",
+        "condition": "When the plural noun with a first-person suffix names the people who worship the LORD (Zep 3:10)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezk 8:11"
+      "Ezk 8:11",
+      "Zep 3:10"
     ]
   },
   {
@@ -205874,10 +206129,17 @@
       "H1945"
     ],
     "default_english": "woe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "Ho",
+        "condition": "When the word is a call to people who are addressed and not a cry of grief (Zec 2:6, 2:7)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ezk 34:2"
+      "Ezk 34:2",
+      "Zec 2:6",
+      "Zec 2:7"
     ]
   },
   {
@@ -213591,6 +213853,195 @@
     "reason": "",
     "source_examples": [
       "Hab 3:17"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מְצֻלָה",
+    "transliteration": "metsulah",
+    "strong_numbers": [
+      "H4699"
+    ],
+    "default_english": "depth",
+    "alternatives": [
+      {
+        "english": "deep [place]",
+        "condition": "When the noun with the article names the low place where the myrtle trees stand (Zec 1:8)."
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Zec 1:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "שָׂרֹק",
+    "transliteration": "saroq",
+    "strong_numbers": [
+      "H8320"
+    ],
+    "default_english": "sorrel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zec 1:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בָּבָה",
+    "transliteration": "babah",
+    "strong_numbers": [
+      "H0892"
+    ],
+    "default_english": "pupil",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zec 2:8"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צוֹא",
+    "transliteration": "tsoi",
+    "strong_numbers": [
+      "H6674"
+    ],
+    "default_english": "filthy",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zec 3:3",
+      "Zec 3:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "צַנְתְּרוֹת",
+    "transliteration": "tsanteret",
+    "strong_numbers": [
+      "H6804"
+    ],
+    "default_english": "spout",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zec 4:12"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אָמֹץ",
+    "transliteration": "amots",
+    "strong_numbers": [
+      "H0554"
+    ],
+    "default_english": "strong",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zec 6:3",
+      "Zec 6:7"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "נָטִיל",
+    "transliteration": "natil",
+    "strong_numbers": [
+      "H5187"
+    ],
+    "default_english": "laden",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 1:11"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "כָּרָה",
+    "transliteration": "kerot",
+    "strong_numbers": [
+      "H3741"
+    ],
+    "default_english": "cistern",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 2:6"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִמְשָׁק",
+    "transliteration": "mimshaq",
+    "strong_numbers": [
+      "H4476"
+    ],
+    "default_english": "place possessed by",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מִכְרֶה",
+    "transliteration": "mikreh",
+    "strong_numbers": [
+      "H4379"
+    ],
+    "default_english": "pit",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 2:9"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "אַרְזָה",
+    "transliteration": "arzah",
+    "strong_numbers": [
+      "H0731"
+    ],
+    "default_english": "cedar work",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 2:14"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "בֹּגְדוֹת",
+    "transliteration": "bogedot",
+    "strong_numbers": [
+      "H0900"
+    ],
+    "default_english": "treacheries",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Zep 3:4"
+    ]
+  },
+  {
+    "source_language": "he",
+    "lemma": "מַלְאָכוּת",
+    "transliteration": "mal'akhut",
+    "strong_numbers": [
+      "H4400"
+    ],
+    "default_english": "message",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Hag 1:13"
     ]
   }
 ]
