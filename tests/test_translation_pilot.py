@@ -8,8 +8,8 @@ from livingbible.translation import load_records
 
 ROOT = Path(__file__).resolve().parents[1]
 # P1 pilot list plus P2 and P3 (owner approval, round 9; north star 1.9): records outside the pilot list must be
-# SBLGNT (P2) or TAHOT (P3, from round 24). Add "swete" here when the P3 deuterocanon records start.
-PHASE_SOURCES = {"sblgnt", "tahot"}
+# SBLGNT (P2), TAHOT (P3, from round 24), or Swete (P3 deuterocanon and Greek additions, from round 144).
+PHASE_SOURCES = {"sblgnt", "tahot", "swete"}
 KEY = ("source_id", "source_path", "source_book", "source_chapter", "source_verse", "source_occurrence")
 
 
