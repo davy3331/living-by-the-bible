@@ -1,5 +1,4054 @@
 [
   {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "b267d140cba647198db90050cfd90373ea18701e931247707347e4b276e4f235",
+    "english": "In the second year, while Artaxerxes the great king was reigning, on the first [day] of Nisan, Mordecai, the [son] of Jair, the [son] of Shimei, the [son] of Kish, of the tribe of Benjamin, saw a dream,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-Brenton does not have the words \"saw a vision\" in this verse; it has them at the end of the text that corresponds to Swete prologue:2, where the Swete text has ἐνύπνιον ἴδεν (\"saw a dream\") in this verse."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "bee21048873893a875dfed59d35dcfbec93d49f5a9e319fb150d5436f4e4deca",
+    "english": "a man, a Jew, living in Susa, the city, a great man, serving in the courtyard of the king;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "θεραπεύω \"serve\", default \"heal\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-Brenton has the words \"saw a vision\" in this verse; the Swete text has ἐνύπνιον ἴδεν (\"saw a dream\") in the previous verse."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "c26eee43ea27d98cf39f049344e3016c9da1a5b61493a6d946ed45ca6cf112e5",
+    "english": "Now he was from the captivity that Nebuchadnezzar, king of Babylon, led captive from Jerusalem with Jeconiah, the king of Judea.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "25111e0246bfd4cbee4ac4d8b3da5a0ef2bbc934d049715d0056d738c7da17f8",
+    "english": "And this [was] his dream. And look, voices and uproar, thunders and earthquake, disturbance on the land.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "bd0d49c828f101a959778d777e3c525d8d67205d5a3ace4b7e49e8af93477180",
+    "english": "And look, two great dragons, ready, both went forward to wrestle; and a great voice of theirs came,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The word δράκων \"dragon\" is an image. It may refer to two powerful opponents."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "8e2ea6535de60fd0d8a67a25c298fdc5203191f9259184982f2e0e99ead629b0",
+    "english": "and at their voice every nation was prepared for war, so as to fight against a nation of righteous [people].",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "δικαίων is a masculine plural group that includes people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "7880ed6c609e5a59a14b5efa8011cdebefc19c51ac0612ecb6535046fda72fb0",
+    "english": "And look, a day of darkness and gloom, distress and anguish, mistreatment and a great disturbance on the land;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0315fcde95f77e990a678501eb734b32089f970d52442f1e0a477dad8b1fbdd8",
+    "english": "and every righteous nation was troubled, fearing their own evil [things], and they were prepared to be destroyed;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-Brenton has the words \"and cried to God\" at the end of this verse; the Swete text has καὶ ἐβόησαν πρὸς τὸν θεόν (\"and they cried out to God\") at the start of the next verse."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "7a7e6758fda53c0db5f160a9dc858cddb18ae13dc0d9bc4a3d09c7c3f6b180cc",
+    "english": "and they cried out to God. And from their outcry, as if from a small spring, a great river came, much water;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-Brenton has the words \"and cried to God\" in the previous verse; the Swete text has them at the start of this verse."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "801bebff6a433f9b4f9ec8c4f13a86b9f774f08477d986a0ee2d68c42281b449",
+    "english": "[There was] light, and the sun rose; and the lowly [people] were exalted and devoured the honored [people].",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The lowly people devoured the honored people. The plain meaning may be that the humble people overcame the honored people."
+      },
+      {
+        "kind": "generic person",
+        "text": "ταπεινοί and ἔνδοξοι are masculine plural groups that include people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἔνδοξος \"honored\", default \"glorious\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1d8727c6d0291de42193d8b698881f83319ec06cfa345b2398fc87929e3085f9",
+    "english": "And Mordecai, having been awakened, having seen this dream, and what God had planned to do, had it in [his] heart, and in every word he wanted to recognize it until the night.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The phrase ἐν παντὶ λόγῳ, literally \"in every word\", probably means by every means."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "12",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "23531709be28a29ae1faf74d2630f860b1f181ab717e0de5fa8d61afec8b2060",
+    "english": "And Mordecai rested in the courtyard with Gabatha and Tharra, the two eunuchs of the king, who were guarding the courtyard,",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ἡσυχάζω \"rest\", default \"become quiet\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "13",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "4b7cfb0ddf1845efdac33023226684638150e4d992050d40cd38fb39bf185a84",
+    "english": "and he heard their arguments and inquired carefully into their anxieties, and learned that they were preparing [their] hands to lay [them] on Artaxerxes the king, and he showed the king about them;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "14",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "e9cf77a723278e6b88c61efdef7c8701c11700a5663098893d9ce5ddd62db5e1",
+    "english": "and the king examined the two eunuchs. And having acknowledged [it], they were led away,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The verb ἀπήχθησαν, literally \"were led away\", probably means that they were led to execution."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "15",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "5ed43a0492683f3271a4528036f58aef8b47c7e3c35e103d65a3a084ac5f4ef4",
+    "english": "and the king wrote these words for a memorial, and Mordecai wrote about these words;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "16",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "f5f5dfa80804da39a256a8968fbd0fd51c681659566afa3588ceed2e87465c4e",
+    "english": "and the king commanded Mordecai to serve in the courtyard, and gave him gifts for these [things].",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "θεραπεύω \"serve\", default \"heal\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "prologue",
+    "source_verse": "17",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "73cef47f9a6106e2c38dfeb2ef28f3b9ebd7dfd199b74a44efc8c8e17d2bf1f3",
+    "english": "And Haman [son] of Hammedatha, a Bougaean, was honored before the king, and he sought to do harm to Mordecai and his people because of the two eunuchs of the king.",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "Βουγαῖος \"Bougaean\"; the meaning of the name is uncertain."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἔνδοξος \"honored\", default \"glorious\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "1a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "8d37c543d7c75b81fa91b07a69e6714b0969e8cc767e99cdb63919b44037600a",
+    "english": "Now the copy of the letter is this, \"The great king Artaxerxes writes this to the rulers of the 127 regions from India to Ethiopia, and to the local governors who are subject [to them].",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "2a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "6a572cf80bfdbd01b8f69c80d20bcf1cde2e64d1f718e78ba5da7e03d97ac1c6",
+    "english": "Having ruled over many nations and having taken control of the whole inhabited world, I wanted, not being lifted up by the boldness of authority, but always governing more considerately and with gentleness, to keep the lives of those who are subject [to me] continually undisturbed, and, by making the kingdom gentle and open to travel as far as [its] ends, to renew the peace desired by all people.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The word ἀκύμων means literally \"without waves\". The plain meaning may be \"undisturbed\" or \"calm\"."
+      },
+      {
+        "kind": "generic person",
+        "text": "τῶν ὑποτεταγμένων is a masculine plural group that includes people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "term exception",
+        "text": "καθίστημι \"keep\", default \"appoint\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "παρέχω \"make\", default \"provide\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "3a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0fa9049e814aac085d86a903125fee0f6b01c93ffe42a6733c8a7283415a51a7",
+    "english": "Now when I inquired of the counselors how this might be brought to [its] end, Haman, who excels among us in good sense, and who has been proved [to be] without change in good will and in firm faith, and who has received the second honor of the kingdoms,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "term exception",
+        "text": "διαφέρω \"excel\", default \"differ\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἀποφέρω \"receive\", default \"carry\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "4a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "a819b0185cb9ebd3d5fa415b62d714e0d3ce27bebe6f790ba71c3b2c2e4ad7bb",
+    "english": "showed us that a certain hostile people is mixed among all the tribes in the inhabited world, opposed in [its] laws to every nation, and continually passing over the ordinances of the kings, so that the joint rule directed blamelessly by us is not established.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "term exception",
+        "text": "κατατίθημι \"establish\", default \"put down\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "5a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "d730d5ed279137c100efb79c91aa2f5b7f999a8e2b1f9f9357fa9e4424ff3fcd",
+    "english": "So, having understood that this nation alone continually stands in opposition to every man, [that] it differs by a way of life with strange laws, and [that], being ill-disposed toward our matters, it completes the worst evils, so that the kingdom does not obtain stability;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "παντὶ ἀνθρώπῳ refers to all people regardless of sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "6a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "5afff4a719f89f9cc1a01a9ebd7b6107bf158525137b40d9fc3771d0f2b38f02",
+    "english": "we have therefore commanded [you] to destroy completely all those who are indicated to you in the writings of Haman, who is appointed over the affairs and [is] our second father, with wives and children, by the swords of [their] enemies, without any pity or mercy, on the 14th [day] of the 12th month, Adar, of the present year,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "ὁλορριζεί literally means \"with the whole root\"; the plain meaning is completely."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "3",
+    "source_verse": "7a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "b698e1191bc6c9f3bc00b587e393ec8b7516f970cc39878b14fd57999839c425",
+    "english": "so that the hostile [people], both some time ago and now, having gone down violently into Hades in one day, may provide the affairs to us stable and undisturbed in the time afterward, continually.\"",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"having gone down into Hades\" means having died."
+      },
+      {
+        "kind": "hard reading",
+        "text": "The phrase διὰ τέλους is joined to the present subjunctive παρέχωσιν, which describes a continuing action; this supports \"continually\".",
+        "reference_edition": "eng-Brenton"
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "1a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "a1c3cb2d73ab534826b4dabc6b3b08c590749c30f142e9d3bf97d2e734b810e5",
+    "english": "And he prayed to the Lord, remembering all the works of the Lord,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "2a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "9e9aa2201d262f8fc7781f5781b929fa8ee268a2ffb287e07c3e9a0eccb9d287",
+    "english": "and he said, \"Lord, Lord, King who rules all things, for everything is in your authority, and there is no one who opposes you when you want to save Israel;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "ὁ ἀντιδοξῶν refers to anyone, of any sex."
+      },
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-Brenton reads \"Lord God\"; the Swete text has Κύριε, κύριε (\"Lord, Lord\")."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "3a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "4456b0c9d95d1f5173cd61f0a1556511d6abd75d70bcf1016da6eb3a98cbfc65",
+    "english": "for you made the heaven and the earth and every [thing] marveled at in the [part] under heaven,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "4a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "ddc0788dc68695e3939a36b6fc5a2e31e26ee3f8b20b0cf00371f8a46ed782f9",
+    "english": "and you are Lord of all, and there is no one who will oppose you, the Lord.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "ὃς refers to anyone, of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "5a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "16bc3586725d02c4fad5cfeb29b23aa217ae8cfc03e5547ec8af12701000895b",
+    "english": "You know all things; you know, Lord, that I did this not in insolence, nor in pride, nor in love of glory, [that is], not bowing down to the proud Haman;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "6a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0a5d80989de17dc4c7d320a60a333b8a921df09f0f84abd43fae3f698c83a2a2",
+    "english": "for I would have been willing to kiss the soles of his feet for the salvation of Israel,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "7a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "7db79268d651b9d89241b7bb310733260fd499f34c829627c780c8128541c81d",
+    "english": "but I did this so that I would not place the glory of a human being far above the glory of God. And I will not bow down to anyone except you, my Lord, and I will not do them in pride.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "οὐδένα refers to anyone, of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "8a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "a6105ade6dd1de70c597c835e9960dbdb66a9c04ac9b5d5eea284e8a0b9dc911",
+    "english": "And now, Lord God, the King, the God of Abraham, spare your people, for they look upon us for ruin, and they desired to destroy your inheritance from the beginning;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"they look upon us for ruin\" means that they plan to ruin us."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "9a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "a721f380f4567c4f4a635dcd3762e7873eee58f24bf58bc81fd4a39b596406b6",
+    "english": "Do not overlook your portion, which you redeemed for yourself from the land of Egypt;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "10a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "b82090a0c021491a16c09e7db36c44b84c754c72e6e8efdbdb07d36284848d48",
+    "english": "Listen to my petition, and be merciful to your lot, and turn our mourning into feasting, so that, living, we may sing hymns to your name, Lord, and do not destroy the mouth of those who praise you.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ἱλάσκομαι \"be merciful\", default \"make atonement for\"."
+      },
+      {
+        "kind": "original image",
+        "text": "\"your lot\" means the people that God has received as his own."
+      },
+      {
+        "kind": "generic person",
+        "text": "αἰνούντων refers to all who praise, of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "1a1",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "aecd046825cfc6a66038c675427a4d83f1916483cb1245539fa8bf8f94da9b65",
+    "english": "And all Israel cried out from their strength, for their death [was] before their eyes.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"from their strength\" means with all their strength."
+      },
+      {
+        "kind": "original image",
+        "text": "\"their death [was] before their eyes\" means that their death was near and could be seen."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "12a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "891ebac4f743080ccdd134f9c724aa3de17e0fad6a3860c2d7278fe0e0333b91",
+    "english": "And Esther the queen fled for refuge to the Lord, seized by the struggle of death,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "13a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "2fd1ba5949656e265841aba193b35719fe74a7e43fc1f6cbb005ac13db1370f2",
+    "english": "and having taken off the garments of her glory, she put on garments of anguish and mourning; and in exchange for the proud perfumes she filled her head with ashes and dung, and she humbled [her] body extremely, and every place of the adornment of her exultation she filled with the twisted [locks] of her hair;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"proud perfumes\" means splendid perfumes."
+      },
+      {
+        "kind": "original image",
+        "text": "the plain meaning is that her hair took the place of her joyful ornaments."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "14a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "d4e6db4c4fbba74ec07411eeeceaf7c110b3a589d769b76cfef9c828ec515116",
+    "english": "And she prayed to the Lord God of Israel and said, \"My Lord, our King, you are alone; help me, who am alone and do not have a helper except you.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "15a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "8a264f66498a344a5f3fa164b21f59dc7bb10b29ab42a1260bbefb99100cfb1a",
+    "english": "For my danger [is] in my hand.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"in my hand\" means that the danger is very near."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "16a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "e08df35bdba64d8dce9037bfbe3be5e7f5b73888dec835797dd4a5491e853718",
+    "english": "I heard from my birth, in the tribe of my family, that you, Lord, took Israel from all the nations, and our fathers from all their forebears, for an eternal inheritance, and you did for them as many [things] as you spoke.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "17a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "ba74629c6050221022ee4ed4b4093c8b69f847403da070b13c8f0de7558a4ead",
+    "english": "And now we sinned before you, and you handed us over into the hands of our enemies;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "18a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "2b9e67c204e55ae52d9ed2c2af2ad7b94dc81637a045044cd47aa7fe20401dbc",
+    "english": "because we glorified their gods. You are righteous, Lord;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "19a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "6b8239543d9be9a75b3322eee297fb556f773b73d8ba29ed03d45d05c097b177",
+    "english": "and now they were not satisfied with the bitterness of our slavery, but they put their hands,",
+    "notes": [
+      {
+        "kind": "textual uncertainty",
+        "text": "eng-Brenton reads \"laid their hands on the hands of their idols\"; the Swete text has ἔθηκαν τὰς χεῖρας αὐτῶν (\"they put their hands\")."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἱκανόω \"satisfied\", default \"make sufficient\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "20a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "c6ab442d8471dcde605fc2541955d68fe6c12af57f5b30a7e6912828ceebb32d",
+    "english": "to remove the decree of your mouth and to destroy your inheritance, and to block the mouth of those who praise you, and to quench the glory of your house and your altar,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "αἰνούντων refers to all who praise, of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "\"quench the glory\" means to end it."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "21a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "be4e4cea572001379cc0b2378225ca10f3a19435e5a4c052c4100dbd6c291afc",
+    "english": "and to open the mouth of nations for the praises of futile [things], and for a king of flesh to be marveled at forever.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "22a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "403f7fa01d4c5b34337fda3d340f82a28b166d4b56a0cd596586654d8fe75754",
+    "english": "Do not hand over your scepter, Lord, to those who do not exist, and let them not laugh at our fall, but turn their plan against them; and make an example of the one who began [this] against us.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "τοῖς μὴ οὖσιν refers to all who do not exist, of any sex."
+      },
+      {
+        "kind": "original image",
+        "text": "\"those who do not exist\" means those who have no real existence or power."
+      },
+      {
+        "kind": "term exception",
+        "text": "παραδειγματίζω \"make an example of\", default \"put to open shame\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "23a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "23f18f671a1fad89e30866b8c77050f58b19e24540c2d7b80d537f71c3c785ad",
+    "english": "Remember, Lord, become known in the time of our distress, and encourage me, King of the gods and [you] who take control of every ruling power;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "24a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "f82d01dbf6f201c52c8ae49e0580bd2dfba92b806022091d3784092979c706ce",
+    "english": "Give a pleasing word into my mouth before the lion, and change his heart to hatred of the one who fights against us, for the end of him and of those who agree with him;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "\"the lion\" means the king."
+      },
+      {
+        "kind": "generic person",
+        "text": "τῶν ὁμονοούντων refers to all who agree, of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "μετατίθημι \"change\", default \"turn away\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "25a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "9df69526dbdf0c2daf30b17865c4af38dd3b2d96d5f823c4fc5ac0a3e26f6ebf",
+    "english": "but rescue us by your hand, and help me, who am alone and do not have [a helper] except you, Lord. You have knowledge of all things,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "26a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "83be3b32031127e1ded63e0d279e5a420da8c5e735ccae20e5e1fd35585b823e",
+    "english": "and you know that I hated the glory of the lawless [people], and I detest the bed of the uncircumcised [people] and of every foreign [person].",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "ἀνόμων, ἀπεριτμήτων and ἀλλοτρίου refer to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "27a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "329967864ae4ed7e770b4657b1e82446f0f0f1777ffdd566ee24c22808e6ae6e",
+    "english": "You know my necessity, that I detest the sign of my pride, which is on my head in the days when I appear in public. I detest it like a cloth of menstruation, and I do not wear it in the days of my rest.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ὀπτασία \"when I appear in public\", default \"vision\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἡσυχία \"rest\", default \"quietness\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The phrase \"the sign of my pride\" refers to an object on her head that shows her high rank."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "28a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "d6cc55572bbdeb30f325e2076485767e1a3dfd760c77656b154d97935d69294d",
+    "english": "And your female slave has not eaten [at] the table of Haman, and I have not glorified the banquet of a king, nor have I drunk the wine of drink offerings;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "29a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "2e7370f8e5086e890ef8b8436103a24b834c9b958c82c7484aacd630a4be1a5e",
+    "english": "and your female slave has not rejoiced from the day of my change until now, except in you, Lord, God of Abraham.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "30a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "331faba6de04b25c8638ffaed4889e46748103205e05d5bc842a644c4e2f8c94",
+    "english": "God, who prevails over all, hear the voice of the hopeless [people] and rescue us from the hand of those who do evil, and rescue me from my fear.\"",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural participles τῶν πονηρευομένων and ἀπηλπισμένων refer to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "1b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "f842c1561fc59e15ab877e9dbe01f79c958d16dcc3f608fb41933719b8c9cccd",
+    "english": "And it happened on the third day, when she stopped praying, [that] she took off the garments of service and clothed herself with her glory;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "θεραπεία \"service\", default \"healing\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The phrase \"clothed herself with her glory\" means that she put on her royal clothes."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "2b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "7b0b4b09eb073c5677fee8fd53ea03a1379d354c353907e627fc3aa4087a376b",
+    "english": "and having become splendid, having called on God, who watches over all [things], and Savior, she took the two maids,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "3b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "52d1ef67eb4ef8875ada0821c2124173dbc83033a97cbf2f04dc0539675cbf44",
+    "english": "and on the one [maid] she was leaning, as one who is delicate,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "4b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "79290f50fe363934180d8684318436a40f0276c44e1359fa259071cbf24bdcc9",
+    "english": "but the other [maid] was accompanying [her], lifting her garment;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "κουφίζω \"lift\", default \"lighten\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "5b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0bf2323d5f297e57e61a0ceca3dc2ebc73053f2575d3580d727ae84d3dd8e402",
+    "english": "and she herself [was] blushing at the height of her beauty, and her face [was] cheerful, as [being] lovely, but her heart [was] distressed by fear.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The word ἀπεστενωμένη literally means \"narrowed\"; the plain meaning is that her heart was anxious."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "6b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "786f207d80831daae8b4cdbada1c64bf442441a9da88b826fadd6c0082382910",
+    "english": "And having entered through all the doors, she stood before the king; and he was sitting on the throne of his kingdom, and he had put on every robe of his appearing, all [covered] with gold and very precious stones, and he was extremely frightening.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "φοβερός \"frightening\", default \"fearful\"; \"fearful\" can also mean \"afraid\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The phrase \"the robe of his appearing\" means the robe that he wore when he appeared in public."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "7b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "5c9c72ae1c08f4e1d864b330e70b802b688168dc7eb1a1f0c2150db597a2e2b0",
+    "english": "And lifting up his face, burning with glory, he looked in the height of [his] rage; and the queen fell, and her color changed in faintness, and she bent down on the head of the maid who went before her.",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The phrase \"burning with glory\" means that his face was bright and flushed."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "8b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "c834f197c2a9f2ef93beefee2bcdae196cb06962777e1cca98138a3a69bec236",
+    "english": "And God changed the spirit of the king to gentleness, and being in anguish he jumped up from his throne, and took her up in his arms until she stood, and he was encouraging her with peaceful words,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "9b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "e27b93a266e0f92392e01200382ed606d387efff29e3ae52026a15cf50ce59c4",
+    "english": "and he said to her, \"What is it, Esther? I [am] your brother. Take courage,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "10b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "743ed282f9820668f33344a7d190b345ce79d343673d8d89b89aa83bbb65292f",
+    "english": "you will not die; for our command is common;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "πρόσταγμα \"command\", default \"ordinance\"."
+      },
+      {
+        "kind": "hard reading",
+        "text": "The word κοινόν (\"common\") may mean that the command applies to all people, or that it is only for the ordinary people and not for the queen; the promise \"you will not die\" supports the second meaning.",
+        "reference_edition": "eng-Brenton"
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "11b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "f45bfdee5e845b5a72c3f3d3f84177a9e79864cca91e3d750d110be6baebc14c",
+    "english": "Come near.\"",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "12b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "030e0c7022ef63ac866b8c02b738ce0e1e39e873d122ecc708711064139aeac4",
+    "english": "And lifting up the golden scepter, he put [it] on her neck, and he greeted her and said, \"Speak to me.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ῥάβδος \"scepter\", default \"staff\"; the object belongs to the king."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "13b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "e862a4ef3a21e7f6784da4b9b7ae3087084a7e1b6f49501e23f863b4171e6f1b",
+    "english": "And she said to him, \"I saw you, lord, as an angel of God, and my heart was troubled from the fear of your glory.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "κύριος \"lord\", default \"Lord\"; the word addresses the king."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "14b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "b123e379f18398043b293a9f74a035eee0b44816b9b8f16628075b355b9bdf67",
+    "english": "For you are marvelous, lord, and your face [is] full of graces.\"",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "κύριος \"lord\", default \"Lord\"; the word addresses the king."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "15b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0fcdfa8b1358a000c47ceccb93b6d4e16fea65d02621f312f83543e76a978648",
+    "english": "Now while she was speaking, she fell from faintness;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "4",
+    "source_verse": "16b",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1781604ec953eea8ba98986905de6985aa2008f86d3ecf3ab061f50c78c36a1e",
+    "english": "and the king was troubled, and all his servants were encouraging her.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "θεραπεία \"servants\", default \"healing\"; the singular noun names the people who serve the king."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "1a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "3b63238ba1664f2d548da898b4e0666f5ae8c858e122e1b8262245356315d21f",
+    "english": "Of these [things], the [things] written below are a copy of the letter. \"The great king Artaxerxes [writes] to the rulers of the regions in the 127 satrapies from India to Ethiopia, and to those who think as we do, greetings.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "2a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "7bd5690fa5532f663c173b2ad8ec94f5afcd2feab9dca7b18f407cc39eb41fc2",
+    "english": "Many [people], honored more often by the very great kindness of those who do good [to them], became more proud,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural words πολλοί and τῶν εὐεργετούντων refer to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "3a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "998edae91a377cb2e7d5120474ac5208a9572df29bf66229eaa41111a388a42e",
+    "english": "and not only do they seek to do harm to those subjected to us, but also, not being able to bear the excess, they attempt to plot against their own benefactors;",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "φέρω \"bear\", default \"bring\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "4a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "ef4d6124107397708da32379f7125bc89026ed89e9e0433205428a7a12c7c6ad",
+    "english": "and not only taking away thanksgiving from among people in return, but also, lifted up by the boasts of those who have no experience of good [things], they suppose that they will escape the justice of God, who always sees all [things] and hates evil.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural participle phrase τῶν ἀπειραγάθων refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "5a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1fce8c234607758bd5ba48adb93c6d1da03c92a294fae3b1b23c4d127c0600b3",
+    "english": "Now often persuasion, having made many of the friends who were appointed over authorities, who were entrusted to manage the matters, sharers of innocent blood, wrapped [them] in incurable misfortunes,",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "παραμυθία \"persuasion\", default \"consolation\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "περιβάλλω \"wrap\", default \"clothe\"."
+      },
+      {
+        "kind": "original image",
+        "text": "The phrase \"wrapped [them] in misfortunes\" means that misfortunes came upon them on every side."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "6a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "23c058903e293ef1c5217b2a068d1f59098f78ff31e3fcf0ee52e82d073b72e3",
+    "english": "[when some] have deceived, by the false deceit of malignity, the innocent good judgment of those who have control.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural participle τῶν ἐπικρατούντων refers to people of any sex."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἐπικρατέω \"have control\", default \"take control\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "7a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "d855faa9300476801b19b5e9e14a21456db07a72d8082a7efff58be17800de96",
+    "english": "Now it is possible to see [this], not so much from the older histories that we have handed on, as from the [things] at [your] feet, when you search out what has been accomplished in an unholy way by the plague of those who hold dominion unworthily,",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The phrase \"at [your] feet\" means that the things are very near."
+      },
+      {
+        "kind": "original image",
+        "text": "The word λοιμότητι is \"plague\"; the plain meaning is a destructive wickedness."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "term exception",
+        "text": "σκοπέω \"see\", default \"watch out\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "8a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "413db8ce24cf472c0ffa0a73c47b289d8da7815b762a553c2cc1dc511608433d",
+    "english": "and to pay attention to the [things] after these, so that we will provide the kingdom, untroubled, with peace to all people,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "9a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "af52299e3a26a65e9b48ac6fa05fa186c625a4a4ea5a3d28a58e785f3ad0f737",
+    "english": "making use of the changes, and always distinguishing the [things] that come under [our] sight with more considerate treatment.",
+    "notes": [
+      {
+        "kind": "term exception",
+        "text": "ὄψις \"sight\", default \"appearance\"."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἀπάντησις \"treatment\", default \"meeting\"."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "10a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "894ce7b1dcf1cd853f24a845bc33a961287a25b90afd7e69606d6f5806157fbe",
+    "english": "For as Haman [son] of Hammedatha, a Macedonian, in truth a stranger to the blood of the Persians and far removed from our kindness, was received as a guest among us,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "11a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "4ddae388f935391573c0a702f9ace19195e96b289ec3bc4ccd8a5770113e0068",
+    "english": "he obtained the love for mankind that we have toward every nation, to such a degree that he was proclaimed our father and, bowed down to by all, continued [as] the second face of the royal throne;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The second face of the royal throne means the person of second rank after the king."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "12a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "380b6bffa1034050551afa2d36294b81f0020d08bf2cab306f6bc5fef6ea7ca0",
+    "english": "but he could not endure the arrogance, and he worked to deprive us of the rule and of the breath,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "13a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1c7225ce3530e501427813f6cb677fed13d877a7c44a3447c625e55941060f3e",
+    "english": "by asking for Mordecai, our savior and benefactor at all times, and Esther, the blameless sharer of the kingdom, together with the whole nation of these [two], for destruction, through the complicated false reasonings of [his] methods;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "14a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "dcdff1de2451d87727972107764c8ede8949e6299d09729dfc9ca5b6c6ad153f",
+    "english": "for by these ways he thought, having taken us [while we were] deserted, to transfer the control of the Persians to the Macedonians.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "15a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "577dbd6393faaeb1fe1abc70b20fe42575a067330ec053538d90fa09758ab5e7",
+    "english": "But we find that the Jews, handed over to destruction by the three times guilty [man], are not criminals, but live as citizens by most just laws,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"the Jews\" refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "16a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "55cb7e69af9d167430a54651d6f34781eba710e0a907d519a5f1f6e64e8256b7",
+    "english": "and are sons of the Most High, greatest, living God, who guides the kingdom straight for us and for our forebears in the finest arrangement.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"sons\" refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "17a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "019aa9ef738d8ea53d5ea0dc373ceb6bdd55d34a4d34ab93fd1e2114ae3faf6a",
+    "english": "So you will do well not to use the writings sent by Haman [son] of Hammedatha,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "18a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "680bc8a8f0b3234cfb3f6f13279df92a543ae93873c55c1d2fedab3303221d23",
+    "english": "because the one who accomplished these [things] has been crucified at the gates of Susa with all his household, since God, who has power over all things, quickly gave him the judgment that he deserved;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "19a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1559bfb2d147a5ee38015c416632486af1c74fda9cc1da97b9c9b34118733332",
+    "english": "and having set out the copy of this letter in every place with boldness, allow the Jews to use their own ordinances,",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"the Jews\" refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      },
+      {
+        "kind": "term exception",
+        "text": "ἐκτίθημι \"set out\", default \"explain\"."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "20a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "8727bb43e0e60271a56ba8072600bc8217b7cbabd41312281b4a5d97a2bfbd5f",
+    "english": "and to help them with strength, so that on the 13th [day] of the 12th month, Adar, on that same day, they may defend themselves against those who attacked them in a time of distress;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural participle \"those who attacked\" refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "21a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "488d9c7d4a4347422786e326765f5ea968cfcd17fbbf7680fd0084e0c5a42add",
+    "english": "for God, who rules over all [things], made this [day] gladness for them instead of destruction of the chosen people.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "22a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "bafe9dc43533ee444565c9419e6d06c356a21b2b31ab160174ee3d3a35011e5e",
+    "english": "And you, therefore, among your named feasts, keep a notable day with all feasting,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "23a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "aa614b8a5d8a38cf013361dfd8c2335ff6c8987c2b2bb57ec2de8a32246570fd",
+    "english": "so that both now and after these [things] [there may be] salvation for us and for the Persians who wish [us] well, but for those who plot against us a memorial of destruction.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"the Persians\" and \"those who plot\" refer to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "8",
+    "source_verse": "24a",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "8934a6e9684072299d04e5d911e7bb59c348f595157ec49250903259cb084969",
+    "english": "Now every city or land, altogether, which does not act in accordance with these [things], will be consumed by spear and fire with anger; it will be made not only not walked on by human beings, but also most hateful to wild animals and birds for all time.\"",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "1",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "dd511e1b5edc82cf890c50a8283b18af6d64c9706a77d8e4a0a01deb415ae4b6",
+    "english": "And Mordecai said, \"These [things] came from God.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "2",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "fbf9b66fea1d3d0b3d19980b92f116df830da8f7e4e0f755cab38057c1712bd2",
+    "english": "For I remembered the dream that I saw about these matters, for not even a word has passed away from them;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "3",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "713031b0b56d853f75cc9dbf89bf5064bf26115d57a03e12ff3de2b569617f61",
+    "english": "The small spring that became a river. And there was light, and sun, and much water. Esther is the river, whom the king married and made queen;",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The text itself states that the river is Esther."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "4",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "0473e1ab47a62c815f9d1b1d5b2b9c390ffbd8272ef514f445f1b8eb2fb09787",
+    "english": "now as for the two dragons, I am [one], and Haman [is the other];",
+    "notes": [
+      {
+        "kind": "original image",
+        "text": "The text itself states that the two dragons are Mordecai and Haman."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "5",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "4e731c448c99b61861088eae92aa2b3b2e79e7b731ebdedca3b9c67d59a32f16",
+    "english": "and the Gentiles [are those] gathered together to destroy the name of the Jews;",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural \"the Jews\" refers to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "6",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "29995690df33b81259e13fb093bb0a26cdd65cff9377d2152360e49543946e8a",
+    "english": "Now my nation, this is Israel, those who cried out to God and were saved. And the Lord saved his people, and the Lord rescued us from all these evils; and God did the signs and the great wonders that have not happened among the Gentiles.",
+    "notes": [
+      {
+        "kind": "generic person",
+        "text": "The masculine plural participles \"those who cried out\" and \"were saved\" refer to people of any sex."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "7",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "66b5c49d075fc0f9114a7c038b75a21f38a7e3a742ff5cccb5999fab07df1a3c",
+    "english": "Because of this he made two lots, one for the people of God and one for all the Gentiles;",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "8",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "e5b66547487603cff34075dcf14c31b2dccfffd2aec28fcd4e36c3ce52b3c4f1",
+    "english": "and these two lots came to the hour and time and to the day of judgment before God and for all the Gentiles,",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "9",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "1eb79cb27ad79bb3a1e908b0e19cd8f3d6ffd8c895097aebd19fe877b1f9dd5c",
+    "english": "and God remembered his people, and judged in favor of his own inheritance.",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "10",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "6191b17eb2f6a698d1752e7e07e8d8346d70be983d21fbddd91729fabca24e50",
+    "english": "And these days will be for them in the month Adar, on the 14th [day] and on the 15th [day] of the same month, with assembly and joy and gladness before God, through the generations, forever, among his people Israel.\"",
+    "notes": [
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "source_id": "swete",
+    "source_path": "data/19.Esther.txt",
+    "source_book": "19",
+    "source_chapter": "10",
+    "source_verse": "11",
+    "source_occurrence": 1,
+    "source_revision": "26bad3eb42bba98471d154c954e36a6f30a0279d",
+    "content_hash": "377c8ede0fcbb96964c23bfdc73df7b318f442d0f0fe08febb7d91414333107b",
+    "english": "In the fourth year, while Ptolemy and Cleopatra were reigning, Dositheus, who said that he was a priest and a Levite, and Ptolemy his son, brought in the letter of Phrourai set out above, which they said was [true], and [said that] Lysimachus [son] of Ptolemy, of those in Jerusalem, had translated [it].",
+    "notes": [
+      {
+        "kind": "unit or name",
+        "text": "Φρουραί is the Greek form of Purim."
+      },
+      {
+        "kind": "reference coverage",
+        "text": "eng-web-c is not aligned with the Swete numbering of this addition; compared with eng-Brenton only."
+      }
+    ],
+    "references_compared": [
+      {
+        "edition_id": "eng-web-c",
+        "sha256": "69d34bc4ecbc086aa966abc71ee1513ffe95dbfd5a3a410eddd7896b1b7c019b"
+      },
+      {
+        "edition_id": "eng-Brenton",
+        "sha256": "fefed9407def6e700a371355e8772bfde1933706c3af4b48b3b4db8ff0d415b0"
+      }
+    ],
+    "translator": {
+      "agent": "Claude Code (claude-sonnet-5-5, low; draft, comparison, and fix), S15 P3-193; reviewed by agy (gemini-helium-medium) and verified by Claude Code (claude-opus-5-6)",
+      "date": "2026-12-29"
+    },
+    "review_status": "reviewed",
+    "label": "AI INFERENCE",
+    "kind": "project translation",
+    "license": "CC BY-SA 4.0"
+  },
+  {
     "source_id": "tahot",
     "source_path": "Translators Amalgamated OT+NT/TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
     "source_book": "Est",
