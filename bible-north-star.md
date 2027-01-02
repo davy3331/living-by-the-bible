@@ -1,6 +1,6 @@
 # Living by the Bible — North Star
 
-**Status:** Anchor document. Version 2.6 (2026-12-28). Created in round 1.
+**Status:** Anchor document. Version 2.7 (2027-01-02). Created in round 1.
 **Purpose:** Keep every development round aligned with the same goals, principles, and scope.
 **Rule:** A round may refine the plan. A round must not silently change this document. Record each change in the "Change log" section with the reason and the person who decided it.
 
@@ -64,6 +64,8 @@ Each round must check its work against these principles. Contracts cite them as 
 Comparison authorities (BHS, BHQ, Dead Sea Scrolls, UBS6, Nestle–Aland, Göttingen Septuagint) are research references. They are not local datasets. Never claim that they were checked unless an authorized source was actually consulted.
 
 **Swete supplement (owner decision, version 2.4).** The pinned Swete digital files skip two printed pages of the same edition: Wisdom 3:4 (end) to 3:17 (start) (volume 2, page 608) and Theodotion Bel and the Dragon 36 (end) to 42 (volume 3, page 593). The project may fill only these two gaps with a small supplement transcribed from public-domain archive.org scans of Swete's printed edition (status NOT_IN_COPYRIGHT). Each verse records the scan identifier, the printed page, and the image checksum. Two independent transcriptions are compared character by character, and Claude Code checks the result against the page image. After this verification the two `known_source_gaps` entries are removed. No other edition is used.
+
+**Judith repair (owner decision, version 2.7).** The same file may also replace damaged verses of Judith in the digital Swete text (missing lines, words out of order, unreadable signs, wrong letters) with the text of the printed Swete edition. The rules of the supplement apply: public-domain archive.org scans, scan identifier, printed page, and image checksum for each part, and two independent transcriptions. The importer also checks the hash of the damaged text that it replaces. The repaired verses are 1:1, 1:7, 6:4, 9:3, 11:1, 14:10, 16:16, and 16:17.
 
 Each source must pass the license and provenance gate before import: publisher, exact revision (commit SHA), files, license scope, attribution, and checksum. Report discrepancies. Do not silently substitute data.
 
@@ -151,3 +153,4 @@ English is the default for code, documentation, research notes, and answers. Use
 | 2026-12-19 | Version 2.4: `agy` model Gemini Helium (Medium) (`gemini-helium-medium`) and compact review input (section 9); Swete supplement for the two missing printed pages (section 5). Mission and principles are unchanged. | `agy` quota restored and its model changed; the two Swete gaps are digitization defects (one skipped page each). Owner instruction at the start of round 29. | Project owner; drafted by Claude Code |
 | 2026-12-19 | Version 2.5: development process (sections 5 and 9): Claude Code (headless sessions, `claude-sonnet-5-5`, `low` effort) is the primary developer for drafts, final records, and fixes; `agy` keeps the routine reviews. Mission and principles are unchanged. | Codex workspace is out of credits. Owner instruction at the start of round 30. | Project owner; model choice by Claude Code (quota control) |
 | 2026-12-28 | Version 2.6: development process (section 9): model tiers, 2 or 3 batches per round with a quota estimate before each batch, and mechanical checks in scripts before model review. Mission and principles are unchanged. | Reduce the Claude Code quota use per batch; fixed costs per round were high with one batch. Owner instruction at the start of round 140. | Project owner; drafted by Claude Code |
+| 2027-01-02 | Version 2.7: repair of eight damaged Judith verses from scans of the printed Swete edition (section 5). Mission and principles are unchanged. | The digital Swete text lost or changed words in these verses; the printed page shows them. Owner instruction at the start of round 150. | Project owner; drafted by Claude Code |

@@ -21,7 +21,7 @@ PY
 
 The [source lock](../sources.lock.json) lists the repository path, SHA-256, and role of every file. SHA-256 was calculated from the raw bytes served at each pinned commit. A separate run of `fetch` verified all 92 files before installing them in the ignored `data/raw/` cache. It rechecks each cached file on every run. The second command uses only local files and rechecks every text file before reading its reference labels.
 
-The audit counts Swete labels after the importer applies the [verified supplement](../data/curated/swete-supplement.json). The raw file hashes cover the pinned files alone. For Wisdom 3:4–17 and Theodotion Bel 36–42, `word_provenance` records the origin of each text segment. The offsets count Unicode characters from zero and exclude the end position.
+The audit counts Swete labels after the importer applies the [verified supplement](../data/curated/swete-supplement.json). The raw file hashes cover the pinned files alone. For Wisdom 3:4–17 and Theodotion Bel 36–42, `word_provenance` records the origin of each text segment. The offsets count Unicode characters from zero and exclude the end position. The supplement also replaces eight damaged verses of Judith (1:1, 1:7, 6:4, 9:3, 11:1, 14:10, 16:16, 16:17) with the text of the printed edition. The importer stops if the pinned text of such a verse is not the expected damaged text.
 
 Run `python3 -m unittest discover -s tests -v` after fetching to test the audit against the pinned files. Set `LIVINGBIBLE_AUDIT_ROOT` to test an alternate project root with its own lock, canon map, and cache.
 

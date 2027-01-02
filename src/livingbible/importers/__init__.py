@@ -125,6 +125,9 @@ _SWETE_PAGES = {
     "59": ("1", 36, 42, "theoldtestamenti03swetuoft", "593"),
 }
 
+# Books with damaged verses that the supplement replaces as a whole.
+_SWETE_REPAIRED = {"20"}
+
 
 def load_swete_supplement(path):
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -161,7 +164,61 @@ def _validate_swete_supplement(data):
         segments[key] = {**item, "text": text, "supplement_id": data["id"]}
     if expected:
         raise ValueError(f"Missing Swete supplement segments {list(expected)}.")
+    _swete_repairs(data)
     return segments
+
+
+def _swete_repairs(data):
+    """Verses whose damaged pinned text is replaced from the printed edition: key -> (pinned hash, spans)."""
+    repairs = {}
+    for item in data["repairs"]["verses"]:
+        key = item["source_code"], item["chapter"], item["verse"]
+        parts = [segment["part"] for segment in item["segments"]]
+        if key in repairs or key[0] in _SWETE_PAGES or parts not in (["full"], ["start", "end"]):
+            raise ValueError(f"Unexpected Swete repair {key}.")
+        spans = []
+        for segment in item["segments"]:
+            page = data["repairs"]["scans"][segment["scan"]]["pages"][segment["printed_page"]]
+            text = segment["text"]
+            if not re.fullmatch("[0-9a-f]{64}", page["image_sha256"]):
+                raise ValueError(f"Invalid Swete scan metadata for {key}.")
+            if (not text.strip() or text != normalize("NFC", text)
+                    or sha256(text.encode()).hexdigest() != segment["text_sha256"]):
+                raise ValueError(f"Invalid Swete text_sha256 for {key}.")
+            spans.append((text, {
+                "supplement_id": data["id"], "scan": segment["scan"],
+                "printed_page": segment["printed_page"], "image_sha256": page["image_sha256"],
+                "part": segment["part"], "text_sha256": segment["text_sha256"],
+            }))
+        repairs[key] = item["pinned_text_sha256"], spans
+    if {key[0] for key in repairs} != _SWETE_REPAIRED:
+        raise ValueError("Unexpected books in the Swete repairs.")
+    return repairs
+
+
+def _joined_verse(book, chapter, verse, parts):
+    text = ""
+    provenance = []
+    for fragment, origin in parts:
+        if text:
+            text += " "
+        provenance.append({**origin, "start": len(text), "end": len(text) + len(fragment)})
+        text += fragment
+    return Verse(book, chapter, verse, text, "grc", word_provenance=tuple(provenance))
+
+
+def _repaired_rows(rows, repairs):
+    for row in rows:
+        repair = repairs.pop((row.book, row.chapter, row.verse), None)
+        if repair is None:
+            yield row
+            continue
+        pinned_hash, spans = repair
+        if sha256(normalize("NFC", row.text).encode()).hexdigest() != pinned_hash:
+            raise ValueError(f"Unexpected pinned Swete text at {row.book}.{row.chapter}.{row.verse}.")
+        yield _joined_verse(row.book, row.chapter, row.verse, spans)
+    if repairs:
+        raise ValueError(f"Missing pinned Swete rows for repairs {list(repairs)}.")
 
 
 def _supplemented_page(row, segments):
@@ -186,26 +243,23 @@ def _supplemented_page(row, segments):
             parts.insert(0 if at_start else 1, (pinned[number], {
                 "pinned_reference": reference, "part": "start" if at_start else "end",
             }))
-        text = ""
-        provenance = []
-        for fragment, origin in parts:
-            if text:
-                text += " "
-            provenance.append({**origin, "start": len(text), "end": len(text) + len(fragment)})
-            text += fragment
-        yield Verse(row.book, chapter, str(number), text, "grc", word_provenance=tuple(provenance))
+        yield _joined_verse(row.book, chapter, str(number), parts)
 
 
 def swete(stream, expected_book, *, root=Path(".")):
     rows = _swete_rows(stream, expected_book)
     # Fixture extracts can contain incomplete verses. Only join complete source files.
-    if root is None or expected_book not in _SWETE_PAGES:
+    if root is None or expected_book not in _SWETE_PAGES.keys() | _SWETE_REPAIRED:
         yield from rows
         return
     # A linked canon directory can share its curated inputs with another build.
     path = root / "data/curated/swete-supplement.json"
     if not path.exists() and (root / "data/canon").is_symlink():
         path = (root / "data/canon").resolve().parent / "curated" / path.name
+    if expected_book in _SWETE_REPAIRED:
+        repairs = _swete_repairs(json.loads(path.read_text(encoding="utf-8")))
+        yield from _repaired_rows(rows, {k: v for k, v in repairs.items() if k[0] == expected_book})
+        return
     segments = load_swete_supplement(path)
     chapter, first, _, _, _ = _SWETE_PAGES[expected_book]
     found = False

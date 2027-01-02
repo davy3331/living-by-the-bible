@@ -30,6 +30,48 @@ class CanonTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "33[.]3[.]4"):
             list(swete(StringIO("33.3.4 changed καὶ ἄτιμον ἐπʼ ἐσχάτων τὸ γῆρας αὐτῶν·"), "33", root=ROOT))
 
+    def test_swete_repairs_replace_damaged_judith_verses(self):
+        from livingbible.importers import swete
+
+        data = json.loads((ROOT / "data/curated/swete-supplement.json").read_text())
+        expected = {(r["chapter"], r["verse"]): r for r in data["repairs"]["verses"]}
+        with (ROOT / "data/raw/swete/data/20.Judith.txt").open(encoding="utf-8-sig") as stream:
+            rows = {(r.chapter, r.verse): r for r in swete(stream, "20", root=ROOT)}
+        self.assertEqual(len(rows), 339)
+        self.assertEqual({k for k, r in rows.items() if r.word_provenance}, set(expected))
+        self.assertEqual(set(expected), {("1", "1"), ("1", "7"), ("6", "4"), ("9", "3"),
+                                         ("11", "1"), ("14", "10"), ("16", "16"), ("16", "17")})
+        for key, repair in expected.items():
+            with self.subTest(key=key):
+                row = rows[key]
+                self.assertEqual(row.text, " ".join(s["text"] for s in repair["segments"]))
+                for span, segment in zip(row.word_provenance, repair["segments"], strict=True):
+                    self.assertEqual(row.text[span["start"]:span["end"]], segment["text"])
+                    self.assertEqual((span["scan"], span["printed_page"]),
+                                     (segment["scan"], segment["printed_page"]))
+        self.assertIn("κύριος πάσης τῆς γῆς. εἶπεν γάρ· οὐ ματαιωθήσεται τὰ ῥήματα", rows["6", "4"].text)
+        self.assertNotIn("?", "".join(r.text for r in rows.values()))
+
+    def test_swete_repair_rejects_changed_pinned_text_and_missing_rows(self):
+        from io import StringIO
+        from livingbible.importers import swete
+
+        with self.assertRaisesRegex(ValueError, "20[.]1[.]1"):
+            list(swete(StringIO("20.1.1 changed"), "20", root=ROOT))
+        with self.assertRaisesRegex(ValueError, "Missing pinned Swete rows"):
+            list(swete(StringIO("20.1.2 text"), "20", root=ROOT))
+
+    def test_swete_repair_rejects_bad_checksum(self):
+        from livingbible.importers import load_swete_supplement
+
+        data = json.loads((ROOT / "data/curated/swete-supplement.json").read_text())
+        data["repairs"]["verses"][0]["segments"][0]["text_sha256"] = "0" * 64
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "supplement.json"
+            path.write_text(json.dumps(data))
+            with self.assertRaisesRegex(ValueError, "text_sha256"):
+                load_swete_supplement(path)
+
     def test_canon_order_names_and_aliases(self):
         from livingbible.canon import load_canon, resolve_book
 

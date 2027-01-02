@@ -303,5 +303,215 @@
    "image_sha256": "9347fb17d8e6c8a083d8eed08ee92382897482e7890189baba820ccdbbaf8373",
    "text_sha256": "6626f1a2c161dcb453ac66939091410c46307f482b03ecbc2085058a921ceb06"
   }
- ]
+ ],
+ "repairs": {
+  "purpose": "Replaces eight Judith verses in which the pinned lxx-swete digitization has missing lines, words out of order, unreadable signs, or wrong letters. Owner decision of 2027-01-02, north star version 2.7.",
+  "method": "Two independent transcriptions from the page images (T1 Claude Code claude-opus-5-6; T2 agy gemini-helium-medium), compared character by character after NFC. Main text only; the apparatus, margin letters, and verse numbers are not transcribed. Elision U+02BC, high stop U+00B7, Unicode NFC.",
+  "scan_note": "In the Toronto scan, a folded piece of paper covers letters of Judith 16:16-17 on page 813. Page 813 therefore comes from the Wellesley scan of the same edition (volume 2, 1891).",
+  "verified": {
+   "date": "2027-01-02",
+   "by": "Claude Code (claude-opus-5-6)"
+  },
+  "scans": {
+   "oldtestamentingr02swetuoft": {
+    "volume": "2",
+    "item_date": "1896",
+    "contributor": "Robarts - University of Toronto",
+    "item_url": "https://archive.org/details/oldtestamentingr02swetuoft",
+    "possible_copyright_status": "NOT_IN_COPYRIGHT",
+    "pages": {
+     "781": {
+      "leaf": "0799",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0799.jp2/full/max/0/default.jpg",
+      "image_sha256": "27b993de0578de954c5dc95cfd2fb8d51462e1a155d8c6a970c28d46d8accbae"
+     },
+     "782": {
+      "leaf": "0800",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0800.jp2/full/max/0/default.jpg",
+      "image_sha256": "f02d393db153fb582b6f8bf21fa3ce7644fb3c816f845ff2f0626f31572d4c98"
+     },
+     "790": {
+      "leaf": "0808",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0808.jp2/full/max/0/default.jpg",
+      "image_sha256": "c3af93b7e47b22f84a7789970754df02a57b442e20d9a155d7836d47732f2aca"
+     },
+     "791": {
+      "leaf": "0809",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0809.jp2/full/max/0/default.jpg",
+      "image_sha256": "0251dfa3e58771663d754ad3ec88d6602c2d75c47d6cfbbe079acfcd4cfd0b86"
+     },
+     "799": {
+      "leaf": "0817",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0817.jp2/full/max/0/default.jpg",
+      "image_sha256": "bb41bef5592f485bcf8e157f6fca3a883187102700d00d3628dae97be0364602"
+     },
+     "803": {
+      "leaf": "0821",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0821.jp2/full/max/0/default.jpg",
+      "image_sha256": "2614dc7de504e194966346f05d2a65d8be0c3660d9623f4bec628f5708ae504a"
+     },
+     "809": {
+      "leaf": "0827",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0827.jp2/full/max/0/default.jpg",
+      "image_sha256": "9e1d3604ca2569b11467efcdbb577e7953800d6bdd02e921af5ac0a74d8c31f2"
+     },
+     "814": {
+      "leaf": "0832",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swetuoft%2foldtestamentingr02swetuoft_jp2.zip%2foldtestamentingr02swetuoft_jp2%2foldtestamentingr02swetuoft_0832.jp2/full/max/0/default.jpg",
+      "image_sha256": "f3909b4c0cb1be9ba591bd719c9c12b7f5f3daba6fd009d3122167986bba8c90"
+     }
+    }
+   },
+   "oldtestamentingr02swet": {
+    "volume": "2",
+    "item_date": "1891",
+    "contributor": "Wellesley College Library",
+    "item_url": "https://archive.org/details/oldtestamentingr02swet",
+    "possible_copyright_status": "NOT_IN_COPYRIGHT",
+    "pages": {
+     "813": {
+      "leaf": "0841",
+      "image_url": "https://iiif.archive.org/image/iiif/3/oldtestamentingr02swet%2foldtestamentingr02swet_jp2.zip%2foldtestamentingr02swet_jp2%2foldtestamentingr02swet_0841.jp2/full/max/0/default.jpg",
+      "image_sha256": "39bef9398d6001cf8ae8a429016bbf7eb1a6c850230909f340d2b6b1890de078"
+     }
+    }
+   }
+  },
+  "verses": [
+   {
+    "source_code": "20",
+    "chapter": "1",
+    "verse": "1",
+    "pinned_text_sha256": "b7ee0a018dcd65eca76444d2ab5416c63affaf565072d4865c2cc80b9f566736",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "781",
+      "text": "ΕΤΟΥΣ δωδεκάτου τῆς βασιλείας Ναβουχοδονοσόρ, ὃς ἐβασίλευσεν Ἀσσυρίων ἐν Νινευὴ τῇ πόλει τῇ μεγάλῃ, ἐν ταῖς ἡμέραις Ἀρφαξάδ, ὃς ἐβασίλευσεν Μήδων ἐν Ἐκβατάνοις",
+      "text_sha256": "62b23fa446f46b708fd3f8f50c183f21624ec6c45af41d93a7bd8f9601dcc408"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "1",
+    "verse": "7",
+    "pinned_text_sha256": "5588b92143b85c859f017b60c4ec2fc068de55c92b0b9e4b9db2e467a23d0577",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "782",
+      "text": "Καὶ ἀπέστειλεν Ναβουχοδονοσὸρ βασιλεὺς Ἀσσυρίων ἐπὶ πάντας τοὺς κατοικοῦντας τὴν Περσίδα καὶ ἐπὶ πάντας τοὺς κατοικοῦντας πρὸς δυσμαῖς, τοὺς κατοικοῦντας τὴν Κιλικίαν καὶ Δαμασκόν, τὸν Λίβανον καὶ Ἀντιλίβανον, καὶ πάντας τοὺς κατοικοῦντας κατὰ πρόσωπον παραλίας,",
+      "text_sha256": "2bdf3e597613176965a2a92d2591412a9f434c5d7c35e403eda2b391d152fc8e"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "6",
+    "verse": "4",
+    "pinned_text_sha256": "254dd401f1c1557b5f6de7f06119368cc921eaed9f2a34e7f10fef9d8048203b",
+    "segments": [
+     {
+      "part": "start",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "790",
+      "text": "κατακαύσομεν γὰρ",
+      "text_sha256": "574e9432790a6bbf4d0447d45e627632f1ee5c7802fc43162978b716511202b6"
+     },
+     {
+      "part": "end",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "791",
+      "text": "αὐτοὺς ἐν αὐτοῖς, καὶ τὰ ὅρια αὐτῶν μεθυσθήσεται ἐν τῷ αἵματι αὐτῶν, καὶ τὰ πεδία αὐτῶν πληρωθήσεται νεκρῶν αὐτῶν· καὶ οὐκ ἀντιστήσεται τὸ ἴχνος τῶν ποδῶν αὐτῶν κατὰ πρόσωπον ἡμῶν, ἀλλʼ ἀπωλείᾳ ἀπολοῦνται, λέγει ὁ βασιλεὺς Ναβουχοδονοσόρ, κύριος πάσης τῆς γῆς. εἶπεν γάρ· οὐ ματαιωθήσεται τὰ ῥήματα τῶν λόγων αὐτοῦ.",
+      "text_sha256": "b968651f9069e7da0f6e02e551b22ae4936dbcb790f30978c174178c6fb7ac77"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "9",
+    "verse": "3",
+    "pinned_text_sha256": "41433559105e6bf3963c22ba919c5d786b26b4ed1b453ed74b6318849ea40280",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "799",
+      "text": "ἀνθʼ ὧν ἔδωκας ἄρχοντας αὐτῶν εἰς φόνον, καὶ τὴν στρωμνὴν αὐτῶν ἣ ᾐδέσατο τὴν ἀπάτην αὐτῶν ἀπατηθεῖσαν εἰς αἷμα, καὶ ἐπάταξας δούλους ἐπὶ δυνάσταις καὶ δυνάστας ἐπὶ θρόνους αὐτῶν·",
+      "text_sha256": "df2bd69625d7010f3ec0d8a9b6ee685c4752989ef95853bcfa7ad2f1e84cde32"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "11",
+    "verse": "1",
+    "pinned_text_sha256": "620c693a83607218b17dede2db37a99ac64774068cb4c1aa3f6b6c95310c92b4",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "803",
+      "text": "Καὶ εἶπεν πρὸς αὐτὴν Ὀλοφέρνης Θάρσησον, γύναι, μὴ φοβηθῇς τῇ καρδίᾳ σου· ὅτι ἐγὼ οὐκ ἐκάκωσα ἄνθρωπον ὅστις ᾑρέτικεν δουλεύειν βασιλεῖ Ναβουχοδονοσὸρ πάσης τῆς γῆς.",
+      "text_sha256": "c078c1802eb3c974a917d6ea27706b5ee0e9f535c04af419ec80a68905d8f592"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "14",
+    "verse": "10",
+    "pinned_text_sha256": "a229be32bd00cbd5572ecf5500acdc906e84ca3982f1adf3987ddc6c85d887d0",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "809",
+      "text": "ἰδὼν δὲ Ἀχιὼρ πάντα ὅσα ἐποίησεν ὁ θεὸς τοῦ Ἰσραήλ, ἐπίστευσεν τῷ θεῷ σφόδρα, καὶ περιετέμετο τὴν σάρκα τῆς ἀκροβυστίας αὐτοῦ, καὶ προσετέθη πρὸς τὸν οἶκον Ἰσραὴλ ἕως τῆς ἡμέρας ταύτης.",
+      "text_sha256": "1095b693ddefb8d2fbc609d13cd14b18a9a3b6f03fb70af96d92566f3ef93cb2"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "16",
+    "verse": "16",
+    "pinned_text_sha256": "a24823067c7e56a67de4bc196e2024d013156aa756846c9fd2de3e6b3f94eb10",
+    "segments": [
+     {
+      "part": "full",
+      "scan": "oldtestamentingr02swet",
+      "printed_page": "813",
+      "text": "ὅτι μικρὸν πᾶσα θυσία εἰς ὀσμὴν εὐωδίας, καὶ ἐλάχιστον πᾶν στέαρ εἰς ὁλοκαύτωμά σοι· ὁ δὲ φοβούμενος τὸν κύριον μέγας διὰ παντός.",
+      "text_sha256": "e5482d402fb9f3fe280c4bba314481a3acd72f42afdbc5d5ba58d8429d781d28"
+     }
+    ]
+   },
+   {
+    "source_code": "20",
+    "chapter": "16",
+    "verse": "17",
+    "pinned_text_sha256": "29805754b549ad82b37f52827985f2007e3e129f878bba38fe3fdc9512bcc22d",
+    "segments": [
+     {
+      "part": "start",
+      "scan": "oldtestamentingr02swet",
+      "printed_page": "813",
+      "text": "οὐαὶ ἔθνεσιν ἐπανισταμένοις τῷ γένει μου·",
+      "text_sha256": "799619ea03fe2421fda0989b8db46c706b29952b3e63e3e4c33ae3d784625d48"
+     },
+     {
+      "part": "end",
+      "scan": "oldtestamentingr02swetuoft",
+      "printed_page": "814",
+      "text": "Κύριος Παντοκράτωρ ἐκδικήσει αὐτοὺς ἐν ἡμέρᾳ κρίσεως, δοῦναι πῦρ καὶ σκώληκας εἰς σάρκας αὐτῶν, καὶ κλαύσονται ἐν αἰσθήσει ἕως αἰῶνος.",
+      "text_sha256": "198429dbf47c686fc90c1e6726745b5ef5dc0d033fa96cebf1e3cf5b5f09b180"
+     }
+    ]
+   }
+  ]
+ }
 }
