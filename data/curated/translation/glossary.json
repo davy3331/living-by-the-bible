@@ -2118,7 +2118,8 @@
       "Mt 7:12",
       "Lu 10:26",
       "Swete 20 11:12",
-      "Swete 23 2:68"
+      "Swete 23 2:68",
+      "Swete 23 13:3"
     ],
     "source_forms": {
       "Mt 5:17": [
@@ -2138,6 +2139,9 @@
       ],
       "Swete 23 2:68": [
         "νόμου"
+      ],
+      "Swete 23 13:3": [
+        "νόμων"
       ]
     }
   },
@@ -2974,6 +2978,10 @@
       {
         "english": "older man or older woman",
         "condition": "When the term is paired with younger men or women and the passage explicitly distinguishes the sexes."
+      },
+      {
+        "condition": "When the comparative adjective modifies sons and compares their age (1 Maccabees 16:2).",
+        "english": "older"
       }
     ],
     "reason": "Distinguish age from office.",
@@ -2981,7 +2989,8 @@
       "Jn 8:9",
       "1Tim 5:17",
       "1Tim 5:1",
-      "1Tim 5:2"
+      "1Tim 5:2",
+      "Swete 23 16:2"
     ],
     "source_forms": {
       "Jn 8:9": [
@@ -2995,6 +3004,9 @@
       ],
       "1Tim 5:2": [
         "πρεσβυτέρας"
+      ],
+      "Swete 23 16:2": [
+        "πρεσβυτέρους"
       ]
     }
   },
@@ -3565,6 +3577,18 @@
       {
         "condition": "When the king frees a place, an authority, a payment, or a tribute from a claim or gives it up (1 Maccabees 10:30, 10:31, 10:32, 10:33, 10:42).",
         "english": "release"
+      },
+      {
+        "condition": "When the object is a person who is held captive and the verb means to set him free (1 Maccabees 13:16, 13:19).",
+        "english": "release"
+      },
+      {
+        "condition": "When kings are the subject and the object is remissions (1 Maccabees 15:5).",
+        "english": "grant"
+      },
+      {
+        "condition": "When the passive imperative has a debt as its subject (1 Maccabees 15:8).",
+        "english": "remit"
       }
     ],
     "reason": "Keep forgiveness and related actions distinct where the object requires it.",
@@ -3596,7 +3620,12 @@
       "Swete 23 10:31",
       "Swete 23 10:32",
       "Swete 23 10:33",
-      "Swete 23 10:42"
+      "Swete 23 10:42",
+      "Swete 23 13:16",
+      "Swete 23 13:19",
+      "Swete 23 15:12",
+      "Swete 23 15:5",
+      "Swete 23 15:8"
     ],
     "source_forms": {
       "Mt 6:14": [
@@ -3683,6 +3712,22 @@
       ],
       "Swete 23 10:42": [
         "ἀφίεται"
+      ],
+      "Swete 23 13:16": [
+        "ἀφεθεὶς",
+        "ἀφήσομεν"
+      ],
+      "Swete 23 13:19": [
+        "ἀφῆκεν"
+      ],
+      "Swete 23 15:12": [
+        "ἀφῆκαν"
+      ],
+      "Swete 23 15:5": [
+        "ἀφῆκάν"
+      ],
+      "Swete 23 15:8": [
+        "ἀφιέσθω"
       ]
     }
   },
@@ -3732,6 +3777,10 @@
       {
         "english": "return",
         "condition": "When the text describes restoring an item, returning a person to someone (Lu 9:42), or returning a penalty to the one who earned it (Tobit 14:10)."
+      },
+      {
+        "condition": "When the object is letters handed to the persons addressed (1 Maccabees 12:17).",
+        "english": "deliver"
       }
     ],
     "reason": "Explain the relation to what was owed or done.",
@@ -3750,7 +3799,9 @@
       "Lu 12:59",
       "Swete 21 14:10",
       "Swete 19 8:18a",
-      "Swete 23 10:9"
+      "Swete 23 10:9",
+      "Swete 23 12:17",
+      "Swete 23 14:25"
     ],
     "source_forms": {
       "Lu 19:8": [
@@ -3797,6 +3848,12 @@
       ],
       "Swete 23 10:9": [
         "ἀπέδωκαν"
+      ],
+      "Swete 23 12:17": [
+        "ἀποδοῦναι"
+      ],
+      "Swete 23 14:25": [
+        "ἀποδώσομεν"
       ]
     }
   },
@@ -4074,6 +4131,10 @@
       {
         "condition": "When διὰ τέλους is joined to a present verb and describes a continuing state (Esther (Greek) 3:7a).",
         "english": "continually"
+      },
+      {
+        "condition": "When the plural names payments owed to a king together with tenths (1 Maccabees 11:35).",
+        "english": "tax"
       }
     ],
     "reason": "Distinguish the fiscal sense from the ordinary sense of end.",
@@ -4081,7 +4142,8 @@
       "Ro 13:7",
       "Mt 17:25",
       "Swete 20 7:30",
-      "Swete 19 3:7a"
+      "Swete 19 3:7a",
+      "Swete 23 11:35"
     ],
     "source_forms": {
       "Ro 13:7": [
@@ -4095,6 +4157,9 @@
       ],
       "Swete 19 3:7a": [
         "τέλους"
+      ],
+      "Swete 23 11:35": [
+        "τελῶν"
       ]
     }
   },
@@ -4405,14 +4470,23 @@
     "lemma": "ἐπιμελέομαι",
     "transliteration": "epimeleomai",
     "default_english": "care for",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "take care",
+        "condition": "When a genitive infinitive states the task to be done (1 Maccabees 11:37)."
+      }
+    ],
     "reason": "State the act of care directly.",
     "source_examples": [
-      "Lu 10:34-35"
+      "Lu 10:34-35",
+      "Swete 23 11:37"
     ],
     "source_forms": {
       "Lu 10:34-35": [
         "επιμεληθητι"
+      ],
+      "Swete 23 11:37": [
+        "ἐπιμελεῖσθε"
       ]
     }
   },
@@ -4940,15 +5014,23 @@
       {
         "english": "tempt",
         "condition": "When the aim is to induce wrongdoing."
+      },
+      {
+        "condition": "When the verb takes an infinitive and means to attempt an action (1 Maccabees 12:10).",
+        "english": "try"
       }
     ],
     "reason": "Distinguish testing from a temptation to sin.",
     "source_examples": [
-      "Jn 8:4-6"
+      "Jn 8:4-6",
+      "Swete 23 12:10"
     ],
     "source_forms": {
       "Jn 8:4-6": [
         "πειραζοντεσ"
+      ],
+      "Swete 23 12:10": [
+        "ἐπειράθημεν"
       ]
     }
   },
@@ -5523,7 +5605,8 @@
     "source_examples": [
       "Mk 3:5",
       "Ro 12:19",
-      "Lu 21:23"
+      "Lu 21:23",
+      "Swete 23 15:36"
     ],
     "source_forms": {
       "Mk 3:5": [
@@ -5534,6 +5617,9 @@
       ],
       "Lu 21:23": [
         "ὀργὴ"
+      ],
+      "Swete 23 15:36": [
+        "ὀργὴν"
       ]
     }
   },
@@ -6232,7 +6318,7 @@
       },
       {
         "english": "stand against",
-        "condition": "When the object is the words or the voice of a person, or a person in battle (Judith 8:28, 11:18, 16:14)."
+        "condition": "When the object is the words or the voice of a person, or a person in battle (Judith 8:28, 11:18, 16:14; 1 Maccabees 14:29)."
       }
     ],
     "reason": "Keep the scope of the action clear from context.",
@@ -6241,7 +6327,9 @@
       "Ro 13:2",
       "Ac 13:8",
       "Swete 20 2:25",
-      "Swete 20 8:28"
+      "Swete 20 8:28",
+      "Swete 23 11:38",
+      "Swete 23 14:29"
     ],
     "source_forms": {
       "Mt 5:39": [
@@ -6258,6 +6346,12 @@
       ],
       "Swete 20 8:28": [
         "ἀντιστήσεται"
+      ],
+      "Swete 23 11:38": [
+        "ἀνθεστήκει"
+      ],
+      "Swete 23 14:29": [
+        "ἀντέστησαν"
       ]
     }
   },
@@ -6533,6 +6627,10 @@
       {
         "condition": "When it names the matters of a kingdom (1 Maccabees 10:37).",
         "english": "affairs"
+      },
+      {
+        "condition": "When the plural object of ἔχω names duties that a man held, in a debt to the royal treasury (1 Maccabees 13:15).",
+        "english": "office"
       }
     ],
     "reason": "Keep the condition of the recipient explicit.",
@@ -6540,7 +6638,8 @@
       "Eph 4:28",
       "Swete 23 10:37",
       "Swete 23 10:41",
-      "Swete 23 10:42"
+      "Swete 23 10:42",
+      "Swete 23 13:15"
     ],
     "source_forms": {
       "Eph 4:28": [
@@ -6554,6 +6653,9 @@
       ],
       "Swete 23 10:42": [
         "χρειῶν"
+      ],
+      "Swete 23 13:15": [
+        "χρείας"
       ]
     }
   },
@@ -10435,11 +10537,17 @@
     "lemma": "ἐπαρκέω",
     "transliteration": "eparkeo",
     "default_english": "support",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is taxes and dues that a king gives to a people as a concession (1 Maccabees 11:35).",
+        "english": "grant"
+      }
+    ],
     "reason": "Preserve the responsibility to assist those in need.",
     "source_examples": [
       "1Tim 5:10",
-      "1Tim 5:16"
+      "1Tim 5:16",
+      "Swete 23 11:35"
     ],
     "source_forms": {
       "1Tim 5:10": [
@@ -10447,6 +10555,9 @@
       ],
       "1Tim 5:16": [
         "επαρκειτω"
+      ],
+      "Swete 23 11:35": [
+        "ἐπαρκέσομεν"
       ]
     }
   },
@@ -10515,7 +10626,8 @@
       "Mk 6:26",
       "Lu 10:16",
       "Swete 20 16:5",
-      "Swete 20 14:18"
+      "Swete 20 14:18",
+      "Swete 23 11:36"
     ],
     "source_forms": {
       "1Tim 5:12": [
@@ -10533,6 +10645,9 @@
       ],
       "Swete 20 14:18": [
         "Ἠθέτησαν"
+      ],
+      "Swete 23 11:36": [
+        "ἀθετήσεται"
       ]
     }
   },
@@ -10892,14 +11007,23 @@
     "lemma": "ἐπανόρθωσις",
     "transliteration": "epanorthosis",
     "default_english": "correction",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When it names the repair of fortified places and towns (1 Maccabees 14:34).",
+        "english": "restoration"
+      }
+    ],
     "reason": "Keep this purpose of Scripture distinct from rebuke and training.",
     "source_examples": [
-      "2Tim 3:16"
+      "2Tim 3:16",
+      "Swete 23 14:34"
     ],
     "source_forms": {
       "2Tim 3:16": [
         "επανορθωσιν"
+      ],
+      "Swete 23 14:34": [
+        "ἐπανορθώσει"
       ]
     }
   },
@@ -11634,7 +11758,8 @@
       "Mk 9:15",
       "Mk 15:18",
       "Lu 1:40",
-      "Swete 21 5:10"
+      "Swete 21 5:10",
+      "Swete 23 12:17"
     ],
     "source_forms": {
       "Mt 5:47": [
@@ -11655,6 +11780,9 @@
       ],
       "Swete 21 5:10": [
         "ἠσπάσαντο"
+      ],
+      "Swete 23 12:17": [
+        "ἀσπάσασθαι"
       ]
     }
   },
@@ -12546,6 +12674,10 @@
       {
         "english": "plan",
         "condition": "When the object is a course of action that a person decides to take (2 Corinthians 1:17)."
+      },
+      {
+        "condition": "When the present middle takes an infinitive and states an action that the speaker intends (1 Maccabees 15:3).",
+        "english": "intend"
       }
     ],
     "reason": "Keep the act of deliberating before deciding.",
@@ -12553,7 +12685,8 @@
       "Lu 14:31",
       "2Co 1:17",
       "Swete 19 prologue:11",
-      "Swete 23 8:30"
+      "Swete 23 8:30",
+      "Swete 23 15:3"
     ],
     "source_forms": {
       "Lu 14:31": [
@@ -12567,6 +12700,9 @@
       ],
       "Swete 23 8:30": [
         "βουλεύσωνται"
+      ],
+      "Swete 23 15:3": [
+        "βουλεύομαι"
       ]
     }
   },
@@ -13087,7 +13223,8 @@
     "source_examples": [
       "Jn 8:12",
       "Lu 12:3",
-      "Lu 16:8"
+      "Lu 16:8",
+      "Swete 23 12:29"
     ],
     "source_forms": {
       "Jn 8:12": [
@@ -13098,6 +13235,9 @@
       ],
       "Lu 16:8": [
         "φωτὸς"
+      ],
+      "Swete 23 12:29": [
+        "φῶτα"
       ]
     }
   },
@@ -13384,7 +13524,8 @@
       "Ac 4:21",
       "Jn 21:19",
       "Swete 23 2:18",
-      "Swete 23 10:88"
+      "Swete 23 10:88",
+      "Swete 23 15:9"
     ],
     "source_forms": {
       "1Co 6:20": [
@@ -13407,6 +13548,9 @@
       ],
       "Swete 23 10:88": [
         "δοξάσαι"
+      ],
+      "Swete 23 15:9": [
+        "δοξάσωμέν"
       ]
     }
   },
@@ -13643,7 +13787,8 @@
     "source_examples": [
       "Col 3:9",
       "Ac 5:3",
-      "Ac 5:4"
+      "Ac 5:4",
+      "Swete 23 11:53"
     ],
     "source_forms": {
       "Col 3:9": [
@@ -13654,6 +13799,9 @@
       ],
       "Ac 5:4": [
         "ἐψεύσω"
+      ],
+      "Swete 23 11:53": [
+        "ἐψεύσατο"
       ]
     }
   },
@@ -14376,7 +14524,9 @@
       "Jn 12:35",
       "Swete 23 1:19",
       "Swete 23 2:32",
-      "Swete 19 4:12a"
+      "Swete 19 4:12a",
+      "Swete 23 11:66",
+      "Swete 23 15:30"
     ],
     "source_forms": {
       "Jn 8:3-4": [
@@ -14407,6 +14557,12 @@
       ],
       "Swete 19 4:12a": [
         "κατειλημμένη"
+      ],
+      "Swete 23 11:66": [
+        "κατελάβετο"
+      ],
+      "Swete 23 15:30": [
+        "κατελάβεσθε"
       ]
     }
   },
@@ -15190,7 +15346,8 @@
       "Lu 22:37",
       "Jn 19:28",
       "Jn 19:30",
-      "Swete 21 7:9"
+      "Swete 21 7:9",
+      "Swete 23 13:10"
     ],
     "source_forms": {
       "Ro 13:6": [
@@ -15222,6 +15379,9 @@
       ],
       "Swete 21 7:9": [
         "τελεσθήτω"
+      ],
+      "Swete 23 13:10": [
+        "τελέσαι"
       ]
     }
   },
@@ -15584,7 +15744,8 @@
       "Mk 8:25",
       "Mt 17:11",
       "Swete 20 6:10",
-      "Swete 20 6:7"
+      "Swete 20 6:7",
+      "Swete 23 15:3"
     ],
     "source_forms": {
       "Mk 3:5": [
@@ -15601,6 +15762,9 @@
       ],
       "Swete 20 6:7": [
         "ἀποκαταστήσουσίν"
+      ],
+      "Swete 23 15:3": [
+        "ἀποκαταστήσω"
       ]
     }
   },
@@ -16399,7 +16563,8 @@
       "Swete 21 14:11",
       "Swete 21 4:10",
       "Swete 19 10:6",
-      "Swete 23 2:60"
+      "Swete 23 2:60",
+      "Swete 23 12:15"
     ],
     "source_forms": {
       "Mt 6:13": [
@@ -16425,6 +16590,9 @@
       ],
       "Swete 23 2:60": [
         "ἐρύσθη"
+      ],
+      "Swete 23 12:15": [
+        "ἐρύσθημεν"
       ]
     }
   },
@@ -17357,12 +17525,17 @@
       {
         "condition": "When κατὰ πρόσωπον with a genitive gives the position before a place or a building (1 Maccabees 4:57, 4:61).",
         "english": "in front of"
+      },
+      {
+        "condition": "When κατὰ προσώπου with a genitive names the place across from a camp (1 Maccabees 13:13).",
+        "english": "opposite"
       }
     ],
     "reason": "The hypocrites alter the appearance of their faces while fasting.",
     "source_examples": [
       "Mt 6:16",
-      "Swete 23 4:61"
+      "Swete 23 4:61",
+      "Swete 23 13:13"
     ],
     "source_forms": {
       "Mt 6:16": [
@@ -17370,6 +17543,9 @@
       ],
       "Swete 23 4:61": [
         "πρόσωπον"
+      ],
+      "Swete 23 13:13": [
+        "προσώπου"
       ]
     }
   },
@@ -17386,7 +17562,8 @@
       "Mt 25:10",
       "Mt 27:60",
       "Jn 20:19",
-      "Jn 20:26"
+      "Jn 20:26",
+      "Swete 23 12:38"
     ],
     "source_forms": {
       "Mt 6:6": [
@@ -17406,6 +17583,9 @@
       ],
       "Jn 20:26": [
         "θυρῶν"
+      ],
+      "Swete 23 12:38": [
+        "θύρας"
       ]
     }
   },
@@ -17562,7 +17742,10 @@
       "Swete 20 8:9",
       "Swete 20 10:15",
       "Swete 19 4:17a",
-      "Swete 23 7:35"
+      "Swete 23 7:35",
+      "Swete 23 11:40",
+      "Swete 23 15:21",
+      "Swete 23 15:30"
     ],
     "source_forms": {
       "Mt 18:34": [
@@ -17634,6 +17817,15 @@
       ],
       "Swete 23 7:35": [
         "παραδοθῇ"
+      ],
+      "Swete 23 11:40": [
+        "παραδοῖ"
+      ],
+      "Swete 23 15:21": [
+        "παράδοτε"
+      ],
+      "Swete 23 15:30": [
+        "παράδοτε"
       ]
     }
   },
@@ -18361,7 +18553,7 @@
         "condition": "When referring to the chief civil officials of a Roman colony (Ac 16:20, 16:22, 16:35, 16:36, 16:38)."
       },
       {
-        "condition": "When the person is sent by a state to lead an army against a people (1 Maccabees 8:10, 10:65).",
+        "condition": "When the person is sent by a state to lead an army against a people, or leads a nation as its military head (1 Maccabees 8:10, 10:65, 14:42, 14:47).",
         "english": "general"
       }
     ],
@@ -18739,7 +18931,8 @@
       "Re 18:12",
       "Ac 16:24",
       "Mt 26:47",
-      "Mt 26:55"
+      "Mt 26:55",
+      "Swete 23 14:8"
     ],
     "source_forms": {
       "Ac 5:30": [
@@ -18757,6 +18950,9 @@
       ],
       "Mt 26:55": [
         "ξύλων"
+      ],
+      "Swete 23 14:8": [
+        "ξύλα"
       ]
     }
   },
@@ -18821,7 +19017,11 @@
       },
       {
         "english": "raise",
-        "condition": "When the object is a voice (Judith 16:11)."
+        "condition": "When the object is a voice (Judith 16:11), or a wall or a structure that is built higher (1 Maccabees 12:36)."
+      },
+      {
+        "condition": "When the object is a tomb or monument that is built to be seen (1 Maccabees 13:27).",
+        "english": "raise high"
       }
     ],
     "reason": "God exalts Jesus in the account.",
@@ -18837,7 +19037,9 @@
       "Swete 20 9:7",
       "Swete 20 16:1",
       "Swete 20 16:11",
-      "Swete 23 1:3"
+      "Swete 23 1:3",
+      "Swete 23 12:36",
+      "Swete 23 13:27"
     ],
     "source_forms": {
       "Ac 5:31": [
@@ -18877,6 +19079,12 @@
       ],
       "Swete 23 1:3": [
         "ὑψώθη"
+      ],
+      "Swete 23 12:36": [
+        "ὑψῶσαι"
+      ],
+      "Swete 23 13:27": [
+        "ὕψωσεν"
       ]
     }
   },
@@ -19878,10 +20086,6 @@
     "default_english": "show",
     "alternatives": [
       {
-        "english": "commend",
-        "condition": "When the object is a person who is introduced or recommended to others (Romans 16:1), including people who commend themselves (2 Corinthians 3:1, 4:2, 5:12, 6:4)."
-      },
-      {
         "english": "stand with",
         "condition": "When an intransitive perfect participle describes people standing beside another person (Lu 9:32)."
       },
@@ -19892,6 +20096,10 @@
       {
         "english": "start",
         "condition": "When the object is war or battle (1 Maccabees 1:2, 1:18)."
+      },
+      {
+        "english": "commend",
+        "condition": "When the object is a person who is introduced or recommended to others (Romans 16:1; 1 Maccabees 12:43), including people who commend themselves (2 Corinthians 3:1, 4:2, 5:12, 6:4)."
       }
     ],
     "reason": "The hypothetical argument asks whether unrighteousness shows God's righteousness.",
@@ -19905,7 +20113,8 @@
       "2Co 6:4",
       "2Co 12:11",
       "Lu 9:32",
-      "Swete 23 1:2"
+      "Swete 23 1:2",
+      "Swete 23 12:43"
     ],
     "source_forms": {
       "Ro 3:5": [
@@ -19937,6 +20146,9 @@
       ],
       "Swete 23 1:2": [
         "συνεστήσατο"
+      ],
+      "Swete 23 12:43": [
+        "συνέστησεν"
       ]
     }
   },
@@ -20158,6 +20370,10 @@
       {
         "english": "direct",
         "condition": "When the middle voice with a dative person and a place states where someone is to go (Mt 28:16)."
+      },
+      {
+        "english": "arrange",
+        "condition": "When the middle or passive verb has a group as subject that takes position to attack (1 Maccabees 12:26)."
       }
     ],
     "reason": "The passive describes how the authorities were placed by God.",
@@ -20168,7 +20384,8 @@
       "Mt 28:16",
       "Lu 7:8",
       "Swete 21 1:21",
-      "Swete 19 3:6a"
+      "Swete 19 3:6a",
+      "Swete 23 12:26"
     ],
     "source_forms": {
       "Ro 13:1": [
@@ -20191,6 +20408,9 @@
       ],
       "Swete 19 3:6a": [
         "τεταγμένου"
+      ],
+      "Swete 23 12:26": [
+        "τάσσονται"
       ]
     }
   },
@@ -21474,7 +21694,8 @@
       "Lu 12:35",
       "Lu 24:32",
       "Jn 5:35",
-      "Jn 15:6"
+      "Jn 15:6",
+      "Swete 23 12:29"
     ],
     "source_forms": {
       "1Co 13:3": [
@@ -21491,6 +21712,9 @@
       ],
       "Jn 15:6": [
         "καίεται"
+      ],
+      "Swete 23 12:29": [
+        "καιόμενα"
       ]
     }
   },
@@ -22845,7 +23069,7 @@
       },
       {
         "english": "receive",
-        "condition": "When the object is a bride given by her father (Tobit 7:11, 7:12)."
+        "condition": "When the object is a bride given by her father (Tobit 7:11, 7:12), or a gift that was sent to the speakers (1 Maccabees 13:37)."
       }
     ],
     "reason": "What is received corresponds to the wrong done.",
@@ -22856,7 +23080,8 @@
       "Lu 7:37",
       "Swete 21 9:2",
       "Swete 21 7:11",
-      "Swete 21 7:12"
+      "Swete 21 7:12",
+      "Swete 23 13:37"
     ],
     "source_forms": {
       "Col 3:25": [
@@ -22879,6 +23104,9 @@
       ],
       "Swete 21 7:12": [
         "κομίζου"
+      ],
+      "Swete 23 13:37": [
+        "κεκομίσμεθα"
       ]
     }
   },
@@ -23167,7 +23395,10 @@
     "reason": "Hostilities are listed with strife and jealousy.",
     "source_examples": [
       "Gal 5:20",
-      "Lu 23:12"
+      "Lu 23:12",
+      "Swete 23 11:40",
+      "Swete 23 13:17",
+      "Swete 23 13:6"
     ],
     "source_forms": {
       "Gal 5:20": [
@@ -23175,6 +23406,15 @@
       ],
       "Lu 23:12": [
         "ἔχθρᾳ"
+      ],
+      "Swete 23 11:40": [
+        "ἔχθραν"
+      ],
+      "Swete 23 13:17": [
+        "ἔχθραν"
+      ],
+      "Swete 23 13:6": [
+        "ἔχθρας"
       ]
     }
   },
@@ -23727,7 +23967,8 @@
     "source_examples": [
       "Jam 1:27",
       "Swete 19 8:20a",
-      "Swete 19 4:23a"
+      "Swete 19 4:23a",
+      "Swete 23 12:13"
     ],
     "source_forms": {
       "Jam 1:27": [
@@ -23738,6 +23979,9 @@
       ],
       "Swete 19 4:23a": [
         "θλίψεως"
+      ],
+      "Swete 23 12:13": [
+        "θλίψεις"
       ]
     }
   },
@@ -23953,6 +24197,10 @@
       {
         "condition": "When the perfect passive participle describes a person supported by sons and brothers (1 Maccabees 2:17).",
         "english": "support"
+      },
+      {
+        "condition": "When the aorist indicative has a person as subject and the sentence tells of resisting enemies (1 Maccabees 14:26).",
+        "english": "stand firm"
       }
     ],
     "reason": "Strengthening the heart is paired with patience.",
@@ -23960,7 +24208,8 @@
       "Jam 5:8",
       "Lu 9:51",
       "Lu 16:26",
-      "Swete 23 2:17"
+      "Swete 23 2:17",
+      "Swete 23 14:26"
     ],
     "source_forms": {
       "Jam 5:8": [
@@ -23974,6 +24223,9 @@
       ],
       "Swete 23 2:17": [
         "ἐστηριγμένος"
+      ],
+      "Swete 23 14:26": [
+        "ἐστήρισεν"
       ]
     }
   },
@@ -29437,7 +29689,8 @@
       "Swete 21 7:17",
       "Swete 20 15:11",
       "Swete 23 2:7",
-      "Swete 23 6:58"
+      "Swete 23 6:58",
+      "Swete 23 16:19"
     ],
     "source_forms": {
       "Swete 2 21:23": [
@@ -29502,6 +29755,9 @@
       ],
       "Swete 23 6:58": [
         "δῶμεν"
+      ],
+      "Swete 23 16:19": [
+        "δῷ"
       ]
     },
     "status": "draft"
@@ -30128,6 +30384,10 @@
       {
         "english": "succeed",
         "condition": "For a journey or a plan that goes well (Romans 1:10)."
+      },
+      {
+        "condition": "When the passive has a matter as its subject and ἐν ταῖς χερσίν, meaning that it goes well by someone's actions (1 Maccabees 14:36).",
+        "english": "go well"
       }
     ],
     "reason": "To go well or to succeed.",
@@ -30138,7 +30398,8 @@
       "Swete 21 5:17",
       "Swete 21 5:22",
       "Swete 21 7:11",
-      "Swete 23 3:6"
+      "Swete 23 3:6",
+      "Swete 23 14:36"
     ],
     "source_forms": {
       "3Jn 1:2": [
@@ -30161,6 +30422,9 @@
         "εὐοδώσει"
       ],
       "Swete 23 3:6": [
+        "εὐοδώθη"
+      ],
+      "Swete 23 14:36": [
         "εὐοδώθη"
       ]
     }
@@ -31020,6 +31284,14 @@
       {
         "condition": "When it names the equipment that an armor bearer carries (1 Maccabees 4:30).",
         "english": "equipment"
+      },
+      {
+        "condition": "When the plural dative with ὀχυρώσεως names equipment for fortifying cities (1 Maccabees 14:10).",
+        "english": "instruments"
+      },
+      {
+        "condition": "When the plural is sent with troops together with silver and gold (1 Maccabees 15:26).",
+        "english": "pieces of equipment"
       }
     ],
     "reason": "Keep the image; a note gives the possible meanings.",
@@ -31030,7 +31302,9 @@
       "Lu 8:16",
       "Swete 20 7:5",
       "Swete 23 3:12",
-      "Swete 23 4:30"
+      "Swete 23 4:30",
+      "Swete 23 14:10",
+      "Swete 23 15:26"
     ],
     "source_forms": {
       "1Th 4:4": [
@@ -31052,6 +31326,12 @@
         "σκεύη"
       ],
       "Swete 23 4:30": [
+        "σκεύη"
+      ],
+      "Swete 23 14:10": [
+        "σκεύεσιν"
+      ],
+      "Swete 23 15:26": [
         "σκεύη"
       ]
     }
@@ -33408,7 +33688,8 @@
       "Ac 11:9",
       "Lu 4:27",
       "Lu 17:14",
-      "Lu 17:17"
+      "Lu 17:17",
+      "Swete 23 13:47"
     ],
     "source_forms": {
       "1Jn 1:7": [
@@ -33431,6 +33712,9 @@
       ],
       "Lu 17:17": [
         "ἐκαθαρίσθησαν"
+      ],
+      "Swete 23 13:47": [
+        "ἐκαθέρισεν"
       ]
     }
   },
@@ -35106,7 +35390,8 @@
     "reason": "Keep the image.",
     "source_examples": [
       "1Tim 6:1",
-      "Re 6:5"
+      "Re 6:5",
+      "Swete 23 13:41"
     ],
     "source_forms": {
       "1Tim 6:1": [
@@ -35114,6 +35399,9 @@
       ],
       "Re 6:5": [
         "ζυγὸν"
+      ],
+      "Swete 23 13:41": [
+        "ζυγὸς"
       ]
     }
   },
@@ -37687,13 +37975,18 @@
       {
         "english": "demand",
         "condition": "When blood is demanded from a generation held responsible for deaths (Lu 11:50, Lu 11:51)."
+      },
+      {
+        "condition": "When the object is κακά and the verb means to seek harm for persons (1 Maccabees 15:19).",
+        "english": "seek"
       }
     ],
     "reason": "",
     "source_examples": [
       "1Pe 1:10",
       "Lu 11:50",
-      "Lu 11:51"
+      "Lu 11:51",
+      "Swete 23 15:19"
     ],
     "source_forms": {
       "1Pe 1:10": [
@@ -37704,6 +37997,9 @@
       ],
       "Lu 11:51": [
         "ἐκζητηθήσεται"
+      ],
+      "Swete 23 15:19": [
+        "ἐκζητήσωσιν"
       ]
     }
   },
@@ -37947,7 +38243,8 @@
     "reason": "Related to τιμή (honor).",
     "source_examples": [
       "1Pe 1:19",
-      "Heb 13:4"
+      "Heb 13:4",
+      "Swete 23 11:27"
     ],
     "source_forms": {
       "1Pe 1:19": [
@@ -37955,6 +38252,9 @@
       ],
       "Heb 13:4": [
         "τίμιος"
+      ],
+      "Swete 23 11:27": [
+        "τίμια"
       ]
     }
   },
@@ -39392,12 +39692,17 @@
       {
         "english": "come upon",
         "condition": "When the subject is war and the verb means that it begins against a party (1 Maccabees 8:24)."
+      },
+      {
+        "condition": "When the perfect participle with πολέμου μή describes a war that is not at hand (1 Maccabees 12:44).",
+        "english": "threaten"
       }
     ],
     "reason": "The perfect participle means “present”.",
     "source_examples": [
       "Gal 1:4",
-      "Swete 23 8:24"
+      "Swete 23 8:24",
+      "Swete 23 12:44"
     ],
     "source_forms": {
       "Gal 1:4": [
@@ -39405,6 +39710,9 @@
       ],
       "Swete 23 8:24": [
         "ἐνστῇ"
+      ],
+      "Swete 23 12:44": [
+        "ἐνεστηκότος"
       ]
     }
   },
@@ -40075,11 +40383,17 @@
     "lemma": "στῦλος",
     "transliteration": "stylos",
     "default_english": "pillar",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the word names supports of a monument that carry carved armor (1 Maccabees 13:29).",
+        "english": "column"
+      }
+    ],
     "reason": "Keep the image.",
     "source_examples": [
       "Gal 2:9",
-      "Re 3:12"
+      "Re 3:12",
+      "Swete 23 13:29"
     ],
     "source_forms": {
       "Gal 2:9": [
@@ -40087,6 +40401,10 @@
       ],
       "Re 3:12": [
         "στῦλον"
+      ],
+      "Swete 23 13:29": [
+        "στύλους",
+        "στύλοις"
       ]
     }
   },
@@ -42838,11 +43156,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Eph 5:18"
+      "Eph 5:18",
+      "Swete 23 16:16"
     ],
     "source_forms": {
       "Eph 5:18": [
         "μεθύσκεσθε"
+      ],
+      "Swete 23 16:16": [
+        "ἐμεθύσθη"
       ]
     }
   },
@@ -43016,11 +43338,17 @@
     "lemma": "πανοπλία",
     "transliteration": "panoplia",
     "default_english": "full armor",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the plural names carved armor on a monument as a memorial (1 Maccabees 13:29).",
+        "english": "full sets of armor"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Eph 6:11",
-      "Eph 6:13"
+      "Eph 6:13",
+      "Swete 23 13:29"
     ],
     "source_forms": {
       "Eph 6:11": [
@@ -43028,6 +43356,10 @@
       ],
       "Eph 6:13": [
         "πανοπλίαν"
+      ],
+      "Swete 23 13:29": [
+        "πανοπλίας",
+        "πανοπλίαις"
       ]
     }
   },
@@ -43592,7 +43924,8 @@
       "Mk 12:26",
       "Lu 4:16",
       "Jn 19:20",
-      "Swete 23 10:7"
+      "Swete 23 10:7",
+      "Swete 23 14:19"
     ],
     "source_forms": {
       "Eph 3:4": [
@@ -43615,6 +43948,9 @@
       ],
       "Swete 23 10:7": [
         "ἀνέγνω"
+      ],
+      "Swete 23 14:19": [
+        "ἀνεγνώσθησαν"
       ]
     }
   },
@@ -43920,13 +44256,20 @@
       {
         "condition": "When it describes a city known for its wealth (1 Maccabees 6:1).",
         "english": "famous"
+      },
+      {
+        "condition": "When the adverb describes how a person or a people receives or meets a guest, a leader, or ambassadors (1 Maccabees 11:60, 12:8, 12:43, 14:23, 14:40).",
+        "english": "honorably"
       }
     ],
     "reason": "",
     "source_examples": [
       "Eph 5:27",
       "1Co 4:10",
-      "Swete 23 6:1"
+      "Swete 23 6:1",
+      "Swete 23 12:43",
+      "Swete 23 14:23",
+      "Swete 23 14:40"
     ],
     "source_forms": {
       "Eph 5:27": [
@@ -43937,6 +44280,15 @@
       ],
       "Swete 23 6:1": [
         "ἔνδοξος"
+      ],
+      "Swete 23 12:43": [
+        "ἐνδόξως"
+      ],
+      "Swete 23 14:23": [
+        "ἐνδόξως"
+      ],
+      "Swete 23 14:40": [
+        "ἐνδόξως"
       ]
     }
   },
@@ -44915,7 +45267,8 @@
     "reason": "",
     "source_examples": [
       "Heb 2:18",
-      "Swete 19 4:14a"
+      "Swete 19 4:14a",
+      "Swete 23 12:15"
     ],
     "source_forms": {
       "Heb 2:18": [
@@ -44923,6 +45276,9 @@
       ],
       "Swete 19 4:14a": [
         "βοήθησόν"
+      ],
+      "Swete 23 12:15": [
+        "βοηθοῦσαν"
       ]
     }
   },
@@ -45659,7 +46015,8 @@
     "reason": "",
     "source_examples": [
       "Heb 4:16",
-      "Ac 27:17"
+      "Ac 27:17",
+      "Swete 23 12:15"
     ],
     "source_forms": {
       "Heb 4:16": [
@@ -45667,6 +46024,9 @@
       ],
       "Ac 27:17": [
         "βοηθείαις"
+      ],
+      "Swete 23 12:15": [
+        "βοηθίαν"
       ]
     }
   },
@@ -47354,14 +47714,15 @@
     "alternatives": [
       {
         "english": "regret",
-        "condition": "When the object is a past action that a person is sorry for (2 Corinthians 7:8)."
+        "condition": "When the object is a past action that a person is sorry for (2 Corinthians 7:8; 1 Maccabees 11:10)."
       }
     ],
     "reason": "",
     "source_examples": [
       "Heb 7:21",
       "2Co 7:8",
-      "Mt 27:3"
+      "Mt 27:3",
+      "Swete 23 11:10"
     ],
     "source_forms": {
       "Heb 7:21": [
@@ -47373,6 +47734,9 @@
       ],
       "Mt 27:3": [
         "μεταμεληθεὶς"
+      ],
+      "Swete 23 11:10": [
+        "μεταμεμέλημαι"
       ]
     }
   },
@@ -47646,7 +48010,12 @@
     "lemma": "καθίστημι",
     "transliteration": "kathistēmi",
     "default_english": "appoint",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is a kingdom (1 Maccabees 15:9).",
+        "english": "establish"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Heb 5:1",
@@ -47659,7 +48028,10 @@
       "Swete 19 3:2a",
       "Swete 23 10:20",
       "Swete 23 10:32",
-      "Swete 23 10:37"
+      "Swete 23 10:37",
+      "Swete 23 14:42",
+      "Swete 23 15:9",
+      "Swete 23 16:11"
     ],
     "source_forms": {
       "Heb 5:1": [
@@ -47694,6 +48066,15 @@
       ],
       "Swete 23 10:37": [
         "κατασταθήσεται"
+      ],
+      "Swete 23 14:42": [
+        "καθιστάναι"
+      ],
+      "Swete 23 15:9": [
+        "καταστήσωμεν"
+      ],
+      "Swete 23 16:11": [
+        "καθεσταμένος"
       ]
     }
   },
@@ -48019,11 +48400,17 @@
     "lemma": "συντελέω",
     "transliteration": "synteleō",
     "default_english": "complete",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is a relative pronoun and the verb names what someone is carrying out (1 Maccabees 16:1).",
+        "english": "do"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Heb 8:8",
-      "Swete 20 15:4"
+      "Swete 20 15:4",
+      "Swete 23 16:1"
     ],
     "source_forms": {
       "Heb 8:8": [
@@ -48031,6 +48418,9 @@
       ],
       "Swete 20 15:4": [
         "συντετελεσμένων"
+      ],
+      "Swete 23 16:1": [
+        "συνετέλει"
       ]
     }
   },
@@ -48131,11 +48521,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Heb 8:13"
+      "Heb 8:13",
+      "Swete 23 16:3"
     ],
     "source_forms": {
       "Heb 8:13": [
         "γηράσκον"
+      ],
+      "Swete 23 16:3": [
+        "γεγήρακα"
       ]
     }
   },
@@ -49587,6 +49981,10 @@
       {
         "english": "make a request",
         "condition": "When the subject asks on behalf of a person, with περί and a genitive (Tobit 1:22)."
+      },
+      {
+        "english": "ask",
+        "condition": "When the subject asks a king or a leader to do or give something, with an accusative of the person (1 Maccabees 11:28, 11:62, 13:45)."
       }
     ],
     "reason": "Passive with a genitive: deserve.",
@@ -49594,7 +49992,10 @@
       "Heb 10:29",
       "Ac 15:38",
       "Lu 7:7",
-      "Swete 21 1:22"
+      "Swete 21 1:22",
+      "Swete 23 11:62",
+      "Swete 23 11:28",
+      "Swete 23 13:45"
     ],
     "source_forms": {
       "Heb 10:29": [
@@ -49608,6 +50009,15 @@
       ],
       "Swete 21 1:22": [
         "ἠξίωσεν"
+      ],
+      "Swete 23 11:62": [
+        "ἠξίωσαν"
+      ],
+      "Swete 23 11:28": [
+        "ἠξίωσεν"
+      ],
+      "Swete 23 13:45": [
+        "ἀξιοῦντες"
       ]
     }
   },
@@ -50925,14 +51335,23 @@
     "lemma": "ἔκφοβος",
     "transliteration": "ekphobos",
     "default_english": "terrified",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When it follows ἔντρομος and describes the people as trembling and afraid (1 Maccabees 13:2).",
+        "english": "afraid"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Heb 12:21"
+      "Heb 12:21",
+      "Swete 23 13:2"
     ],
     "source_forms": {
       "Heb 12:21": [
         "Ἔκφοβός"
+      ],
+      "Swete 23 13:2": [
+        "ἔκφοβος"
       ]
     }
   },
@@ -51455,6 +51874,10 @@
       {
         "english": "lament",
         "condition": "When the middle verb has the cognate noun κοπετός as its object (1 Maccabees 4:39)."
+      },
+      {
+        "condition": "When the object is a people and the question asks why a leader burdened them (1 Maccabees 12:44).",
+        "english": "weary"
       }
     ],
     "reason": "Middle: beat oneself in mourning.",
@@ -51463,7 +51886,8 @@
       "Mk 11:8",
       "Mt 11:17",
       "Swete 20 15:5",
-      "Swete 23 2:70"
+      "Swete 23 2:70",
+      "Swete 23 12:44"
     ],
     "source_forms": {
       "Re 1:7": [
@@ -51480,6 +51904,9 @@
       ],
       "Swete 23 2:70": [
         "ἐκόψαντο"
+      ],
+      "Swete 23 12:44": [
+        "ἔκοψας"
       ]
     }
   },
@@ -51508,6 +51935,14 @@
       {
         "english": "book",
         "condition": "In the fixed phrase τὸ βιβλίον τῆς ζωῆς, the book of life, and for the books of judgment that are opened with it (Revelation 13:8, 17:8, 20:12, 21:27)."
+      },
+      {
+        "condition": "When the plural names the holy books that the Jews have in their hands (1 Maccabees 12:9).",
+        "english": "books"
+      },
+      {
+        "condition": "When the plural dative names the records assigned to the people (1 Maccabees 14:23).",
+        "english": "book"
       }
     ],
     "reason": "",
@@ -51519,7 +51954,9 @@
       "Re 13:8",
       "Re 17:8",
       "Re 20:12",
-      "Re 21:27"
+      "Re 21:27",
+      "Swete 23 12:9",
+      "Swete 23 14:23"
     ],
     "source_forms": {
       "Re 1:11": [
@@ -51547,6 +51984,12 @@
       ],
       "Re 21:27": [
         "βιβλίῳ"
+      ],
+      "Swete 23 12:9": [
+        "βιβλία"
+      ],
+      "Swete 23 14:23": [
+        "βιβλίοις"
       ]
     }
   },
@@ -53173,14 +53616,20 @@
     "lemma": "στολή",
     "transliteration": "stolē",
     "default_english": "robe",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the plural accusative is followed by πολέμου and names clothing for war (1 Maccabees 14:9).",
+        "english": "garments"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 6:11",
       "Re 7:9",
       "Re 7:14",
       "Mk 12:38",
-      "Mk 16:5"
+      "Mk 16:5",
+      "Swete 23 14:9"
     ],
     "source_forms": {
       "Re 6:11": [
@@ -53197,6 +53646,9 @@
       ],
       "Mk 16:5": [
         "στολὴν"
+      ],
+      "Swete 23 14:9": [
+        "στολὰς"
       ]
     }
   },
@@ -53330,14 +53782,23 @@
     "lemma": "χιλίαρχος",
     "transliteration": "chiliarchos",
     "default_english": "commander",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the plural names the officers who receive letters to come to a leader (1 Maccabees 16:19).",
+        "english": "commanders of thousands"
+      }
+    ],
     "reason": "Literally commander of a thousand.",
     "source_examples": [
-      "Re 6:15"
+      "Re 6:15",
+      "Swete 23 16:19"
     ],
     "source_forms": {
       "Re 6:15": [
         "χιλίαρχοι"
+      ],
+      "Swete 23 16:19": [
+        "χιλιάρχοις"
       ]
     }
   },
@@ -54291,13 +54752,22 @@
     "lemma": "ὅρασις",
     "transliteration": "horasis",
     "default_english": "vision",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When τῇ ὁράσει says that an object can be seen (1 Maccabees 13:27).",
+        "english": "sight"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Re 9:17"
+      "Re 9:17",
+      "Swete 23 13:27"
     ],
     "source_forms": {
       "Re 9:17": [
+        "ὁράσει"
+      ],
+      "Swete 23 13:27": [
         "ὁράσει"
       ]
     }
@@ -55565,7 +56035,8 @@
     "source_examples": [
       "Re 16:20",
       "Swete 23 8:11",
-      "Swete 23 6:29"
+      "Swete 23 6:29",
+      "Swete 23 14:5"
     ],
     "source_forms": {
       "Re 16:20": [
@@ -55576,6 +56047,9 @@
       ],
       "Swete 23 6:29": [
         "νήσων"
+      ],
+      "Swete 23 14:5": [
+        "νήσοις"
       ]
     }
   },
@@ -55889,7 +56363,9 @@
       "Re 17:16",
       "Re 18:17",
       "Re 18:19",
-      "Swete 23 4:38"
+      "Swete 23 4:38",
+      "Swete 23 15:29",
+      "Swete 23 15:4"
     ],
     "source_forms": {
       "Re 17:16": [
@@ -55903,6 +56379,12 @@
       ],
       "Swete 23 4:38": [
         "ἠρημωμένον"
+      ],
+      "Swete 23 15:29": [
+        "ἠρημώσατε"
+      ],
+      "Swete 23 15:4": [
+        "ἠρημωκότας"
       ]
     }
   },
@@ -56997,14 +57479,20 @@
     "lemma": "λίμνη",
     "transliteration": "limnē",
     "default_english": "lake",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the genitive τοῦ ἁλός names salt pools (1 Maccabees 11:35).",
+        "english": "pool"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Re 19:20",
       "Re 20:10",
       "Re 20:14",
       "Re 20:15",
-      "Re 21:8"
+      "Re 21:8",
+      "Swete 23 11:35"
     ],
     "source_forms": {
       "Re 19:20": [
@@ -57022,6 +57510,9 @@
       ],
       "Re 21:8": [
         "λίμνῃ"
+      ],
+      "Swete 23 11:35": [
+        "λίμνας"
       ]
     }
   },
@@ -57280,7 +57771,8 @@
       "Re 21:18",
       "Re 21:19",
       "Swete 21 13:16",
-      "Swete 23 6:7"
+      "Swete 23 6:7",
+      "Swete 23 16:23"
     ],
     "source_forms": {
       "Re 21:12": [
@@ -57306,6 +57798,9 @@
       ],
       "Swete 23 6:7": [
         "τείχεσιν"
+      ],
+      "Swete 23 16:23": [
+        "τειχέων"
       ]
     }
   },
@@ -58036,7 +58531,8 @@
       "Lu 13:13",
       "Swete 21 6:17",
       "Swete 20 16:6",
-      "Swete 19 8:20a"
+      "Swete 19 8:20a",
+      "Swete 23 11:54"
     ],
     "source_forms": {
       "Re 22:18": [
@@ -58072,6 +58568,9 @@
       ],
       "Swete 19 8:20a": [
         "ἐπιθεμένους"
+      ],
+      "Swete 23 11:54": [
+        "ἐπέθετο"
       ]
     }
   },
@@ -58335,11 +58834,17 @@
     "lemma": "ἀνοχή",
     "transliteration": "anochē",
     "default_english": "forbearance",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "opportunity",
+        "condition": "When a genitive infinitive states the action that is allowed (1 Maccabees 12:25)."
+      }
+    ],
     "reason": "Patience that holds back punishment.",
     "source_examples": [
       "Ro 2:4",
-      "Ro 3:26"
+      "Ro 3:26",
+      "Swete 23 12:25"
     ],
     "source_forms": {
       "Ro 2:4": [
@@ -58347,6 +58852,9 @@
       ],
       "Ro 3:26": [
         "ἀνοχῇ"
+      ],
+      "Swete 23 12:25": [
+        "ἀνοχὴν"
       ]
     }
   },
@@ -59150,7 +59658,8 @@
     "reason": "",
     "source_examples": [
       "Ro 2:9",
-      "Swete 19 4:13a"
+      "Swete 19 4:13a",
+      "Swete 23 13:3"
     ],
     "source_forms": {
       "Ro 2:9": [
@@ -59158,6 +59667,9 @@
       ],
       "Swete 19 4:13a": [
         "στενοχαορίας"
+      ],
+      "Swete 23 13:3": [
+        "στενοχαωρίας"
       ]
     }
   },
@@ -59383,13 +59895,15 @@
     "alternatives": [
       {
         "english": "shield",
-        "condition": "When ἀσπίς is a weapon listed with javelin and bow (Judith 9:7)."
+        "condition": "When ἀσπίς is a weapon listed with javelin and bow (Judith 9:7), or a golden shield brought as a gift (1 Maccabees 14:24, 15:18)."
       }
     ],
     "reason": "A poisonous snake.",
     "source_examples": [
       "Ro 3:13",
-      "Swete 20 9:7"
+      "Swete 20 9:7",
+      "Swete 23 14:24",
+      "Swete 23 15:18"
     ],
     "source_forms": {
       "Ro 3:13": [
@@ -59397,6 +59911,12 @@
       ],
       "Swete 20 9:7": [
         "ἀσπίδι"
+      ],
+      "Swete 23 14:24": [
+        "ἀσπίδα"
+      ],
+      "Swete 23 15:18": [
+        "ἀσπίδα"
       ]
     }
   },
@@ -59788,7 +60308,8 @@
     "reason": "",
     "source_examples": [
       "Ro 6:13",
-      "Jn 18:3"
+      "Jn 18:3",
+      "Swete 23 12:27"
     ],
     "source_forms": {
       "Ro 6:13": [
@@ -59796,6 +60317,9 @@
       ],
       "Jn 18:3": [
         "ὅπλων"
+      ],
+      "Swete 23 12:27": [
+        "ὅπλαις"
       ]
     }
   },
@@ -60213,7 +60737,8 @@
       "2Co 12:6",
       "Swete 20 2:11",
       "Swete 20 13:20",
-      "Swete 19 4:8a"
+      "Swete 19 4:8a",
+      "Swete 23 13:5"
     ],
     "source_forms": {
       "Ro 8:32": [
@@ -60233,6 +60758,9 @@
       ],
       "Swete 19 4:8a": [
         "φεῖσαι"
+      ],
+      "Swete 23 13:5": [
+        "φείσασθαί"
       ]
     }
   },
@@ -63068,7 +63596,11 @@
     "reason": "",
     "source_examples": [
       "1Co 5:13",
-      "Swete 19 4:20a"
+      "Swete 19 4:20a",
+      "Swete 23 12:53",
+      "Swete 23 14:36",
+      "Swete 23 14:14",
+      "Swete 23 14:7"
     ],
     "source_forms": {
       "1Co 5:13": [
@@ -63076,6 +63608,18 @@
       ],
       "Swete 19 4:20a": [
         "ἐξᾶραι"
+      ],
+      "Swete 23 12:53": [
+        "ἐξαροῦμεν"
+      ],
+      "Swete 23 14:36": [
+        "ἐξαρθῆναι"
+      ],
+      "Swete 23 14:14": [
+        "ἐξῆρεν"
+      ],
+      "Swete 23 14:7": [
+        "ἐξῆρεν"
       ]
     }
   },
@@ -64932,17 +65476,26 @@
     "lemma": "διαιρέω",
     "transliteration": "diaireō",
     "default_english": "distribute",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is the people of a force and the verb states an arrangement of the force for battle (1 Maccabees 16:7).",
+        "english": "divide"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "1Co 12:11",
-      "Lu 15:12"
+      "Lu 15:12",
+      "Swete 23 16:7"
     ],
     "source_forms": {
       "1Co 12:11": [
         "διαιροῦν"
       ],
       "Lu 15:12": [
+        "διεῖλεν"
+      ],
+      "Swete 23 16:7": [
         "διεῖλεν"
       ]
     }
@@ -65085,6 +65638,14 @@
       {
         "english": "bestow",
         "condition": "When the object is honor that is given to someone (1 Corinthians 12:23)."
+      },
+      {
+        "condition": "When the object is pillars set around a monument (1 Maccabees 13:29).",
+        "english": "place around"
+      },
+      {
+        "english": "put on",
+        "condition": "When the middle verb has a diadem as its object and no place is stated (1 Maccabees 11:13, 12:39, 13:32)."
       }
     ],
     "reason": "",
@@ -65093,7 +65654,11 @@
       "Mk 12:1",
       "Mk 15:17",
       "Mk 15:36",
-      "Jn 19:29"
+      "Jn 19:29",
+      "Swete 23 11:13",
+      "Swete 23 12:39",
+      "Swete 23 13:32",
+      "Swete 23 13:29"
     ],
     "source_forms": {
       "1Co 12:23": [
@@ -65110,6 +65675,18 @@
       ],
       "Jn 19:29": [
         "περιθέντες"
+      ],
+      "Swete 23 11:13": [
+        "περιέθετο"
+      ],
+      "Swete 23 12:39": [
+        "περιθέσθαι"
+      ],
+      "Swete 23 13:32": [
+        "περιέθετο"
+      ],
+      "Swete 23 13:29": [
+        "περιθεὶς"
       ]
     }
   },
@@ -66482,6 +67059,10 @@
       {
         "condition": "When the plural names the armed men who go with a commander (1 Maccabees 9:66).",
         "english": "forces"
+      },
+      {
+        "condition": "When the singular with ἱκανήν names a detachment sent with a commander (1 Maccabees 13:11).",
+        "english": "force"
       }
     ],
     "reason": "",
@@ -66508,7 +67089,8 @@
       "Swete 20 7:2",
       "Swete 20 7:26",
       "Swete 20 7:9",
-      "Swete 23 9:66"
+      "Swete 23 9:66",
+      "Swete 23 13:11"
     ],
     "source_forms": {
       "1Co 14:11": [
@@ -66580,6 +67162,9 @@
       ],
       "Swete 23 9:66": [
         "δυνάμεσιν"
+      ],
+      "Swete 23 13:11": [
+        "δύναμιν"
       ]
     }
   },
@@ -66934,7 +67519,8 @@
       "Jn 1:51",
       "Swete 21 2:10",
       "Swete 19 4:21a",
-      "Swete 23 10:76"
+      "Swete 23 10:76",
+      "Swete 23 11:2"
     ],
     "source_forms": {
       "2Co 2:12": [
@@ -66975,6 +67561,9 @@
       ],
       "Swete 23 10:76": [
         "ἤνοιξαν"
+      ],
+      "Swete 23 11:2": [
+        "ἤνοιγον"
       ]
     }
   },
@@ -67080,7 +67669,8 @@
     "source_examples": [
       "2Co 3:2",
       "2Co 3:3",
-      "Lu 10:20"
+      "Lu 10:20",
+      "Swete 23 13:40"
     ],
     "source_forms": {
       "2Co 3:2": [
@@ -67091,6 +67681,9 @@
       ],
       "Lu 10:20": [
         "ἐγγέγραπται"
+      ],
+      "Swete 23 13:40": [
+        "ἐνγραφέσθωσαν"
       ]
     }
   },
@@ -69279,7 +69872,7 @@
     "alternatives": [
       {
         "english": "fortress",
-        "condition": "When the word names a fortified place taken in war (1 Maccabees 1:2, 4:61, 8:10)."
+        "condition": "When the word names a fortified place taken in war, or a fortified place under the authority of a ruler (1 Maccabees 1:2, 4:61, 8:10, 14:42)."
       }
     ],
     "reason": "",
@@ -69309,13 +69902,22 @@
     "lemma": "λογισμός",
     "transliteration": "logismos",
     "default_english": "argument",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the plural object of διαλογίζομαι names plans against a person (1 Maccabees 11:8).",
+        "english": "thoughts"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "2Co 10:4"
+      "2Co 10:4",
+      "Swete 23 11:8"
     ],
     "source_forms": {
       "2Co 10:4": [
+        "λογισμοὺς"
+      ],
+      "Swete 23 11:8": [
         "λογισμοὺς"
       ]
     }
@@ -70626,6 +71228,10 @@
       {
         "condition": "When the word, with ὑπογράφω, names the circumstance that requires action (1 Maccabees 8:25).",
         "english": "occasion"
+      },
+      {
+        "condition": "When the noun is the object of ἔχω and names a chance to act (1 Maccabees 15:34).",
+        "english": "opportunity"
       }
     ],
     "reason": "",
@@ -70633,7 +71239,8 @@
       "Ac 1:7",
       "Mk 12:2",
       "Swete 23 8:25",
-      "Swete 23 8:27"
+      "Swete 23 8:27",
+      "Swete 23 15:34"
     ],
     "source_forms": {
       "Ac 1:7": [
@@ -70647,6 +71254,9 @@
       ],
       "Swete 23 8:27": [
         "καιρὸς"
+      ],
+      "Swete 23 15:34": [
+        "καιρὸν"
       ]
     }
   },
@@ -71922,12 +72532,16 @@
         "condition": "When used intransitively for resurrection from the dead (Ac 10:41)."
       },
       {
-        "english": "get up",
-        "condition": "When rising from sleep in the morning (Mk 1:35) or when the intransitive participle precedes a verb of going and describes starting a journey (Lu 1:39)."
-      },
-      {
         "english": "rise up",
         "condition": "When the verb is intransitive and a person takes the place of another as leader (1 Maccabees 3:1), or when people stand in hostility against someone, with a dative (1 Maccabees 8:11)."
+      },
+      {
+        "condition": "When the aorist infinitive after ἕως τοῦ names a prophet who comes forward in the future (1 Maccabees 14:41).",
+        "english": "arise"
+      },
+      {
+        "english": "get up",
+        "condition": "When rising from sleep in the morning (Mk 1:35, 1 Maccabees 16:5) or when the intransitive participle precedes a verb of going and describes starting a journey (Lu 1:39)."
       }
     ],
     "reason": "",
@@ -71953,7 +72567,9 @@
       "Jn 6:54",
       "Swete 23 3:1",
       "Swete 23 8:11",
-      "Swete 23 9:8"
+      "Swete 23 9:8",
+      "Swete 23 14:41",
+      "Swete 23 16:5"
     ],
     "source_forms": {
       "Ac 1:15": [
@@ -72021,6 +72637,12 @@
       ],
       "Swete 23 9:8": [
         "Ἀναστῶμεν"
+      ],
+      "Swete 23 14:41": [
+        "ἀναστῆναι"
+      ],
+      "Swete 23 16:5": [
+        "ἀναστάντες"
       ]
     }
   },
@@ -73203,7 +73825,11 @@
       "Swete 23 1:27",
       "Swete 19 10:1",
       "Swete 19 prologue:5",
-      "Swete 19 prologue:9"
+      "Swete 19 prologue:9",
+      "Swete 23 14:29",
+      "Swete 23 14:30",
+      "Swete 23 16:24",
+      "Swete 23 16:3"
     ],
     "source_forms": {
       "Ac 4:28": [
@@ -73324,6 +73950,18 @@
       ],
       "Swete 19 prologue:9": [
         "ἐγένετο"
+      ],
+      "Swete 23 14:29": [
+        "ἐγενήθησαν"
+      ],
+      "Swete 23 14:30": [
+        "ἐγενήθη"
+      ],
+      "Swete 23 16:24": [
+        "ἐγενήθη"
+      ],
+      "Swete 23 16:3": [
+        "γίνεσθε"
       ]
     }
   },
@@ -73366,7 +74004,8 @@
       "Jn 19:10",
       "Swete 21 7:9",
       "Swete 23 2:23",
-      "Swete 19 4:16a"
+      "Swete 19 4:16a",
+      "Swete 23 13:17"
     ],
     "source_forms": {
       "Ac 4:29": [
@@ -73417,6 +74056,9 @@
       ],
       "Swete 19 4:16a": [
         "ἐλάλησας"
+      ],
+      "Swete 23 13:17": [
+        "λαλοῦσιν"
       ]
     }
   },
@@ -73600,7 +74242,9 @@
       "Lu 9:31",
       "Jn 7:36",
       "Jn 16:29",
-      "Jn 20:16"
+      "Jn 20:16",
+      "Swete 23 14:44",
+      "Swete 23 14:48"
     ],
     "source_forms": {
       "Ac 4:32": [
@@ -73760,6 +74404,12 @@
       ],
       "Jn 20:16": [
         "λέγεται"
+      ],
+      "Swete 23 14:44": [
+        "ῥηθησομένοις"
+      ],
+      "Swete 23 14:48": [
+        "εἶπαν"
       ]
     }
   },
@@ -73995,12 +74645,17 @@
       {
         "english": "own",
         "condition": "When used with a dative possessor to express ownership (Ac 4:37)."
+      },
+      {
+        "condition": "When the imperative has a dative of the possessor and names what is to belong to that person (1 Maccabees 13:38).",
+        "english": "belong"
       }
     ],
     "reason": "",
     "source_examples": [
       "Ac 4:34",
-      "Ac 4:37"
+      "Ac 4:37",
+      "Swete 23 13:38"
     ],
     "source_forms": {
       "Ac 4:34": [
@@ -74008,6 +74663,9 @@
       ],
       "Ac 4:37": [
         "ὑπάρχοντος"
+      ],
+      "Swete 23 13:38": [
+        "ὑπαρχέτω"
       ]
     }
   },
@@ -74027,7 +74685,9 @@
       "Lu 12:6",
       "Lu 12:33",
       "Lu 17:28",
-      "Lu 22:36"
+      "Lu 22:36",
+      "Swete 23 12:36",
+      "Swete 23 13:49"
     ],
     "source_forms": {
       "Ac 4:34": [
@@ -74057,6 +74717,12 @@
       ],
       "Lu 22:36": [
         "πωλησάτω"
+      ],
+      "Swete 23 12:36": [
+        "πωλῶσιν"
+      ],
+      "Swete 23 13:49": [
+        "πωλεῖν"
       ]
     }
   },
@@ -74251,7 +74917,8 @@
       "Swete 20 5:1",
       "Swete 20 5:11",
       "Swete 19 4:19a",
-      "Swete 23 10:4"
+      "Swete 23 10:4",
+      "Swete 23 14:49"
     ],
     "source_forms": {
       "Ac 4:35": [
@@ -74350,6 +75017,9 @@
       ],
       "Swete 23 10:4": [
         "θεῖναι"
+      ],
+      "Swete 23 14:49": [
+        "θέσθαι"
       ]
     }
   },
@@ -74464,7 +75134,9 @@
       "Swete 19 4:25a",
       "Swete 23 10:15",
       "Swete 23 10:77",
-      "Swete 23 10:87"
+      "Swete 23 10:87",
+      "Swete 23 14:49",
+      "Swete 23 16:11"
     ],
     "source_forms": {
       "Ac 4:35": [
@@ -74547,6 +75219,12 @@
       ],
       "Swete 23 10:87": [
         "ἔχοντες"
+      ],
+      "Swete 23 14:49": [
+        "ἔχῃ"
+      ],
+      "Swete 23 16:11": [
+        "ἔσχεν"
       ]
     }
   },
@@ -76741,7 +77419,8 @@
     "source_examples": [
       "Ac 11:15",
       "Swete 20 11:11",
-      "Swete 20 14:3"
+      "Swete 20 14:3",
+      "Swete 23 12:26"
     ],
     "source_forms": {
       "Ac 11:15": [
@@ -76752,6 +77431,9 @@
       ],
       "Swete 20 14:3": [
         "ἐπιπεσεῖται"
+      ],
+      "Swete 23 12:26": [
+        "ἐπιπεσεῖν"
       ]
     }
   },
@@ -77072,7 +77754,8 @@
     "reason": "",
     "source_examples": [
       "Ac 12:22",
-      "Swete 23 8:29"
+      "Swete 23 8:29",
+      "Swete 23 15:17"
     ],
     "source_forms": {
       "Ac 12:22": [
@@ -77080,6 +77763,9 @@
       ],
       "Swete 23 8:29": [
         "δήμῳ"
+      ],
+      "Swete 23 15:17": [
+        "δήμου"
       ]
     }
   },
@@ -77425,7 +78111,8 @@
     "source_examples": [
       "Ac 13:22",
       "Lu 16:4",
-      "Swete 23 8:13"
+      "Swete 23 8:13",
+      "Swete 23 11:63"
     ],
     "source_forms": {
       "Ac 13:22": [
@@ -77436,6 +78123,9 @@
       ],
       "Swete 23 8:13": [
         "μεθιστῶσιν"
+      ],
+      "Swete 23 11:63": [
+        "μεταστῆσαι"
       ]
     }
   },
@@ -78623,7 +79313,8 @@
       "Jn 5:2",
       "Swete 23 7:8",
       "Swete 23 8:17",
-      "Swete 23 10:74"
+      "Swete 23 10:74",
+      "Swete 23 13:34"
     ],
     "source_forms": {
       "Ac 15:40": [
@@ -78640,6 +79331,9 @@
       ],
       "Swete 23 10:74": [
         "ἐπέλεξεν"
+      ],
+      "Swete 23 13:34": [
+        "ἐπελέξατο"
       ]
     }
   },
@@ -79859,17 +80553,26 @@
     "lemma": "συστροφή",
     "transliteration": "systrophe",
     "default_english": "disorderly gathering",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When it is the cognate object of ἐπισυστρέφω and names a public meeting held without authority (1 Maccabees 14:44).",
+        "english": "assembly"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Ac 19:40",
-      "Ac 23:12"
+      "Ac 23:12",
+      "Swete 23 14:44"
     ],
     "source_forms": {
       "Ac 19:40": [
         "συστροφῆς"
       ],
       "Ac 23:12": [
+        "συστροφὴν"
+      ],
+      "Swete 23 14:44": [
         "συστροφὴν"
       ]
     },
@@ -80610,14 +81313,23 @@
     "lemma": "ἐπισκευάζομαι",
     "transliteration": "episkeuazomai",
     "default_english": "make preparations",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the active verb has a fallen part of a wall as its object (1 Maccabees 12:37).",
+        "english": "repair"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Ac 21:15"
+      "Ac 21:15",
+      "Swete 23 12:37"
     ],
     "source_forms": {
       "Ac 21:15": [
         "ἐπισκευασάμενοι"
+      ],
+      "Swete 23 12:37": [
+        "ἐπεσκεύασεν"
       ]
     }
   },
@@ -81527,7 +82239,7 @@
         "condition": "When the object is a wedding or feast that is celebrated (Tobit 11:19)."
       },
       {
-        "condition": "When the passive subjunctive has days of a festival as its subject (1 Maccabees 4:59).",
+        "condition": "When the object, or the subject of the passive, is a day or days of a festival (1 Maccabees 4:59, 13:52).",
         "english": "keep"
       }
     ],
@@ -81900,7 +82612,7 @@
     "alternatives": [
       {
         "english": "come",
-        "condition": "When πρός with a person names the person to whom someone comes (Lu 7:4, Lu 7:20, Lu 8:19, Lu 11:6), or when an infinitive states the purpose for which a person has come (Lu 12:51)."
+        "condition": "When πρός with a person names the person to whom someone comes (Lu 7:4, Lu 7:20, Lu 8:19, Lu 11:6, 1 Maccabees 16:19), or when an infinitive states the purpose for which a person has come (Lu 12:51)."
       }
     ],
     "reason": "",
@@ -81915,7 +82627,8 @@
       "Lu 11:6",
       "Lu 12:51",
       "Lu 14:21",
-      "Lu 22:52"
+      "Lu 22:52",
+      "Swete 23 16:19"
     ],
     "source_forms": {
       "Ac 23:35": [
@@ -81950,6 +82663,9 @@
       ],
       "Lu 22:52": [
         "παραγενομένους"
+      ],
+      "Swete 23 16:19": [
+        "παραγενέσθαι"
       ]
     }
   },
@@ -83960,6 +84676,10 @@
       {
         "condition": "When the word names a land or territory next to πόλις (Esther (Greek) 8:24a).",
         "english": "land"
+      },
+      {
+        "condition": "When the word names the territory of a people to which a king is asked to grant a release (1 Maccabees 13:34, 15:4).",
+        "english": "country"
       }
     ],
     "reason": "",
@@ -83972,7 +84692,14 @@
       "Lu 21:21",
       "Jn 4:35",
       "Swete 19 3:1a",
-      "Swete 19 8:24a"
+      "Swete 19 8:24a",
+      "Swete 23 13:34",
+      "Swete 23 15:15",
+      "Swete 23 15:19",
+      "Swete 23 15:21",
+      "Swete 23 15:23",
+      "Swete 23 15:4",
+      "Swete 23 15:6"
     ],
     "source_forms": {
       "Mk 1:5": [
@@ -84001,6 +84728,28 @@
       ],
       "Swete 19 8:24a": [
         "χώρα"
+      ],
+      "Swete 23 13:34": [
+        "χώρᾳ"
+      ],
+      "Swete 23 15:15": [
+        "χώραις"
+      ],
+      "Swete 23 15:19": [
+        "χώραις",
+        "χώρας"
+      ],
+      "Swete 23 15:21": [
+        "χώρας"
+      ],
+      "Swete 23 15:23": [
+        "χώρας"
+      ],
+      "Swete 23 15:4": [
+        "χώραν"
+      ],
+      "Swete 23 15:6": [
+        "χώρας"
       ]
     }
   },
@@ -84121,6 +84870,10 @@
       {
         "english": "bring out",
         "condition": "When used in the phrase ἐκβάλλω εἰς νῖκος ('bring out to victory') (Mt 12:20), when taking things from a treasure, storehouse or storeroom (Mt 12:35, Mt 13:52), or when a shepherd brings his own sheep out of the enclosure (Jn 10:4)."
+      },
+      {
+        "condition": "When the object is guards posted around a camp (1 Maccabees 12:27).",
+        "english": "send out"
       }
     ],
     "reason": "",
@@ -84139,7 +84892,8 @@
       "Mt 12:35",
       "Mt 13:52",
       "Lu 6:42",
-      "Jn 12:31"
+      "Jn 12:31",
+      "Swete 23 12:27"
     ],
     "source_forms": {
       "Mk 1:12": [
@@ -84188,6 +84942,9 @@
       ],
       "Jn 12:31": [
         "ἐκβληθήσεται"
+      ],
+      "Swete 23 12:27": [
+        "ἐξέβαλεν"
       ]
     }
   },
@@ -84398,7 +85155,8 @@
     "source_examples": [
       "Mk 1:33",
       "Swete 20 7:23",
-      "Swete 23 5:38"
+      "Swete 23 5:38",
+      "Swete 23 15:12"
     ],
     "source_forms": {
       "Mk 1:33": [
@@ -84409,6 +85167,9 @@
       ],
       "Swete 23 5:38": [
         "Ἐπισυνηγμένοι"
+      ],
+      "Swete 23 15:12": [
+        "ἐπισυνῆκται"
       ]
     }
   },
@@ -84770,12 +85531,12 @@
     "default_english": "take away",
     "alternatives": [
       {
-        "english": "depart",
-        "condition": "When the subject is people or an army that set out from a place (Judith 6:11; 1 Maccabees 3:57, 4:1, 4:3)."
-      },
-      {
         "condition": "When the verb is transitive and its object is a camp or army (1 Maccabees 6:33).",
         "english": "move"
+      },
+      {
+        "english": "depart",
+        "condition": "When the subject is a person, people or an army that set out from a place (Judith 6:11; 1 Maccabees 3:57, 4:1, 4:3, 12:25, 12:40)."
       }
     ],
     "reason": "",
@@ -84783,7 +85544,8 @@
       "Mk 2:20",
       "Swete 20 6:11",
       "Swete 23 3:57",
-      "Swete 23 6:33"
+      "Swete 23 6:33",
+      "Swete 23 12:40"
     ],
     "source_forms": {
       "Mk 2:20": [
@@ -84797,6 +85559,9 @@
       ],
       "Swete 23 6:33": [
         "ἀπῆρεν"
+      ],
+      "Swete 23 12:40": [
+        "ἀπάρας"
       ]
     }
   },
@@ -86051,12 +86816,17 @@
       {
         "english": "correctly",
         "condition": "When the adverb describes the accuracy of a judgment (Lu 7:43)."
+      },
+      {
+        "condition": "When the adverb with ποιήσεις describes proper action in answer to a request (1 Maccabees 11:43).",
+        "english": "rightly"
       }
     ],
     "reason": "",
     "source_examples": [
       "Mk 7:35",
-      "Lu 7:43"
+      "Lu 7:43",
+      "Swete 23 11:43"
     ],
     "source_forms": {
       "Mk 7:35": [
@@ -86064,6 +86834,9 @@
       ],
       "Lu 7:43": [
         "Ὀρθῶς"
+      ],
+      "Swete 23 11:43": [
+        "ὀρθῶς"
       ]
     }
   },
@@ -86848,7 +87621,8 @@
       "Jn 15:25",
       "Swete 21 12:20",
       "Swete 19 3:6a",
-      "Swete 23 8:20"
+      "Swete 23 8:20",
+      "Swete 23 14:43"
     ],
     "source_forms": {
       "Mk 10:4": [
@@ -86889,6 +87663,9 @@
       ],
       "Swete 23 8:20": [
         "γραφῆναι"
+      ],
+      "Swete 23 14:43": [
+        "γράφωνται"
       ]
     }
   },
@@ -87005,7 +87782,8 @@
       "Mk 10:46",
       "Mk 11:19",
       "Jn 5:29",
-      "Jn 15:26"
+      "Jn 15:26",
+      "Swete 23 15:14"
     ],
     "source_forms": {
       "Mk 10:17": [
@@ -87022,6 +87800,9 @@
       ],
       "Jn 15:26": [
         "ἐκπορεύεται"
+      ],
+      "Swete 23 15:14": [
+        "ἐκπορεύεσθαι"
       ]
     }
   },
@@ -87422,7 +88203,7 @@
       },
       {
         "english": "take",
-        "condition": "When the subject takes hold of a person or a thing, takes a woman as wife, or an imperative tells someone to take a share, or when the passive says that a people are captured (Mk 12:3, Mk 12:8, Mk 12:19, Mk 12:20, Mk 12:21, Tobit 12:5, Judith 8:21)."
+        "condition": "When the subject takes hold of a person or a thing (including weapons), takes a woman as wife, or an imperative tells someone to take a share, or when the passive says that a people are captured (Mk 12:3, Mk 12:8, Mk 12:19, Mk 12:20, Mk 12:21, Tobit 12:5, Judith 8:21, 1 Maccabees 16:16)."
       }
     ],
     "reason": "",
@@ -87445,7 +88226,8 @@
       "Swete 21 5:2",
       "Swete 21 5:3",
       "Swete 20 8:21",
-      "Swete 19 4:16a"
+      "Swete 19 4:16a",
+      "Swete 23 16:16"
     ],
     "source_forms": {
       "Mk 10:30": [
@@ -87504,6 +88286,9 @@
       ],
       "Swete 19 4:16a": [
         "ἔλαβες"
+      ],
+      "Swete 23 16:16": [
+        "ἐλάβοσαν"
       ]
     }
   },
@@ -87993,7 +88778,9 @@
       "Swete 23 2:19",
       "Swete 23 2:22",
       "Swete 19 4:16a",
-      "Swete 23 5:61"
+      "Swete 23 5:61",
+      "Swete 23 14:40",
+      "Swete 23 14:43"
     ],
     "source_forms": {
       "Mk 10:41": [
@@ -88070,6 +88857,12 @@
       ],
       "Swete 23 5:61": [
         "ἤκουσαν"
+      ],
+      "Swete 23 14:40": [
+        "ἠκούσθη"
+      ],
+      "Swete 23 14:43": [
+        "ἀκούηται"
       ]
     }
   },
@@ -88086,6 +88879,10 @@
       {
         "english": "seem",
         "condition": "When τί with a dative asks for the judgment of those addressed (Mt 26:66)."
+      },
+      {
+        "condition": "When ἔδοξεν with a dative of persons and an infinitive states a decision (1 Maccabees 15:20).",
+        "english": "seem [good]"
       }
     ],
     "reason": "",
@@ -88100,7 +88897,8 @@
       "Lu 1:3",
       "Lu 24:37",
       "Jn 16:2",
-      "Jn 20:15"
+      "Jn 20:15",
+      "Swete 23 15:20"
     ],
     "source_forms": {
       "Mk 10:42": [
@@ -88135,6 +88933,9 @@
       ],
       "Jn 20:15": [
         "δοκοῦσα"
+      ],
+      "Swete 23 15:20": [
+        "ἔδοξεν"
       ]
     }
   },
@@ -88231,6 +89032,18 @@
       {
         "english": "be bound",
         "condition": "When the passive σταθῆτε follows στήσητε in the same clause (Tobit 7:11)."
+      },
+      {
+        "condition": "When the object is a priesthood or the borders of a land and the subject is a king who secures it for a person or people (1 Maccabees 11:27, 1 Maccabees 11:34, 14:26).",
+        "english": "confirm"
+      },
+      {
+        "condition": "When the object is a monument such as pyramids (1 Maccabees 13:28).",
+        "english": "set up"
+      },
+      {
+        "condition": "When the active verb has an implied day of celebration as its object and an infinitive states its purpose (1 Maccabees 13:52).",
+        "english": "establish"
       }
     ],
     "reason": "",
@@ -88259,7 +89072,13 @@
       "Swete 21 7:11",
       "Swete 23 2:27",
       "Swete 23 6:59",
-      "Swete 23 10:81"
+      "Swete 23 10:81",
+      "Swete 23 12:1",
+      "Swete 23 11:27",
+      "Swete 23 11:34",
+      "Swete 23 13:28",
+      "Swete 23 13:52",
+      "Swete 23 14:26"
     ],
     "source_forms": {
       "Mk 10:49": [
@@ -88337,6 +89156,24 @@
       ],
       "Swete 23 10:81": [
         "ἱστήκει"
+      ],
+      "Swete 23 12:1": [
+        "στῆσαι"
+      ],
+      "Swete 23 11:27": [
+        "ἔστησεν"
+      ],
+      "Swete 23 11:34": [
+        "θστάκαμεν"
+      ],
+      "Swete 23 13:28": [
+        "ἔστησεν"
+      ],
+      "Swete 23 13:52": [
+        "ἔστησεν"
+      ],
+      "Swete 23 14:26": [
+        "ἔστησαν"
       ]
     }
   },
@@ -88578,7 +89415,8 @@
     "source_examples": [
       "Mk 11:2",
       "Lu 18:24",
-      "Lu 22:10"
+      "Lu 22:10",
+      "Swete 23 15:14"
     ],
     "source_forms": {
       "Mk 11:2": [
@@ -88589,6 +89427,9 @@
       ],
       "Lu 22:10": [
         "εἰσπορεύεται"
+      ],
+      "Swete 23 15:14": [
+        "εἰσπορεύεσθαι"
       ]
     }
   },
@@ -88950,7 +89791,8 @@
       "Swete 21 1:19",
       "Swete 21 4:18",
       "Swete 20 8:21",
-      "Swete 19 prologue:17"
+      "Swete 19 prologue:17",
+      "Swete 23 16:22"
     ],
     "source_forms": {
       "Mk 11:18": [
@@ -88994,6 +89836,9 @@
       ],
       "Swete 19 prologue:17": [
         "ἐζήτησεν"
+      ],
+      "Swete 23 16:22": [
+        "ἐζητοῦσαν"
       ]
     },
     "status": "draft"
@@ -89096,6 +89941,14 @@
       {
         "condition": "When the infinitive has laws as its object and means to remove them (1 Maccabees 3:29, 3:35).",
         "english": "take away"
+      },
+      {
+        "condition": "When the object is ἔχθραν, hatred, and the subject brings it on himself (1 Maccabees 13:17).",
+        "english": "bring on"
+      },
+      {
+        "condition": "When the passive verb has a yoke as its subject (1 Maccabees 13:41).",
+        "english": "take away"
       }
     ],
     "reason": "",
@@ -89124,7 +89977,9 @@
       "Jn 10:24",
       "Jn 17:15",
       "Swete 23 3:29",
-      "Swete 23 3:35"
+      "Swete 23 3:35",
+      "Swete 23 13:17",
+      "Swete 23 13:41"
     ],
     "source_forms": {
       "Mk 11:23": [
@@ -89201,6 +90056,12 @@
       ],
       "Swete 23 3:35": [
         "ἆραι"
+      ],
+      "Swete 23 13:17": [
+        "ἄρῃ"
+      ],
+      "Swete 23 13:41": [
+        "ἤρθη"
       ]
     },
     "status": "draft"
@@ -89529,7 +90390,7 @@
       },
       {
         "english": "great",
-        "condition": "When modifying δύναμις ('power') (Mk 13:26)."
+        "condition": "When modifying δύναμις ('power' or 'army') (Mk 13:26; 1 Maccabees 11:63, 12:24, 12:42, 13:1, 13:12)."
       },
       {
         "english": "often",
@@ -89874,11 +90735,18 @@
     "lemma": "μέλω",
     "transliteration": "melō",
     "default_english": "care",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "care for",
+        "condition": "When the verb states a duty to look after a place (1 Maccabees 14:42, 14:43)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Mk 12:14",
-      "Jn 12:6"
+      "Jn 12:6",
+      "Swete 23 14:42",
+      "Swete 23 14:43"
     ],
     "source_forms": {
       "Mk 12:14": [
@@ -89886,6 +90754,12 @@
       ],
       "Jn 12:6": [
         "ἔμελεν"
+      ],
+      "Swete 23 14:42": [
+        "μέλῃ"
+      ],
+      "Swete 23 14:43": [
+        "μέλη"
       ]
     }
   },
@@ -90178,14 +91052,27 @@
     "lemma": "ἐξανίστημι",
     "transliteration": "exanistēmi",
     "default_english": "raise up",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "rise up",
+        "condition": "When the aorist verb is intransitive and its subject is men who come out of their places or rise from a banquet to act (1 Maccabees 11:69, 16:16)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mk 12:19"
+      "Mk 12:19",
+      "Swete 23 11:69",
+      "Swete 23 16:16"
     ],
     "source_forms": {
       "Mk 12:19": [
         "ἐξαναστήσῃ"
+      ],
+      "Swete 23 11:69": [
+        "ἐξανέστησαν"
+      ],
+      "Swete 23 16:16": [
+        "ἐξανέστη"
       ]
     }
   },
@@ -92551,7 +93438,8 @@
       "Jn 10:5",
       "Jn 10:12",
       "Swete 21 6:18",
-      "Swete 21 8:3"
+      "Swete 21 8:3",
+      "Swete 23 15:11"
     ],
     "source_forms": {
       "Mk 16:8": [
@@ -92583,6 +93471,9 @@
       ],
       "Swete 21 8:3": [
         "ἔφυγεν"
+      ],
+      "Swete 23 15:11": [
+        "φεύγων"
       ]
     }
   },
@@ -92823,7 +93714,9 @@
     "reason": "",
     "source_examples": [
       "Mk 16:13",
-      "Lu 12:26"
+      "Lu 12:26",
+      "Swete 23 14:20",
+      "Swete 23 16:23"
     ],
     "source_forms": {
       "Mk 16:13": [
@@ -92831,6 +93724,12 @@
       ],
       "Lu 12:26": [
         "λοιπῶν"
+      ],
+      "Swete 23 14:20": [
+        "λοιπῷ"
+      ],
+      "Swete 23 16:23": [
+        "λοιπὰ"
       ]
     }
   },
@@ -93360,6 +94259,10 @@
       {
         "condition": "When the subject is a man who dies in a battle (Judith 7:11).",
         "english": "fall"
+      },
+      {
+        "condition": "When the subject is a part of a wall that collapses (1 Maccabees 12:37).",
+        "english": "fall"
       }
     ],
     "reason": "",
@@ -93383,7 +94286,8 @@
       "Swete 21 12:16",
       "Swete 20 7:11",
       "Swete 20 10:23",
-      "Swete 23 10:85"
+      "Swete 23 10:85",
+      "Swete 23 12:37"
     ],
     "source_forms": {
       "Mt 2:11": [
@@ -93445,6 +94349,9 @@
       ],
       "Swete 23 10:85": [
         "πεπτωκότες"
+      ],
+      "Swete 23 12:37": [
+        "ἔπεσεν"
       ]
     },
     "status": "draft"
@@ -94657,14 +95564,23 @@
     "lemma": "ἀντέχω",
     "transliteration": "antechō",
     "default_english": "be devoted to",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the genitive object is an inheritance that the subject keeps (1 Maccabees 15:34).",
+        "english": "hold firmly to"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 6:24"
+      "Mt 6:24",
+      "Swete 23 15:34"
     ],
     "source_forms": {
       "Mt 6:24": [
         "ἀνθέξεται"
+      ],
+      "Swete 23 15:34": [
+        "ἀντεχόμεθα"
       ]
     }
   },
@@ -96069,7 +96985,9 @@
       "Swete 21 1:17",
       "Swete 20 6:13",
       "Swete 20 14:15",
-      "Swete 23 7:44"
+      "Swete 23 7:44",
+      "Swete 23 11:4",
+      "Swete 23 11:51"
     ],
     "source_forms": {
       "Mt 9:36": [
@@ -96098,6 +97016,12 @@
       ],
       "Swete 23 7:44": [
         "ῥίψαντες"
+      ],
+      "Swete 23 11:4": [
+        "ἐρριμμένα"
+      ],
+      "Swete 23 11:51": [
+        "ἔριψαν"
       ]
     }
   },
@@ -98489,13 +99413,22 @@
     "lemma": "νόμισμα",
     "transliteration": "nomisma",
     "default_english": "coin",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the word stands after κόμμα and names the money of a land (1 Maccabees 15:6).",
+        "english": "money"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Mt 22:19"
+      "Mt 22:19",
+      "Swete 23 15:6"
     ],
     "source_forms": {
       "Mt 22:19": [
+        "νόμισμα"
+      ],
+      "Swete 23 15:6": [
         "νόμισμα"
       ]
     }
@@ -98975,7 +99908,8 @@
       "Mt 27:64",
       "Mt 27:66",
       "Mt 28:1",
-      "Swete 23 9:19"
+      "Swete 23 9:19",
+      "Swete 23 13:30"
     ],
     "source_forms": {
       "Mt 23:27": [
@@ -98998,6 +99932,9 @@
       ],
       "Swete 23 9:19": [
         "τάφῳ"
+      ],
+      "Swete 23 13:30": [
+        "τάφος"
       ]
     }
   },
@@ -99011,7 +99948,8 @@
     "source_examples": [
       "Mt 23:27",
       "Lu 24:39",
-      "Jn 19:36"
+      "Jn 19:36",
+      "Swete 23 13:25"
     ],
     "source_forms": {
       "Mt 23:27": [
@@ -99022,6 +99960,9 @@
       ],
       "Jn 19:36": [
         "Ὀστοῦν"
+      ],
+      "Swete 23 13:25": [
+        "ὀστᾶ"
       ]
     }
   },
@@ -99054,11 +99995,15 @@
     ],
     "reason": "",
     "source_examples": [
-      "Mt 23:37"
+      "Mt 23:37",
+      "Swete 23 14:35"
     ],
     "source_forms": {
       "Mt 23:37": [
         "τρόπον"
+      ],
+      "Swete 23 14:35": [
+        "τρόπῳ"
       ]
     }
   },
@@ -101658,14 +102603,23 @@
     "lemma": "περιέχω",
     "transliteration": "periechō",
     "default_english": "surround",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the subject is letters and the object is the manner of their wording (1 Maccabees 15:2).",
+        "english": "contain"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lu 5:9"
+      "Lu 5:9",
+      "Swete 23 15:2"
     ],
     "source_forms": {
       "Lu 5:9": [
         "περιέσχεν"
+      ],
+      "Swete 23 15:2": [
+        "περιέχουσαι"
       ]
     }
   },
@@ -105368,7 +106322,9 @@
       "Lu 19:18",
       "Lu 19:20",
       "Lu 19:24",
-      "Lu 19:25"
+      "Lu 19:25",
+      "Swete 23 14:24",
+      "Swete 23 15:18"
     ],
     "source_forms": {
       "Lu 19:13": [
@@ -105391,6 +106347,12 @@
       ],
       "Lu 19:25": [
         "μνᾶς"
+      ],
+      "Swete 23 14:24": [
+        "μνῶν"
+      ],
+      "Swete 23 15:18": [
+        "μνῶν"
       ]
     }
   },
@@ -106221,11 +107183,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 21:35"
+      "Lu 21:35",
+      "Swete 23 16:16"
     ],
     "source_forms": {
       "Lu 21:35": [
         "ἐπεισελεύσεται"
+      ],
+      "Swete 23 16:16": [
+        "ἐπεισήλθοσαν"
       ]
     }
   },
@@ -106275,14 +107241,27 @@
     "lemma": "συντίθημι",
     "transliteration": "syntithēmi",
     "default_english": "agree",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is διαθήκη and the middle voice means to make a covenant with each other (1 Maccabees 11:9).",
+        "english": "make"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Lu 22:5"
+      "Lu 22:5",
+      "Swete 23 11:9",
+      "Swete 23 15:27"
     ],
     "source_forms": {
       "Lu 22:5": [
         "συνέθεντο"
+      ],
+      "Swete 23 11:9": [
+        "συνθώμεθα"
+      ],
+      "Swete 23 15:27": [
+        "ἐσυνέθετο"
       ]
     }
   },
@@ -106753,11 +107732,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Lu 23:51"
+      "Lu 23:51",
+      "Swete 23 16:23"
     ],
     "source_forms": {
       "Lu 23:51": [
         "πράξει"
+      ],
+      "Swete 23 16:23": [
+        "πράξεων"
       ]
     }
   },
@@ -107602,14 +108585,35 @@
     "lemma": "παιδάριον",
     "transliteration": "paidarion",
     "default_english": "boy",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the word names the young son of a king who is being raised by another person (1 Maccabees 11:39).",
+        "english": "young child"
+      },
+      {
+        "condition": "When the plural names the attendants of a man (1 Maccabees 16:16).",
+        "english": "servants"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Jn 6:9"
+      "Jn 6:9",
+      "Swete 23 11:39",
+      "Swete 23 13:18",
+      "Swete 23 16:16"
     ],
     "source_forms": {
       "Jn 6:9": [
         "παιδάριον"
+      ],
+      "Swete 23 11:39": [
+        "παιδάριον"
+      ],
+      "Swete 23 13:18": [
+        "παιδάρια"
+      ],
+      "Swete 23 16:16": [
+        "παιδαρίων"
       ]
     }
   },
@@ -108033,24 +109037,32 @@
         "condition": "When μή ποτε introduces a question about a feared event (Tobit 10:2)."
       },
       {
-        "english": "lest",
-        "condition": "When μή ποτε introduces a clause that states a feared result after an imperative (Judith 5:21)."
-      },
-      {
         "english": "ever",
         "condition": "When ὅσοι ποτέ means all those who did something at any time (1 Maccabees 8:11)."
+      },
+      {
+        "english": "lest",
+        "condition": "When μή ποτε introduces a clause that states a feared result after an imperative or after a verb of fearing (Judith 5:21; 1 Maccabees 12:40)."
+      },
+      {
+        "condition": "When μή ποτε introduces a clause of purpose that states a result to be avoided after a past narrative verb (1 Maccabees 13:17).",
+        "english": "so that not"
       }
     ],
     "reason": "",
     "source_examples": [
       "Jn 9:13",
-      "Swete 20 5:21"
+      "Swete 20 5:21",
+      "Swete 23 13:17"
     ],
     "source_forms": {
       "Jn 9:13": [
         "ποτε"
       ],
       "Swete 20 5:21": [
+        "ποτε"
+      ],
+      "Swete 23 13:17": [
         "ποτε"
       ]
     }
@@ -109022,7 +110034,8 @@
     "reason": "",
     "source_examples": [
       "Jn 20:4",
-      "Swete 21 11:3"
+      "Swete 21 11:3",
+      "Swete 23 16:21"
     ],
     "source_forms": {
       "Jn 20:4": [
@@ -109030,6 +110043,9 @@
       ],
       "Swete 21 11:3": [
         "προδράμωμεν"
+      ],
+      "Swete 23 16:21": [
+        "προδραμὼν"
       ]
     }
   },
@@ -222046,7 +223062,8 @@
     "reason": "",
     "source_examples": [
       "Swete 21 5:17",
-      "Swete 23 10:10"
+      "Swete 23 10:10",
+      "Swete 23 14:34"
     ],
     "source_forms": {
       "Swete 21 5:17": [
@@ -222054,6 +223071,9 @@
       ],
       "Swete 23 10:10": [
         "ᾤκησεν"
+      ],
+      "Swete 23 14:34": [
+        "ᾠκοῦσαν"
       ]
     }
   },
@@ -222289,11 +223309,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 21 7:13"
+      "Swete 21 7:13",
+      "Swete 23 13:42"
     ],
     "source_forms": {
       "Swete 21 7:13": [
         "συνγραφὴν"
+      ],
+      "Swete 23 13:42": [
+        "συνγραφαῖς"
       ]
     }
   },
@@ -222447,7 +223471,8 @@
       "Swete 20 6:11",
       "Swete 20 6:4",
       "Swete 20 7:18",
-      "Swete 20 8:3"
+      "Swete 20 8:3",
+      "Swete 23 14:8"
     ],
     "source_forms": {
       "Swete 20 1:5": [
@@ -222473,6 +223498,9 @@
       ],
       "Swete 20 8:3": [
         "πεδίῳ"
+      ],
+      "Swete 23 14:8": [
+        "πεδίων"
       ]
     },
     "status": "draft"
@@ -222752,6 +223780,10 @@
       {
         "condition": "When the infinitive states the purpose of an enemy's coming (1 Maccabees 5:11).",
         "english": "seize beforehand"
+      },
+      {
+        "english": "take first",
+        "condition": "When the object is a city that is occupied before another party can occupy it (1 Maccabees 12:33)."
       }
     ],
     "reason": "",
@@ -223461,11 +224493,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 20 5:19"
+      "Swete 20 5:19",
+      "Swete 23 14:34"
     ],
     "source_forms": {
       "Swete 20 5:19": [
         "κατῳκίσθησαν"
+      ],
+      "Swete 23 14:34": [
+        "κατῴκισεν"
       ]
     }
   },
@@ -223639,13 +224675,22 @@
     "lemma": "πότος",
     "transliteration": "potos",
     "default_english": "feast",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When a host prepares a great drinking gathering for guests (1 Maccabees 16:15).",
+        "english": "banquet"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 20 6:21"
+      "Swete 20 6:21",
+      "Swete 23 16:15"
     ],
     "source_forms": {
       "Swete 20 6:21": [
+        "πότον"
+      ],
+      "Swete 23 16:15": [
         "πότον"
       ]
     }
@@ -223698,7 +224743,9 @@
       "Swete 20 7:1",
       "Swete 20 7:2",
       "Swete 20 7:7",
-      "Swete 20 16:21"
+      "Swete 20 16:21",
+      "Swete 23 11:22",
+      "Swete 23 12:32"
     ],
     "source_forms": {
       "Swete 20 7:1": [
@@ -223712,6 +224759,12 @@
       ],
       "Swete 20 16:21": [
         "ἀνέζευξεν"
+      ],
+      "Swete 23 11:22": [
+        "ἀναζεύξας"
+      ],
+      "Swete 23 12:32": [
+        "ἀναζεύξας"
       ]
     }
   },
@@ -223756,17 +224809,26 @@
     "lemma": "πολεμιστής",
     "transliteration": "polemistes",
     "default_english": "warrior",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the genitive plural follows ἀνδρῶν and the phrase names soldiers (1 Maccabees 15:13).",
+        "english": "of war"
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Swete 20 7:2",
-      "Swete 20 7:7"
+      "Swete 20 7:7",
+      "Swete 23 15:13"
     ],
     "source_forms": {
       "Swete 20 7:2": [
         "πολεμιστῶν"
       ],
       "Swete 20 7:7": [
+        "πολεμιστῶν"
+      ],
+      "Swete 23 15:13": [
         "πολεμιστῶν"
       ]
     }
@@ -223811,11 +224873,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 20 7:5"
+      "Swete 20 7:5",
+      "Swete 23 12:28"
     ],
     "source_forms": {
       "Swete 20 7:5": [
         "ἀνακαύσαντες"
+      ],
+      "Swete 23 12:28": [
+        "ἀνέκαυσαν"
       ]
     }
   },
@@ -223824,14 +224890,23 @@
     "lemma": "ἐφοδεύω",
     "transliteration": "ephodeuo",
     "default_english": "inspect",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the participle has cities as its object and the subject goes around them (1 Maccabees 16:14).",
+        "english": "visit"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 20 7:7"
+      "Swete 20 7:7",
+      "Swete 23 16:14"
     ],
     "source_forms": {
       "Swete 20 7:7": [
         "ἐφώδευσεν"
+      ],
+      "Swete 23 16:14": [
+        "ἐφοδεύων"
       ]
     }
   },
@@ -224085,11 +225160,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 20 7:19"
+      "Swete 20 7:19",
+      "Swete 23 15:21"
     ],
     "source_forms": {
       "Swete 20 7:19": [
         "διαφυγεῖν"
+      ],
+      "Swete 23 15:21": [
+        "διαπεφεύγασιν"
       ]
     }
   },
@@ -226696,7 +227775,11 @@
       "Swete 23 1:62",
       "Swete 23 4:61",
       "Swete 23 6:26",
-      "Swete 23 10:45"
+      "Swete 23 10:45",
+      "Swete 23 12:38",
+      "Swete 23 13:10",
+      "Swete 23 14:33",
+      "Swete 23 14:37"
     ],
     "source_forms": {
       "Swete 23 1:62": [
@@ -226710,6 +227793,18 @@
       ],
       "Swete 23 10:45": [
         "ὀχυρῶσαι"
+      ],
+      "Swete 23 12:38": [
+        "ὠχύρωσεν"
+      ],
+      "Swete 23 13:10": [
+        "ὀχύρωσεν"
+      ],
+      "Swete 23 14:33": [
+        "ὠχύρωσεν"
+      ],
+      "Swete 23 14:37": [
+        "ὠχύρωσεν"
       ]
     },
     "status": "draft"
@@ -226735,12 +227830,19 @@
     "lemma": "ἐπιδέχομαι",
     "transliteration": "epidechomai",
     "default_english": "accept",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "receive",
+        "condition": "When the object is a person welcomed as a guest (1 Maccabees 12:43), or ambassadors welcomed by a people (1 Maccabees 14:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
       "Swete 23 1:42",
       "Swete 23 1:63",
-      "Swete 23 9:31"
+      "Swete 23 9:31",
+      "Swete 23 12:43",
+      "Swete 23 14:23"
     ],
     "source_forms": {
       "Swete 23 1:42": [
@@ -226751,6 +227853,12 @@
       ],
       "Swete 23 9:31": [
         "ἐπεδέξατο"
+      ],
+      "Swete 23 12:43": [
+        "ἐπεδέξατο"
+      ],
+      "Swete 23 14:23": [
+        "ἐπιδέξασθαι"
       ]
     }
   },
@@ -227022,11 +228130,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 23 3:39"
+      "Swete 23 3:39",
+      "Swete 23 15:31",
+      "Swete 23 15:4"
     ],
     "source_forms": {
       "Swete 23 3:39": [
         "καταφθεῖραι"
+      ],
+      "Swete 23 15:31": [
+        "κατεφθάρκατε"
+      ],
+      "Swete 23 15:4": [
+        "κατεφθαρκότας"
       ]
     }
   },
@@ -227335,14 +228451,23 @@
     "lemma": "ἀποτάσσω",
     "transliteration": "apotasso",
     "default_english": "station",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the object is forces and the phrase gives them a duty in each city (1 Maccabees 11:3).",
+        "english": "assign"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 4:61"
+      "Swete 23 4:61",
+      "Swete 23 11:3"
     ],
     "source_forms": {
       "Swete 23 4:61": [
         "ἀπέταξαν"
+      ],
+      "Swete 23 11:3": [
+        "ἀπέτασσε"
       ]
     }
   },
@@ -229178,14 +230303,31 @@
     "lemma": "περικάθημαι",
     "transliteration": "perikathemai",
     "default_english": "sit around",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "besiege",
+        "condition": "When the object is a citadel or city that is held under siege (1 Maccabees 11:21, 11:22, 11:23)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 5:3"
+      "Swete 23 5:3",
+      "Swete 23 11:21",
+      "Swete 23 11:22",
+      "Swete 23 11:23"
     ],
     "source_forms": {
       "Swete 23 5:3": [
         "περιεκάθηντο"
+      ],
+      "Swete 23 11:21": [
+        "περικάθηται"
+      ],
+      "Swete 23 11:22": [
+        "περικαθῆσθαι"
+      ],
+      "Swete 23 11:23": [
+        "περικαθῆσθαι"
       ]
     }
   },
@@ -229258,14 +230400,23 @@
     "lemma": "κλῖμαξ",
     "transliteration": "klimax",
     "default_english": "scaling ladder",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When it is part of the place name Ladder of Tyre (1 Maccabees 11:59).",
+        "english": "Ladder"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 5:30"
+      "Swete 23 5:30",
+      "Swete 23 11:59"
     ],
     "source_forms": {
       "Swete 23 5:30": [
         "κλίμακας"
+      ],
+      "Swete 23 11:59": [
+        "κλίμακος"
       ]
     }
   },
@@ -229581,14 +230732,23 @@
     "lemma": "ἀλλοτριόω",
     "transliteration": "allotrioō",
     "default_english": "alienate",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the imperfect passive with a dative names a person from whom someone withdraws (1 Maccabees 15:27).",
+        "english": "become estranged"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 6:24"
+      "Swete 23 6:24",
+      "Swete 23 15:27"
     ],
     "source_forms": {
       "Swete 23 6:24": [
         "ἠλλοτριοῦντο"
+      ],
+      "Swete 23 15:27": [
+        "ἠλλοτριοῦτο"
       ]
     }
   },
@@ -229616,11 +230776,15 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 23 6:19"
+      "Swete 23 6:19",
+      "Swete 23 12:35"
     ],
     "source_forms": {
       "Swete 23 6:19": [
         "ἐξεκκλησίασεν"
+      ],
+      "Swete 23 12:35": [
+        "'ξεκκλησίασεν"
       ]
     }
   },
@@ -230196,13 +231360,22 @@
     "lemma": "φρουρά",
     "transliteration": "phroura",
     "default_english": "guard",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "condition": "When the word names a body of soldiers placed in a city (1 Maccabees 11:3).",
+        "english": "garrison"
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 9:51"
+      "Swete 23 9:51",
+      "Swete 23 11:3"
     ],
     "source_forms": {
       "Swete 23 9:51": [
+        "φρουρὰν"
+      ],
+      "Swete 23 11:3": [
         "φρουρὰν"
       ]
     }
@@ -230296,14 +231469,27 @@
     "lemma": "ἔφοδος",
     "transliteration": "ephodos",
     "default_english": "attack",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "english": "arrival",
+        "condition": "When the word names the coming of an allied force that a king welcomes (1 Maccabees 11:44), or the coming of ambassadors from an allied people (1 Maccabees 14:21)."
+      }
+    ],
     "reason": "",
     "source_examples": [
-      "Swete 23 9:68"
+      "Swete 23 9:68",
+      "Swete 23 11:44",
+      "Swete 23 14:21"
     ],
     "source_forms": {
       "Swete 23 9:68": [
         "ἔφοδος"
+      ],
+      "Swete 23 11:44": [
+        "ἐφόδῳ"
+      ],
+      "Swete 23 14:21": [
+        "ἐφόδῳ"
       ]
     }
   },
@@ -230384,11 +231570,19 @@
     "alternatives": [],
     "reason": "",
     "source_examples": [
-      "Swete 23 10:20"
+      "Swete 23 10:20",
+      "Swete 23 14:24",
+      "Swete 23 15:18"
     ],
     "source_forms": {
       "Swete 23 10:20": [
         "χρυσοῦν"
+      ],
+      "Swete 23 14:24": [
+        "χρυσῆν"
+      ],
+      "Swete 23 15:18": [
+        "χρυσῆν"
       ]
     }
   },
@@ -230465,7 +231659,8 @@
     "reason": "",
     "source_examples": [
       "Swete 23 10:30",
-      "Swete 23 10:38"
+      "Swete 23 10:38",
+      "Swete 23 11:57"
     ],
     "source_forms": {
       "Swete 23 10:30": [
@@ -230473,6 +231668,9 @@
       ],
       "Swete 23 10:38": [
         "νομοὺς"
+      ],
+      "Swete 23 11:57": [
+        "νομῶον"
       ]
     }
   },
@@ -230726,6 +231924,1252 @@
     "source_forms": {
       "Swete 23 10:89": [
         "κληροδοσίαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ψογίζω",
+    "transliteration": "psogizo",
+    "default_english": "blame",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:11",
+      "Swete 23 11:5"
+    ],
+    "source_forms": {
+      "Swete 23 11:11": [
+        "ἐψόγισεν"
+      ],
+      "Swete 23 11:5": [
+        "ψογίσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιπόλιον",
+    "transliteration": "peripolion",
+    "default_english": "outlying village",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:4",
+      "Swete 23 11:61"
+    ],
+    "source_forms": {
+      "Swete 23 11:4": [
+        "περιπόλια"
+      ],
+      "Swete 23 11:61": [
+        "περιπόλια"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "θιμωνιά",
+    "transliteration": "thimonia",
+    "default_english": "heap",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:4"
+    ],
+    "source_forms": {
+      "Swete 23 11:4": [
+        "θιμωνιὰς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποστατέω",
+    "transliteration": "apostateo",
+    "default_english": "revolt",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:14",
+      "Swete 23 13:16"
+    ],
+    "source_forms": {
+      "Swete 23 11:14": [
+        "ἀπεστάτουν"
+      ],
+      "Swete 23 13:16": [
+        "ἀποστατήσει"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συμμίσγω",
+    "transliteration": "symmisgo",
+    "default_english": "converse",
+    "alternatives": [
+      {
+        "condition": "When the infinitive gives the purpose of a meeting after ἀπαντάω (1 Maccabees 11:22).",
+        "english": "for a conversation"
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:22"
+    ],
+    "source_forms": {
+      "Swete 23 11:22": [
+        "συνμίσγειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράνομος",
+    "transliteration": "paranomos",
+    "default_english": "lawless",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:21"
+    ],
+    "source_forms": {
+      "Swete 23 11:21": [
+        "παράνομοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφορολόγητος",
+    "transliteration": "aphorologetos",
+    "default_english": "free from tribute",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:28"
+    ],
+    "source_forms": {
+      "Swete 23 11:28": [
+        "ἀφορολόγητον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τοπαρχία",
+    "transliteration": "toparchia",
+    "default_english": "district",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:28"
+    ],
+    "source_forms": {
+      "Swete 23 11:28": [
+        "τοπαρχίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συγκυρέω",
+    "transliteration": "synkyreo",
+    "default_english": "belong to",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:34"
+    ],
+    "source_forms": {
+      "Swete 23 11:34": [
+        "συγκυροῦντα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀκρόδρυα",
+    "transliteration": "akrodrya",
+    "default_english": "fruit of the trees",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:34"
+    ],
+    "source_forms": {
+      "Swete 23 11:34": [
+        "ἀκροδρύων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξενολογέω",
+    "transliteration": "exenologeo",
+    "default_english": "hire",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:38",
+      "Swete 23 15:3"
+    ],
+    "source_forms": {
+      "Swete 23 11:38": [
+        "ἐξενολόγησεν"
+      ],
+      "Swete 23 15:3": [
+        "ἐξενολόγησα"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "καταγογγύζω",
+    "transliteration": "katagongyzo",
+    "default_english": "grumble",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:39"
+    ],
+    "source_forms": {
+      "Swete 23 11:39": [
+        "καταγογγύζουσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσεδρεύω",
+    "transliteration": "prosedreuo",
+    "default_english": "attend",
+    "alternatives": [
+      {
+        "condition": "When the subject presses a person with a request (1 Maccabees 11:40).",
+        "english": "urge constantly"
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:40"
+    ],
+    "source_forms": {
+      "Swete 23 11:40": [
+        "προσήδρευεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀποσκορακίζω",
+    "transliteration": "aposkorakizō",
+    "default_english": "dismiss",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:55"
+    ],
+    "source_forms": {
+      "Swete 23 11:55": [
+        "ἀπεσκοράκισεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρύσωμα",
+    "transliteration": "chrysōma",
+    "default_english": "golden vessel",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 11:58",
+      "Swete 23 15:32"
+    ],
+    "source_forms": {
+      "Swete 23 11:58": [
+        "χρυσώματα",
+        "χρυσώμασιν"
+      ],
+      "Swete 23 15:32": [
+        "χρυσωμάτων"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀπροσδεής",
+    "transliteration": "aprosdeēs",
+    "default_english": "having no need",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:9"
+    ],
+    "source_forms": {
+      "Swete 23 12:9": [
+        "ἀπροσδεεῖς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξαλλοτριόω",
+    "transliteration": "exallotrioō",
+    "default_english": "become a stranger",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:10"
+    ],
+    "source_forms": {
+      "Swete 23 12:10": [
+        "ἐξαλλοτριωθῆναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιφωνέω",
+    "transliteration": "antiphōneō",
+    "default_english": "answer",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:18"
+    ],
+    "source_forms": {
+      "Swete 23 12:18": [
+        "ἀντιφωνήσαντες"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πτήσσω",
+    "transliteration": "ptēssō",
+    "default_english": "cower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:28"
+    ],
+    "source_forms": {
+      "Swete 23 12:28": [
+        "ἔπτηξαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμβατεύω",
+    "transliteration": "embateuō",
+    "default_english": "enter",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:25",
+      "Swete 23 13:20",
+      "Swete 23 14:31",
+      "Swete 23 15:40"
+    ],
+    "source_forms": {
+      "Swete 23 12:25": [
+        "ἐμβατεῦσαι"
+      ],
+      "Swete 23 13:20": [
+        "ἐμβατεῦσαι"
+      ],
+      "Swete 23 14:31": [
+        "ἐμβατεῦσαι"
+      ],
+      "Swete 23 15:40": [
+        "ἐμβατεύειν"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπόκειμαι",
+    "transliteration": "hypokeimai",
+    "default_english": "lie below",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:7"
+    ],
+    "source_forms": {
+      "Swete 23 12:7": [
+        "ὑπόκειται"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσυψόω",
+    "transliteration": "prosypsoo",
+    "default_english": "raise higher",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:36"
+    ],
+    "source_forms": {
+      "Swete 23 12:36": [
+        "προσυψῶσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "εὐλαβέομαι",
+    "transliteration": "eulabeomai",
+    "default_english": "be afraid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:40",
+      "Swete 23 12:42"
+    ],
+    "source_forms": {
+      "Swete 23 12:40": [
+        "ηὐλαβήθη"
+      ],
+      "Swete 23 12:42": [
+        "ηὐλαβήθη"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πόρος",
+    "transliteration": "poros",
+    "default_english": "way",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:40"
+    ],
+    "source_forms": {
+      "Swete 23 12:40": [
+        "πόρον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμπιστεύω",
+    "transliteration": "empisteuo",
+    "default_english": "trust",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:46"
+    ],
+    "source_forms": {
+      "Swete 23 12:46": [
+        "ἐμπιστεύσας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκτρίβω",
+    "transliteration": "ektribo",
+    "default_english": "wipe out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 12:53",
+      "Swete 23 13:1",
+      "Swete 23 14:31"
+    ],
+    "source_forms": {
+      "Swete 23 12:53": [
+        "ἐκτρίψαι"
+      ],
+      "Swete 23 13:1": [
+        "ἐκτρίψαι"
+      ],
+      "Swete 23 14:31": [
+        "ἐκτρίψαι"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναζωπυρέω",
+    "transliteration": "anazopyreo",
+    "default_english": "revive",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:7"
+    ],
+    "source_forms": {
+      "Swete 23 13:7": [
+        "ἀνεζωπύρισεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιπαράγω",
+    "transliteration": "antiparago",
+    "default_english": "march opposite",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:20"
+    ],
+    "source_forms": {
+      "Swete 23 13:20": [
+        "ἀντιπαρῆγεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πρεσβευτής",
+    "transliteration": "presbeutes",
+    "default_english": "ambassador",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:21",
+      "Swete 23 14:21",
+      "Swete 23 14:40",
+      "Swete 23 15:17"
+    ],
+    "source_forms": {
+      "Swete 23 13:21": [
+        "πρεσβευτὰς"
+      ],
+      "Swete 23 14:21": [
+        "πρεσβευταὶ"
+      ],
+      "Swete 23 14:40": [
+        "πρεσβευταῖς"
+      ],
+      "Swete 23 15:17": [
+        "πρεσβευταὶ"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ξυστός",
+    "transliteration": "xystos",
+    "default_english": "polished",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:27"
+    ],
+    "source_forms": {
+      "Swete 23 13:27": [
+        "ξυστῷ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πυραμίς",
+    "transliteration": "pyramis",
+    "default_english": "pyramid",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:28"
+    ],
+    "source_forms": {
+      "Swete 23 13:28": [
+        "πυραμίδας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μηχάνημα",
+    "transliteration": "mechanema",
+    "default_english": "design",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:29"
+    ],
+    "source_forms": {
+      "Swete 23 13:29": [
+        "μηχανήματα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιγλύφω",
+    "transliteration": "epiglypho",
+    "default_english": "carve",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:29"
+    ],
+    "source_forms": {
+      "Swete 23 13:29": [
+        "ἐπιγεγλυμμένα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περιτειχίζω",
+    "transliteration": "periteichizo",
+    "default_english": "build walls around",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:33"
+    ],
+    "source_forms": {
+      "Swete 23 13:33": [
+        "περιετείχισεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "τελωνέω",
+    "transliteration": "telloneo",
+    "default_english": "tax",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:39"
+    ],
+    "source_forms": {
+      "Swete 23 13:39": [
+        "ἐτελωνεῖτο",
+        "τελωνείσθω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "συνάλλαγμα",
+    "transliteration": "synallagma",
+    "default_english": "agreement",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:42"
+    ],
+    "source_forms": {
+      "Swete 23 13:42": [
+        "συναλλάγμασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἑλέπολις",
+    "transliteration": "helepolis",
+    "default_english": "siege tower",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:43"
+    ],
+    "source_forms": {
+      "Swete 23 13:43": [
+        "ἑλέπολιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κίνημα",
+    "transliteration": "kinema",
+    "default_english": "commotion",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:44"
+    ],
+    "source_forms": {
+      "Swete 23 13:44": [
+        "κίνημα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξάλλομαι",
+    "transliteration": "exallomai",
+    "default_english": "leap out",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:44"
+    ],
+    "source_forms": {
+      "Swete 23 13:44": [
+        "ἐξήλλοντο"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προσοχυρόω",
+    "transliteration": "prosochyroo",
+    "default_english": "fortify further",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 13:52"
+    ],
+    "source_forms": {
+      "Swete 23 13:52": [
+        "προσωχύρωσεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀναγράφω",
+    "transliteration": "anagrapho",
+    "default_english": "record",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:22"
+    ],
+    "source_forms": {
+      "Swete 23 14:22": [
+        "ἀναγραψάμενοι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁλκή",
+    "transliteration": "holke",
+    "default_english": "weight",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:24"
+    ],
+    "source_forms": {
+      "Swete 23 14:24": [
+        "ὁλκὴν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "στήλη",
+    "transliteration": "stele",
+    "default_english": "pillar",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:26"
+    ],
+    "source_forms": {
+      "Swete 23 14:26": [
+        "στήλῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κοινολογέομαι",
+    "transliteration": "koinologeomai",
+    "default_english": "talk together",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:9",
+      "Swete 23 15:28"
+    ],
+    "source_forms": {
+      "Swete 23 14:9": [
+        "ἐκοινολόγουν"
+      ],
+      "Swete 23 15:28": [
+        "κοινολογησόμενον"
+      ]
+    },
+    "status": "draft"
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀκτωκαιδέκατος",
+    "transliteration": "oktokaidekatos",
+    "default_english": "eighteenth",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:27"
+    ],
+    "source_forms": {
+      "Swete 23 14:27": [
+        "Ὀκτωκαιδεκάτῃ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὁπλοδοτέω",
+    "transliteration": "hoplodoteo",
+    "default_english": "give weapons to",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:32"
+    ],
+    "source_forms": {
+      "Swete 23 14:32": [
+        "ὁπλοδότησεν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "χρυσοφορέω",
+    "transliteration": "chrysophoreo",
+    "default_english": "wear gold",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:43"
+    ],
+    "source_forms": {
+      "Swete 23 14:43": [
+        "χρυσοφορῇ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπισυστρέφω",
+    "transliteration": "episystrepho",
+    "default_english": "gather",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:44"
+    ],
+    "source_forms": {
+      "Swete 23 14:44": [
+        "ἐπισυστρέψαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐμπορπόομαι",
+    "transliteration": "emporpoomai",
+    "default_english": "fasten",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:44"
+    ],
+    "source_forms": {
+      "Swete 23 14:44": [
+        "ἐνπορποῦσθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀρχιερατεύω",
+    "transliteration": "archierateuo",
+    "default_english": "serve as high priest",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:47"
+    ],
+    "source_forms": {
+      "Swete 23 14:47": [
+        "ἀρχιερατεῦσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "προστατέω",
+    "transliteration": "prostateo",
+    "default_english": "lead",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:47"
+    ],
+    "source_forms": {
+      "Swete 23 14:47": [
+        "προστατῆσαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "περίβολος",
+    "transliteration": "peribolos",
+    "default_english": "enclosure",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 14:48"
+    ],
+    "source_forms": {
+      "Swete 23 14:48": [
+        "περιβόλῳ"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀντιποιέομαι",
+    "transliteration": "antipoieomai",
+    "default_english": "claim",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:3"
+    ],
+    "source_forms": {
+      "Swete 23 15:3": [
+        "ἀντιποιήσασθαι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐκβαίνω",
+    "transliteration": "ekbainō",
+    "default_english": "go out",
+    "alternatives": [
+      {
+        "condition": "When the infinitive describes a king who comes ashore in a country (1 Maccabees 15:4).",
+        "english": "land"
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:4"
+    ],
+    "source_forms": {
+      "Swete 23 15:4": [
+        "ἐκβῆναι"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "μετέρχομαι",
+    "transliteration": "metherchomai",
+    "default_english": "go after",
+    "alternatives": [
+      {
+        "condition": "When the object is persons who have done harm (1 Maccabees 15:4).",
+        "english": "punish"
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:4"
+    ],
+    "source_forms": {
+      "Swete 23 15:4": [
+        "μετέλθω"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀφαίρεμα",
+    "transliteration": "aphairema",
+    "default_english": "contribution",
+    "alternatives": [
+      {
+        "condition": "When kings grant the ἀφαιρέματα to a person (1 Maccabees 15:5).",
+        "english": "remission"
+      }
+    ],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:5"
+    ],
+    "source_forms": {
+      "Swete 23 15:5": [
+        "ἀφαιρέματα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κόμμα",
+    "transliteration": "komma",
+    "default_english": "coinage",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:6"
+    ],
+    "source_forms": {
+      "Swete 23 15:6": [
+        "κόμμα"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὕπατος",
+    "transliteration": "hypatos",
+    "default_english": "consul",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:16"
+    ],
+    "source_forms": {
+      "Swete 23 15:16": [
+        "ὕπατος"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "δισχίλιοι",
+    "transliteration": "dischilioi",
+    "default_english": "2,000",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:26"
+    ],
+    "source_forms": {
+      "Swete 23 15:26": [
+        "δισχιλίους"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀκτακισχίλιοι",
+    "transliteration": "oktakischilioi",
+    "default_english": "8,000",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:13"
+    ],
+    "source_forms": {
+      "Swete 23 15:13": [
+        "ὀκτακισχιλία"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "κυλίκιον",
+    "transliteration": "kylikion",
+    "default_english": "sideboard",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:32"
+    ],
+    "source_forms": {
+      "Swete 23 15:32": [
+        "κυλίκιον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "παράστασις",
+    "transliteration": "parastasis",
+    "default_english": "attendance",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:32"
+    ],
+    "source_forms": {
+      "Swete 23 15:32": [
+        "παράστασιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιστράτηγος",
+    "transliteration": "epistratēgos",
+    "default_english": "chief general",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:38"
+    ],
+    "source_forms": {
+      "Swete 23 15:38": [
+        "ἐπιστράτηγον"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐρεθίζω",
+    "transliteration": "erethizō",
+    "default_english": "provoke",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:40"
+    ],
+    "source_forms": {
+      "Swete 23 15:40": [
+        "ἐρεθίζειν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐξοδεύω",
+    "transliteration": "exodeuō",
+    "default_english": "make raids",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 15:41"
+    ],
+    "source_forms": {
+      "Swete 23 15:41": [
+        "ἐξοδεύωσιν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "πλεονάκις",
+    "transliteration": "pleonakis",
+    "default_english": "many times",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:2"
+    ],
+    "source_forms": {
+      "Swete 23 16:2": [
+        "πλεονάκις"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὑπερμαχέω",
+    "transliteration": "hypermacheō",
+    "default_english": "fight on behalf of",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:3"
+    ],
+    "source_forms": {
+      "Swete 23 16:3": [
+        "ὑπερμαχεῖτε"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "γαμβρός",
+    "transliteration": "gambros",
+    "default_english": "son-in-law",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:12"
+    ],
+    "source_forms": {
+      "Swete 23 16:12": [
+        "γαμβρὸς"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἀθεσία",
+    "transliteration": "athesia",
+    "default_english": "faithlessness",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:17"
+    ],
+    "source_forms": {
+      "Swete 23 16:17": [
+        "ἀθείαν"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "φροντίζω",
+    "transliteration": "phrontizō",
+    "default_english": "take thought for",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:14"
+    ],
+    "source_forms": {
+      "Swete 23 16:14": [
+        "φροντίζων"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ἐπιμελία",
+    "transliteration": "epimelia",
+    "default_english": "care",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:14"
+    ],
+    "source_forms": {
+      "Swete 23 16:14": [
+        "ἐπιμελίας"
+      ]
+    }
+  },
+  {
+    "source_language": "grc",
+    "lemma": "ὀχυρωμάτιον",
+    "transliteration": "ochyrōmation",
+    "default_english": "small fortress",
+    "alternatives": [],
+    "reason": "",
+    "source_examples": [
+      "Swete 23 16:15"
+    ],
+    "source_forms": {
+      "Swete 23 16:15": [
+        "ὀχυρωμάτιον"
       ]
     }
   }
